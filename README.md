@@ -61,14 +61,14 @@ New repositories are registered only after their canonical repository, branch an
 
 ## Current adoption
 
-| Body | Adopted Brain policy revision | Validated governance/content commit | Latest inspected main HEAD |
-|---|---|---|---|
-| JE X FYZ | a4a96884bec9964010686cbc16d87afaac218c7e | 79afa0ee66863045c617781d8b5e784d04b67aad | 2e3b538e18dba5726e4e9686748fdd19a416daff |
-| LOGOS S10 | a4a96884bec9964010686cbc16d87afaac218c7e | a6067125a9495eef0bf5e426d8bb19146bfecd5a | 687eecbb38845917f1aa707d3a16166490e6158d |
+| Body | Adopted Brain policy revision | Validated governance/content commit |
+|---|---|---|
+| JE X FYZ | a4a96884bec9964010686cbc16d87afaac218c7e | 79afa0ee66863045c617781d8b5e784d04b67aad |
+| LOGOS S10 | a4a96884bec9964010686cbc16d87afaac218c7e | a6067125a9495eef0bf5e426d8bb19146bfecd5a |
 
-Both bodies use one continuing conversation with Diskusi! and Eksekusi!, one unified execution-task gate, and links to the shared bug/tool/standards registries. Exact validation runs and remaining adoption notes are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
+Both bodies use one continuing conversation with Diskusi! and Eksekusi!, one unified execution-task gate, and links to the shared bug/tool/standards registries. Exact adoption and latest documentation-maintenance validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
 
-The SHA values above are audit snapshots, not permanent write targets. Fetch live main before every new task.
+The commit values above identify validated content, not permanent write targets. Fetch each live main branch before every new task.
 
 ## Memory integrity and synchronization
 
