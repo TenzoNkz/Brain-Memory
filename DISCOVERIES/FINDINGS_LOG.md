@@ -97,3 +97,33 @@ This log records verified repository observations and reusable lessons. Dated sn
 - Finding: `PROJECT_STATE.md` includes active-looking sections titled “Shared project memory — canonical source for all three workspaces” and “Current repository task and three-chat routing”, including old Build App routing language. Current `README.md`, `MASTER_PROMPT.md`, `MEMORY_INDEX.md` and `00_WORK_STATUS.md` establish one continuing conversation with only `Diskusi!` and `Eksekusi!`. The Memory Index explicitly marks the three-workspace model as superseded, but the current-only Project State still repeats it.
 - Required action: reconcile those active Project State sections to the two-mode model and current task routing while preserving dated historical evidence, hardware hold and all existing App/Firmware safety limitations.
 - Status: OPEN — project-local documentation-only follow-up proposed; no project repository was modified during this audit.
+
+
+## FIND-BRAIN-009 — LOGOS Master Prompt described retired three-starter model
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Severity: LOW — operating-instruction inconsistency.
+- Confidence: HIGH.
+- Applicability: PROJECT_LOCAL — LOGOS S10.
+- Source: `TenzoNkz/Logos-S10-App`, pre-cleanup `main` HEAD `687eecbb38845917f1aa707d3a16166490e6158d`, `MASTER_PROMPT.md` blob `00f849a3ee8f2aa1b24bc27d2981fe7d651d0a55`.
+- Finding: Section 9 said `CHAT_TRANSFER_PROMPTS.md` contained three role-specific starters and referred to Prompt 2 and Prompt 3, while the current README, active checkpoint, transfer file and starter document use one continuing conversation with Diskusi! and Eksekusi!.
+- Required action: replace the stale starter-maintenance rule with the one-starter/two-mode rule without changing execution, hardware or safety permissions.
+- Status: RESOLVED — `MASTER_PROMPT.md` updated at content commit `539747d401507799a61b78b37954be6f70a465d8`; final current docs validation is recorded below.
+
+### FIND-BRAIN-007 resolution — 2026-11-30
+
+- Status: RESOLVED — both project handovers no longer publish stale "current main HEAD" values. They distinguish validated governance/content evidence from live branch identity and instruct the next interaction to fetch live main.
+- JE X FYZ: HANDOVER.md blob `aa8ace37fab13461affe19c52d3aee129fb98bc1`; latest documentation cleanup main HEAD `d2f14dd573821d15a7e16066be133a301544167d`; Documentation Validation run `46312822004`, exact SHA, SUCCESS.
+- LOGOS S10: HANDOVER.md blob `dead2a61b16368da56c617ddae40afdd02ace867`; latest documentation cleanup main HEAD `b501ea140d90ef805b3703ea9c8e9e048222838e`; Documentation Validation run `46312828458`, exact SHA, SUCCESS.
+- No App/Firmware source, build, release or physical operation was part of this remediation.
+
+### FIND-BRAIN-008 resolution — 2026-11-30
+
+- Status: RESOLVED — JE `PROJECT_STATE.md` now documents one continuing conversation with Diskusi!/Eksekusi! and a single bounded task route. Old WP and hardware-hold evidence remains preserved.
+- JE X FYZ: PROJECT_STATE.md blob `1d4e10869da22d77a54e2b2eab200a97b1041e7e`; final current documentation cleanup main HEAD `d2f14dd573821d15a7e16066be133a301544167d`; Documentation Validation run `46312822004`, exact SHA, SUCCESS.
+
+### FIND-BRAIN-009 resolution — 2026-11-30
+
+- Status: RESOLVED — LOGOS `MASTER_PROMPT.md` now documents one copy-ready starter for one continuing conversation; no stale Prompt 2/Prompt 3 dispatch instructions remain in the active policy.
+- LOGOS S10: MASTER_PROMPT.md blob `d37006c8962ec6c596ad5002f1e50bc74af01480`; final current documentation cleanup main HEAD `b501ea140d90ef805b3703ea9c8e9e048222838e`; Documentation Validation run `46312828458`, exact SHA, SUCCESS.
