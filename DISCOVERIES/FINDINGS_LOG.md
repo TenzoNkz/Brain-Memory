@@ -1,0 +1,57 @@
+# Global Discoveries and Findings
+
+This log records verified repository observations and reusable lessons. Dated snapshots must be refreshed before being treated as current operational state.
+
+## FIND-BRAIN-001 — Brain-Memory starts as an empty global container
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Source: [TenzoNkz/Brain-Memory](https://github.com/TenzoNkz/Brain-Memory), main, initial commit c19c35a21468d45dac5f5005a92faca6754e1437.
+- Finding: The repository was public, its default branch was main, and its initial tree contained only README.md with the title “Brain-Memory”.
+- Reusable lesson: Establish the global authority, operating model, memory ownership and sync contract before adding project-specific content.
+- Status: Initial foundation now recorded by the first Brain setup commit; re-fetch main to identify the new head.
+
+## FIND-BRAIN-002 — JE X FYZ provides mature repository governance patterns
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Sources: JE X FYZ README.md, MASTER_PROMPT.md, MEMORY_INDEX.md, SKILLS_INDEX.md and 00_WORK_STATUS.md on main.
+- Finding: JE X FYZ has a repository-first shared-memory model, one master operating authority, compact checkpoints, work-status/project-state/handover separation, explicit evidence classes, bounded command-only work-package dispatch, canonical document ownership, a tracked-file review register and reusable engineering skills.
+- Additional observation: SKILLS_INDEX.md lists 16 project workflows and states that canonical .agents/skills definitions have byte-identical .github/skills compatibility mirrors.
+- Reusable lesson: Extract the system's governance and engineering method, not the product's Flutter/ESP32-C3/BLE/OTA implementation.
+- Time-sensitive snapshot: Its 2026-11-29 21:14 Asia/Jakarta status record says WAITING_OWNER, CODE_FULL workspace and no ready Code WP. It records main HEAD f164e4b836f0b097302e9346733053b6a8cb6969. This is a dated snapshot, not a live task authorization.
+
+## FIND-BRAIN-003 — LOGOS S10 already adapts JE's process discipline
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Sources: LOGOS S10 README.md, REPOSITORY_GUIDE.md, MEMORY_INDEX.md, SKILLS_INDEX.md, MASTER_PROMPT.md and 00_WORK_STATUS.md on main.
+- Finding: LOGOS explicitly names JE X FYZ as its primary reusable reference for repository governance, status lifecycle, memory ownership, bounded task dispatch, recovery, risk-adaptive review, validation and inventory discipline.
+- Additional observation: LOGOS SKILLS_INDEX.md lists nine project-specific workflows. Its repository guide states the local technical and safety authorities remain LOGOS-specific.
+- Reusable lesson: The global Brain should consolidate common methods once and keep each project's specialized skills and safety contracts local.
+
+## FIND-BRAIN-004 — Existing project workspaces do not yet match the Brain two-mode model
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Sources: JE X FYZ README.md and MASTER_PROMPT.md; LOGOS S10 README.md and REPOSITORY_GUIDE.md.
+- Finding: Both project repositories currently document three separate conversations/workspaces: Diskusi, Eksekusi Code and Eksekusi Build App.
+- Consequence: Brain-Memory's two-mode, one-conversation operating model is not automatically active in either project repository.
+- Required follow-up: A separate owner-scoped adoption task must reconcile the project Master Prompts, status/checkpoint schemas and starter prompts before changing the behavior of those project workspaces.
+
+## FIND-BRAIN-005 — Permission-policy difference must be reconciled before source-repository edits
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED + OWNER-DECIDED
+- Sources: JE X FYZ MASTER_PROMPT.md section 2; LOGOS S10 MASTER_PROMPT.md and REPOSITORY_GUIDE.md; owner instruction recorded in DEC-BRAIN-003.
+- Finding: The current JE Diskusi policy describes broad read-only limits over executable source, tests, configuration and workflows, while the owner's new Brain policy allows Diskusi to update non-App/non-Firmware files. LOGOS also relies on its local master policy for authorization.
+- Consequence: The new permission model is recorded as the Brain target, but it must not be assumed to override the live master prompt inside a body repository. Until an explicit adoption commit reconciles each local policy, follow the more restrictive current local rule for that project's operations.
+- Status: Adoption gap; not yet propagated.
+
+## FIND-BRAIN-006 — LOGOS hardware facts require strict evidence separation
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Sources: LOGOS S10 README.md, active checkpoint section in CHAT_TRANSFER.md and hardware references linked by README.md.
+- Finding: ESP32-S3 DevKitC-1 N16R8 and Peltier 12708 [12 V / 8 A] are owner-selected, while exact module/PCB and exact Peltier manufacturer/variant/datasheet verification remain pending. A native Kotlin/Compose application task is specified as a local simulator only, not hardware integration.
+- Reusable lesson: Preserve the difference between owner selection, source inspection, exact datasheet verification, implementation, build evidence and physical validation. Do not promote a selected component or UI simulator into a verified physical system.

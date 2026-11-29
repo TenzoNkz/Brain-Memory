@@ -1,0 +1,61 @@
+# Project Profile — LOGOS S10
+
+## Identity
+
+- Canonical repository: [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App)
+- Canonical branch: main
+- Project: Peltier-based watercooling system.
+- Ecosystem role: apply reusable JE repository discipline while retaining an independent DIY hardware, electrical, thermal, hydraulic, firmware and application design.
+
+## Owner-selected hardware baseline
+
+The project README identifies these as owner-selected, not fully verified:
+- Controller: ESP32-S3 DevKitC-1 N16R8. Exact module suffix and PCB revision remain pending physical verification.
+- Thermoelectric module: Peltier 12708 [12 V / 8 A]. Exact manufacturer, full variant and matching datasheet remain pending verification.
+
+The exact component identities, datasheets, PSU, TEC driver, wiring, fusing, pump, heat exchanger, fans, coolant, sensors, protection topology, pinout and thermal envelope remain governed by the local LOGOS component, power, pinout and safety records. Never infer approval from a product title or owner-selected part label.
+
+## Reusable process capabilities observed
+
+The LOGOS README and Repository Guide explicitly identify JE X FYZ as the primary reusable reference for repository governance, status lifecycle, document ownership, bounded task dispatch, recovery, risk-adaptive review, validation and inventory discipline.
+
+LOGOS local documentation adapts those patterns through:
+- project-specific requirements and traceability;
+- a hardware component register, power tree and pinout register;
+- architecture, power/thermal design and safety/risk documents;
+- research, decision, inspection and validation records;
+- repository validation scripts and GitHub Actions;
+- a local skills catalogue and canonical/mirror conventions.
+
+The inspected SKILLS_INDEX.md snapshot lists nine LOGOS-focused workflows.
+
+## Application and physical-operation boundary
+
+The inspected active checkpoint describes LOGOS-APP-001 as a standalone native Android UI simulator using Kotlin and Jetpack Compose. It is a local preview, not a hardware-connected controller; BLE, Wi-Fi, USB, serial, sensors, GPIO and actuator integration are excluded from that task.
+
+The 2026-11-30 00_WORK_STATUS.md snapshot reports:
+- WORKSPACE: DISKUSI;
+- session completed, work waiting for owner;
+- LOGOS-APP-001 remains the sole CODE_WORK_PACKAGE marked READY_FOR_EXECUTION_COMMAND;
+- BUILD_APP_TASK remains NONE;
+- app source, APK, firmware build, hardware connection, flashing and physical operation have not been performed in that interaction;
+- latest substantive documentation commit recorded there: f8d8fc30eea6308bd945e20b8bdfcb5e2c6c7d09;
+- Documentation Validation for the command-name change was NOT RUN.
+
+These are dated repository snapshots, not live guarantees. Re-fetch local state before using them for an execution decision.
+
+## Safety and evidence principles
+
+- Do not drive Peltier, pump or fan loads directly from ESP32 GPIO.
+- Do not approve the power path, TEC voltage, current, driver, pump arrangement or GPIO allocation from generic product labels or unverified assumptions.
+- Keep hot-side heat rejection, coolant circulation, sensor validity, independent protection, safe output defaults and condensation control in the engineering review.
+- Owner-operated ArduinoDroid flashing is distinct from source implementation and requires its own explicit authorization.
+- A simulator or successful documentation check does not demonstrate physical thermal/electrical safety.
+
+## Key local references
+
+- [README](https://github.com/TenzoNkz/Logos-S10-App/blob/main/README.md)
+- [MASTER_PROMPT](https://github.com/TenzoNkz/Logos-S10-App/blob/main/MASTER_PROMPT.md)
+- [REPOSITORY_GUIDE](https://github.com/TenzoNkz/Logos-S10-App/blob/main/REPOSITORY_GUIDE.md)
+- [MEMORY_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/MEMORY_INDEX.md)
+- [SKILLS_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/SKILLS_INDEX.md)
