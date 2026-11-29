@@ -50,3 +50,16 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Recorded FIND-BRAIN-007 for stale current-HEAD fields in both project handovers and FIND-BRAIN-008 for superseded three-workspace wording in JE PROJECT_STATE.md.
 - Added JE-DOC-HYGIENE-001 and LOGOS-HANDOVER-001 as DRAFT / NOT READY. No project repository or App/Firmware source was modified.
 - Brain memory/checkpoint/status records were fetched again and exact content read-back verified. No CI, build, release, flashing or physical operation was run.
+
+
+## 2026-11-30 — Cross-repository documentation tidy
+
+- Standardized key owner-facing navigation and command references in Brain-Memory, JE X FYZ and LOGOS S10.
+- Added copy-ready Diskusi!/Eksekusi! command blocks and wrapped the Brain starter prompt in a single copy block.
+- Converted the global knowledge-record template to structured tables for identity, provenance, applicability, impact and closure evidence.
+- Reconciled project handovers and current-state records; corrected stale three-workspace/three-starter statements and outdated LOGOS execution readiness/inventory details.
+- Closed FIND-BRAIN-007, FIND-BRAIN-008 and FIND-BRAIN-009 after exact source updates and read-back.
+- JE X FYZ Documentation Validation run 46312822004 succeeded on exact final documentation commit d2f14dd573821d15a7e16066be133a301544167d (19/19 tests; 65 Markdown files).
+- LOGOS S10 Documentation Validation run 46312828458 succeeded on exact final documentation commit b501ea140d90ef805b3703ea9c8e9e048222838e (12/12 tests; 70 Markdown files; 76 tracked inventory files).
+- Brain-Memory has no documentation-validation workflow in the inspected tree; changed internal links were manually reconciled against the live recursive file tree.
+- No App/Firmware source, tests, dependencies, executable configuration, CI workflows, builds, releases, signing, flashing or physical operations were changed or run.
