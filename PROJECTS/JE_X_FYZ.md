@@ -1,0 +1,42 @@
+# Project Profile — JE X FYZ / JE Cooler
+
+## Identity
+
+- Canonical repository: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App)
+- Canonical branch: main
+- Product: Flutter Android companion application and ESP32-C3 Firmware for a thermoelectric cooler.
+- Ecosystem role: initial reference for reusable repository governance and engineering workflow patterns.
+
+## Reusable process capabilities observed
+
+The live repository documentation establishes a mature repository-first operating model with:
+- one canonical master policy and an explicit authority order;
+- a shared GitHub memory model across separate conversations;
+- a compact active checkpoint and command-only dispatch of one bounded ready work package;
+- current work-status, project-state and handover records with distinct responsibilities;
+- evidence classification separating owner reports, source inspection, static checks, tests, CI, releases and physical-device results;
+- explicit memory retention, canonical document ownership and immutable historical records;
+- a repository inventory and review/disposition register;
+- reusable engineering skills with canonical definitions and compatibility mirrors;
+- guarded build/release operations and protected firmware/OTA/security contracts.
+
+The repository's SKILLS_INDEX.md snapshot inspected on 2026-11-30 lists 16 reusable project workflows and describes canonical .agents/skills definitions with byte-identical .github/skills compatibility mirrors.
+
+## Snapshot observed on 2026-11-30
+
+- The repository README identifies MASTER_PROMPT.md as the primary operating authority and points to CHAT_TRANSFER.md, HANDOVER.md, MEMORY_INDEX.md, REPOSITORY_UPGRADE_PLAN.md, CHAT_TRANSFER_PROMPTS.md and SKILLS_INDEX.md as key entrypoints.
+- Its documented workspace model is three separate conversations: Diskusi, Eksekusi Code and Eksekusi Build App.
+- Its 2026-11-29 21:14 Asia/Jakarta work-status snapshot reports WORKSPACE CODE_FULL, WAITING_OWNER, no Code WP marked READY_FOR_EXECUTION_COMMAND, and no new implementation started. The recorded main HEAD in that snapshot is f164e4b836f0b097302e9346733053b6a8cb6969.
+- This three-chat model is a reference pattern for task separation, not the operating model selected for Brain-Memory.
+
+## Reuse boundaries
+
+Reuse process discipline only. Do not transfer JE-specific Flutter UI, ESP32-C3 implementation, BLE/P1 protocol, JE electrical design, OTA contracts, device behavior, product design, dependencies or release assumptions into LOGOS S10 or another project without independent review and owner approval.
+
+## Key local references
+
+- [README](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/README.md)
+- [MASTER_PROMPT](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/MASTER_PROMPT.md)
+- [MEMORY_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/MEMORY_INDEX.md)
+- [SKILLS_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/SKILLS_INDEX.md)
+- [00_WORK_STATUS](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/00_WORK_STATUS.md)

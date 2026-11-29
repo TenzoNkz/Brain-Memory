@@ -1,0 +1,49 @@
+# Global Decision Log
+
+This is the canonical log for owner decisions that govern Brain-Memory or its cross-project use. Project-specific technical decisions remain in their owning repositories.
+
+## DEC-BRAIN-001 — Brain-Memory is the global memory repository
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: TenzoNkz/Brain-Memory is the central global memory and reusable intelligence repository for JE X FYZ, LOGOS S10 and future Tenzo repositories.
+- Rationale: A new repository should inherit the shared engineering brain rather than independently recreating standards, prompts, knowledge and workflows.
+- Consequence: Important reusable changes, decisions, discoveries and lessons are recorded here with provenance and links to project-local source records.
+
+## DEC-BRAIN-002 — One conversation, two modes
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: Brain-Memory has exactly two user-facing commands, Diskusi! and Eksekusi!, used inside one continuing conversation/sub.
+- Consequence: There is no separate Build App conversation or third permanent workspace mode in Brain-Memory. Specialized build and verification phases are tasks within Eksekusi! when explicitly authorized.
+- Boundary: This decision applies first to the Brain-Memory workspace. JE X FYZ and LOGOS S10 local prompts currently describe three workspaces and require a separate adoption change before their behavior can be considered migrated.
+
+## DEC-BRAIN-003 — Diskusi can directly update non-App/non-Firmware files
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: Diskusi! may directly modify repository files and code outside application source and firmware source. App source and firmware source remain protected from Diskusi edits and require Eksekusi!.
+- Included examples: documentation, memory, tests that are not App/Firmware source, scripts, tooling, repository configuration, CI workflows and metadata, subject to the owner's scope and repository authority.
+- Consequence: Documentation and eligible repository/tooling maintenance do not need to be diverted into a separate code-execution mode. Do not misclassify App/Firmware source as general repository files.
+
+## DEC-BRAIN-004 — JE X FYZ is the initial process reference, not a product template
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: Extract reusable governance, memory, engineering, QA, evidence and workflow capabilities from JE X FYZ as the initial reference for the global Brain.
+- Consequence: LOGOS S10 and future repositories may inherit the process patterns after adaptation. They must not inherit JE-specific product code, framework, hardware, protocol, electrical, OTA or release assumptions.
+
+## DEC-BRAIN-005 — One Brain, Multiple Bodies
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: Each new repository should inherit the same global core intelligence while retaining an independent project profile, local requirements, implementation and evidence.
+- Consequence: Reusable improvements can flow from Brain to bodies; verified general lessons from bodies can flow back to Brain. A project-local change is not automatically global.
+
+## DEC-BRAIN-006 — Commit-based explicit synchronization until automation exists
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED / OPERATIONAL LIMIT
+- Decision: Treat synchronization as explicit and commit-pinned until a synchronization mechanism is implemented and verified.
+- Rationale: Updating Brain-Memory does not, by itself, modify other GitHub repositories.
+- Consequence: Never claim JE X FYZ, LOGOS S10 or a future repository has adopted a Brain update until the local pointer/policy change is committed and read-back verified.
