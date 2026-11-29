@@ -89,6 +89,15 @@ For each substantive project interaction:
 
 This lifecycle is event-driven while an assistant interaction is active. It is not a background process and does not update GitHub while no authorized tool call is running.
 
-## 5. Existing project workspaces
+## 5. Registered project-body adoption
 
-JE X FYZ and LOGOS S10 currently document their own three-workspace models in their local repositories. This Brain's two-mode model applies first to the Brain-Memory conversation. Do not assume those separate project prompts have been changed just because this document exists. Reconcile their local master prompts, checkpoints and starter instructions through a separate, explicitly scoped adoption task before claiming the new two-mode model is active in those repositories.
+The initial two-body adoption has been completed and verified. Both registered bodies now use one continuing conversation with exactly two modes and one unified execution-task authorization gate.
+
+| Body | Local operating model | Global Brain pointer | Current task authority |
+|---|---|---|---|
+| JE X FYZ | Diskusi! / Eksekusi! in one conversation | BRAIN_MEMORY.md pins the adopted Brain policy revision | Local active checkpoint in CHAT_TRANSFER.md |
+| LOGOS S10 | Diskusi! / Eksekusi! in one conversation | BRAIN_MEMORY.md pins the adopted Brain policy revision | Local active checkpoint in CHAT_TRANSFER.md |
+
+Each body remains authoritative for its product, implementation and safety evidence. A Brain update does not automatically propagate into a body. Inspect the live adoption matrix and each body's current pointer/checkpoint before relying on adoption status.
+
+The current cross-project adoption record is [PROJECTS/ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md). Historical pre-adoption workspace descriptions in project profiles are snapshots only and do not govern current operation.
