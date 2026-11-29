@@ -11,7 +11,7 @@ Last updated: 2026-11-30 (Asia/Jakarta)
 | Brain source HEAD at task start | ec5913fc8fd0e94832fc07befcc0b040fab05718 |
 | JE X FYZ source HEAD at task start | 2e3b538e18dba5726e4e9686748fdd19a416daff |
 | LOGOS S10 source HEAD at task start | 687eecbb38845917f1aa707d3a16166490e6158d |
-| JE X FYZ final documentation HEAD | d2f14dd573821d15a7e16066be133a301544167d |
+| JE X FYZ documentation validation commit | d2f14dd573821d15a7e16066be133a301544167d |
 | JE documentation validation | SUCCESS — run 46312822004, job 141502871327, exact final SHA; 19/19 tests, 65 Markdown files |
 | LOGOS S10 final documentation HEAD | b501ea140d90ef805b3703ea9c8e9e048222838e |
 | LOGOS documentation validation | SUCCESS — run 46312828458, job 141502891460, exact final SHA; 12/12 tests, 70 Markdown files and 76 tracked-file inventory rows |
