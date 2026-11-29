@@ -51,6 +51,11 @@ A durable global finding must include provenance, source commit/path, evidence c
 
 GitHub commits are durable memory; private chat transcripts are not synchronized. A Brain update does not automatically modify another repository. Each body must pin the consumed Brain commit and verify its local adoption.
 
-## Current adoption task
+## Current adoption status
 
-See the active [BRAIN-SHARED-001 checkpoint](CHAT_TRANSFER.md). JE X FYZ and LOGOS S10 are not considered integrated until their local pointers, two-mode instructions and read-backs are verified.
+`BRAIN-SHARED-001` is **COMPLETED**. Both registered bodies have pinned the initial shared policy revision `a4a96884bec9964010686cbc16d87afaac218c7e`, adopted Diskusi!/Eksekusi! in one continuing conversation, linked the global bug/tool/standards registries and passed exact-SHA documentation validation.
+
+- JE X FYZ: validated governance/content commit `79afa0ee66863045c617781d8b5e784d04b67aad`; latest status-only main HEAD `2e3b538e18dba5726e4e9686748fdd19a416daff`; CI run [46310241970](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46310241970) SUCCESS.
+- LOGOS S10: validated governance/content commit `a6067125a9495eef0bf5e426d8bb19146bfecd5a`; latest status-only main HEAD `687eecbb38845917f1aa707d3a16166490e6158d`; CI run [46310288786](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46310288786) SUCCESS.
+
+See [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md) for job IDs and test detail. No App/Firmware source, App Template, build, flashing or physical operation was part of this migration. The next owner activity is App Template discussion in the LOGOS project conversation.

@@ -9,8 +9,8 @@ Last updated: 2026-11-30 (Asia/Jakarta)
 | Workspace | EKSEKUSI |
 | Task | BRAIN-SHARED-001 — Global Brain foundation and two-repository adoption |
 | Adopted Brain policy revision | `a4a96884bec9964010686cbc16d87afaac218c7e` |
-| JE X FYZ body HEAD | `79afa0ee66863045c617781d8b5e784d04b67aad` — Documentation Validation run `46310241970`, job `141494757098`, SUCCESS. |
-| LOGOS S10 body HEAD | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` — Documentation Validation run `46310288786`, job `141494908126`, SUCCESS. |
+| JE X FYZ validated governance/content commit | `79afa0ee66863045c617781d8b5e784d04b67aad` — latest status-only main HEAD `2e3b538e18dba5726e4e9686748fdd19a416daff`; Documentation Validation run `46310241970`, job `141494757098`, SUCCESS on the validated content commit. |
+| LOGOS S10 validated governance/content commit | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` — latest status-only main HEAD `687eecbb38845917f1aa707d3a16166490e6158d`; Documentation Validation run `46310288786`, job `141494908126`, SUCCESS on the validated content commit. |
 | Shared records | Bug register, tool/plugin registry, shared engineering standards, adoption matrix, project profiles and cross-repository sync protocol. |
 | External operation | NONE — no App/Firmware build, release, signing, flashing, production or physical operation was started. |
 | Protected exclusions | App source, Firmware source, App Template design/implementation, physical hardware, production, signing and release. |

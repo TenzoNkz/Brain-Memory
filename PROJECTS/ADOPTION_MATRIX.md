@@ -2,12 +2,14 @@
 
 Last reconciled: 2026-11-30 (Asia/Jakarta).
 
-This matrix records verified adoption, not merely repository registration. "Integrated" here means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back; it does not mean every optional tool is installed or that project-specific source code is shared.
+This matrix records verified adoption, not merely repository registration. "Integrated" means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back. It does not mean every optional tool is installed or project-specific source code is shared.
 
-| Body | Repository / branch | Pinned Brain policy revision | Final body commit | Governance / memory model | Shared bug/tool duty | Adoption status |
-|---|---|---|---|---|---|---|
-| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `79afa0ee66863045c617781d8b5e784d04b67aad` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; applicability duties in Master Prompt and starter | INTEGRATED — DOCS CI SUCCESS |
-| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; JE-to-LOGOS reusable workflow crosswalk in SKILLS_INDEX | INTEGRATED — DOCS CI SUCCESS |
+| Body | Repository / branch | Pinned Brain policy revision | Validated governance/content commit | Latest status-only main HEAD | Governance / memory model | Shared bug/tool duty | Adoption status |
+|---|---|---|---|---|---|---|---|
+| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `79afa0ee66863045c617781d8b5e784d04b67aad` | `2e3b538e18dba5726e4e9686748fdd19a416daff` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; applicability duties in Master Prompt and starter | INTEGRATED — DOCS CI SUCCESS |
+| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | `687eecbb38845917f1aa707d3a16166490e6158d` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; JE-to-LOGOS reusable workflow crosswalk in SKILLS_INDEX | INTEGRATED — DOCS CI SUCCESS |
+
+Status-only commits update the event-driven status marker after the validated content commit. The documentation workflows exclude `00_WORK_STATUS.md`-only changes, so the exact-SHA results below remain tied to the validated governance/content commits.
 
 ## Exact validation evidence
 
@@ -30,4 +32,4 @@ This matrix records verified adoption, not merely repository registration. "Inte
 
 - Cross-repository propagation is commit-based and explicitly verified. A Brain update does not automatically commit changes into another repository.
 - New repositories still require registration, local policy adaptation, a pinned Brain revision and verified adoption.
-- Each new bug/tool/standards update must be assessed against both bodies; "GLOBAL_REQUIRED" adoption is not closed until each compatible body records its implementation evidence or an evidence-backed blocker/NOT_APPLICABLE disposition.
+- Each new bug/tool/standards update must be assessed against both bodies; `GLOBAL_REQUIRED` adoption is not closed until each compatible body records its implementation evidence or an evidence-backed blocker/`NOT_APPLICABLE` disposition.
