@@ -29,7 +29,7 @@ LOGOS local documentation adapts those patterns through:
 
 The inspected SKILLS_INDEX.md snapshot lists nine LOGOS-focused workflows.
 
-## Application and physical-operation boundary
+## Pre-adoption application and physical-operation snapshot — superseded by verified adoption below
 
 The inspected active checkpoint describes LOGOS-APP-001 as a standalone native Android UI simulator using Kotlin and Jetpack Compose. It is a local preview, not a hardware-connected controller; BLE, Wi-Fi, USB, serial, sensors, GPIO and actuator integration are excluded from that task.
 
@@ -42,7 +42,7 @@ The 2026-11-30 00_WORK_STATUS.md snapshot reports:
 - latest substantive documentation commit recorded there: f8d8fc30eea6308bd945e20b8bdfcb5e2c6c7d09;
 - Documentation Validation for the command-name change was NOT RUN.
 
-These are dated repository snapshots, not live guarantees. Re-fetch local state before using them for an execution decision.
+These are pre-adoption repository snapshots, not current task authorization. BRAIN-SHARED-001 subsequently changed LOGOS-APP-001 to DRAFT / WAITING FOR APP TEMPLATE DISCUSSION and set the unified EXECUTION_TASK slot to NONE. Re-fetch the live checkpoint before any execution decision.
 
 ## Safety and evidence principles
 

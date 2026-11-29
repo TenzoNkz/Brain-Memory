@@ -22,12 +22,12 @@ The live repository documentation establishes a mature repository-first operatin
 
 The repository's SKILLS_INDEX.md snapshot inspected on 2026-11-30 lists 16 reusable project workflows and describes canonical .agents/skills definitions with byte-identical .github/skills compatibility mirrors.
 
-## Snapshot observed on 2026-11-30
+## Pre-adoption snapshot observed on 2026-11-30 — superseded by verified adoption below
 
 - The repository README identifies MASTER_PROMPT.md as the primary operating authority and points to CHAT_TRANSFER.md, HANDOVER.md, MEMORY_INDEX.md, REPOSITORY_UPGRADE_PLAN.md, CHAT_TRANSFER_PROMPTS.md and SKILLS_INDEX.md as key entrypoints.
 - Its documented workspace model is three separate conversations: Diskusi, Eksekusi Code and Eksekusi Build App.
 - Its 2026-11-29 21:14 Asia/Jakarta work-status snapshot reports WORKSPACE CODE_FULL, WAITING_OWNER, no Code WP marked READY_FOR_EXECUTION_COMMAND, and no new implementation started. The recorded main HEAD in that snapshot is f164e4b836f0b097302e9346733053b6a8cb6969.
-- This three-chat model is a reference pattern for task separation, not the operating model selected for Brain-Memory.
+- This was the pre-adoption state. It is superseded by the verified single-conversation Diskusi!/Eksekusi! model documented in the adoption section below.
 
 ## Reuse boundaries
 
