@@ -4,12 +4,12 @@ Last reconciled: 2026-11-30 (Asia/Jakarta).
 
 This matrix records verified adoption, not merely repository registration. "Integrated" means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back. It does not mean every optional tool is installed or project-specific source code is shared.
 
-| Body | Repository / branch | Pinned Brain policy revision | Validated governance/content commit | Latest status-only main HEAD | Governance / memory model | Shared bug/tool duty | Adoption status |
+| Body | Repository / branch | Pinned Brain policy revision | Validated governance/content commit | Latest documentation-maintenance main HEAD | Governance / memory model | Shared bug/tool duty | Adoption status |
 |---|---|---|---|---|---|---|---|
-| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `79afa0ee66863045c617781d8b5e784d04b67aad` | `2e3b538e18dba5726e4e9686748fdd19a416daff` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; applicability duties in Master Prompt and starter | INTEGRATED — DOCS CI SUCCESS |
-| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | `687eecbb38845917f1aa707d3a16166490e6158d` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; JE-to-LOGOS reusable workflow crosswalk in SKILLS_INDEX | INTEGRATED — DOCS CI SUCCESS |
+| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `79afa0ee66863045c617781d8b5e784d04b67aad` | `d2f14dd573821d15a7e16066be133a301544167d` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; applicability duties in Master Prompt and starter | INTEGRATED — DOCS CI SUCCESS |
+| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | `b501ea140d90ef805b3703ea9c8e9e048222838e` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; JE-to-LOGOS reusable workflow crosswalk in SKILLS_INDEX | INTEGRATED — DOCS CI SUCCESS |
 
-Status-only commits update the event-driven status marker after the validated content commit. The documentation workflows exclude `00_WORK_STATUS.md`-only changes, so the exact-SHA results below remain tied to the validated governance/content commits.
+The validated governance/content commits above remain the Brain-policy adoption evidence. The later documentation-maintenance commits listed in the final table below are separate presentation/current-state improvements and do not change the adopted Brain policy pin.
 
 ## Exact validation evidence
 
@@ -42,6 +42,16 @@ Status-only commits update the event-driven status marker after the validated co
 - LOGOS S10 live `main` HEAD inspected: `687eecbb38845917f1aa707d3a16166490e6158d`.
 - Both project pointers remain pinned to the adopted Brain policy revision `a4a96884bec9964010686cbc16d87afaac218c7e`. The three commits after that revision were reviewed. They reconcile adoption metadata/project snapshots and clarify in `SYNC_PROTOCOL.md` that metadata-only closeout commits do not change the adopted policy revision. No change was found in `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `MEMORY_INDEX.md`, the shared bug register, tool/plugin registry or shared engineering standards. The adopted policy pin therefore remains `a4a...`; each interaction must still inspect live Brain `main`.
 - Current adoption remains INTEGRATED for both bodies: one continuing conversation, two modes, one unified execution slot, global registries linked, exact content validation recorded. No automatic synchronization is implemented.
-- Open documentation gaps: `FIND-BRAIN-007` (stale `HANDOVER.md` HEAD fields in both bodies; REQUIRED_IF_AFFECTED) and `FIND-BRAIN-008` (superseded three-workspace text in JE `PROJECT_STATE.md`; PROJECT_LOCAL).
+- Documentation gaps FIND-BRAIN-007, FIND-BRAIN-008 and FIND-BRAIN-009 were remediated in the documentation tidy pass; each resolution is recorded in FINDINGS_LOG.md.
 - Shared bug registry: no cross-project defect confirmed at this audit. Tool registry: no `GLOBAL_REQUIRED` install; installation/runtime claims remain NOT VERIFIED where stated.
-- Follow-up disposition: two documentation-only proposals are recorded in the active Brain checkpoint as DRAFT / NOT READY. No project body was modified in this load audit.
+- Follow-up disposition: the documentation-only remediation is COMPLETED in both project bodies. No App/Firmware source or physical/production operation was changed; no execution task is READY.
+
+
+## Latest documentation-maintenance validation — 2026-11-30
+
+| Body | Workflow run / job | Exact final documentation SHA | Result | Executed evidence |
+|---|---|---|---|---|
+| JE X FYZ | [Run 46312822004](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46312822004) / `141502871327` | `d2f14dd573821d15a7e16066be133a301544167d` | SUCCESS | Python 3.12.3; 19/19 checker tests; 65 tracked Markdown files checked with no broken local links or heading fragments. |
+| LOGOS S10 | [Run 46312828458](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46312828458) / `141502891460` | `b501ea140d90ef805b3703ea9c8e9e048222838e` | SUCCESS | Python 3.12.3; 12/12 checker tests; 70 Markdown files checked; inventory matched 76 tracked files. |
+
+Both latest validation runs checked out the exact final documentation-maintenance commit in their respective repositories. These are documentation checks, not App/Firmware builds or physical validation.
