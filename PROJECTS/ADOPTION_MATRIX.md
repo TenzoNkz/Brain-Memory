@@ -33,3 +33,15 @@ Status-only commits update the event-driven status marker after the validated co
 - Cross-repository propagation is commit-based and explicitly verified. A Brain update does not automatically commit changes into another repository.
 - New repositories still require registration, local policy adaptation, a pinned Brain revision and verified adoption.
 - Each new bug/tool/standards update must be assessed against both bodies; `GLOBAL_REQUIRED` adoption is not closed until each compatible body records its implementation evidence or an evidence-backed blocker/`NOT_APPLICABLE` disposition.
+
+
+## Live-load audit — 2026-11-30
+
+- Brain-Memory live `main` HEAD inspected: `8712e69f134efbe581d38efb60fe047062f6d4dd`.
+- JE X FYZ live `main` HEAD inspected: `2e3b538e18dba5726e4e9686748fdd19a416daff`.
+- LOGOS S10 live `main` HEAD inspected: `687eecbb38845917f1aa707d3a16166490e6158d`.
+- Both project pointers remain pinned to the adopted Brain policy revision `a4a96884bec9964010686cbc16d87afaac218c7e`. The three commits after that revision were reviewed. They reconcile adoption metadata/project snapshots and clarify in `SYNC_PROTOCOL.md` that metadata-only closeout commits do not change the adopted policy revision. No change was found in `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `MEMORY_INDEX.md`, the shared bug register, tool/plugin registry or shared engineering standards. The adopted policy pin therefore remains `a4a...`; each interaction must still inspect live Brain `main`.
+- Current adoption remains INTEGRATED for both bodies: one continuing conversation, two modes, one unified execution slot, global registries linked, exact content validation recorded. No automatic synchronization is implemented.
+- Open documentation gaps: `FIND-BRAIN-007` (stale `HANDOVER.md` HEAD fields in both bodies; REQUIRED_IF_AFFECTED) and `FIND-BRAIN-008` (superseded three-workspace text in JE `PROJECT_STATE.md`; PROJECT_LOCAL).
+- Shared bug registry: no cross-project defect confirmed at this audit. Tool registry: no `GLOBAL_REQUIRED` install; installation/runtime claims remain NOT VERIFIED where stated.
+- Follow-up disposition: two documentation-only proposals are recorded in the active Brain checkpoint as DRAFT / NOT READY. No project body was modified in this load audit.
