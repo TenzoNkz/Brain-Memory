@@ -54,3 +54,25 @@ A project may contribute a global improvement when:
 - the owner decision or approval status is recorded.
 
 Do not promote an unverified hypothesis into a universal rule. Keep project-specific lessons in the project profile or link to their canonical records.
+
+
+## 6. Shared bug intelligence is a cross-body responsibility
+
+When a bug, vulnerability, regression or failure mechanism is found:
+1. Record it in `BUGS/SHARED_BUG_REGISTER.md` with exact component/version, source path, commit, evidence and severity.
+2. Assign GLOBAL_REQUIRED, REQUIRED_IF_AFFECTED, PROJECT_LOCAL, NOT_APPLICABLE or UNVERIFIED.
+3. Require every potentially affected body to inspect its exposure.
+4. Require affected bodies to remediate and record exact validation; unaffected bodies record the technical reason and evidence.
+5. Close the global finding only after all applicable bodies are resolved.
+
+A similar-looking stack is not proof that two bodies share the same bug. Never copy a fix without reviewing the target project's architecture and tests.
+
+## 7. Shared tool and plugin intelligence
+
+All tools and plugins discovered in a body must be evaluated for the other compatible bodies and recorded in `TOOLS/TOOL_PLUGIN_REGISTRY.md`. Include official source, immutable pin/version, license, security, data/permission implications, compatibility, actual install state and required adoption action.
+
+GLOBAL_REQUIRED items must be adopted or carry a concrete blocker in every compatible body. RECOMMENDED items must be evaluated by every body. PROJECT_LOCAL tools remain scoped to their originating body. A registry entry does not prove installation or account connection.
+
+## 8. One common minimum, local safety authority
+
+Every body inherits `CORE/SHARED_ENGINEERING_STANDARDS.md`, but its local requirements, safety contracts, source, tests and physical evidence remain authoritative. A stricter project-specific safety rule is never weakened by global standardization.

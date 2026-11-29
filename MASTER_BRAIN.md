@@ -112,3 +112,18 @@ When a new repository is introduced:
 4. Import only reusable engineering rules and adapt them to the project's risk profile.
 5. Pin the Brain revision consumed by that repository.
 6. Record unresolved adoption work without claiming synchronization is complete.
+
+
+## 9. Shared bug, tool and standards registries
+
+The following files are mandatory global references for every registered body:
+- `BUGS/SHARED_BUG_REGISTER.md` — defect applicability and cross-repository remediation tracking.
+- `TOOLS/TOOL_PLUGIN_REGISTRY.md` — upstream provenance, immutable pins, licenses, security, compatibility and adoption evidence.
+- `CORE/SHARED_ENGINEERING_STANDARDS.md` — common minimal-correct, anti-AI-slop, review, evidence, memory and security standards.
+- `PROJECTS/ADOPTION_MATRIX.md` — per-body Brain pin, adoption status and outstanding compatibility gaps.
+
+A meaningful bug discovered in one body must trigger an applicability review of all other bodies that may share its component, dependency, workflow or failure mechanism. A useful plugin/tool discovered in one body must be evaluated by all other bodies. GLOBAL_REQUIRED tools require adoption by every compatible body or an evidence-backed blocker; RECOMMENDED tools require a documented evaluation. Do not force incompatible technologies into a project.
+
+## 10. No automatic propagation claim
+
+The Brain is the canonical decision and reusable-knowledge source, but Git repositories remain separate. A new Brain commit does not update project bodies by itself. Every adoption must pin a Brain commit, make the required local change, verify read-back and record exact resulting project commits. Do not claim background or automatic synchronization unless tested automation is implemented.

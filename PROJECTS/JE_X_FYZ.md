@@ -40,3 +40,10 @@ Reuse process discipline only. Do not transfer JE-specific Flutter UI, ESP32-C3 
 - [MEMORY_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/MEMORY_INDEX.md)
 - [SKILLS_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/SKILLS_INDEX.md)
 - [00_WORK_STATUS](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/00_WORK_STATUS.md)
+
+
+## Global Brain adoption target
+
+JE X FYZ is an initial process reference and a full member of the shared intelligence loop. Its reusable findings, generic tools and workflow improvements must be distilled into Brain-Memory. When Brain records a shared bug or GLOBAL_REQUIRED tool, JE must assess and adopt it through a bounded local change.
+
+The local Flutter, ESP32-C3, BLE/P1, OTA, product design and release contracts remain JE-specific. Its local skill catalogue and source records remain authoritative for JE implementation. Do not treat this profile as a live implementation snapshot; reload main before every task.
