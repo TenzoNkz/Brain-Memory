@@ -15,8 +15,10 @@
 | JE X FYZ source HEAD | 2e3b538e18dba5726e4e9686748fdd19a416daff |
 | LOGOS S10 source HEAD | 687eecbb38845917f1aa707d3a16166490e6158d |
 | Brain result commit before closeout metadata | 331f9aef077870b69e50e980e30b8b5270f8b6c6, followed by audit/finding closeout commits recorded in Brain history |
-| JE X FYZ final documentation HEAD | d2f14dd573821d15a7e16066be133a301544167d |
-| LOGOS S10 final documentation HEAD | b501ea140d90ef805b3703ea9c8e9e048222838e |
+| JE X FYZ documentation validation commit | d2f14dd573821d15a7e16066be133a301544167d |
+| LOGOS S10 documentation validation commit | b501ea140d90ef805b3703ea9c8e9e048222838e |
+| JE X FYZ status-only closeout commit | f9e8d416d7fb8f4158eece53e93ee35533cee0c4 — 00_WORK_STATUS.md only; Documentation Validation path filter excludes it |
+| LOGOS S10 status-only closeout commit | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9 — 00_WORK_STATUS.md only; Documentation Validation path filter excludes it |
 | Allowed paths changed | Markdown documentation, prompts, templates, README, project state, handover, adoption/finding/checkpoint/status/changelog files only |
 | Explicit exclusions | App source, Firmware source, application/firmware tests, dependencies, lockfiles, executable configuration, workflows, assets, builds, releases, signing, flashing, serial/device access, production and physical hardware |
 | Source protection | No App/Firmware source paths changed; no device or physical operation performed |
