@@ -12,3 +12,11 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Recorded LOGOS S10's adoption of selected JE process patterns and preserved LOGOS-specific hardware, safety and application boundaries.
 - Recorded the migration gap: both project repositories still document their own three-workspace model; no two-mode migration or automatic sync is claimed.
 - Added project profiles, decision log, findings log, sync contract, memory index and knowledge-record template.
+
+## 2026-11-30 — Added canonical Brain-Memory chat transfer prompt
+
+- Added one complete copy-ready starter prompt for the single Brain-Memory conversation.
+- Defined the live-repository loading sequence for the Brain and registered project bodies.
+- Included the two-mode Diskusi!/Eksekusi! model, cross-repository bug intelligence, tool/plugin adoption policy, common engineering standards, memory intake and explicit synchronization rules.
+- Linked the starter from README.md and MEMORY_INDEX.md.
+- The starter selects Diskusi! only; it does not itself authorize implementation or imply that the project repositories have adopted the Brain.
