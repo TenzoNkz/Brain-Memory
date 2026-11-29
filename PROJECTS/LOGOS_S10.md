@@ -33,7 +33,7 @@ The inspected SKILLS_INDEX.md snapshot lists nine LOGOS-focused workflows.
 
 The inspected active checkpoint describes LOGOS-APP-001 as a standalone native Android UI simulator using Kotlin and Jetpack Compose. It is a local preview, not a hardware-connected controller; BLE, Wi-Fi, USB, serial, sensors, GPIO and actuator integration are excluded from that task.
 
-The 2026-11-30 00_WORK_STATUS.md snapshot reports:
+The pre-adoption 2026-11-30 00_WORK_STATUS.md snapshot (superseded after Brain adoption) reported:
 - WORKSPACE: DISKUSI;
 - session completed, work waiting for owner;
 - LOGOS-APP-001 remains the sole CODE_WORK_PACKAGE marked READY_FOR_EXECUTION_COMMAND;
