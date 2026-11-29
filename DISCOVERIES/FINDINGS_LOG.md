@@ -70,3 +70,30 @@ This log records verified repository observations and reusable lessons. Dated sn
 - Both local starters, README/navigation and memory indexes were aligned to the shared permission model.
 - Local project requirements and the stricter hardware/physical-safety controls remain authoritative.
 - This resolution covers repository governance. It does not authorize source modifications or physical operations outside a bounded task.
+
+
+## FIND-BRAIN-007 — Stale handover HEAD fields after status-only commits
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Severity: LOW — operational documentation drift; no source regression identified.
+- Confidence: HIGH.
+- Applicability: REQUIRED_IF_AFFECTED — both registered bodies are affected.
+- JE X FYZ source: `TenzoNkz/JEXFYZ-App`, `main` HEAD `2e3b538e18dba5726e4e9686748fdd19a416daff`; `HANDOVER.md` blob `b5fccf8c980fd9c57cc691936e5dfccee0f8cc90` states current main HEAD `e01d938b00f3829b88092156a42395e7b64a4d58`. The live `00_WORK_STATUS.md` blob `7535120bb84fae98317d71e481621274dc991908` correctly distinguishes the validated governance/content commit `79afa0ee66863045c617781d8b5e784d04b67aad` from the later status-only main HEAD.
+- LOGOS S10 source: `TenzoNkz/Logos-S10-App`, `main` HEAD `687eecbb38845917f1aa707d3a16166490e6158d`; `HANDOVER.md` blob `d5767614e34f03125a71fcd5715beb560973a1d0` states current main HEAD `bfcf343e2e163ae8dda759fafac9201d2e161951`. The live `00_WORK_STATUS.md` blob `805c165230ef56bb0c6ccbf34ef3c925e2da6348` correctly distinguishes the validated governance/content commit `a6067125a9495eef0bf5e426d8bb19146bfecd5a` from the later status-only main HEAD.
+- Proof of drift: each recorded live HEAD is a status-only commit that changes only `00_WORK_STATUS.md`; the local Documentation Validation workflows exclude that path, so the successful validation remains correctly attached to the earlier content commit rather than the status-only HEAD.
+- Finding: the `HANDOVER.md` current-HEAD labels are stale in both bodies. This is a handover refresh/wording issue, not evidence that the content validation failed or that product source changed.
+- Required action: update or remove the stale current-HEAD fields in each handover; retain the exact validated content commit and CI run separately. Each body must read back its handover and confirm the current status marker.
+- Status: OPEN — documentation-only adoption follow-up proposed; no project repository was modified during this audit.
+
+## FIND-BRAIN-008 — JE X FYZ PROJECT_STATE retains superseded three-workspace wording
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED
+- Severity: LOW — current-state documentation consistency.
+- Confidence: HIGH.
+- Applicability: PROJECT_LOCAL — JE X FYZ only.
+- Source: `TenzoNkz/JEXFYZ-App`, `main` HEAD `2e3b538e18dba5726e4e9686748fdd19a416daff`, `PROJECT_STATE.md` blob `c2d6e5bde966c3f86977c5e2430061695028705e`.
+- Finding: `PROJECT_STATE.md` includes active-looking sections titled “Shared project memory — canonical source for all three workspaces” and “Current repository task and three-chat routing”, including old Build App routing language. Current `README.md`, `MASTER_PROMPT.md`, `MEMORY_INDEX.md` and `00_WORK_STATUS.md` establish one continuing conversation with only `Diskusi!` and `Eksekusi!`. The Memory Index explicitly marks the three-workspace model as superseded, but the current-only Project State still repeats it.
+- Required action: reconcile those active Project State sections to the two-mode model and current task routing while preserving dated historical evidence, hardware hold and all existing App/Firmware safety limitations.
+- Status: OPEN — project-local documentation-only follow-up proposed; no project repository was modified during this audit.
