@@ -9,6 +9,7 @@ This file assigns one canonical owner to each category of global knowledge. Upda
 | [README.md](README.md) | Entry point, repository purpose, project list and current integration status. |
 | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Global knowledge authority, evidence, engineering quality, memory and cross-project boundaries. |
 | [OPERATING_MODEL.md](OPERATING_MODEL.md) | The only two modes in one conversation: Diskusi! and Eksekusi!. |
+| [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | One complete copy-ready starter for loading the Brain-Memory conversation. |
 | [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md) | Cross-repository adoption, pinning and contribution rules. |
 | [MEMORY_INDEX.md](MEMORY_INDEX.md) | This document; canonical document ownership and navigation. |
 | [CHANGELOG.md](CHANGELOG.md) | Dated notable changes to the Brain itself. |

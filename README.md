@@ -15,12 +15,13 @@
 
 1. [MASTER_BRAIN.md](MASTER_BRAIN.md) — global authority, knowledge rules and engineering principles.
 2. [OPERATING_MODEL.md](OPERATING_MODEL.md) — the only two modes: Diskusi! and Eksekusi!, in one conversation.
-3. [MEMORY_INDEX.md](MEMORY_INDEX.md) — canonical memory ownership and navigation.
-4. [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md) — how project repositories consume and contribute knowledge.
-5. [PROJECTS/INDEX.md](PROJECTS/INDEX.md) — registered project profiles.
-6. [DECISIONS/DECISION_LOG.md](DECISIONS/DECISION_LOG.md) — durable owner decisions.
-7. [DISCOVERIES/FINDINGS_LOG.md](DISCOVERIES/FINDINGS_LOG.md) — evidence-backed discoveries and reusable lessons.
-8. [CHANGELOG.md](CHANGELOG.md) — notable changes to this Brain.
+3. [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) — the single copy-ready starter for the Brain-Memory conversation.
+4. [MEMORY_INDEX.md](MEMORY_INDEX.md) — canonical memory ownership and navigation.
+5. [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md) — how project repositories consume and contribute knowledge.
+6. [PROJECTS/INDEX.md](PROJECTS/INDEX.md) — registered project profiles.
+7. [DECISIONS/DECISION_LOG.md](DECISIONS/DECISION_LOG.md) — durable owner decisions.
+8. [DISCOVERIES/FINDINGS_LOG.md](DISCOVERIES/FINDINGS_LOG.md) — evidence-backed discoveries and reusable lessons.
+9. [CHANGELOG.md](CHANGELOG.md) — notable changes to this Brain.
 
 ## Registered projects
 
@@ -36,7 +37,7 @@ This Brain has exactly two user-facing modes, used inside one continuing convers
 - **Diskusi!** — investigate, reason, decide, record knowledge and make permitted non-App/non-Firmware repository changes.
 - **Eksekusi!** — execute one explicitly authorized, bounded work package and verify its acceptance evidence.
 
-There is no separate Build App mode or separate execution conversation in this Brain. App build, firmware build or other specialized work, when appropriate, is treated as a clearly scoped task inside Eksekusi!, not as another mode. This policy defines the Brain workspace; existing project repositories must be explicitly reconciled before their local workspace rules are considered changed.
+There is no separate Build App mode or separate execution conversation in this Brain. Specialized build and verification phases are tasks within Eksekusi!, not additional modes.
 
 ## Memory integrity
 
@@ -46,9 +47,10 @@ Private chat context is not automatically synchronized with GitHub. A finding be
 
 ## Current integration status
 
-- The global Brain structure and initial project profiles are being established.
-- JE X FYZ and LOGOS S10 have been inspected as source repositories for the initial knowledge extraction.
-- The project repositories have not yet been modified to consume a pinned Brain release.
+- The global Brain structure and initial project profiles are established.
+- The [Brain-Memory transfer prompt](CHAT_TRANSFER_PROMPT.md) is the canonical single-chat starter.
+- JE X FYZ and LOGOS S10 are registered source repositories.
+- The project repositories have not yet been verified as consuming a pinned Brain release.
 - Automatic cross-repository synchronization is not implemented. Until it is deliberately built and verified, synchronization is an explicit, commit-based operation.
 
 ## Change policy
