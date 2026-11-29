@@ -55,3 +55,18 @@ This log records verified repository observations and reusable lessons. Dated sn
 - Sources: LOGOS S10 README.md, active checkpoint section in CHAT_TRANSFER.md and hardware references linked by README.md.
 - Finding: ESP32-S3 DevKitC-1 N16R8 and Peltier 12708 [12 V / 8 A] are owner-selected, while exact module/PCB and exact Peltier manufacturer/variant/datasheet verification remain pending. A native Kotlin/Compose application task is specified as a local simulator only, not hardware integration.
 - Reusable lesson: Preserve the difference between owner selection, source inspection, exact datasheet verification, implementation, build evidence and physical validation. Do not promote a selected component or UI simulator into a verified physical system.
+
+
+### FIND-BRAIN-004 resolution — 2026-11-30
+
+- Status: RESOLVED — both bodies now use one continuing conversation with `Diskusi!` and `Eksekusi!`.
+- JE X FYZ exact body commit: `79afa0ee66863045c617781d8b5e784d04b67aad`; run `46310241970` SUCCESS.
+- LOGOS S10 exact body commit: `a6067125a9495eef0bf5e426d8bb19146bfecd5a`; run `46310288786` SUCCESS.
+- Supersedes the original migration-gap statement above. Historic three-workspace references remain in dated audit logs only and do not govern current operation.
+
+### FIND-BRAIN-005 resolution — 2026-11-30
+
+- Status: RESOLVED — JE and LOGOS Master Prompts now allow Diskusi to directly maintain files outside App source and Firmware source; App/Firmware implementation is reserved for Eksekusi tasks.
+- Both local starters, README/navigation and memory indexes were aligned to the shared permission model.
+- Local project requirements and the stricter hardware/physical-safety controls remain authoritative.
+- This resolution covers repository governance. It does not authorize source modifications or physical operations outside a bounded task.

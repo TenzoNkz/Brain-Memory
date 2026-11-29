@@ -21,7 +21,7 @@ Each project repository should eventually contain a small Brain integration poin
 - date of last reconciliation;
 - known adoption gaps.
 
-The integration pointer is not yet installed in JE X FYZ or LOGOS S10. Do not claim either repository consumes a particular Brain revision until the pointer and any required local policy adaptations have been committed and verified.
+**Initial adoption verified 2026-11-30:** both JE X FYZ and LOGOS S10 now contain a root `BRAIN_MEMORY.md` pointer pinned to policy revision `a4a96884bec9964010686cbc16d87afaac218c7e`. Their local two-mode single-conversation instructions, starter prompts, memory indexes and navigation have been reconciled. Exact final repository commits and Documentation Validation evidence are recorded in `PROJECTS/ADOPTION_MATRIX.md`. This confirms governance/documentation adoption, not automatic background synchronization or plugin installation.
 
 ## 3. Update flow
 
@@ -30,7 +30,7 @@ The integration pointer is not yet installed in JE X FYZ or LOGOS S10. Do not cl
 3. If reusable, record the distilled rule in the relevant Brain file with provenance.
 4. Commit and verify the Brain update.
 5. For each affected project, prepare a scoped adoption change. Do not assume that editing the Brain automatically updates another repository.
-6. Pin the adopted Brain commit in the project's integration pointer and update local instructions only where required.
+6. Pin the reviewed global policy revision in the project's integration pointer and update local instructions only where required. Metadata-only Brain closeout commits do not alter the adopted policy revision; changes to reusable rules or registries require a new review and adoption.
 7. Re-run applicable documentation, link, inventory and workflow checks. Record exact results and commit SHAs.
 8. Refresh the project's local memory and the Brain changelog as applicable.
 
@@ -76,3 +76,12 @@ GLOBAL_REQUIRED items must be adopted or carry a concrete blocker in every compa
 ## 8. One common minimum, local safety authority
 
 Every body inherits `CORE/SHARED_ENGINEERING_STANDARDS.md`, but its local requirements, safety contracts, source, tests and physical evidence remain authoritative. A stricter project-specific safety rule is never weakened by global standardization.
+
+
+## 9. Current initial adoption baseline — 2026-11-30
+
+- Global policy revision adopted by both bodies: `a4a96884bec9964010686cbc16d87afaac218c7e`.
+- JE X FYZ final body commit: `79afa0ee66863045c617781d8b5e784d04b67aad`; exact-SHA Documentation Validation run `46310241970`, job `141494757098`, SUCCESS.
+- LOGOS S10 final body commit: `a6067125a9495eef0bf5e426d8bb19146bfecd5a`; exact-SHA Documentation Validation run `46310288786`, job `141494908126`, SUCCESS.
+- The adopted policy is pinned at `a4a...`; the current Brain `main` may subsequently advance for adoption metadata without changing that policy content. Every project interaction must still compare live Brain `main` and inspect newer bug/tool/standards registry records.
+- No universal bug was confirmed across both project bodies at the baseline. No `GLOBAL_REQUIRED` plugin install was approved or executed. All plugin/tool install and runtime claims remain evidence-gated.

@@ -2,22 +2,32 @@
 
 Last reconciled: 2026-11-30 (Asia/Jakarta).
 
-This matrix tracks actual adoption. A project is not integrated merely because it is listed here or because a prompt links to it.
+This matrix records verified adoption, not merely repository registration. "Integrated" here means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back; it does not mean every optional tool is installed or that project-specific source code is shared.
 
-| Body | Repository / branch | Pinned Brain revision | Governance mode at audit start | Shared bug/tool duty | Adoption status |
-|---|---|---|---|---|---|
-| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | Pending migration commit | Three-chat legacy | Local registries not linked | IN PROGRESS |
-| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | Pending migration commit | Three-chat legacy | Local registries not linked | IN PROGRESS |
+| Body | Repository / branch | Pinned Brain policy revision | Final body commit | Governance / memory model | Shared bug/tool duty | Adoption status |
+|---|---|---|---|---|---|---|
+| JE X FYZ | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `79afa0ee66863045c617781d8b5e784d04b67aad` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; applicability duties in Master Prompt and starter | INTEGRATED — DOCS CI SUCCESS |
+| LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) / main | `a4a96884bec9964010686cbc16d87afaac218c7e` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | One conversation; Diskusi! + Eksekusi!; one unified execution task | Global bug/tool registries linked; JE-to-LOGOS reusable workflow crosswalk in SKILLS_INDEX | INTEGRATED — DOCS CI SUCCESS |
 
-## Required per-body checks
+## Exact validation evidence
 
-- A root `BRAIN_MEMORY.md` pointer exists and pins an immutable Brain commit.
-- The local Master Prompt identifies only Diskusi! and Eksekusi! in one conversation.
-- The local starter loads the pinned Brain and relevant project authorities.
-- README, AGENTS, CHAT_RULES, MEMORY_INDEX, project guide, status and handover do not contradict the two-mode policy.
-- Shared bug and tool/plugin registries are linked from local governance and skill/tool indexes.
-- Existing project-specific skills, safety controls and product requirements remain intact.
-- The active checkpoint has at most one execution task; stale Code/Build dispatch slots are not left executable.
-- Local documentation validation is verified on the resulting commit when workflow triggers match.
+| Body | Workflow run / job | Exact commit | Result | Executed evidence |
+|---|---|---|---|---|
+| JE X FYZ | [Run 46310241970](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46310241970) / `141494757098` | `79afa0ee66863045c617781d8b5e784d04b67aad` | SUCCESS | Python 3.12.3; 19/19 Markdown checker tests; 65 tracked Markdown files checked with no broken local links or heading fragments. |
+| LOGOS S10 | [Run 46310288786](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46310288786) / `141494908126` | `a6067125a9495eef0bf5e426d8bb19146bfecd5a` | SUCCESS | Python 3.12.3; 12/12 checker tests; 70 Markdown files validated; 76 tracked files passed inventory validation. |
 
-Update this matrix only after exact project commits and read-back are verified.
+## Integration boundaries
+
+- No JE App or Firmware source was copied into LOGOS.
+- JE retains its Flutter, ESP32-C3, BLE/P1, OTA, product and release contracts.
+- LOGOS retains its Kotlin/Jetpack Compose App decision, ESP32-S3, Peltier, power, thermal, coolant, condensation, GPIO and ArduinoDroid constraints.
+- LOGOS keeps its nine project-specific engineering skills and uses a documented crosswalk to mature reusable JE process skills.
+- Flutter/Dart plugins and Flutter-only tools are not applicable to LOGOS's current Kotlin/Compose and ESP32-S3 architecture unless the owner approves a future architecture change.
+- Tool registry entries are evaluations and source pins, not installation proof. No tool was installed or account permission granted by this migration.
+- No shared bug was confirmed across the two bodies at the initial baseline; future findings must trigger the global applicability workflow.
+
+## Remaining global limitations
+
+- Cross-repository propagation is commit-based and explicitly verified. A Brain update does not automatically commit changes into another repository.
+- New repositories still require registration, local policy adaptation, a pinned Brain revision and verified adoption.
+- Each new bug/tool/standards update must be assessed against both bodies; "GLOBAL_REQUIRED" adoption is not closed until each compatible body records its implementation evidence or an evidence-backed blocker/NOT_APPLICABLE disposition.

@@ -73,3 +73,13 @@ LOGOS S10 must inherit the mature, reusable JE repository capabilities through t
 - cross-repository bug impact assessment and tool/plugin compatibility evaluation.
 
 LOGOS already has local equivalents for several shared skills. Keep those LOGOS definitions and strengthen them with the Brain/JE reference; do not replace ESP32-S3, Peltier, power/thermal, coolant, condensation, GPIO and ArduinoDroid safeguards. The native Kotlin/Jetpack Compose App and embedded Firmware requirements remain LOGOS-specific. Do not import JE Flutter code, ESP32-C3 code, BLE/P1 protocol, OTA contracts, pin maps, electrical design or product UI.
+
+
+## Verified initial Brain adoption — 2026-11-30
+
+- Adopted Brain policy revision: `a4a96884bec9964010686cbc16d87afaac218c7e`, pinned in the repository's `BRAIN_MEMORY.md`.
+- Final body commit: `a6067125a9495eef0bf5e426d8bb19146bfecd5a`.
+- Exact-SHA Documentation Validation: run `46310288786`, job `141494908126`, SUCCESS; 12/12 checker tests, 70 Markdown files and 76 tracked inventory files passed.
+- LOGOS now uses one conversation with Diskusi! and Eksekusi!, one unified execution task slot and a shared JE-to-LOGOS skill crosswalk. Nine LOGOS-focused skills and all LOGOS hardware/safety records remain local.
+- `LOGOS-APP-001` remains DRAFT / WAITING FOR APP TEMPLATE DISCUSSION; the active `EXECUTION_TASK` slot is NONE.
+- No App/Firmware source, App Template implementation, build, flashing or physical operation was performed by this adoption.

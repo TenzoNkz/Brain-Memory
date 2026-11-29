@@ -47,3 +47,12 @@ Reuse process discipline only. Do not transfer JE-specific Flutter UI, ESP32-C3 
 JE X FYZ is an initial process reference and a full member of the shared intelligence loop. Its reusable findings, generic tools and workflow improvements must be distilled into Brain-Memory. When Brain records a shared bug or GLOBAL_REQUIRED tool, JE must assess and adopt it through a bounded local change.
 
 The local Flutter, ESP32-C3, BLE/P1, OTA, product design and release contracts remain JE-specific. Its local skill catalogue and source records remain authoritative for JE implementation. Do not treat this profile as a live implementation snapshot; reload main before every task.
+
+
+## Verified initial Brain adoption — 2026-11-30
+
+- Adopted Brain policy revision: `a4a96884bec9964010686cbc16d87afaac218c7e`, pinned in the repository's `BRAIN_MEMORY.md`.
+- Final body commit: `79afa0ee66863045c617781d8b5e784d04b67aad`.
+- Exact-SHA Documentation Validation: run `46310241970`, job `141494757098`, SUCCESS; 19/19 checker tests and 65 tracked Markdown files checked.
+- Current governance: one conversation with Diskusi! and Eksekusi!; one unified execution task; global bug/tool intelligence is linked from local policy and memory.
+- No App/Firmware source, product behavior, release, OTA or physical-device operation was changed by this shared-brain adoption.

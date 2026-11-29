@@ -28,3 +28,15 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Recorded the reusable JE X FYZ Codex plugin pins and license/provenance while preserving explicit NOT INSTALLED / NOT VERIFIED evidence.
 - Classified Flutter/Dart and Flutter-only QA tools as project-local or not applicable to the current LOGOS Kotlin/Compose stack.
 - Opened BRAIN-SHARED-001 to adopt the global Brain and the same two-mode operating model in JE X FYZ and LOGOS S10.
+
+
+## 2026-11-30 — BRAIN-SHARED-001 completed: JE X FYZ + LOGOS S10 adopted
+
+- Pinned the initial shared policy revision `a4a96884bec9964010686cbc16d87afaac218c7e` in both bodies' `BRAIN_MEMORY.md` files.
+- JE X FYZ final body commit: `79afa0ee66863045c617781d8b5e784d04b67aad`; Documentation Validation run `46310241970`, job `141494757098`, exact-SHA SUCCESS (19/19 unit tests; 65 Markdown files checked).
+- LOGOS S10 final body commit: `a6067125a9495eef0bf5e426d8bb19146bfecd5a`; Documentation Validation run `46310288786`, job `141494908126`, exact-SHA SUCCESS (12/12 unit tests; 70 Markdown files; 76 tracked inventory files).
+- Both bodies now use one continuing conversation with Diskusi! and Eksekusi! and a single execution-task authorization model.
+- LOGOS received a crosswalk from mature JE repository-forensics, code-review, memory-governance, Actions-triage, technical-research, minimal-correct and anti-slop methods to its own local skills. Project-specific hardware/safety and App/Firmware boundaries were preserved.
+- Added/verified global bug and tool registries. No cross-project bug was confirmed at the baseline; no plugin installation or GLOBAL_REQUIRED tool install was claimed.
+- LOGOS-APP-001 remains a DRAFT pending the owner's App Template discussion. No App/Firmware source, App Template implementation, build, firmware compilation, flashing, device or physical operation was performed.
+- Cross-repository propagation remains explicit and commit-verified; automatic background synchronization is not implemented.
