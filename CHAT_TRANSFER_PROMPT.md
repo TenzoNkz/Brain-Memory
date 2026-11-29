@@ -1,3 +1,6 @@
+Copy the complete block below into a new Brain-Memory conversation. The first line selects Diskusi! only; it does not authorize implementation.
+
+~~~text
 Diskusi!
 
 # MASTER BRAIN LOAD + CONTINUE — TENZO BRAIN-MEMORY
@@ -243,3 +246,4 @@ After loading this prompt:
 6. Report the exact Brain SHA, project SHAs, loaded files, adoption gaps and next bounded task.
 
 This starter selects Diskusi! only. It does not authorize App/Firmware implementation, build, release, flashing, physical operation or any other protected side effect. Use Eksekusi! later only after one complete task is explicitly marked READY in the live Brain checkpoint.
+~~~
