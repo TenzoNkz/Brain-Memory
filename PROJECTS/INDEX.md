@@ -13,3 +13,8 @@ The global Brain currently registers two project bodies.
 - This index and the project profiles are navigation and summary records, not alternate technical authorities.
 - A new project is added only after its canonical repository and owner-confirmed purpose are known.
 - Record the exact commit inspected when a profile contains time-sensitive implementation or task status.
+
+
+## Adoption status
+
+See [ADOPTION_MATRIX.md](ADOPTION_MATRIX.md) for the exact Brain revision each body has consumed and its remaining adoption gaps.

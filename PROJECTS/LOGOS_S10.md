@@ -59,3 +59,17 @@ These are dated repository snapshots, not live guarantees. Re-fetch local state 
 - [REPOSITORY_GUIDE](https://github.com/TenzoNkz/Logos-S10-App/blob/main/REPOSITORY_GUIDE.md)
 - [MEMORY_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/MEMORY_INDEX.md)
 - [SKILLS_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/SKILLS_INDEX.md)
+
+
+## Global Brain adoption target
+
+LOGOS S10 must inherit the mature, reusable JE repository capabilities through the global Brain:
+- repository forensics and exact-HEAD/tree discipline;
+- bounded task/checkpoint/status lifecycle;
+- canonical memory ownership, current-state/handover separation and retention hygiene;
+- risk-adaptive review and fail-closed quality gates;
+- evidence classification, exact-SHA validation and full-diff/read-back discipline;
+- reusable code review, documentation governance, technical research and GitHub Actions triage;
+- cross-repository bug impact assessment and tool/plugin compatibility evaluation.
+
+LOGOS already has local equivalents for several shared skills. Keep those LOGOS definitions and strengthen them with the Brain/JE reference; do not replace ESP32-S3, Peltier, power/thermal, coolant, condensation, GPIO and ArduinoDroid safeguards. The native Kotlin/Jetpack Compose App and embedded Firmware requirements remain LOGOS-specific. Do not import JE Flutter code, ESP32-C3 code, BLE/P1 protocol, OTA contracts, pin maps, electrical design or product UI.
