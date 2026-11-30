@@ -6,7 +6,7 @@ Brain-Memory is the Parent Repository and canonical Shared Brain. It uses one co
 
 | Command | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the Parent discussion section of CHAT_TRANSFER.md and the matching current snapshot in 00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
+| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the bounded PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END region in CHAT_TRANSFER.md and the matching current snapshot in 00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
 | Eksekusi! | Implement the complete agreed READY package across every repository named by the Parent checkpoint. | May change every explicitly allowlisted path in Parent and named Children, including code/App/Firmware when specifically authorized and compatible with local requirements and safety controls. |
 
 A command changes the mode in this same Parent conversation. It never creates a third mode or a Child subchat.
@@ -27,7 +27,7 @@ It must not:
 - Commit staged implementation changes to any Child.
 - Start implementation, builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
 
-The only permitted writes in Parent Diskusi are its bounded discussion/save-state area in CHAT_TRANSFER.md and the related interaction snapshot in 00_WORK_STATUS.md. No Child Repository is writable in Parent Diskusi.
+The only permitted writes in Parent Diskusi are text inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the related interaction snapshot in 00_WORK_STATUS.md. Do not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent or Child file. No Child Repository is writable in Parent Diskusi.
 
 ## 2. Eksekusi! — implement the agreed cross-repository package
 

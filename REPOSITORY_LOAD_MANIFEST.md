@@ -18,7 +18,7 @@ This file is the stable path map for loading the current repository. Transfer pr
 ## Parent Diskusi! load scope
 Always load the Parent Brain set above. For cross-repository work, load each affected Child's local authority and active checkpoint, its load manifest, and the folder scopes relevant to the proposed change.
 
-Diskusi is planning-only. It may update only the Parent discussion/save-state section of CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. It must not modify any other Parent file or any Child Repository file.
+Diskusi is planning-only. It may update only text between the PARENT_DISKUSI_STATE_START and PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. It may not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent/Child file. It must not modify any other Parent file or any Child Repository file.
 
 ## Parent Eksekusi! load scope
 Load all Parent files and registry trees relevant to the READY parent package. For every named Child, load that Child's manifest and recursively load the complete folders that own the allowlisted paths, plus connected callers, tests, configuration and safety/requirements records. A Parent package may span multiple repositories and may include Child App/Firmware implementation only when exact paths and operations are explicitly listed and the Child's stricter local requirements and safety controls remain satisfied.

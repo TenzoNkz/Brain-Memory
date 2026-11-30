@@ -4,7 +4,7 @@ Last reconciled: 2026-11-30 (Asia/Jakarta).
 
 ## Historical baseline — original Shared Brain adoption
 
-The table immediately below preserves the original integration snapshot and its validation evidence. Its one-chat/two-mode and earlier Brain pin values are historical. The current Parent/Child chat topology, current child pointers, latest main heads and latest validation are recorded in **Parent/Child chat topology correction — current state** near the end of this file.
+The table immediately below preserves the original integration snapshot and its validation evidence. Its one-chat/two-mode and earlier Brain pin values are historical. The current Parent/Child workflow, current child pointers, latest main heads, task readiness and validation evidence are recorded in **Latest repository workflow and recursive transfer adoption** at the end of this file.
 
 
 This matrix records verified adoption, not merely repository registration. "Integrated" means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back. It does not mean every optional tool is installed or project-specific source code is shared.
@@ -177,7 +177,7 @@ Brain-Memory established the Parent Repository / Shared Brain governance and man
 The Parent policy is adopted and verified in both registered children. Future global policy/tool/bug changes must continue through the same parent-led, evidence-backed adoption loop; separate Git repositories still require explicit commits and verification, not background synchronization.
 
 
-## Parent/Child chat topology correction — current state — 2026-11-30
+## Historical Parent/Child chat topology correction — pre-workflow-realignment snapshot — 2026-11-30
 
 The owner clarified that conversation topology is repository-local and must not be inherited across the Parent/Child boundary. Brain-Memory remains one Parent chat with two modes. Both current child repositories use three independent subchats and separate transfer prompts.
 
@@ -199,3 +199,43 @@ The owner clarified that conversation topology is repository-local and must not 
 - Both exact-SHA hosted Documentation Validation workflows completed SUCCESS. Parent Brain documentation CI was NOT RUN; no applicable Parent workflow was found in inspected records.
 
 This correction changes only workspace governance, prompts, task routing and navigation. It does not authorize product implementation, hardware operation, app/firmware build, release or any child-lane cross-consumption.
+
+
+## Latest repository workflow and recursive transfer adoption — 2026-11-30
+
+This is the current authoritative snapshot after the owner-approved workflow realignment. Earlier chat-topology tables above remain historical; do not use their obsolete task states or pointers as current truth.
+
+**Adopted Parent workflow policy revision:** 66cf62baf7631a145cdad7d25ca9458f061e6678.
+
+| Repository | Child main HEAD at closeout | Governance/transfer commit | Parent policy pin | Conversation topology | Task slots | Exact-SHA validation |
+|---|---|---|---|---|---|---|
+| Brain-Memory (Parent) | 66cf62baf7631a145cdad7d25ca9458f061e6678 | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Parent authority | One continuing chat: Diskusi! and Eksekusi! | No READY Parent package after completion | NOT RUN — no applicable Documentation Validation workflow in the complete live Parent tree |
+| JE X FYZ | 4906de1b5ab260d00dd1c276b516142be7bd4bab | ed865380e78161feae328e86b2c5e88665c3118f | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: NONE | SUCCESS — run 46430513079, job 141888712341, exact governance/transfer commit ed865380e78161feae328e86b2c5e88665c3118f; Python 3.12.3; 19/19 checker tests; 66 Markdown files; no broken local links or heading fragments |
+| LOGOS S10 | 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24 | 03ffd1a355c3b68ca140d0aadd61d67449587197 | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: READY_FOR_EXECUTION — LOGOS-APP-001 | SUCCESS — run 46431439220, job 141891975587, exact validation content commit a882eeea4dd39ce6db6961d712b86acba0b97300; Python 3.12.3; 12/12 checker tests; 71 Markdown files; 77 tracked files |
+
+### Adopted Parent/Child role contract
+
+- Parent Diskusi! researches and plans changes across every affected repository. It may edit only the bounded Parent Diskusi save-state markers in CHAT_TRANSFER.md and the interaction snapshot in 00_WORK_STATUS.md. It may not change ordinary Parent files or any Child files.
+- Parent Eksekusi! implements one complete READY cross-repository package, changing only exact repository/path/operation allowlists in the Parent checkpoint.
+- Child Diskusi! can directly maintain normal repository files and non-App/non-Firmware implementation code. It must not change App or Firmware implementation source.
+- Child Eksekusi Code! consumes only CODE_EXECUTION_TASK and owns Code/Firmware implementation.
+- Child Eksekusi App! consumes only APP_EXECUTION_TASK and owns App implementation. It diagnoses, repairs and re-tests fixable in-scope failures until acceptance or a genuine blocker.
+- Child Code and App are separate conversations, starters and authorization lanes. Neither task slot authorizes the other.
+- Every repository has a REPOSITORY_LOAD_MANIFEST.md. Transfer prompts point to stable manifests that recursively load the actual role folders and canonical files from live main; prompts do not duplicate mutable hardware facts, architecture summaries, current task state or source excerpts.
+- Child executor prompts are each sent once as the complete single message, without a separate command, task title or appended words. Only Diskusi! accepts additional context.
+- A Parent READY checkpoint may authorize exact Child paths without a duplicate Child task slot. Local product, technical, verification and stricter safety controls remain binding.
+
+### Exact validation chronology and limitations
+
+- JE X FYZ Documentation Validation run 46430513079 / job 141888712341 checked out exact commit ed865380e78161feae328e86b2c5e88665c3118f and completed SUCCESS. Logs show 19/19 checker tests and 66 tracked Markdown files with no broken local links or heading fragments. Later status-only commit 4906de1b5ab260d00dd1c276b516142be7bd4bab is excluded by workflow path filters.
+- LOGOS S10 initial workflow run 46430851357 on commit 03ffd1a355c3b68ca140d0aadd61d67449587197 failed because the new REPOSITORY_LOAD_MANIFEST.md was absent from the tracked-file inventory. The 12/12 tests and Markdown link scan for 71 files had passed. The inventory row was added to REPOSITORY_UPGRADE_PLAN.md in commit a882eeea4dd39ce6db6961d712b86acba0b97300. Follow-up run 46431439220 / job 141891975587 checked out that exact commit and completed SUCCESS; logs show 12/12 tests, 71 Markdown files and 77 tracked files. Later status-only commit 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24 is excluded by workflow path filters.
+- Parent Brain-Memory tree contains 27 entries and is complete (truncated=false); no .github workflow tree exists, so Parent Documentation Validation was NOT RUN.
+- JE tree contains 209 entries and LOGOS tree contains 111 entries; both are complete (truncated=false).
+- All compared commits changed only their recorded governance, prompt, load-manifest, navigation, inventory or status paths. No App/Firmware implementation source, tests, dependencies, assets, CI workflow definitions, build configuration or physical hardware were changed or operated.
+- Documentation Validation is not an App build, Firmware compilation, device test or physical-safety validation.
+
+### Current next actions
+
+- Parent Brain: continue planning only in the single Parent Diskusi! conversation. The bounded Parent execution package is NONE READY until a future discussion produces a complete, approved scope.
+- JE X FYZ: remains PAUSED — WAITING_FOR_HARDWARE; both local execution slots are NONE.
+- LOGOS S10: continue requirements discovery in its Diskusi! subchat. LOGOS-APP-001 is READY only in APP_EXECUTION_TASK; the next implementation route is its separate Eksekusi App! subchat. The Code lane remains NONE.
