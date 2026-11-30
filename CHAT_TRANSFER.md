@@ -2,70 +2,89 @@
 
 # Brain-Memory Active Checkpoint
 
-## BRAIN-TOOL-UPLIFT-001 — CROSS-REPOSITORY SECURITY TOOLING REVIEW
+## BRAIN-SHARED-INTELLIGENCE-001 — PARENT BRAIN ADOPTION ACROSS JE X FYZ + LOGOS S10
 
 | Field | Value |
 |---|---|
-| Task ID | BRAIN-TOOL-UPLIFT-001 |
-| Status | COMPLETED — cross-repository security tooling audit recorded; two local adoption proposals remain DRAFT / NOT READY |
-| Mode | DISKUSI |
-| Date | 2026-11-30 (Asia/Jakarta) |
-| Brain audit source HEAD | fa3ae9176a132ee0ff6b78b338429d7a07d6fff7 |
-| JE X FYZ audit source HEAD | f9e8d416d7fb8f4158eece53e93ee35533cee0c4 |
-| LOGOS S10 audit source HEAD | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9 |
-| Scope | Inspect global tool registry, both bodies' project skills, Actions workflows and dependency manifests; evaluate Codex Security, zizmor, actionlint, OSV-Scanner, Dependabot, CodeQL and Secret Scanning/Push Protection |
-| Registry and findings | TOOL-008 through TOOL-014 added to TOOLS/TOOL_PLUGIN_REGISTRY.md; FIND-BRAIN-010 recorded in DISCOVERIES/FINDINGS_LOG.md |
-| JE adoption state | Existing Actions/code-review skills can be extended; Pub lockfile exists; no root .github/dependabot.yml found |
-| LOGOS adoption state | Existing Actions/code-review skills can be extended; no root .github/dependabot.yml or current Gradle app manifest found at inspected paths; Gradle scanner adoption deferred |
-| Brain revision adoption | This registry update changes shared intelligence. Both local BRAIN_MEMORY.md pointers remain pinned to a4a96884bec9964010686cbc16d87afaac218c7e until each body adopts this new registry revision through a verified local commit. |
-| Project repositories changed | NONE |
-| App/Firmware source | NOT CHANGED |
-| Dependencies, CI workflows and GitHub settings | NOT CHANGED |
-| Plugin installation/account permissions | NONE — NOT INSTALLED / NOT CONNECTED / NOT VERIFIED |
-| Tool scans / project CI / builds | NOT RUN — upstream/source research and repository inspection only |
-| Recursive tree inventory | NOT RUN |
-| Brain documentation CI | NOT RUN — no applicable Brain validation workflow was present in inspected records |
-| Stop condition | SATISFIED — audit closed; no work package marked READY |
+| Task ID | BRAIN-SHARED-INTELLIGENCE-001 |
+| Status | READY — one parent-led, documentation-only cross-repository adoption package |
+| Mode | EKSEKUSI |
+| Owner decision | OWNER-DECIDED — Brain-Memory is the Parent Repository / Shared Brain; JE X FYZ and LOGOS S10 are Child Repositories; every child contributes reusable learning upward and adopts applicable global intelligence downward |
+| Parent policy revision to adopt | `9ad898c8b55a6ddce7aa6353387e45dff694761a` |
+| Brain main at Diskusi preparation | `4f11fb9c1b616f663fe265dcbf0e54daef11d9ae` |
+| JE X FYZ main at Diskusi preparation | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` |
+| LOGOS S10 main at Diskusi preparation | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` |
+| Parent policy source files | `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md`, `OPERATING_MODEL.md` at the exact parent policy revision above; read-only for this execution |
+| Objective | Adopt the new Parent–Child authority, two-way shared-learning loop and parent-led cross-repository task dispatch into both registered child repositories, then verify and record parity centrally. |
+| Execution authorization | This single READY parent checkpoint authorizes only the exact paths listed below in all three repositories. Child-local records remain mandatory sources of local requirements, current work and technical/safety invariants; no duplicate owner prompt or local READY slot is required for these exact parent-authorized paths. |
+| Dependency order | 1) Verify Brain policy and live heads; 2) adopt in JE; 3) adopt in LOGOS; 4) update Brain adoption matrix and closeout records. Serialize writes per repository. |
 
-### Shared security-tooling recommendation
+### Repository-specific source and write scope
 
-- Codex Security: RECOMMENDED for manual local read-only scans through Codex desktop/CLI; verify plugin/package version and provider data policy; no auto-applied patch.
-- zizmor 1.33.1 and actionlint 1.7.12: RECOMMENDED together for repositories with GitHub Actions workflows; they test different failure classes.
-- OSV-Scanner 2.7.1: evaluate on JE Pub lockfile; defer LOGOS Gradle until real App/Firmware manifests or lockfiles exist; partial C/C++ commit-level coverage only.
-- Dependabot: reviewed update PRs; Pub + GitHub Actions evaluation for JE, GitHub Actions initially for LOGOS; defer Gradle until files exist; no auto-merge.
-- CodeQL: evaluate for supported C/C++, Kotlin/Java and Actions only; not Dart coverage.
-- GitHub Secret Scanning/Push Protection: verify actual settings and alert state on all public bodies; eligibility alone does not prove configuration.
-- Do not add Gitleaks as a duplicate until native GitHub Secret Scanning coverage is checked. Keep Patrol/Alchemist project-local and NOT_APPLICABLE to LOGOS Kotlin/Compose.
+| Repository | Preparation baseline | Exact writable paths |
+|---|---|---|
+| TenzoNkz/Brain-Memory / main | `4f11fb9c1b616f663fe265dcbf0e54daef11d9ae` | `PROJECTS/ADOPTION_MATRIX.md`, `CHANGELOG.md`, `CHAT_TRANSFER.md`, `00_WORK_STATUS.md` |
+| TenzoNkz/JEXFYZ-App / main | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` |
+| TenzoNkz/Logos-S10-App / main | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` |
 
-### DRAFT adoption proposal — JE-SECURITY-BASELINE-001
+**Mandatory freshness rule:** these are preparation baselines, not permission to overwrite newer work. Re-fetch each live `main` HEAD and each target file/blob SHA at execution start and immediately before every write. If a branch has advanced, inspect the intervening commits and target content. Reconcile compatible metadata-only changes; stop and return to Diskusi if the new content changes scope, local authority, safety, or task readiness.
 
-| Field | Value |
+### Required implementation
+
+1. Load Brain `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md`, `OPERATING_MODEL.md`, this checkpoint, `PROJECTS/ADOPTION_MATRIX.md` and each child repository's live `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER.md`, `MEMORY_INDEX.md`, project state and relevant safety/authority records.
+2. Verify the exact Brain policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a` contains the approved Parent–Child policy and mandatory shared-intelligence protocol. Do not repin to later metadata-only Brain commits.
+3. In each child's `BRAIN_MEMORY.md`, update the consumed policy pin to `9ad898c8b55a6ddce7aa6353387e45dff694761a`; point global authority, operating model and sync protocol links at that immutable revision; record the Parent Repository relationship and last reconciliation.
+4. In each child's `MASTER_PROMPT.md`, align the authority hierarchy and Shared Brain duty with the Parent policy. State that Brain owns global governance and shared intelligence; every child reports reusable bugs, lessons, tool/skill discoveries and improvements upward; every child evaluates and adopts applicable Brain findings downward; and the child may report an evidence-backed incompatibility/blocker but may not silently opt out of a global policy.
+5. In each child's Eksekusi authorization gate, recognize this exact parent checkpoint as the sole authorization for the exact named cross-repository paths. Preserve local checkpoints as authorities for product-local tasks and technical facts. Do not require a duplicate local READY task for the paths explicitly authorized by this parent package. Stop on a genuine conflict with newer local work or safety evidence.
+6. Preserve all product-local requirements, architecture, safety and implementation truth. JE keeps its Flutter, ESP32-C3, BLE/P1, OTA, product and release constraints. LOGOS keeps Kotlin/Compose, ESP32-S3, Peltier, power, thermal, coolant, GPIO, condensation and ArduinoDroid constraints. No product implementation is to be copied between children.
+7. Add a concise adoption entry to each child `CHANGELOG.md` and keep the explanation in clear repository English.
+8. Update Brain `PROJECTS/ADOPTION_MATRIX.md` with each child's exact resulting main commit, adopted policy pin, documentation-validation run/job and final parity state. Do not mark a child integrated/current until its exact content is read back and its required checks are verified.
+9. Inspect each child's Documentation Validation workflow path filters before relying on CI. Run available repository documentation validators where possible; inspect the terminal workflow/job/log for the exact final commit. If a workflow is not triggered or cannot be checked, record the exact NOT RUN/BLOCKED reason and do not claim validation success.
+10. Review the full diff for each repository, prove every changed path is within its specific allowlist, read back every changed file, and re-fetch final main HEADs. Update Brain changelog, active checkpoint and work status with exact per-repository evidence, unresolved risks and remaining work.
+
+### Acceptance criteria
+
+- Both children pin exactly to parent policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`, after their local adoption commits are created and verified.
+- Both child master prompts explicitly implement Parent global authority, parent-led cross-repository task dispatch and mandatory upward/downward shared learning, without creating a competing global authority.
+- Both children can report findings to Brain and receive applicable global decisions through the same documented protocol.
+- Both child prompts preserve the existing single-conversation, two-mode operating model and local source/safety authorities.
+- Both adoption commits and every changed file are read back and their exact paths/diffs are verified.
+- Applicable documentation validators and exact-SHA CI results are recorded separately per child; no test or workflow is weakened.
+- Brain adoption matrix contains exact child commits, pins, validation evidence and open gaps. Ecosystem parity is reported only if both children meet acceptance.
+- Exactly this one parent work package is closed; no subsequent WP is created or started.
+
+### Explicit exclusions
+
+- All App source, Firmware source, App/Firmware tests, assets and generated artifacts.
+- Dependency manifests, lockfiles, build scripts, package versions and executable configuration.
+- GitHub Actions workflow definitions, GitHub repository settings, permissions, secrets, protection rules and external account connections.
+- Plugin installation, tool installation, paid scanner execution or permission grants.
+- App/Firmware implementation, builds, signing, APK/release publication, firmware compilation, flashing, ArduinoDroid, serial/device access, GPIO, electrical loads and physical hardware operation.
+- Changes to project requirements, product architecture, local safety limits, hardware choices, pin maps, protocols, release contracts or production services.
+- Any path not listed in the repository-specific write scope.
+
+### Invariants and stop conditions
+
+- Owner remains the ultimate authority. Parent Brain governs global policy and coordination but does not fabricate evidence, bypass law, or silently weaken a stricter safety requirement.
+- Local project records remain authoritative for their actual product facts, implementation and physical evidence.
+- No child is considered synchronized merely because Brain changed or a pointer was edited.
+- Stop if any live head or target content has a conflicting update, a child master/safety authority cannot be reconciled, a required change exceeds the allowlist, or CI evidence reveals an in-scope failure that cannot be safely repaired within scope.
+- Stop if exactly one READY parent task is not present or if any additional task is discovered and would need execution.
+- On partial success, record each child's separate state; do not claim full Shared Brain parity.
+
+### Current execution state
+
+| Item | Diskusi preparation result |
 |---|---|
-| Status | DRAFT — DISKUSI PROPOSAL; NOT READY |
-| Target | TenzoNkz/JEXFYZ-App / main |
-| Audit baseline | f9e8d416d7fb8f4158eece53e93ee35533cee0c4; re-fetch live main and every target blob SHA before changes |
-| Objective | Extend existing GitHub Actions triage/code-review skills with pinned actionlint/zizmor workflow checks, OSV Pub lockfile review and Codex Security read-only scan guidance; add a human-reviewed Dependabot config for Pub and GitHub Actions; adopt the reviewed Brain registry revision |
-| Allowed paths | .github/dependabot.yml (new); .agents/skills/github-actions-triage/SKILL.md and .github mirror; .agents/skills/code-review/SKILL.md and .github mirror; SKILLS_INDEX.md; CODEX_AGENT_TOOLING.md; THIRD_PARTY_NOTICES.md; BRAIN_MEMORY.md; REPOSITORY_UPGRADE_PLAN.md; local checkpoint/status/changelog files only for closeout |
-| Exclusions | App/Firmware source and tests; pubspec.yaml/pubspec.lock edits; Gradle/Android configuration; BLE/P1, OTA, Firebase production; credentials/secrets; signing, APK/Release, device, flashing and physical operation |
-| Invariants | Preserve the JE hardware hold, current Flutter toolchain, App/Firmware and release contracts; dependency updates remain PRs requiring human review; no auto-merge; scanners report evidence but do not authorize code changes |
-| Acceptance | Skill mirrors byte-identical; Dependabot ecosystems verified against current support; weekly review-only PR policy; scanner versions pinned and limitations documented; Codex Security version/provider privacy checked; Brain pointer updated to the adopted registry commit; tracked-file inventory updated; exact read-back and applicable Documentation Validation evidence |
-| Stop conditions | Stop if a change crosses App/Firmware source, dependency lockfiles, protected release/OTA behavior, credentials, signing, physical device or hardware operations |
-
-### DRAFT adoption proposal — LOGOS-SECURITY-BASELINE-001
-
-| Field | Value |
-|---|---|
-| Status | DRAFT — DISKUSI PROPOSAL; NOT READY |
-| Target | TenzoNkz/Logos-S10-App / main |
-| Audit baseline | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9; re-fetch live main and every target blob SHA before changes |
-| Objective | Extend existing Actions-triage/code-review skills with pinned zizmor/actionlint and Codex Security read-only guidance; add a staged Dependabot GitHub Actions configuration; adopt the reviewed Brain registry revision |
-| Allowed paths | .github/dependabot.yml (new; GitHub Actions ecosystem only initially); .agents/skills/github-actions-triage/SKILL.md and .github mirror; .agents/skills/code-review-and-verification/SKILL.md and .github mirror; SKILLS_INDEX.md; BRAIN_MEMORY.md; REPOSITORY_UPGRADE_PLAN.md; local checkpoint/status/changelog files only for closeout |
-| Exclusions | App/Firmware source and tests; Gradle/Android files; dependencies/lockfiles; GPIO/pinout; electrical/power/thermal/hydraulic design; hardware safety; build/release, ArduinoDroid, flashing, device or physical operation |
-| Invariants | Preserve LOGOS-REQ-003 requirements-open, LOGOS-APP-001 DRAFT and EXECUTION_TASK NONE; Gradle updates only once a real build manifest/lockfile exists; preserve all project-local hardware/safety authority; no auto-merge |
-| Acceptance | Skill mirrors byte-identical; Dependabot initially covers GitHub Actions only; Gradle deferred until App/Gradle files exist; scanner false-positive and coverage limits documented; Codex Security version/provider privacy checked; Brain pointer updated to adopted registry commit; tracked-file inventory updated; exact read-back and applicable Documentation Validation evidence |
-| Stop conditions | Stop for any App/Firmware source, Gradle/App implementation, hardware design, electrical/thermal safety, firmware flashing, account permission, production or physical operation change |
-
-Neither proposal is READY. These are bounded adoption proposals only; no project sync, tool installation or execution authorization is implied.
+| Brain Parent policy | UPDATED and read-back pending final execution startup verification |
+| Parent–Child / shared learning protocol | UPDATED and read-back pending final execution startup verification |
+| Operating model / automatic READY handoff | UPDATED and read-back pending final execution startup verification |
+| JE child adoption | PENDING — not modified in Diskusi |
+| LOGOS child adoption | PENDING — not modified in Diskusi |
+| App/Firmware source and tests | NOT CHANGED |
+| Plugins, tools, permissions | NOT INSTALLED / NOT CONNECTED / NOT CHANGED |
+| Builds, releases, devices and physical operation | NOT RUN |
+| Next action | Owner sends `Eksekusi!` in this same Brain conversation to execute this single READY parent work package. |
 
 <!-- ACTIVE_CHECKPOINT_END -->
 
