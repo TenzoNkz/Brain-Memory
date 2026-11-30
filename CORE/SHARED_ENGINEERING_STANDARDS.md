@@ -50,3 +50,14 @@ Re-fetch target SHA before writing, serialize changes to shared main, review the
 - App implementation, App-owned tests, assets, Android runner/configuration, dependencies and authorized build/QC belong to the Child's Eksekusi Build App! lane and BUILD_APP_TASK. Firmware and explicitly assigned repository-Code implementation belong to Eksekusi Code Full! and CODE_WORK_PACKAGE. The slots remain separate.
 - Shared Flutter engineering practices do not transfer another project's product UI, BLE/protocol, hardware, localization, persistence, release or safety assumptions. Local requirements and stricter safety constraints remain authoritative.
 
+
+## 14. Ten-prompt conversation lifecycle
+
+- Apply a maximum of 10 owner/user messages to every Parent or Child conversation. The counter is per actual subchat, not per repo or work package.
+- Increment once per separately submitted user message. Multiple tasks in one message remain one count. Assistant messages and tool operations are excluded.
+- The first user message containing a new conversation's transfer starter is 1/10.
+- Show `PROMPT n/10 — STATUS` at the end of every assistant response: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
+- Prompt 8 warns; prompt 9 creates the complete Transfer Prompt; prompt 10 closes the current bounded request and hands off without starting another scope.
+- Preserve exact source count, repository state, task slots, blockers, evidence and next authorized action in the transfer. Reset the counter to 1/10 only in the new conversation.
+- If the count is not verifiable, label it UNVERIFIED. Never fabricate a counter.
+- This is a workflow safeguard against uncontrolled context growth, not a technical guarantee against client lag, stalls or force-closes.

@@ -97,3 +97,14 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - **Versioning:** Flutter/Dart SDK and package versions are pinned and tested independently in each project. This decision does not prescribe one universal SDK or package version.
 - **Exclusions:** Firmware, embedded display drivers, non-mobile interfaces and explicitly required platform-native interop are not converted to Flutter by this decision.
 - **Product boundary:** Shared framework practice does not transfer another project's App code, UI, protocol, hardware, localization, persistence, release or safety assumptions. Local product truth remains canonical.
+
+## DEC-BRAIN-012 — Maximum 10 user prompts per conversation — 2026-12-01
+
+- **Status:** OWNER-DECIDED.
+- **Decision:** Every Parent and Child conversation is limited operationally to a maximum of 10 separately submitted owner/user messages. A single message counts once even if it includes several instructions or references multiple repositories.
+- **Counter:** Keep an independent counter for each actual conversation. Assistant replies and tool calls are not counted. Parent discussion of Child work increments only the Parent counter; each Child lane has its own counter.
+- **Markers and thresholds:** Append `PROMPT n/10 — STATUS` to every assistant reply. Prompts 1–7 are NORMAL; 8 is WARNING; 9 requires a ready-to-paste Transfer Prompt; 10 closes the current bounded request and requires handoff without opening a new scope.
+- **Transfer:** The starter message in a genuinely new conversation is 1/10. Include the old conversation's last count and full task/evidence state in the handoff.
+- **Uncertainty:** If count cannot be recovered, report UNVERIFIED rather than inventing it.
+- **Purpose and limitation:** Reduce uncontrolled context growth and prompt timely transfer. This is a workflow convention, not a platform-enforced limit or guarantee against lag, stalls or app force-close.
+- **Scope:** Applies to Brain-Memory and all currently/future registered Child repositories without changing their distinct conversation topology, task slots, authorization or safety boundaries.
