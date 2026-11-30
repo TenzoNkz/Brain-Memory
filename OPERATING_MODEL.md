@@ -76,3 +76,13 @@ The manifest is a path map, not a permission grant. Load current canonical files
 - Distinguish source inspection, static checks, tests, CI, builds, releases and physical validation. Never claim one as another.
 - Update Parent checkpoint, Child checkpoints/statuses and the adoption matrix after the work is verified.
 - Close only when every package acceptance criterion is met in every named repository. Otherwise record the exact blocker and partial state.
+
+## 7. Ten-prompt maximum per conversation
+
+The Parent conversation and every Child subchat use a separate local counter with a hard operating maximum of 10 owner/user messages. One separately submitted user message equals one prompt, even when it contains multiple instructions or concerns multiple repositories. Assistant responses and tool calls do not count.
+
+A Parent message about JE and LOGOS increments the Parent counter once; it does not increment either Child counter. Each Child's Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations count independently. The first user message pasting a starter into a new conversation is 1/10.
+
+Append `PROMPT n/10 — STATUS` at the end of every assistant response. Use NORMAL for 1–7, WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10. Warn at 8; create a complete ready-to-paste Transfer Prompt at 9; at 10, close only the current bounded request, report exact state and hand off. Do not start a new scope at 10. Transfer includes source count and task/evidence state; the new conversation counter starts at 1/10.
+
+If a counter cannot be verified, say UNVERIFIED rather than guessing. The limit is an operating convention intended to reduce context growth; it is not enforced by the ChatGPT client and cannot guarantee freedom from lag or force-close.

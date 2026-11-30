@@ -191,3 +191,20 @@ All currently registered Child repositories use three separate conversations and
 Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Build App owns Flutter App implementation, App tests, assets, Android runner/configuration, dependencies and explicitly authorized build/QC; Code Full owns Firmware and explicitly assigned repository Code, not Flutter App implementation.
 
 The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired, not compatibility aliases. A READY task in one lane never authorizes the other. Local product, technical, stricter safety, release and physical-operation constraints remain binding. A framework exception or changed lane boundary requires explicit owner approval and an updated local record.
+
+
+## Conversation prompt budget and counter — owner decision 2026-12-01
+
+A hard operating limit of **10 owner/user messages per individual conversation (subchat)** applies to the Parent Brain conversation, every registered Child subchat, and future registered Child subchats. This is a conversation-local limit, not a project-wide or repository-wide pool.
+
+- Count each separately submitted owner/user message as exactly one prompt, regardless of how many instructions, commands, questions or attachments it contains. Count it before processing the message.
+- Do not count assistant responses, system messages, tool calls, internal processing or background connector activity.
+- Keep one independent counter per actual conversation. The continuing Parent chat has one counter even when its subject is a Child repository or several Child repositories. Each Child Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversation has its own independent counter.
+- The first user message that starts a genuinely new conversation by pasting its transfer starter is **1/10**. A transfer to a new conversation resets that new conversation to 1/10; include the source conversation's last count in the transfer handoff for traceability, not as the new counter.
+- Append a visible counter marker as the final line of every assistant response, using `PROMPT n/10 — STATUS`. Statuses: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
+- At 8/10, warn that only two prompts remain. At 9/10, prepare a complete ready-to-paste Transfer Prompt immediately, carrying the live repository pointers, task state, completed work, pending scope, blockers, exact evidence and next authorized action. The owner may move to the new conversation at this point.
+- At 10/10, process only the current bounded request and close it safely. The response must provide the final state and a ready-to-paste Transfer Prompt. Do not begin a new independent scope in that conversation; continue in a fresh subchat.
+- The counter is local interaction state. When it is not recoverable from the visible conversation or last valid marker, never invent a number; mark it UNVERIFIED and ask the owner for the last known count before relying on the limit.
+- The ten-message rule is a workflow guard intended to limit context growth and encourage timely handoff. It is not a platform-enforced quota and does not guarantee that an app will never lag, stall or close.
+
+This count rule does not alter Parent/Child roles, task-slot ownership, authorization, local safety gates, repository boundaries or project-specific conversation topology.
