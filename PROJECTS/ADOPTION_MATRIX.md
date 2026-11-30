@@ -106,6 +106,10 @@ Loaded the Brain canonical authority/index/sync/profile/decision/finding/bug/too
 No JE or LOGOS repository was changed. No App/Firmware source, tests, dependencies, CI workflows, build/release, signing, flashing, serial/device access or physical operation was performed. The recursive repository tree inventory was NOT RUN through the available connector route. Brain documentation CI was NOT RUN; no applicable Brain validation workflow was found in the inspected repository records.
 
 
+
+
+**Historical snapshot note:** the following security-tooling review captured Brain pointers before the later Parent-policy and child-chat-topology reconciliation. For current child pins and current chat topology, use the latest section below.
+
 ## Cross-repository security-tooling review — 2026-11-30
 
 ### Audit source revisions
@@ -166,3 +170,27 @@ Brain-Memory established the Parent Repository / Shared Brain governance and man
 - These are Documentation Validation results only. No App/Firmware build, plugin installation, account connection, security setting change, physical-device operation or hardware validation is claimed.
 
 The Parent policy is adopted and verified in both registered children. Future global policy/tool/bug changes must continue through the same parent-led, evidence-backed adoption loop; separate Git repositories still require explicit commits and verification, not background synchronization.
+
+
+## Parent/Child chat topology correction — current state — 2026-11-30
+
+The owner clarified that conversation topology is repository-local and must not be inherited across the Parent/Child boundary. Brain-Memory remains one Parent chat with two modes. Both current child repositories use three independent subchats and separate transfer prompts.
+
+**Parent policy/topology revision adopted by children:** `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`.
+
+| Repository | Current child pointer | Final main HEAD | Required subchats | Local task slots | Documentation Validation |
+|---|---|---|---|---|---|
+| JE X FYZ | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` | `0cce99df2da65cb84e95b5e6d75b80f80bc9c193` | Diskusi!, Eksekusi Code!, Eksekusi App! — three distinct conversations and starters | `CODE_EXECUTION_TASK: NONE`; `APP_EXECUTION_TASK: NONE` | SUCCESS — run `46396018760`, job `141770905618`; exact final SHA; Python 3.12.3; 19/19 Markdown checker tests; 65 tracked Markdown files; no broken local links or heading fragments |
+| LOGOS S10 | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` | `19c90718262f563075a3e761d06787338da96cdb` | Diskusi!, Eksekusi Code!, Eksekusi App! — three distinct conversations and starters | `CODE_EXECUTION_TASK: NONE`; `APP_EXECUTION_TASK: DRAFT` — `LOGOS-APP-001` awaits App Template discussion | SUCCESS — run `46397240355`, job `141774258257`; exact final SHA; Python 3.12.3; 12/12 checker tests; 70 Markdown files; 76 tracked inventory files |
+
+### Role separation
+
+- Parent Brain's `CHAT_TRANSFER_PROMPT.md` contains only the Parent one-chat/two-mode starter. Parent does not contain JE or LOGOS executor starters.
+- Each child owns its own `CHAT_TRANSFER_PROMPTS.md` with three separate complete starters for Diskusi!, Eksekusi Code! and Eksekusi App!.
+- In each child, `Eksekusi Code!` consumes only `CODE_EXECUTION_TASK`; `Eksekusi App!` consumes only `APP_EXECUTION_TASK`. Each lane admits at most one READY task. Cross-lane work uses linked packages with explicit dependencies.
+- JE Code lane owns ESP32-C3 Firmware and repository Code; JE App lane owns Flutter App and explicitly authorized App build/QC. JE-specific BLE/P1 and OTA contracts remain local.
+- LOGOS Code lane owns ESP32-S3 Firmware and repository Code; LOGOS App lane owns Kotlin/Jetpack Compose App and explicitly authorized App build/QC. LOGOS power, Peltier, coolant, thermal, condensation, GPIO and ArduinoDroid boundaries remain local.
+- `LOGOS-APP-001` remains DRAFT, not READY. No App or Firmware source was changed.
+- Both exact-SHA hosted Documentation Validation workflows completed SUCCESS. Parent Brain documentation CI was NOT RUN; no applicable Parent workflow was found in inspected records.
+
+This correction changes only workspace governance, prompts, task routing and navigation. It does not authorize product implementation, hardware operation, app/firmware build, release or any child-lane cross-consumption.
