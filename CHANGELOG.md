@@ -78,3 +78,15 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - No cross-project defect was confirmed. No GLOBAL_REQUIRED plugin installation is pending. Existing project-local risks and tool compatibility limits remain in their canonical records; no plugin installation or runtime success is claimed.
 - Updated the Brain active checkpoint, adoption matrix, changelog and status snapshot with exact source revisions and evidence. No project repository, App/Firmware source, test, dependency or workflow was changed.
 - Recursive tree inventory was NOT RUN. No CI, App/Firmware build, release, signing, flashing, serial/device access or physical operation was run.
+
+
+## 2026-11-30 — BRAIN-TOOL-UPLIFT-001 security and dependency tooling review
+
+- Re-inspected live Brain-Memory, JE X FYZ and LOGOS S10 main revisions; evaluated current project workflows, existing code-review/Actions-triage skills, dependency manifests and root Dependabot configuration.
+- Added TOOL-008 through TOOL-014: Codex Security, zizmor 1.33.1, actionlint 1.7.12, OSV-Scanner 2.7.1, Dependabot, CodeQL and Secret Scanning/Push Protection.
+- Recorded FIND-BRAIN-010 with the actual project evidence and applicability limitations. No active vulnerability or compromised repository was established by this review.
+- The recommended shared approach is to extend the existing review skills rather than add duplicate generic skill names. JE can evaluate OSV against its existing Pub lockfile; LOGOS Gradle evaluation is deferred until build manifests/lockfiles exist.
+- Added JE-SECURITY-BASELINE-001 and LOGOS-SECURITY-BASELINE-001 as DRAFT / NOT READY. Both include exact audit baselines, scoped allowlists, exclusions, invariants and acceptance evidence.
+- Both project BRAIN_MEMORY.md pointers remain pinned to `a4a96884bec9964010686cbc16d87afaac218c7e` until each repository completes a verified adoption commit for the new registry.
+- No project body, App/Firmware source, dependency, lockfile, CI workflow or GitHub setting was changed. No plugin was installed or connected; no scanner/CI/build was run.
+- GitHub Secret Scanning/Push Protection actual settings remain NOT VERIFIED. Codex Security version, configured model-provider data handling and local environment availability must be checked before use.
