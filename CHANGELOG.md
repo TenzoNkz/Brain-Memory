@@ -163,3 +163,16 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 
 
 - Final status-only reconciliations: JE X FYZ main 492f0a63e417a64b5472e4185a6bdac3615f47d8; LOGOS S10 main 44cd3a18e828887c7b82845715afc20e643f0072. These normalize status records and do not change the exact-SHA documentation-validation commits or App/Firmware implementation.
+
+
+## 2026-11-30 — BRAIN-CHILD-APP-STANDARD-ALIGNMENT-001 completed
+
+- Adopted cross-repository Child executor standard and Flutter Android/mobile companion-App default in Parent policy commit `ee115ead17d82d928a803ee32ff543fdce00ab13`. Parent remains one conversation with Diskusi! / Eksekusi!; both registered Child repositories retain three separate conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!.
+- Standardized Child execution slots: `CODE_WORK_PACKAGE` for Code/Firmware and `BUILD_APP_TASK` for Flutter App/build-QC. The older `CODE_EXECUTION_TASK` / `APP_EXECUTION_TASK` identifiers are retired; exact child starter first lines are the bare command tokens with no prefix.
+- Flutter is now the required default for Android/mobile companion Apps in registered Children, with a documented owner-approved exception gate. Project-local SDK/package versions and product/safety contracts remain independent.
+- JE X FYZ adopted the Parent pin in `BRAIN_MEMORY.md`; Child main after status closeout is `10544c09f04ee2e85600fdb8c101816c2fc4d884`. Documentation Validation SUCCESS on exact content/head SHA `6785887796a380db951ae698ee63850e02bb5248`: run `46469850544`, job `142028467162`, Python 3.12.3, 19/19 checker tests, 66 Markdown files, no broken local links/fragments.
+- LOGOS S10 adopted the same Parent pin; Child main after status closeout is `aa7ef28ffd978326c6d7eea8d6d92793b1adeca7`. Documentation Validation SUCCESS on exact content SHA `f8367c985266eafff10f75821eef6dcfe981b623`: run `46471282260`, job `142033482650`, Python 3.12.3, 25/25 checker tests, task-slot guard PASS, 71 Markdown files and 100 tracked files. Final main additionally includes a CHANGELOG-only commit excluded by workflow filters; this was read back separately.
+- LOGOS `CODE_WORK_PACKAGE` remains NONE and `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001` remains untouched/READY. JE Code and Build App slots remain NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE.
+- Updated the global tool registry's LOGOS Flutter applicability without installing any plugin, dependency, CLI, SDK or account permission. JE's five relevant Flutter/release skill mirrors remain byte-identical; no JE product-specific skill was copied to LOGOS.
+- No App/Firmware implementation source, product behavior tests, dependency, asset, workflow definition, build configuration, App/Firmware build, signing, release, flashing, serial/device, GPIO/load actuation or physical operation occurred. Parent Documentation Validation is NOT RUN because the complete Parent tree contains no applicable workflow.
+
