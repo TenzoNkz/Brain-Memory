@@ -127,3 +127,20 @@ This log records verified repository observations and reusable lessons. Dated sn
 
 - Status: RESOLVED — LOGOS `MASTER_PROMPT.md` now documents one copy-ready starter for one continuing conversation; no stale Prompt 2/Prompt 3 dispatch instructions remain in the active policy.
 - LOGOS S10: MASTER_PROMPT.md blob `d37006c8962ec6c596ad5002f1e50bc74af01480`; final current documentation cleanup main HEAD `b501ea140d90ef805b3703ea9c8e9e048222838e`; Documentation Validation run `46312828458`, exact SHA, SUCCESS.
+
+
+## FIND-BRAIN-010 — Cross-repository security and dependency-tooling uplift candidates
+
+- Date observed: 2026-11-30 (Asia/Jakarta)
+- Evidence class: SOURCE-INSPECTED + official upstream documentation/release metadata reviewed.
+- Severity: MEDIUM — security and maintenance capability gap; no active vulnerability or compromised repository was established by this review.
+- Confidence: HIGH for the inspected workflow/skill/configuration state; tool coverage remains subject to each tool's documented limitations.
+- Applicability: REQUIRED_IF_AFFECTED — both project bodies contain GitHub Actions workflows and should evaluate the shared workflow-security controls; language-specific dependency scanners remain conditional on actual manifests/lockfiles.
+- Global source: `TenzoNkz/Brain-Memory`, main HEAD `fa3ae9176a132ee0ff6b78b338429d7a07d6fff7`, `TOOLS/TOOL_PLUGIN_REGISTRY.md` prior blob `03b56b8a6178ffc79151c00bcc73bff1b11908d9`.
+- JE source: `TenzoNkz/JEXFYZ-App`, main HEAD `f9e8d416d7fb8f4158eece53e93ee35533cee0c4`; Documentation Validation workflow blob `db16115a4564b96a3328dfbdde5867642b670549`; `pubspec.lock` blob `7475e368d4c6c237c726a61a38631b75bb84f0c1`; `github-actions-triage` skill blob `252cbf1ac50edac89c5fbda7c57ac2261aefdf91`; `code-review` skill blob `08944ea149006db8a7fa1236fffefb74315080a8`; `CODEX_AGENT_TOOLING.md` blob `b90a92331546525570d456da66137b557ca3d71d`; `SKILLS_INDEX.md` blob `81f752ed1bcbf9cca25569b73f305f58029b8490`.
+- LOGOS source: `TenzoNkz/Logos-S10-App`, main HEAD `80b5d1289cdc58c9d65799b103f2350d26e9a0b9`; Documentation Validation workflow blob `35ab2729561e70d428b05e2518034d4e2e785ed7`; `github-actions-triage` skill blob `ebd58d131b618251770a93685e1c6b6d90093c27`; `code-review-and-verification` skill blob `a6817f712fa9e0989095a26513aa40782b644d1e`; `SKILLS_INDEX.md` blob `a6a2d4ab27ebbb20e5fc1f369f077eb40a1d40b5`.
+- Finding: both project skill catalogs already contain code review and GitHub Actions triage workflows, but no root `.github/dependabot.yml` was found in either repository. JE has an active Pub lockfile. LOGOS currently has no root Gradle version catalog or `app/build.gradle.kts` at the inspected paths; its active requirements checkpoint remains open and App implementation remains a draft. Neither current Actions triage skill explicitly names actionlint or zizmor as repeatable workflow checks.
+- Upstream candidates reviewed: OpenAI Codex Security (plugin changelog 0.1.32; CLI/package version must be checked separately); zizmor 1.33.1; actionlint 1.7.12; OSV-Scanner 2.7.1; native Dependabot, CodeQL and Secret Scanning/Push Protection. Exact upstream pins, licenses, compatibility, install state and limitations are in `TOOLS/TOOL_PLUGIN_REGISTRY.md`.
+- Reusable lesson: improve existing review skills and add a small, explicit security-toolchain workflow before adding a large new skill catalogue. Use actionlint for workflow correctness, zizmor for workflow security, OSV-Scanner for manifest/lockfile CVEs, Dependabot for reviewed update PRs, and CodeQL only for supported languages. Do not apply Flutter-only tools to LOGOS.
+- Safety/privacy note: Codex Security has Read/Write capabilities; begin with local read-only scans, check package/plugin versions and configured provider data policy, and do not auto-apply fixes. Do not introduce API-key-backed scheduled GitHub scans without owner approval.
+- Status: OPEN — recommendations and bounded adoption proposals recorded; no project body, App/Firmware source, dependency, CI workflow, GitHub setting or plugin installation was changed by this review.
