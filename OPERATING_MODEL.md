@@ -63,13 +63,13 @@ These are three separate conversations, not mode switches in one Child chat. COD
 
 Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child. A different framework requires explicit owner approval and a documented project-local exception with rationale and compatibility evidence. Flutter/Dart SDK and package versions remain pinned and tested per project; Brain does not impose a single global version. This standard does not apply to Firmware, embedded display drivers, non-mobile interfaces or explicitly required platform-native interop. Product UI, domain behavior, hardware boundaries and safety evidence remain Child-local.
 
-## 4. Transfer prompts and live loading
+## 5. Transfer prompts and live loading
 
 Transfer prompts are stable loaders, not project documentation. They must point to REPOSITORY_LOAD_MANIFEST.md and the live repository structure. Do not duplicate hardware specifications, architecture descriptions, current task details or large source excerpts in a transfer prompt. The manifest points to folders recursively so source content may evolve without rewriting the prompt.
 
 The manifest is a path map, not a permission grant. Load current canonical files and recursive folder contents from live main; preserve exact source provenance and do not infer missing facts.
 
-## 5. Synchronization, evidence and closeout
+## 6. Synchronization, evidence and closeout
 
 - GitHub is durable shared memory. Parent and Child repositories are separate; each change requires its own verified commit and read-back.
 - Record owner decisions, reusable findings and adoption outcomes in their canonical owners. Keep implementation evidence local and link it from Brain.
