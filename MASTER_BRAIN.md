@@ -137,3 +137,16 @@ No child is expected to independently discover a lesson already recorded in Brai
 ## 11. No false automatic-sync claims
 
 A new Brain commit does not modify child repositories by itself. Automatic synchronization may only be claimed after a real, tested automation exists. Until then, propagation means a mandatory, parent-led, explicit and verified sequence of commits across the named repositories. Never claim background execution, universal adoption, tool installation or runtime success without exact evidence.
+
+## 12. Repository-local conversation topology — parent/child separation
+
+Conversation topology is **PROJECT_LOCAL**, not a global policy that every repository must copy.
+
+- **Parent Repository — Brain-Memory:** exactly one continuing Parent chat, with only `Diskusi!` and `Eksekusi!`. Parent Brain does not have child-style `Eksekusi Code!` or `Eksekusi App!` subchats. Its transfer prompt and operating model govern Brain-Memory only.
+- **Child Repositories — project bodies:** each child uses the owner-approved, project-local conversation topology recorded in that child's own `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current JE X FYZ and LOGOS S10 topology is three distinct subchats with three distinct starters: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`.
+- The Parent's one-chat/two-mode model must never be imposed on a Child Repository. Likewise, the children's Code/App split must never be imported into Brain-Memory.
+- Shared Brain policies govern reusable engineering standards, global memory, bug/tool/skill intelligence, evidence, safety and parent-led coordination. They do **not** make product-local chat names, subchat count, task lanes or App/Firmware execution workflow global.
+- Child-local Code and App tasks are dispatched only through their matching child task slots and matching subchats. A parent work package can authorize exact cross-repository paths only when it explicitly names those repositories, paths, operations and evidence; it does not silently convert a child-local task into a Parent task.
+- Future children may use a different owner-approved topology. Brain records and respects it rather than assuming that every child must mirror JE, LOGOS or Brain.
+
+Shared intelligence means shared applicable knowledge and verified adoption—not identical chat architecture or identical product execution workflow.
