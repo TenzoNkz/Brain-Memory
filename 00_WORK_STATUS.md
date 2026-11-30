@@ -10,7 +10,8 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Conversation prompt counter | PROMPT 2/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
 | Task | BRAIN-CHAT-PROMPT-BUDGET-001 |
 | Parent policy revision | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — global 10-prompt limit, thresholds and transfer lifecycle (includes prior Child-lane and Flutter policy) |
-| Parent closeout main HEAD | `77415770546afd9cc067066d04ae21fcb793d8ec` — final checkpoint, status, README, changelog and adoption matrix |
+| Parent closeout content commit | `77415770546afd9cc067066d04ae21fcb793d8ec` — checkpoint, README, changelog and adoption matrix |
+| Parent status reconciliation commit | `4bf11658da4bb66dea0205e1a142bf896125e42b` — final current status and adoption evidence readback |
 | Parent closeout base HEAD | `dac469d11b55879084e15fc7829f03bbc03fa15c`; recursive tree 27 entries / 20 blobs; truncated=false |
 | JE X FYZ | Final main HEAD `41840f67e53bdf1166c5c45f6ccaed0c418f71c0`; Parent pin `506b79c6103b28f1f14631dcb5d94bce321fd02d`; CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware hold remains PAUSED — WAITING_FOR_HARDWARE |
 | JE Documentation Validation | SUCCESS — run `46479051220`, job `142061043090`, exact SHA `41840f67e53bdf1166c5c45f6ccaed0c418f71c0`; all job steps succeeded |
