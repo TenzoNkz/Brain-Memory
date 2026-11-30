@@ -103,16 +103,25 @@ For each substantive interaction:
 
 Status is event-driven while an interaction is active. It is not a background process and does not update GitHub while no authorized tool call is running.
 
-## 7. Registered Child Repository adoption
+## 7. Parent/Child workspace topology boundary
 
-The initial two-child adoption established a one-conversation Diskusi!/Eksekusi! model. The Parent–Child shared-intelligence protocol is an additional governance revision and must be adopted explicitly by each child.
+This two-mode operating model applies **only to the Parent Repository, Brain-Memory**:
 
-| Child | Repository | Current pointer before this revision | Required adoption |
-|---|---|---|---|
-| JE X FYZ | TenzoNkz/JEXFYZ-App / main | See its live `BRAIN_MEMORY.md` | Parent authority, parent task dispatch and upward/downward learning duties |
-| LOGOS S10 | TenzoNkz/Logos-S10-App / main | See its live `BRAIN_MEMORY.md` | Parent authority, parent task dispatch and upward/downward learning duties |
+- One continuing Parent chat.
+- `Diskusi!` for Parent research, memory, global governance and task preparation.
+- `Eksekusi!` for exactly one READY Parent work package.
+- No `Eksekusi Code!` or `Eksekusi App!` subchat exists in Brain-Memory.
 
-Each body remains authoritative for its product evidence and local engineering facts. New global governance changes are not considered adopted until the body updates its Brain pointer and local master policy, verifies read-back and records its exact commit and applicable validation. Consult `PROJECTS/ADOPTION_MATRIX.md` for the canonical status.
+A Child Repository does not inherit this chat topology. Each child maintains its own owner-approved subchats and transfer prompts in its local `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current JE X FYZ and LOGOS S10 configuration is three distinct subchats: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`. These child modes must not be added to the Parent Brain conversation.
+
+Brain's global policies are shared; local prompt topology, executor lanes and product-specific task routing are not global. Parent-led work packages may authorize exact cross-repository governance/adoption paths, but do not erase or replace a child-local Code/App task or make its execution part of a Parent chat by implication. Child-local Code and App work stays in its corresponding child subchat and task slot unless the owner explicitly approves a bounded cross-repository Parent package.
+
+| Child | Repository | Local topology |
+|---|---|---|
+| JE X FYZ | TenzoNkz/JEXFYZ-App / main | Three separate subchats: Diskusi!, Eksekusi Code!, Eksekusi App! |
+| LOGOS S10 | TenzoNkz/Logos-S10-App / main | Three separate subchats: Diskusi!, Eksekusi Code!, Eksekusi App! |
+
+Each child remains authoritative for its product evidence and local engineering facts. Adoption of global Brain policy does not mean adoption of Brain's one-chat topology. Consult `PROJECTS/ADOPTION_MATRIX.md` for global-policy adoption, and consult each child repository for its own chat topology and execution lanes.
 
 ## 8. Automation boundary
 
