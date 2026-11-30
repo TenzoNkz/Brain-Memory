@@ -122,3 +122,15 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Child execution is split into `CODE_EXECUTION_TASK` and `APP_EXECUTION_TASK`; each executor may consume only its matching READY task. Cross-lane work must use linked packages.
 - Preserved project-local responsibilities: JE Code/Firmware vs Flutter App; LOGOS ESP32-S3 Firmware/repository Code vs Kotlin/Compose App. Parent global policy does not transfer project-specific code, hardware constraints or safety permissions.
 - No App/Firmware source, tests, dependencies, workflow definitions, builds, releases, flashing, devices or physical operations were changed or performed by this documentation/governance correction.
+
+
+## 2026-11-30 — Parent/Child workspace correction verified
+
+- Parent Brain remains one continuing chat with `Diskusi!` and `Eksekusi!` only; the Parent transfer prompt includes no child executor starters.
+- JE X FYZ and LOGOS S10 each now have three separate child conversations and matching starters in their own `CHAT_TRANSFER_PROMPTS.md`: `Diskusi!`, `Eksekusi Code!`, `Eksekusi App!`.
+- Child lanes are independent. JE uses Code/Firmware vs Flutter App; LOGOS uses ESP32-S3 Firmware/repository Code vs Kotlin/Jetpack Compose App. Each executor consumes only its matching local READY task slot.
+- Current JE main: `0cce99df2da65cb84e95b5e6d75b80f80bc9c193`; Documentation Validation run `46396018760`, job `141770905618`, SUCCESS (19/19 tests; 65 Markdown files).
+- Current LOGOS main: `19c90718262f563075a3e761d06787338da96cdb`; Documentation Validation run `46397240355`, job `141774258257`, SUCCESS (12/12 tests; 70 Markdown files; 76 inventory entries).
+- Both child pointers now adopt Parent topology policy revision `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`; current pins/heads and local task states are in `PROJECTS/ADOPTION_MATRIX.md`.
+- LOGOS `LOGOS-APP-001` remains DRAFT awaiting App Template discussion; LOGOS Code lane is NONE. JE Code and App lanes are both NONE.
+- No App/Firmware source, tests, dependency manifests, workflow definitions, builds, releases, flashing, device operations or physical validation were changed or performed.
