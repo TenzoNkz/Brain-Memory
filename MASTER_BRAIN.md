@@ -1,33 +1,35 @@
 # Tenzo Engineering Brain — Global Authority
 
-Status: initial global policy, established 2026-11-30 (Asia/Jakarta).
+Status: canonical parent policy for all registered Tenzo project repositories.
 
-## 1. Purpose and authority
+## 1. Purpose, ownership and authority
 
-Tenzo Brain-Memory is the canonical global memory for reusable engineering methods, AI operating rules, repository governance patterns, cross-project decisions and verified lessons.
+Tenzo Brain-Memory is the canonical **Parent Repository and Shared Brain** for all registered Tenzo project repositories (Child Repositories / project bodies). It owns global governance, reusable engineering knowledge, shared bug and tool intelligence, common standards, cross-repository learning, and coordinated work-package orchestration.
 
-This document governs how the Brain itself operates and how reusable knowledge is represented. It does not replace the owner-approved requirements, safety rules, source code, configuration, tests, release records or evidence in an individual project repository.
-
-### Authority order
+Authority order:
 
 1. The owner's latest explicit instruction, decision and authorization.
-2. Live evidence from the relevant project repository: branch, source, configuration, tests, workflow definitions, Actions/jobs/logs, releases and physical/bench records where applicable.
-3. The project's own canonical requirements, architecture, safety and decision documents.
-4. This Brain's reusable policies, patterns and cross-project lessons.
+2. Brain-Memory's current global policy and owner-approved cross-repository decisions for governance, common standards, tools, skills, memory, workflows, and coordinated task scope.
+3. Live evidence and canonical project records in each Child Repository for that project's actual implementation, requirements, architecture, tests, releases, and physical/bench results.
+4. Reusable engineering patterns and historical records, with provenance and evidence class.
 5. Chat transcripts, assistant recollection and unverified summaries.
 
-A global reusable guideline must never silently override a project-specific owner decision or safety constraint. When sources conflict, identify the conflict, preserve the more restrictive safety boundary, and request or record an explicit owner decision before changing the project authority.
+Brain is the highest internal governance authority across registered repositories. A Child Repository may not independently fork, contradict, or silently opt out of a global policy. It must report incompatibilities, evidence-backed blockers, or project-specific exceptions to Brain for adjudication. Brain may direct changes across any registered Child Repository within an explicitly defined and authorized work package.
 
-## 2. One Brain, Multiple Bodies
+This hierarchy does not make unverified claims true and does not permit unsafe shortcuts. Project source, test, release, hardware and physical evidence remain recorded in their owning repository. A local safety constraint may not be weakened by implication; any change to a safety-critical constraint requires explicit owner authorization and appropriate engineering evidence. A stricter global standard applies across compatible bodies.
 
-The global Brain is independent of any single product repository.
+## 2. Parent Brain and Child Repositories — one shared intelligence
 
-- JE X FYZ is the initial source reference for repository governance, durable shared memory, task checkpoints, evidence discipline, workflow design, skills catalogues and engineering quality.
-- LOGOS S10 inherits applicable process discipline but retains its own electrical, thermal, hydraulic, firmware, hardware and application requirements.
-- Future repositories inherit the global core and add a project profile. They do not create a competing, isolated brain.
-- A body may contribute a reusable improvement back to the Brain after its evidence and general applicability are reviewed.
+Brain-Memory is the parent; JE X FYZ, LOGOS S10 and future registered projects are child bodies. The relationship is a shared learning system, not isolated repositories with occasional document copying.
 
-This is knowledge reuse, not blind code duplication. Copy only a proven, reusable method; adapt interfaces and paths to the target repository; do not import another project's implementation, dependencies, pin maps, protocols, safety limits, product identity or release assumptions unless independently justified and approved.
+- Brain owns the canonical shared memory and final global classification of reusable findings.
+- Every Child Repository must both **contribute knowledge upward** to Brain and **consume applicable knowledge downward** from Brain.
+- A discovery in any child must be assessed for every other potentially affected child. A reusable solution or improvement must be made available to every compatible child through coordinated adoption.
+- All compatible children inherit the same current global baseline for policies, engineering standards, bug intelligence, tools/plugins, security practices and shared skills. A body may have additional local knowledge, but may not be left behind on an applicable global finding.
+- Project-local knowledge remains in the owning child repository and is linked from Brain. Brain stores the distilled reusable lesson, provenance, applicability and links, not duplicate product implementation.
+- Future repositories join this same Parent–Child network after registration and bounded adoption. They do not establish competing brains.
+
+Shared intelligence means equal access to the same applicable global knowledge and learning outcomes, not identical product code or identical technology stacks. JE keeps its Flutter/ESP32-C3/BLE/P1/OTA truth; LOGOS keeps its Kotlin/Compose/ESP32-S3/Peltier/electrical/thermal/hydraulic truth. Reuse process and proven methods, never incompatible product assumptions.
 
 ## 3. Knowledge classes and evidence
 
@@ -38,7 +40,7 @@ Use these evidence labels where applicable:
 | Label | Meaning |
 |---|---|
 | OWNER-DECIDED | Explicit owner decision or requirement. |
-| OWNER-REPORTED | Owner statement that has not been independently inspected. |
+| OWNER-REPORTED | Owner statement not independently inspected. |
 | SOURCE-INSPECTED | Directly observed in a named live repository file or source revision. |
 | DATASHEET-VERIFIED | Verified against the exact manufacturer document for the exact part/revision. |
 | STATIC-CHECKED | A named static check actually ran and its scope is known. |
@@ -46,84 +48,92 @@ Use these evidence labels where applicable:
 | CI-VERIFIED | A named CI workflow completed with a recorded terminal result on the exact commit SHA. |
 | BUILD-VERIFIED | A stated build completed for an identified source/toolchain. |
 | BENCH-VERIFIED | Physical measurement or bench test recorded with conditions and instrumentation. |
-| HYPOTHESIS | A proposal, inference or candidate explanation that is not verified. |
+| HYPOTHESIS | A proposal, inference or candidate explanation not yet verified. |
 | NOT-VERIFIED / NOT-RUN | Required evidence is absent or the check was not performed. |
 
-A plan is not an implementation. A source inspection is not a runtime test. A passing documentation workflow is not an application build. A build is not a firmware flash. A flash is not a physical safety validation.
+A plan is not an implementation. Source inspection is not a runtime test. A passing documentation workflow is not an application build. A build is not a firmware flash. A flash is not physical safety validation.
 
 Never invent test results, commit hashes, hardware identities, measurements, workflow runs, tool availability or completion claims.
 
-## 4. Durable memory rules
+## 4. Durable shared memory
 
-Record information when it changes future decisions or prevents repeated work, including:
+GitHub is the durable shared memory; private chat transcripts are not. Record information when it changes future decisions or prevents repeated work, including owner decisions, requirements, reusable patterns, confirmed failure mechanisms, security/safety lessons, repository workflow improvements, task boundaries, blockers, and verified outcomes.
 
-- Owner-approved decisions, requirements, constraints and rejected alternatives.
-- Reusable engineering patterns, review findings and confirmed failure mechanisms.
-- Security, safety, reliability and quality lessons.
-- Repository structure, source-of-truth rules and workflow improvements.
-- Important task boundaries, blockers, dependencies and verified outcomes.
-- Corrections to stale or contradictory memory.
+Do not dump complete chat transcripts. Distill the durable conclusion, record provenance, identify the source body and exact revision, assign evidence class and applicability, link the owning evidence, and preserve uncertainty. Keep one canonical owner for each fact. Never store credentials, passwords, access tokens, signing keys, private keys, personal secrets or unrelated sensitive data.
 
-Do not dump complete chat transcripts. Distill the durable conclusion, record its provenance, link to the owning project evidence and preserve uncertainty. Keep one canonical owner for each fact; update summaries and indexes rather than creating competing copies.
+Every child must keep its local product facts and evidence in its own repository. Brain must keep the shared abstraction, global decision and links in its canonical registries and indexes.
 
-Never store credentials, passwords, access tokens, signing keys, private keys, personal secrets or unrelated sensitive data.
+## 5. Common engineering quality and anti-slop standard
 
-## 5. Engineering quality and anti-slop
-
-All reusable engineering work should follow these rules:
+All reusable engineering work must follow these rules:
 
 - Minimal-correct change: solve the demonstrated problem without unrelated rewrites.
 - Evidence-first: inspect the live target and relevant callers, configuration, tests and constraints before changing anything.
 - No fabricated certainty: mark unknowns explicitly and preserve competing hypotheses until evidence resolves them.
-- No speculative abstraction: do not add a framework, dependency, layer, generated code or generic architecture without a concrete need.
+- No speculative abstraction: do not add a framework, dependency, layer or generated code without a concrete need.
 - No fake verification: report exactly what ran, what passed, what failed and what was not run.
-- No scope drift: one bounded task must have an objective, allowed paths, exclusions, invariants, acceptance criteria and stop conditions.
+- No scope drift: each execution package has a bounded objective, exact allowed paths, exclusions, invariants, acceptance criteria and stop conditions.
 - Regression awareness: inspect the complete diff and relevant neighboring behavior; test the narrowest meaningful scope and expand based on risk.
 - Safety-first: electrical, thermal, mechanical, firmware, security and physical-operation risks require deeper evidence and fail-closed decisions.
 - Traceability: link decisions and findings to source paths, commit SHAs, exact datasheets, logs or bench records.
-- Maintainability: documentation and skills explain one canonical method instead of duplicating conflicting rule sets.
+- Maintainability: explain one canonical method instead of duplicating conflicting rule sets.
 
-## 6. Shared-memory and source-control discipline
+## 6. Parent-led coordination and execution authority
 
-GitHub is the durable shared memory; private chat transcripts are not. A memory update is not complete until:
+Brain is responsible for deciding whether a finding is local or shared, setting global priority, identifying affected children, publishing coordinated work packages, and tracking adoption to verified closure.
 
-1. The destination file and current branch state are inspected.
-2. The change is written to the canonical location.
-3. The resulting commit is confirmed.
-4. The exact changed content is fetched again and read-back is verified.
-5. The index/changelog is updated when the structure or policy materially changes.
+A single parent work package may cover multiple registered repositories. It must identify each repository's exact target paths, source-HEAD re-fetch rule, allowed changes, exclusions, local invariants, acceptance evidence, and stop conditions. This parent checkpoint is the one global authorization for the named cross-repository package; child-local records remain mandatory sources of project facts and safety constraints, but do not create additional owner-prompt requirements for the exact paths already authorized by the parent package. No unlisted path, additional work package, or external side effect is authorized by implication.
 
-Before each write, re-fetch the live branch head and target file identity. Reconcile concurrent updates. Preserve history; do not force-push or rewrite commits. Serialize writes to a shared branch.
+Execution must serialize writes per repository, re-fetch live main and target blob SHAs before each write, preserve history, inspect the full diff, read back exact content, and record separate commit SHAs and validation evidence for every child. A coordinated task is complete only when Brain and every applicable child are reconciled. If a child cannot adopt, record a concrete blocker and keep the global task open or explicitly partially blocked; never report all bodies synchronized.
+
+Before each write, re-fetch the live branch head and target file identity. Reconcile concurrent updates. Never force-push or rewrite commits. A memory update is complete only after the resulting commit is confirmed and the exact changed content is fetched again and read-back verified.
 
 Status markers are event-driven snapshots, not heartbeats, locks or proof of a running process. Do not promise background synchronization.
 
 ## 7. Language policy
 
-User-facing conversation is in clear standard Bahasa Indonesia unless the owner requests another language. Explanatory repository documentation is written in clear English, consistent with the inspected JE X FYZ and LOGOS S10 repository conventions. Keep identifiers, commands, code symbols, API names and quoted evidence in their conventional form.
+User-facing conversation is in clear standard Bahasa Indonesia unless the owner requests another language. Explanatory repository documentation is written in clear English, consistent with the registered repositories' conventions. Keep identifiers, commands, code symbols, API names and quoted evidence in their conventional form.
 
-## 8. Scope and project boundaries
+## 8. Child repository onboarding and maintenance
 
-This Brain can host reusable knowledge from multiple repositories, but each body remains responsible for its own product truth. Project profiles and source links are navigation aids, not alternate authorities.
+For each new or existing child repository, Brain must:
 
-When a new repository is introduced:
-1. Register its canonical name, branch and purpose.
-2. Identify its local master instructions, memory index and source-of-truth documents.
-3. Identify protected App and Firmware source boundaries.
-4. Import only reusable engineering rules and adapt them to the project's risk profile.
-5. Pin the Brain revision consumed by that repository.
-6. Record unresolved adoption work without claiming synchronization is complete.
+1. Register its canonical name, branch, purpose and profile.
+2. Identify its local master instructions, memory index, source-of-truth documents and protected paths.
+3. Reconcile its local global-Brain pointer against the current applicable Brain revision.
+4. Evaluate current global policies, standards, bug findings, tools/plugins and skills for compatibility.
+5. Publish a bounded adoption package for every required or recommended change.
+6. Verify local commits, indexes, validation evidence and exact pointer revisions.
+7. Keep the adoption matrix current; do not mark a child current from a pointer alone.
 
+Each child must reload the live Brain main and review new shared findings during every substantive task. A pinned revision is a reproducibility reference, not permission to ignore newer global advisories. If Brain main has advanced, child work must inspect newer relevant global policy and registry changes before continuing.
 
-## 9. Shared bug, tool and standards registries
+## 9. Mandatory shared registries
 
-The following files are mandatory global references for every registered body:
+The following files are canonical global references for every registered child:
+
 - `BUGS/SHARED_BUG_REGISTER.md` — defect applicability and cross-repository remediation tracking.
 - `TOOLS/TOOL_PLUGIN_REGISTRY.md` — upstream provenance, immutable pins, licenses, security, compatibility and adoption evidence.
 - `CORE/SHARED_ENGINEERING_STANDARDS.md` — common minimal-correct, anti-AI-slop, review, evidence, memory and security standards.
-- `PROJECTS/ADOPTION_MATRIX.md` — per-body Brain pin, adoption status and outstanding compatibility gaps.
+- `PROJECTS/ADOPTION_MATRIX.md` — per-child Brain revision, adoption status and outstanding compatibility gaps.
+- `DISCOVERIES/FINDINGS_LOG.md` — distilled, source-linked discoveries and reusable lessons.
+- `DECISIONS/DECISION_LOG.md` — owner-approved global and cross-project decisions.
 
-A meaningful bug discovered in one body must trigger an applicability review of all other bodies that may share its component, dependency, workflow or failure mechanism. A useful plugin/tool discovered in one body must be evaluated by all other bodies. GLOBAL_REQUIRED tools require adoption by every compatible body or an evidence-backed blocker; RECOMMENDED tools require a documented evaluation. Do not force incompatible technologies into a project.
+A meaningful bug discovered in one child triggers an applicability review of every other child that may share its component, dependency, workflow or failure mechanism. A useful tool/plugin or skill discovered in one child must be evaluated by every compatible child. GLOBAL_REQUIRED items require adoption by every compatible child or an evidence-backed blocker. RECOMMENDED items require a documented evaluation in every registered child. Do not force incompatible technologies into a project.
 
-## 10. No automatic propagation claim
+## 10. Shared learning and propagation
 
-The Brain is the canonical decision and reusable-knowledge source, but Git repositories remain separate. A new Brain commit does not update project bodies by itself. Every adoption must pin a Brain commit, make the required local change, verify read-back and record exact resulting project commits. Do not claim background or automatic synchronization unless tested automation is implemented.
+Knowledge propagation is mandatory, but Git commits are not magically synchronized.
+
+- **Upward reporting:** every child records and reports potentially reusable bugs, vulnerabilities, solutions, techniques, tool/skill discoveries and process improvements to Brain with provenance and evidence.
+- **Parent assessment:** Brain classifies each report, tests general applicability, assesses cross-child impact and decides required action.
+- **Downward distribution:** Brain publishes the approved lesson or rule in the canonical registry, then issues a bounded adoption task for every affected/compatible child.
+- **Cross-child verification:** each affected child records its applicability, implementation or NOT_APPLICABLE reason, exact commit and validation evidence.
+- **Parent closure:** Brain verifies all child dispositions, updates the adoption matrix and shared registries, and closes the global finding only when every applicable child is resolved.
+- **Continuous parity:** during each project load, compare live Brain changes with the child's adopted pointer and current global registries. Surface pending adoption immediately; do not silently leave one child behind.
+
+No child is expected to independently discover a lesson already recorded in Brain. Every compatible child should receive the same applicable global intelligence through the verified adoption process.
+
+## 11. No false automatic-sync claims
+
+A new Brain commit does not modify child repositories by itself. Automatic synchronization may only be claimed after a real, tested automation exists. Until then, propagation means a mandatory, parent-led, explicit and verified sequence of commits across the named repositories. Never claim background execution, universal adoption, tool installation or runtime success without exact evidence.
