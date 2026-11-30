@@ -25,90 +25,177 @@
 | Field | Current value |
 |---|---|
 | Discussion ID | BRAIN-CHILD-EXECUTOR-AND-FLUTTER-ALIGNMENT-001 |
-| Owner request | OWNER-REQUESTED — 2026-11-30: standardize every registered Child transfer prompt to Eksekusi Code Full! and Eksekusi Build App!, remove the literal @Thinking prefix from dispatch starters, and ensure every Android/companion App in the Brain network uses Flutter by default. |
-| Discussion state | DESIGN MAPPED — Parent and both registered Children inspected at live main; implementation has not started. |
-| Live baselines | Brain-Memory 1e8cd875cfe29e24748d63c48216a3e60d2d5615 (27 entries); JE X FYZ 492f0a63e417a64b5472e4185a6bdac3615f47d8 (209 entries); LOGOS S10 c13b219017e85aed6f38dd8d7053ca50be61de10 (156 entries); all recursive trees complete, truncated=false. |
-| Proposed Parent execution package | BRAIN-CHILD-APP-STANDARD-ALIGNMENT-001 — DRAFT; exact path plan and acceptance gates are defined below, but no active Parent execution authorization has been published. |
-| Current Parent mode | DISKUSI — do not implement Child or ordinary Parent files in this mode. |
-| Parent Diskusi write boundary | This bounded marker region in CHAT_TRANSFER.md plus the current interaction snapshot in 00_WORK_STATUS.md only. |
+| Owner direction | OWNER-REQUESTED — 2026-11-30, retained in the preceding live Parent save-state: standardize registered Child executor commands, remove the @Thinking starter prefix, and make Flutter the default for Android/mobile companion Apps |
+| Discussion result | DESIGN COMPLETE — exact cross-repository package, dependencies, allowlists, preservation rules and validation gates are defined below |
+| Package | BRAIN-CHILD-APP-STANDARD-ALIGNMENT-001 |
+| Package status | READY_FOR_EXECUTION — one Parent Eksekusi! command may consume this complete package; no implementation has started |
+| Parent live baseline | main HEAD 2e441d19c4047c4bcc31db36ff2707ac92b7a9c0; 27 recursive-tree entries; 20 blobs; truncated=false |
+| JE live baseline | main HEAD 492f0a63e417a64b5472e4185a6bdac3615f47d8; 209 recursive-tree entries; 154 blobs; truncated=false |
+| LOGOS live baseline | main HEAD c13b219017e85aed6f38dd8d7053ca50be61de10; 156 recursive-tree entries; 100 blobs; truncated=false |
+| Current Parent mode | DISKUSI — planning only; implementation requires the separate Eksekusi! command in this same Parent conversation |
+| Parent Diskusi write boundary | This marker region in CHAT_TRANSFER.md and the current interaction snapshot in 00_WORK_STATUS.md only |
 
-### Findings from live repositories
+### Verified live findings
 
-1. **Parent policy is stale relative to the owner's new direction.** MASTER_BRAIN.md and OPERATING_MODEL.md still define the old Child lanes as Eksekusi Code! / Eksekusi App! and use CODE_EXECUTION_TASK / APP_EXECUTION_TASK. MASTER_BRAIN.md also explicitly says LOGOS keeps Kotlin/Compose.
-2. **JE X FYZ is the Flutter reference, but its dispatch contract is older.** JEXFYZ-App already owns a Flutter Android App. Its MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, checkpoint and status still use Eksekusi Code! / Eksekusi App! with CODE_EXECUTION_TASK / APP_EXECUTION_TASK. Both JE slots are currently NONE; the project hardware hold remains unchanged.
-3. **LOGOS has already adopted the intended App direction, but its prompts are not fully clean.** The current LOGOS master/checkpoint/manifest use Eksekusi Code Full! / Eksekusi Build App!, CODE_WORK_PACKAGE / BUILD_APP_TASK and Flutter. The active transfer starter blocks and current task-dispatch wording still contain @Thinking prefixes. BUILD_APP_TASK remains READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001; CODE_WORK_PACKAGE remains NONE.
-4. **The LOGOS Kotlin/Compose code is legacy only.** Its current owner-confirmed decision (2026-11-30) is Flutter; app/README.md specifies migration of the existing Kotlin/Compose simulator to Flutter while preserving the agreed feature/UI contract. This already-published Build App task must remain READY and must not be consumed by this governance alignment.
-5. **The registry currently has two Child project bodies.** PROJECTS/INDEX.md registers JE X FYZ and LOGOS S10. JEXFYZ-Firmware is a binary-only artifact repository, not a prompt-bearing Child. Horizon-Cooler-App / Horizon-Cooler-Firmware are visible in the GitHub account but are not registered Child bodies in the current Brain index; do not silently mutate or treat them as covered by this package.
+1. Parent policy is behind the owner's current direction. MASTER_BRAIN.md and OPERATING_MODEL.md still name Child executors Eksekusi Code! and Eksekusi App!, use CODE_EXECUTION_TASK and APP_EXECUTION_TASK, and describe LOGOS as a Kotlin/Compose App. Parent README also repeats the old Child command names.
+2. JE X FYZ already uses Flutter for its Android App, but its live MASTER_PROMPT, transfer starters, manifest, active queue/status and navigation still assign App implementation to Eksekusi App! / APP_EXECUTION_TASK and Code/Firmware to Eksekusi Code! / CODE_EXECUTION_TASK. Both old JE slots are NONE. Its hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE.
+3. JE contains five Flutter-related skill definitions whose ownership text is stale: flutter-app-engineering, flutter-quality-and-regression, product-design-and-visual-quality, flutter-design-polish and ota-and-release-integrity. The first four assign App source/tests to the old Code/App split; ota-and-release-integrity describes Eksekusi Code Full! as an obsolete alias. Each canonical skill has a .github/skills mirror that must remain byte-identical. Other inspected JE skills do not require a role-boundary change.
+4. LOGOS already uses the intended Child roles and slots: Diskusi!, Eksekusi Code Full! / CODE_WORK_PACKAGE, and Eksekusi Build App! / BUILD_APP_TASK. Its live active starter prompts and task-dispatch wording still include the literal @Thinking prefix. Its current task-slot checker compares command strings but does not enforce that the first non-empty starter line is exactly the bare command token or reject a prefix in the active checkpoint.
+5. LOGOS App direction is owner-confirmed Flutter, not Kotlin/Compose. app/README.md defines Flutter 3.50.1, Dart 3.14.0 and material_ui 1.11.1. The existing Kotlin/Compose source is explicitly legacy/superseded. BUILD_APP_TASK remains READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001 and owns the complete migration, App implementation, tests and debug APK. This Parent governance task must not consume, rewrite or weaken that task; only its obsolete command prefix may be removed.
+6. The LOGOS task-slot validator and tests are repository tooling, not App product tests. Their exact command fixtures and enforcement should be updated together. LOGOS Documentation Validation already runs the checker tests, task-slot checker, Markdown-link checker and tracked-file inventory checker on matching Markdown/script path changes.
+7. The JE Flutter skills contain product-specific 360-dp, Quiet Luxury, BLE/P1, localization, persisted-schema, OTA and Android version contracts. Do not copy those skill files into LOGOS. LOGOS already has applicable local repository-forensics, documentation-memory-governance, code-review/verification and GitHub Actions skills, plus its canonical Flutter App specification and detailed Build App task. Reuse generic review/test/evidence methods only; no additional LOGOS skill is justified by this task.
+8. Brain's global tool registry currently marks Flutter/Dart tooling, Chunky Tofu Flutter Skills, Patrol and Alchemist as NOT_APPLICABLE to LOGOS because its old profile says Kotlin/Compose. That applicability must be reassessed for the now-owner-approved Flutter App, without installing tools or assuming they are needed. OSV/Dependabot applicability should likewise be expressed as conditional on the Flutter manifest/lockfile becoming available. CodeQL does not analyze Dart.
+9. The registered Child set remains exactly JE X FYZ and LOGOS S10 from PROJECTS/INDEX.md. The binary-only JEXFYZ-Firmware artifact repository is not a prompt-bearing Child. Horizon-Cooler-App and Horizon-Cooler-Firmware are not registered and remain outside this package.
+10. The three live repositories were re-fetched after the source audit; their HEADs and recursive trees remain complete and untruncated. No Child file, Parent file outside the two permitted save-state locations, App/Firmware source, product test, dependency, workflow, asset or external operation has been changed.
 
-### Proposed canonical Parent–Child model
+### Canonical model to implement
 
-- **Parent remains unchanged:** one continuing Brain-Memory conversation, with only Diskusi! and Eksekusi!. Parent transfer prompt stays a Parent loader; it must not become a Child executor prompt.
-- **Every registered Child uses the same three separate conversations:** Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each has its own complete starter and its own dedicated conversation.
-- **Exact starter tokens:** the first line of the corresponding Child starter must be exactly Diskusi!, Eksekusi Code Full!, or Eksekusi Build App!. No @Thinking prefix, extra command, title, or appended commentary. Child executor starters are pasted once as the complete single message; only the Diskusi starter may accept additional owner context.
-- **Task slots are standardized:** CODE_WORK_PACKAGE for Code Full and BUILD_APP_TASK for Build App. They are independent; a READY slot authorizes only its matching lane. Do not keep CODE_EXECUTION_TASK / APP_EXECUTION_TASK as active aliases.
-- **Diskusi lane:** research, requirements, design, ordinary files, memory/prompts/indexes/task packets, scripts/tooling/workflows and non-App/non-Firmware code; never edit App or Firmware implementation source.
-- **Eksekusi Code Full lane:** complete Firmware and explicitly assigned repository-Code implementation, connected tests/contracts/scripts/tooling; repair fixable in-scope failures iteratively until acceptance or a genuine blocker. It does not own Flutter App source, tests, Android runner/configuration or App build artifacts.
-- **Eksekusi Build App lane:** complete Flutter App implementation, App-owned tests/assets, Android runner/configuration, Flutter dependencies, formatter/analyzer/tests, Android debug build, artifact and QC evidence. It must repair fixable in-scope failures iteratively until acceptance or a genuine blocker. It does not own Firmware source or physical hardware.
-- **Recovery remains in the selected Child conversation and cannot create authorization or switch lanes.** Physical flashing, serial/device access, GPIO actuation, load energization, signing, production release and publication remain separately gated.
+**Parent remains Parent-local.** Brain-Memory retains one continuing conversation and only Diskusi! and Eksekusi!. No Child executor role or third mode is added to Parent.
 
-### Proposed global Flutter rule
+**Every currently registered Child uses the same three dedicated conversations and exact first-line command tokens:**
+- Diskusi!
+- Eksekusi Code Full!
+- Eksekusi Build App!
 
-- Flutter is the default and required framework for Android/mobile companion Apps in every registered Brain Child, including future registered Child Apps, unless the owner explicitly approves a documented exception.
-- JE X FYZ remains the existing Flutter reference; LOGOS S10 must continue with the owner-approved Flutter migration task LOGOS-FLUTTER-001. Do not reintroduce Kotlin/Jetpack Compose as the active LOGOS App stack.
-- App identity, screen design, UI behavior, domain rules, hardware boundaries and product requirements remain local to each Child. Shared Flutter knowledge is reusable engineering practice, not permission to copy another product's code or assumptions.
-- Firmware and embedded display implementation are not Flutter targets. Do not convert Firmware, embedded UI drivers or other non-mobile project components.
-- Flutter/Dart versions remain explicitly pinned and compatibility-tested per repository. The global policy sets the framework, not an unverified single SDK version across projects.
-- Reusable Flutter engineering, UI-quality, accessibility, testing, Android-build and regression knowledge from JE must be reviewed and made available to LOGOS through an explicit skills/standards crosswalk. Copy/adapt only framework-generic material; exclude JE BLE/P1, ESP32-C3, OTA, product UI and hardware assumptions. Reusable discoveries from either Child must flow upward to Brain and downward to every applicable Child.
+Each Child keeps three separate conversations and three corresponding complete starters. The first non-empty line of each starter is exactly its command token. No @Thinking prefix, duplicate command, task title or appended text is part of a starter. The owner sends a Code Full or Build App starter once as its complete message; only the Diskusi starter accepts extra owner context.
 
-### Proposed execution path plan
+**Standard task slots:**
+- CODE_WORK_PACKAGE — consumed only by Eksekusi Code Full!; owns Firmware and explicitly assigned repository Code/tooling, not Flutter App implementation.
+- BUILD_APP_TASK — consumed only by Eksekusi Build App!; owns complete Flutter App implementation, App-owned tests, assets, Android runner/configuration, App dependencies, formatting/analyzer/test, authorized Android build/QC and artifacts listed in that task.
+- The slots are independent. A READY task in one lane never authorizes the other. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired, not compatibility aliases.
+- Child Diskusi may directly maintain ordinary repository files and non-App/non-Firmware code within local policy; it must not modify App or Firmware implementation source.
 
-**Parent Brain-Memory**
-- MASTER_BRAIN.md; OPERATING_MODEL.md; DECISIONS/DECISION_LOG.md; CORE/SHARED_ENGINEERING_STANDARDS.md.
-- PROJECTS/JE_X_FYZ.md; PROJECTS/LOGOS_S10.md; PROJECTS/ADOPTION_MATRIX.md.
-- README.md; MEMORY_INDEX.md; CHANGELOG.md.
-- CHAT_TRANSFER.md and 00_WORK_STATUS.md only as needed for the new authorized Parent checkpoint and final status. The Parent CHAT_TRANSFER_PROMPT.md remains the single-chat Diskusi!/Eksekusi! loader unless inspection proves a loader-only correction is needed.
+**Global framework default:** Flutter is the default and required framework for Android/mobile companion Apps throughout the Brain network. Any exception needs explicit owner approval and a documented, project-local rationale linked from Brain. Flutter version and package versions remain pinned and compatibility-tested locally. This rule does not apply to Firmware, embedded display drivers, non-mobile interfaces or platform-native interop that is explicitly required by a Flutter App.
 
-**JE X FYZ — TenzoNkz/JEXFYZ-App**
-- MASTER_PROMPT.md; CHAT_TRANSFER_PROMPTS.md; REPOSITORY_LOAD_MANIFEST.md; CHAT_RULES.md; AGENTS.md.
-- CHAT_TRANSFER.md; 00_WORK_STATUS.md; BRAIN_MEMORY.md.
-- README.md; MEMORY_INDEX.md; HANDOVER.md; PROJECT_STATE.md; CHANGELOG.md; REPOSITORY_UPGRADE_PLAN.md; SKILLS_INDEX.md.
-- Any additional canonical file or test is included only if the live cross-reference/validator audit proves it contains an active command, task-slot or navigation contract that must be reconciled. Do not touch Flutter App/Firmware implementation source in this governance package.
+**Local requirements remain authoritative.** JE BLE/P1, ESP32-C3, OTA, localization, design and release contracts remain JE-specific. LOGOS's English-only Liquid Glass simulator, ESP32-S3, Peltier, power/thermal/hydraulic, condensation, GPIO and owner-operated ArduinoDroid constraints remain LOGOS-specific. Shared Flutter means compatible framework practice, not copied product code or assumptions.
 
-**LOGOS S10 — TenzoNkz/Logos-S10-App**
-- MASTER_PROMPT.md; CHAT_TRANSFER_PROMPTS.md; REPOSITORY_LOAD_MANIFEST.md; CHAT_RULES.md; AGENTS.md.
-- CHAT_TRANSFER.md; 00_WORK_STATUS.md; BRAIN_MEMORY.md.
-- README.md; REPOSITORY_GUIDE.md; PROJECT_STATE.md; HANDOVER.md; MEMORY_INDEX.md; CHANGELOG.md; REPOSITORY_UPGRADE_PLAN.md; SKILLS_INDEX.md.
-- app/README.md; docs/templates/BUILD_APP_TASK_TEMPLATE.md; scripts/check_task_slots.py; scripts/test_check_task_slots.py.
-- Add/update only those local Flutter skill definitions and their mirrors that the reviewed crosswalk demonstrates are needed. Do not alter app/** implementation, firmware/** implementation, tests for product behavior, dependencies, assets or workflows in this governance package.
+### Exact Parent execution package and allowlist
 
-### Current task state — preserve exactly
+All paths below are existing tracked files. No file creation or deletion is authorized.
 
-- JE X FYZ: both current legacy slots are NONE. When the new slot contract is adopted, migrate them to CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE; do not invent or start an implementation task. Hardware hold remains unchanged.
-- LOGOS S10: CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001. Preserve the exact READY task and all acceptance/safety constraints. Do not consume it from Parent or Code Full.
-- Parent: no READY cross-repository package exists yet. This discussion does not execute child starters and does not build the LOGOS App.
+**Parent — TenzoNkz/Brain-Memory**
+- MASTER_BRAIN.md — replace stale current Child role/slot names and Kotlin/Compose statement; describe the common Child topology and Flutter mobile-App default while preserving Parent's one-chat/two-command boundary.
+- OPERATING_MODEL.md — align the three Child role responsibilities and task-slot names; retain Parent Diskusi/Eksekusi permissions.
+- CORE/SHARED_ENGINEERING_STANDARDS.md — add the Flutter Android/mobile companion-App default and explicit documented-owner-exception rule; state Firmware/embedded and product-local exclusions.
+- DECISIONS/DECISION_LOG.md — append the owner decisions for exact Child command/slot standardization and Flutter framework default; do not rewrite existing decisions or history.
+- TOOLS/TOOL_PLUGIN_REGISTRY.md — update LOGOS applicability for Flutter/Dart tooling, Flutter design/QA references, Patrol, Alchemist, OSV-Scanner, Dependabot and CodeQL. Preserve upstream pins/licenses and all NOT-INSTALLED / NOT-RUN evidence. No tool/plugin installation or permission grant.
+- PROJECTS/LOGOS_S10.md — add a current verified Flutter App/workflow profile that explicitly supersedes the old Kotlin/Compose snapshot without deleting historical context.
+- README.md — align the current registered Child topology and link the Flutter default.
+- CHANGELOG.md — append the dated policy/adoption event only after verified evidence exists.
+- PROJECTS/ADOPTION_MATRIX.md — final closeout update after both Child commits and exact-SHA validation are known; preserve all earlier adoption rows as history.
+- CHAT_TRANSFER.md — update the active Parent checkpoint and append actual execution/verification evidence only during Eksekusi; preserve all history outside the active checkpoint.
+- 00_WORK_STATUS.md — update the current interaction snapshot during Eksekusi; do not use it as a lock or execution evidence.
 
-### Acceptance gates for the future Parent Eksekusi package
+Do not change Parent README-independent loader files, SYNC_PROTOCOL.md, MEMORY_INDEX.md, PROJECTS/INDEX.md or other registries unless a newly re-fetched reference proves an unlisted dependency; if such a dependency is found, SAFE STOP and return to Diskusi rather than widening this READY allowlist.
 
-1. Parent MASTER_BRAIN, OPERATING_MODEL and DECISION_LOG agree on the Child command names, separate subchats, exact no-prefix starter rule, standardized task slots and Flutter default for mobile Apps.
-2. JE and LOGOS master policies, manifests, prompts, checkpoints, task slots, statuses and navigation all agree with that single contract.
-3. Every active Child transfer starter begins with its exact command token and contains no @Thinking prefix. Active dispatch strings in canonical task records and indexes use the same exact command. Historical archives remain intact but are clearly historical.
-4. Both registered Children use CODE_WORK_PACKAGE and BUILD_APP_TASK only. JE's two NONE states remain NONE; LOGOS's existing LOGOS-FLUTTER-001 READY state remains READY.
-5. Flutter is the active mobile-App framework in both projects. LOGOS's legacy Kotlin/Compose references are marked superseded/history only; the LOGOS Flutter app specification and existing task remain authoritative.
-6. Cross-Child Flutter skills/standards are reviewed for generic applicability, provenance is preserved, and no JE-specific BLE/P1/ESP32-C3/OTA/product assumptions are copied into LOGOS.
-7. The Parent adoption matrix records exact Child adoption commits and any residual gaps. Every registered Child reads the new Parent policy revision and updates its Brain pin after actual adoption.
-8. All changed files are read back; exact diff/path allowlists are reviewed; each repository's relevant documentation/slot tests and CI are run or explicitly marked NOT RUN/BLOCKED; final recursive trees are complete (truncated=false).
-9. No application build, Firmware build, signing, release, flashing, serial/device access, GPIO actuation, load energization or physical validation is performed as part of this governance alignment.
+**Child 1 — TenzoNkz/JEXFYZ-App**
+- MASTER_PROMPT.md
+- CHAT_TRANSFER_PROMPTS.md
+- REPOSITORY_LOAD_MANIFEST.md
+- CHAT_RULES.md
+- AGENTS.md
+- README.md
+- MEMORY_INDEX.md
+- CHAT_TRANSFER.md
+- 00_WORK_STATUS.md
+- BRAIN_MEMORY.md
+- HANDOVER.md
+- PROJECT_STATE.md
+- REPOSITORY_UPGRADE_PLAN.md
+- SKILLS_INDEX.md
+- CHANGELOG.md
+- .agents/skills/flutter-app-engineering/SKILL.md
+- .agents/skills/flutter-quality-and-regression/SKILL.md
+- .agents/skills/product-design-and-visual-quality/SKILL.md
+- .agents/skills/flutter-design-polish/SKILL.md
+- .agents/skills/ota-and-release-integrity/SKILL.md
+- .github/skills/flutter-app-engineering/SKILL.md
+- .github/skills/flutter-quality-and-regression/SKILL.md
+- .github/skills/product-design-and-visual-quality/SKILL.md
+- .github/skills/flutter-design-polish/SKILL.md
+- .github/skills/ota-and-release-integrity/SKILL.md
 
-### Scope boundaries
+Operations:
+- Migrate all current policy/navigation/role descriptions from Eksekusi Code! / CODE_EXECUTION_TASK and Eksekusi App! / APP_EXECUTION_TASK to Eksekusi Code Full! / CODE_WORK_PACKAGE and Eksekusi Build App! / BUILD_APP_TASK.
+- Make Build App the sole Flutter App implementation/test/Android runner/configuration/dependency/build-QC lane; keep Code Full for Firmware and explicitly assigned repository Code. Preserve separate release/signing and all hardware gates.
+- Add explicit active checkpoint slot states: CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE. Do not create, infer or dispatch an App or Firmware task. Preserve PAUSED — WAITING_FOR_HARDWARE.
+- Update all three starter tokens to bare exact command first lines with no @Thinking prefix. Keep the starters complete and keep their recursive manifest-loading behavior.
+- Reconcile README, AGENTS, CHAT_RULES, Memory Index, handover, project state, inventory/active process and current status. Append new changelog evidence; do not rewrite historic records.
+- Update the five listed canonical JE Flutter/release skills and their five mirrors so the role boundaries are accurate and every mirror is byte-identical. Preserve their JE-specific design, BLE/P1, localization, persistence, OTA and release rules. Do not copy these skill files into LOGOS.
 
-- Current target set: Parent Brain-Memory plus the two registered Child bodies, JE X FYZ and LOGOS S10.
-- Binary-only artifact repositories are not prompt-bearing project bodies and remain untouched.
-- Horizon-Cooler-App / Horizon-Cooler-Firmware are not registered in PROJECTS/INDEX.md; include them only after a separate owner decision registers/identifies them as active Child projects.
-- No source implementation, tests of product behavior, dependency changes, asset changes, App/Firmware builds or physical operations are authorized by this discussion state.
+**Child 2 — TenzoNkz/Logos-S10-App**
+- CHAT_TRANSFER_PROMPTS.md
+- CHAT_TRANSFER.md — active marker section only for current dispatch wording and task status; do not rewrite superseded/historical checkpoint text.
+- HANDOVER.md
+- app/README.md
+- AGENTS.md
+- CHAT_RULES.md
+- SKILLS_INDEX.md
+- REPOSITORY_UPGRADE_PLAN.md
+- scripts/check_task_slots.py
+- scripts/test_check_task_slots.py
+- 00_WORK_STATUS.md
+- BRAIN_MEMORY.md
+- CHANGELOG.md
+
+Operations:
+- Remove the literal @Thinking prefix from all three current starter payload first lines and all current dispatch strings in the active checkpoint, handover and App spec. Keep the exact command tokens Diskusi!, Eksekusi Code Full! and Eksekusi Build App!.
+- Keep the existing Code Full / Build App role split and CODE_WORK_PACKAGE / BUILD_APP_TASK slot names. Keep CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001. Do not consume, re-title, re-scope, downgrade or otherwise rewrite that task beyond removing the prefix from its command string.
+- Update AGENTS.md and CHAT_RULES.md to match the already-canonical local MASTER_PROMPT.md, README.md and REPOSITORY_GUIDE.md.
+- Update SKILLS_INDEX.md and the LOGOS applicability notes for the Flutter tools/skills crosswalk: use existing LOGOS local skills and app/README.md; do not copy JE product-specific skills or add a new Flutter skill, dependency or plugin.
+- Strengthen scripts/check_task_slots.py so the first non-empty line of every active starter is exactly its configured bare command; reject @Thinking in active starter payloads and in the active checkpoint; retain slot/header/status/task-ID/consumer consistency checks.
+- Update scripts/test_check_task_slots.py with cases proving the prefix-free exact first-line contract and rejection of an @Thinking-prefixed starter/active checkpoint. Do not weaken or remove existing tests.
+- Update REPOSITORY_UPGRADE_PLAN.md only for current prefix-free/checker/process wording; keep its complete tracked inventory intact. Append CHANGELOG.md evidence. Update 00_WORK_STATUS.md and BRAIN_MEMORY.md to the new exact Parent policy commit while preserving LOGOS-FLUTTER-001 readiness and all owner/safety facts.
+
+### Explicit exclusions for the entire package
+
+- No app/** implementation source, app-owned product tests, assets, Flutter manifest/lockfile, Android runner, Gradle, or Flutter build workflow changes. app/README.md is documentation only.
+- No firmware/** source, embedded UI, hardware contracts, pinouts, power/thermal/hydraulic/electrical design, sensor logic, GPIO or physical operation.
+- No JE lib/**, assets/**, android/**, product test/**, app behavior, BLE/P1, OTA/Firebase, persisted schema, release workflow, signing or build/release operations.
+- No task is created or consumed in either Child. JE remains CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE. LOGOS preserves CODE_WORK_PACKAGE = NONE and LOGOS-FLUTTER-001 READY.
+- No source-product test is modified. LOGOS scripts/test_check_task_slots.py is the only test file in scope; it tests repository dispatch integrity only.
+- No new files, no deleted files, no dependency/plugin install, no external permission/configuration change, no new Actions workflow, no asset generation and no third-party skill import.
+- No physical, production, signing, release publication, firmware compile/artifact, flashing/upload, ArduinoDroid, serial/device, GPIO, load energization, emulator installation or bench operation.
+
+### Ordered execution and synchronization plan
+
+1. Re-fetch main HEAD, recursive tree and truncated=false for Parent, JE and LOGOS. Re-read each live master policy, manifest, status, active checkpoint, exact task slots, exact allowlisted files and applicable local safety/skills. Confirm all three bases still match the package; otherwise reconcile or SAFE STOP.
+2. Re-fetch every Parent target blob SHA immediately before its write. Commit the Parent global policy/decision/standards/tool registry/profile/navigation changes first. Record that exact Parent policy commit SHA.
+3. Re-fetch JE main and each JE target blob SHA immediately before writing. Adopt the new Parent policy pin in BRAIN_MEMORY.md and 00_WORK_STATUS.md. Keep each mirror synchronized with its canonical skill. Commit JE's governance/skill changes without touching App/Firmware/product implementation.
+4. Re-fetch LOGOS main and each LOGOS target blob SHA immediately before writing. Adopt the exact Parent policy pin in BRAIN_MEMORY.md and 00_WORK_STATUS.md. Update command/task references and checker/tests; preserve the READY Flutter task content and status. Commit the LOGOS governance/tooling changes without touching App/Firmware/product implementation.
+5. Validate JE with its prescribed checker unit tests and Markdown-link checker; inspect its live documentation-validation trigger/path filters and the terminal Actions run for the exact changed content SHA.
+6. Validate LOGOS with all checker unit tests, check_task_slots.py, check_markdown_links.py and check_repository_inventory.py; inspect the documentation-validation run/job/steps/logs for the exact changed content SHA. Confirm the tests explicitly reject a prefixed starter and prefixed active checkpoint.
+7. Read back every changed file at the exact Child commits. Verify canonical/mirror skill blob equality, full diffs, exact changed-path sets, unchanged task slots, complete recursive trees and no unapproved file changes.
+8. After both Children are verified, update Parent PROJECTS/ADOPTION_MATRIX.md with the exact policy pin, Child adoption commits, exact-SHA CI results, current task slots and any residual NOT-RUN items. Update Parent CHANGELOG.md, active CHAT_TRANSFER.md execution result and 00_WORK_STATUS.md closeout. Re-fetch and verify Parent final main/tree.
+9. Parent has no applicable Documentation Validation workflow; record Parent repository tests/CI as NOT RUN rather than infer a pass. Child documentation CI is not App build or Firmware validation.
+
+### Acceptance gates
+
+1. Parent global policy, decision log, shared standards, operating model, README, tool registry and project profile agree on the exact Child topology, role boundaries, slots, no-prefix token rule and Flutter default.
+2. JE and LOGOS each expose exactly three complete standalone starters with first non-empty lines exactly Diskusi!, Eksekusi Code Full! and Eksekusi Build App!, without @Thinking prefix.
+3. Both Child master policies, manifests, checkpoint queues, current statuses, navigation and Brain pins agree; old slots are no longer active aliases.
+4. JE slots are exactly CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE; hardware/product hold is preserved.
+5. LOGOS slots are exactly CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001; the task packet's objective, allowlist, acceptance, safety and readiness are otherwise unchanged.
+6. All five changed JE canonical Flutter/release skills have byte-identical .github/skills mirrors; their JE-specific invariants remain intact. No JE product-specific skill is copied to LOGOS.
+7. LOGOS task-slot validator and tests enforce bare first-line commands and reject @Thinking in active starters/checkpoint; all prior task integrity tests still pass.
+8. Flutter is the current framework for both registered mobile Apps and the global default for future Android/mobile companion Apps, with a documented owner-approved exception gate. No framework version is globalized or downgraded.
+9. The global tool registry accurately records current Flutter compatibility while preserving version/license/provenance and NOT-INSTALLED / NOT-RUN status. No plugin is installed.
+10. Every changed path is allowlisted, every file read back, every mirror checked, both Child recursive trees are untruncated, and exact-SHA validation evidence is recorded. Parent and Child commit SHAs/pins match the actual final evidence.
+11. No App/Firmware source, product behavior tests, dependencies, assets, builds, release, signing, flashing, device or physical operation occurs.
+
+### Stop conditions
+
+SAFE STOP and return to Diskusi if any live HEAD/tree or target blob differs from the reviewed baseline without a clean reconciliation; a recursive tree is truncated; an exact required path is missing; the Parent policy conflicts with a stricter local rule; a Child task ID/status/slot has changed; LOGOS-FLUTTER-001 is no longer exactly READY; any required fix needs an unlisted path; a canonical/mirror mismatch cannot be resolved within scope; the validator or documentation CI fails without an in-scope repair; or an external/production/physical operation would be required. Do not widen the allowlist inside Eksekusi.
+
+### Preserved current Child task state
+
+- JE X FYZ: CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product work remains PAUSED — WAITING_FOR_HARDWARE.
+- LOGOS S10: CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001; the existing separate Build App task remains untouched and is not dispatched by this package.
+- No Child-local executor is started by Parent Diskusi or Parent Eksekusi; the Parent checkpoint is the sole authorization for only the exact paths above.
 
 ### Next action
 
-Publish this exact cross-repository allowlist and acceptance matrix as a READY Parent checkpoint only in Parent Eksekusi! after the owner switches modes. Until then, remain in Parent Diskusi! and make no implementation writes.
+The package is READY_FOR_EXECUTION. The owner may issue Eksekusi! in this same continuing Parent conversation to implement the complete ordered package. Until that command is received, remain in Diskusi and do not modify any other Parent or Child file.
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
