@@ -66,7 +66,7 @@ New repositories are registered only after their canonical repository, branch an
 | JE X FYZ | a4a96884bec9964010686cbc16d87afaac218c7e | 79afa0ee66863045c617781d8b5e784d04b67aad |
 | LOGOS S10 | a4a96884bec9964010686cbc16d87afaac218c7e | a6067125a9495eef0bf5e426d8bb19146bfecd5a |
 
-The Parent has one chat with Diskusi! and Eksekusi!. Each Child has three separate chats: Diskusi!, Eksekusi Code! and Eksekusi App!. See [OPERATING_MODEL.md](OPERATING_MODEL.md) and each repository's REPOSITORY_LOAD_MANIFEST.md. Exact policy adoption and validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
+The Parent has one continuing chat with Diskusi! and Eksekusi!. Each registered Child has three separate chats: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!, using CODE_WORK_PACKAGE and BUILD_APP_TASK respectively. Flutter is the default framework for Android/mobile companion Apps; any exception requires explicit owner approval and a documented local rationale. See [OPERATING_MODEL.md](OPERATING_MODEL.md), [MASTER_BRAIN.md](MASTER_BRAIN.md) and each repository's REPOSITORY_LOAD_MANIFEST.md. Exact policy adoption and validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
 
 The commit values above identify validated content, not permanent write targets. Fetch each live main branch before every new task.
 
