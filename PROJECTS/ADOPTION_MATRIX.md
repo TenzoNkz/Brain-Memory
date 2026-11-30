@@ -145,13 +145,24 @@ The registry update is a reusable Brain change. Neither body has adopted it yet;
 - No scanner was installed or run. No GitHub security setting or alert state was read. No project repo, App/Firmware source, dependency, lockfile or CI workflow was changed.
 
 
-## Parent Brain policy revision — adoption pending — 2026-11-30
+## Parent Brain policy revision — adoption completed — 2026-11-30
 
-Brain-Memory established the Parent Repository / Shared Brain governance and mandatory two-way learning protocol in policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`. This revision includes the updated `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md` and `OPERATING_MODEL.md`.
+Brain-Memory established the Parent Repository / Shared Brain governance and mandatory two-way learning protocol in policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`. Both registered children have now adopted that exact policy revision through separate local commits. This adoption changes governance and documentation only; it does not copy project source or product assumptions.
 
-| Child | Live baseline main HEAD at Diskusi preparation | Current child Brain pointer | Parent-policy adoption |
-|---|---|---|---|
-| JE X FYZ | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` | `a4a96884bec9964010686cbc16d87afaac218c7e` | PENDING — included in `BRAIN-SHARED-INTELLIGENCE-001` |
-| LOGOS S10 | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` | `a4a96884bec9964010686cbc16d87afaac218c7e` | PENDING — included in `BRAIN-SHARED-INTELLIGENCE-001` |
+| Child | Adopted Brain policy pin | Final child main commit | Changed paths | Documentation Validation | Final parity |
+|---|---|---|---|---|---|
+| JE X FYZ | `9ad898c8b55a6ddce7aa6353387e45dff694761a` | `48ce803b9b1f2e650139fb7d53458eed63c6e5d8` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` | SUCCESS — run `46389753710`, job `141748951745`; exact final SHA; 19/19 checker tests; 65 tracked Markdown files; no broken local links or heading fragments | ADOPTED — VERIFIED |
+| LOGOS S10 | `9ad898c8b55a6ddce7aa6353387e45dff694761a` | `4c7d6d429b5569d0926a2124a018e8e88064cb28` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` | SUCCESS — run `46389761744`, job `141748977836`; exact final SHA; 12/12 checker tests; 70 Markdown files; 76 tracked inventory files | ADOPTED — VERIFIED |
 
-The parent policy is active in Brain-Memory but is not yet claimed as adopted by either child. The child pointers must remain at their last verified values until the child-local master policy and integration pointer are updated, committed and read back. The active parent work package is the single authorization to perform the named documentation-only adoption in both children. Completion requires separate child commits and exact-SHA validation evidence; no parity claim is valid before both children pass acceptance.
+### Verified cross-repository outcomes
+
+- Both child `BRAIN_MEMORY.md` pointers pin the exact Parent policy revision above and link to the immutable policy, operating model, shared standards, shared bug register, tools/plugins registry and sync protocol.
+- Both child master prompts identify Brain as the parent authority for global governance and shared intelligence while preserving the owner's ultimate authority and each child's local product/safety evidence.
+- Both children are required to report reusable findings upward and evaluate/adopt applicable global intelligence downward. Evidence-backed NOT_APPLICABLE and UNVERIFIED dispositions remain valid; silent opt-out is not.
+- Both child execution policies recognize one READY Brain parent checkpoint as the single authorization for its exact enumerated cross-repository paths, without creating a duplicate child-local task slot. Local checkpoints remain authoritative for local project tasks and facts.
+- Both child prompts now require Diskusi to publish a complete READY work package automatically when the owner decision and available evidence already define the work; DRAFT is reserved for a genuine missing decision, authorization, dependency or evidence.
+- JE retains Flutter, ESP32-C3, BLE/P1, OTA, product, release and physical-device authority. LOGOS retains Kotlin/Compose, ESP32-S3, Peltier, power, thermal, coolant, hydraulic, condensation, GPIO, ArduinoDroid and physical-safety authority.
+- Full compare from each task baseline confirms exactly the three named paths changed in each child; recursive tree inventories are complete and report `truncated=false` (JE: 208 entries; LOGOS: 110 entries).
+- These are Documentation Validation results only. No App/Firmware build, plugin installation, account connection, security setting change, physical-device operation or hardware validation is claimed.
+
+The Parent policy is adopted and verified in both registered children. Future global policy/tool/bug changes must continue through the same parent-led, evidence-backed adoption loop; separate Git repositories still require explicit commits and verification, not background synchronization.
