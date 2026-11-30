@@ -29,7 +29,7 @@ Brain-Memory is the parent; JE X FYZ, LOGOS S10 and future registered projects a
 - Project-local knowledge remains in the owning child repository and is linked from Brain. Brain stores the distilled reusable lesson, provenance, applicability and links, not duplicate product implementation.
 - Future repositories join this same Parent–Child network after registration and bounded adoption. They do not establish competing brains.
 
-Shared intelligence means equal access to the same applicable global knowledge and learning outcomes, not identical product code or identical technology stacks. JE keeps its Flutter/ESP32-C3/BLE/P1/OTA truth; LOGOS keeps its Kotlin/Compose/ESP32-S3/Peltier/electrical/thermal/hydraulic truth. Reuse process and proven methods, never incompatible product assumptions.
+Shared intelligence means equal access to the same applicable global knowledge and learning outcomes, not identical product code or identical technology stacks. JE keeps its Flutter/ESP32-C3/BLE/P1/OTA truth; LOGOS keeps its Flutter/ESP32-S3/Peltier/electrical/thermal/hydraulic truth. Flutter is the global default for Android/mobile companion Apps in registered Child repositories; product requirements and implementation remain local. Reuse process and proven methods, never incompatible product assumptions.
 
 ## 3. Knowledge classes and evidence
 
@@ -143,10 +143,10 @@ A new Brain commit does not modify child repositories by itself. Automatic synch
 Conversation topology is **PROJECT_LOCAL**, not a global policy that every repository must copy.
 
 - **Parent Repository — Brain-Memory:** exactly one continuing Parent chat, with only `Diskusi!` and `Eksekusi!`. Parent Brain does not have child-style `Eksekusi Code!` or `Eksekusi App!` subchats. Its transfer prompt and operating model govern Brain-Memory only.
-- **Child Repositories — project bodies:** each child uses the owner-approved, project-local conversation topology recorded in that child's own `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current JE X FYZ and LOGOS S10 topology is three distinct subchats with three distinct starters: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`.
+- **Child Repositories — project bodies:** each child uses the owner-approved, project-local conversation topology recorded in that child's own `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current JE X FYZ and LOGOS S10 topology is three distinct subchats with three distinct starters: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`.
 - The Parent's one-chat/two-mode model must never be imposed on a Child Repository. Likewise, the children's Code/App split must never be imported into Brain-Memory.
 - Shared Brain policies govern reusable engineering standards, global memory, bug/tool/skill intelligence, evidence, safety and parent-led coordination. They do **not** make product-local chat names, subchat count, task lanes or App/Firmware execution workflow global.
-- Child-local Code and App tasks are dispatched only through their matching child task slots and matching subchats. A parent work package can authorize exact cross-repository paths only when it explicitly names those repositories, paths, operations and evidence; it does not silently convert a child-local task into a Parent task.
+- Child-local Code and App tasks are dispatched only through their matching child task slots and matching subchats: CODE_WORK_PACKAGE for Code Full and BUILD_APP_TASK for Build App. The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired and are not aliases. A parent work package can authorize exact cross-repository paths only when it explicitly names those repositories, paths, operations and evidence; it does not silently convert a child-local task into a Parent task.
 - Future children may use a different owner-approved topology. Brain records and respects it rather than assuming that every child must mirror JE, LOGOS or Brain.
 
 Shared intelligence means shared applicable knowledge and verified adoption—not identical chat architecture or identical product execution workflow.
@@ -164,10 +164,10 @@ This section records the current owner-approved operating model and supersedes a
 
 ### Child repositories — three separate conversations
 
-Every current Child has three distinct subchats and separate prompts:
+Every current registered Child has three distinct subchats and separate prompts:
 1. Diskusi! may edit ordinary repository files, documentation, memory, prompts, indexes, task records, scripts, tooling, workflows, tests/configuration and non-App/non-Firmware code within scope. It must not modify App or Firmware implementation source.
-2. Eksekusi Code! owns the Child's Code/Firmware implementation and consumes only CODE_EXECUTION_TASK.
-3. Eksekusi App! owns the Child's App implementation and consumes only APP_EXECUTION_TASK. It must diagnose and repair fixable in-scope failures iteratively until acceptance or a concrete blocker; it may not hide failures, weaken checks or expand scope.
+2. Eksekusi Code Full! owns the Child's Code/Firmware and explicitly assigned repository-Code implementation and consumes only CODE_WORK_PACKAGE.
+3. Eksekusi Build App! owns the Child's Flutter App implementation, App-owned tests, Android runner/configuration, App dependencies, build/QC and authorized artifacts; it consumes only BUILD_APP_TASK. It must diagnose and repair fixable in-scope failures iteratively until acceptance or a concrete blocker; it may not hide failures, weaken checks or expand scope.
 
 Code and App are independent task slots. Child executor prompts are sent once as the complete single message, without a separate command, task title or appended instruction. Only the Child Diskusi starter accepts additional context.
 
@@ -183,3 +183,11 @@ Code and App are independent task slots. Child executor prompts are sent once as
 A Parent READY package may authorize exact Child paths without a duplicate local task slot for those exact paths. It does not authorize unlisted paths or bypass Child safety and evidence requirements. Physical hardware, flashing, serial/device operation, load energization, signing, release publication, production changes and other irreversible external actions require separate explicit owner authorization and their own gates. No transfer prompt or manifest is an authorization by itself.
 
 See OPERATING_MODEL.md, CHAT_TRANSFER_PROMPT.md and REPOSITORY_LOAD_MANIFEST.md for operational details.
+
+## 14. Child executor and mobile-App framework standard — owner decision 2026-11-30
+
+All currently registered Child repositories use three separate conversations and complete starters: Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each Child Code Full lane consumes only CODE_WORK_PACKAGE; each Build App lane consumes only BUILD_APP_TASK. The first non-empty line of each starter is the exact bare command token, with no @Thinking prefix, duplicate command, task title or appended text. These Child-local conversations never become Parent modes.
+
+Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Build App owns Flutter App implementation, App tests, assets, Android runner/configuration, dependencies and explicitly authorized build/QC; Code Full owns Firmware and explicitly assigned repository Code, not Flutter App implementation.
+
+The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired, not compatibility aliases. A READY task in one lane never authorizes the other. Local product, technical, stricter safety, release and physical-operation constraints remain binding. A framework exception or changed lane boundary requires explicit owner approval and an updated local record.
