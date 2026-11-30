@@ -2,6 +2,11 @@
 
 Last reconciled: 2026-11-30 (Asia/Jakarta).
 
+## Historical baseline — original Shared Brain adoption
+
+The table immediately below preserves the original integration snapshot and its validation evidence. Its one-chat/two-mode and earlier Brain pin values are historical. The current Parent/Child chat topology, current child pointers, latest main heads and latest validation are recorded in **Parent/Child chat topology correction — current state** near the end of this file.
+
+
 This matrix records verified adoption, not merely repository registration. "Integrated" means the global Brain pointer, operating model, shared memory/tool/bug duties and local navigation have been committed and read back. It does not mean every optional tool is installed or project-specific source code is shared.
 
 | Body | Repository / branch | Pinned Brain policy revision | Validated governance/content commit | Latest documentation-maintenance validation commit | Governance / memory model | Shared bug/tool duty | Adoption status |
