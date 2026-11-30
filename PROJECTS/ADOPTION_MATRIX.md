@@ -143,3 +143,15 @@ The registry update is a reusable Brain change. Neither body has adopted it yet;
 - LOGOS has an existing GitHub Actions documentation workflow. No root `.github/dependabot.yml` or current Gradle App manifest was found at the inspected paths. Its App candidate remains DRAFT.
 - Both bodies already have canonical GitHub Actions triage and code-review skills with Copilot mirrors. Prefer extending these skills over adding duplicate skill names.
 - No scanner was installed or run. No GitHub security setting or alert state was read. No project repo, App/Firmware source, dependency, lockfile or CI workflow was changed.
+
+
+## Parent Brain policy revision — adoption pending — 2026-11-30
+
+Brain-Memory established the Parent Repository / Shared Brain governance and mandatory two-way learning protocol in policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`. This revision includes the updated `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md` and `OPERATING_MODEL.md`.
+
+| Child | Live baseline main HEAD at Diskusi preparation | Current child Brain pointer | Parent-policy adoption |
+|---|---|---|---|
+| JE X FYZ | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` | `a4a96884bec9964010686cbc16d87afaac218c7e` | PENDING — included in `BRAIN-SHARED-INTELLIGENCE-001` |
+| LOGOS S10 | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` | `a4a96884bec9964010686cbc16d87afaac218c7e` | PENDING — included in `BRAIN-SHARED-INTELLIGENCE-001` |
+
+The parent policy is active in Brain-Memory but is not yet claimed as adopted by either child. The child pointers must remain at their last verified values until the child-local master policy and integration pointer are updated, committed and read back. The active parent work package is the single authorization to perform the named documentation-only adoption in both children. Completion requires separate child commits and exact-SHA validation evidence; no parity claim is valid before both children pass acceptance.
