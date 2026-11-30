@@ -50,12 +50,18 @@ Implementation rules:
 
 ## 3. Child-local workflows remain distinct
 
-Each Child Repository retains its own three independent conversations and prompts:
-- Diskusi: may modify ordinary repository files and non-App/non-Firmware implementation paths directly, but must not modify App or Firmware implementation source.
-- Eksekusi Code: owns Code and Firmware implementation through CODE_EXECUTION_TASK.
-- Eksekusi App: owns App implementation through APP_EXECUTION_TASK and must iteratively repair in-scope failures until acceptance or a genuine blocker.
+Each registered Child Repository retains three independent conversations with three separate complete starters:
+- **Diskusi!** — research and local maintenance of ordinary files/non-App/non-Firmware code. It must not modify App or Firmware implementation source.
+- **Eksekusi Code Full!** — owns Firmware and explicitly assigned repository-Code/tooling implementation through **CODE_WORK_PACKAGE**. It does not own Flutter App implementation, App tests, Android runner/configuration or App build/QC.
+- **Eksekusi Build App!** — owns the complete Flutter Android/mobile App implementation, App-owned tests/assets, Android runner/configuration, App dependencies and explicitly authorized build/QC/artifacts through **BUILD_APP_TASK**. It must repair fixable in-scope failures iteratively until acceptance or a genuine blocker. It does not own Firmware source or physical operation.
 
-These are three separate conversations, not mode switches in one Child chat. Code and App slots are independent; neither authorizes the other. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology.
+The first non-empty line of each Child starter is exactly its bare command token: `Diskusi!`, `Eksekusi Code Full!` or `Eksekusi Build App!`. No `@Thinking` prefix, duplicate command, task title or appended words belong in a starter. Code Full and Build App starters are each sent once as the complete message; only Diskusi accepts additional owner context.
+
+These are three separate conversations, not mode switches in one Child chat. CODE_WORK_PACKAGE and BUILD_APP_TASK are independent; neither authorizes the other. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not active aliases. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology or override local safety requirements.
+
+## 4. Flutter default for Android/mobile companion Apps
+
+Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child. A different framework requires explicit owner approval and a documented project-local exception with rationale and compatibility evidence. Flutter/Dart SDK and package versions remain pinned and tested per project; Brain does not impose a single global version. This standard does not apply to Firmware, embedded display drivers, non-mobile interfaces or explicitly required platform-native interop. Product UI, domain behavior, hardware boundaries and safety evidence remain Child-local.
 
 ## 4. Transfer prompts and live loading
 
