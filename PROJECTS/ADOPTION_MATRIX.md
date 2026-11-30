@@ -149,7 +149,7 @@ The registry update is a reusable Brain change. Neither body has adopted it yet;
 - No scanner was installed or run. No GitHub security setting or alert state was read. No project repo, App/Firmware source, dependency, lockfile or CI workflow was changed.
 
 
-## Parent Brain policy revision — adoption completed — 2026-11-30
+## Historical Parent Brain policy revision adoption — 2026-11-30 (superseded by current topology policy below)
 
 Brain-Memory established the Parent Repository / Shared Brain governance and mandatory two-way learning protocol in policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`. Both registered children have now adopted that exact policy revision through separate local commits. This adoption changes governance and documentation only; it does not copy project source or product assumptions.
 
