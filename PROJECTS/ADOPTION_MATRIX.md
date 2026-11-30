@@ -244,3 +244,26 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 - Parent Brain: continue planning only in the single Parent Diskusi! conversation. The bounded Parent execution package is NONE READY until a future discussion produces a complete, approved scope.
 - JE X FYZ: remains PAUSED — WAITING_FOR_HARDWARE; both local execution slots are NONE.
 - LOGOS S10: continue requirements discovery in its Diskusi! subchat. LOGOS-APP-001 is READY only in APP_EXECUTION_TASK; the next implementation route is its separate Eksekusi App! subchat. The Code lane remains NONE.
+
+
+## Latest Child executor and Flutter framework adoption — 2026-11-30
+
+**Parent policy revision adopted by both registered Children:** `ee115ead17d82d928a803ee32ff543fdce00ab13` (the policy content commit that contains the current global role, task-slot and Flutter-default standards). The later Parent metadata/closeout commits do not change this adopted policy revision.
+
+| Repository | Current main HEAD after Child status closeout | Adopted Parent policy pin | Current topology | Current task slots | Exact-SHA validation |
+|---|---|---|---|---|---|
+| Brain-Memory (Parent) | Closeout in progress on this commit chain; final HEAD recorded in the final current-status snapshot | Parent authority | One continuing chat: Diskusi! / Eksekusi! | Cross-repository package BRAIN-CHILD-APP-STANDARD-ALIGNMENT-001 — COMPLETED | NOT RUN — complete Parent tree has 27 entries and no applicable Documentation Validation workflow |
+| JE X FYZ | `10544c09f04ee2e85600fdb8c101816c2fc4d884` | `ee115ead17d82d928a803ee32ff543fdce00ab13` | Three separate chats: Diskusi!, Eksekusi Code Full!, Eksekusi Build App!; each starter begins with its exact bare token | `CODE_WORK_PACKAGE: NONE`; `BUILD_APP_TASK: NONE`; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE | SUCCESS — [run 46469850544](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46469850544), job `142028467162`, exact HEAD `6785887796a380db951ae698ee63850e02bb5248`; Python 3.12.3; 19/19 checker tests; 66 tracked Markdown files; no broken local links or heading fragments. Subsequent status-only commit is excluded by the workflow path filter. |
+| LOGOS S10 | `aa7ef28ffd978326c6d7eea8d6d92793b1adeca7` | `ee115ead17d82d928a803ee32ff543fdce00ab13` | Three separate chats: Diskusi!, Eksekusi Code Full!, Eksekusi Build App!; all three starters begin with exact bare tokens; active checkpoint is prefix-free | `CODE_WORK_PACKAGE: NONE`; `BUILD_APP_TASK: READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001` | SUCCESS — [run 46471282260](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46471282260), job `142033482650`, exact validated content SHA `f8367c985266eafff10f75821eef6dcfe981b623`; Python 3.12.3; 25/25 checker tests; task-slot validator passed; 71 Markdown files; 100 tracked files passed inventory. Final branch adds only CHANGELOG.md at `8d8ed3f663049fc942633c3c2179e27ca2003ec1`; that path is excluded by the workflow trigger, so the final changelog itself was read back but not run by CI. A status-only closeout commit is also excluded. |
+
+### Verified adoption and residual boundaries
+
+- Both Children now pin the same applicable Parent policy revision. The local policy file, starter commands, task-slot names, role ownership and current status were read back in each Child.
+- Parent/Child chat topology remains repository-local: Brain-Memory still has one continuing conversation with only Diskusi! and Eksekusi!; each registered Child has three separate conversations.
+- Flutter is the default framework for Android/mobile companion Apps. JE already uses Flutter. LOGOS's owner-approved Flutter 3.50.1 / Dart 3.14.0 / `material_ui` 1.11.1 migration remains a separate READY Child task.
+- JE's five Flutter/release skill canonical files and five compatibility mirrors have matching Git blob SHAs. No JE product-specific skill was copied to LOGOS.
+- LOGOS's checker now enforces the exact bare first non-empty line in all three starter payloads and rejects the retired prefix in the active checkpoint; four new regression cases cover the three starters and active checkpoint.
+- Parent tool registry applicability was updated for the LOGOS Flutter stack. No plugin, SDK, dependency or account permission was installed/enabled by this adoption.
+- No App/Firmware implementation source, App product behavior test, dependency, asset, workflow definition, build configuration, build/release/signing, flashing, serial/device, GPIO/load actuation or physical operation was changed or performed.
+- Parent Documentation Validation remains NOT RUN because no applicable workflow exists in the complete Parent tree. Child documentation CI results are not App build, Firmware compile or physical-safety evidence.
+
