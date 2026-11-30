@@ -210,8 +210,8 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 | Repository | Child main HEAD at closeout | Governance/transfer commit | Parent policy pin | Conversation topology | Task slots | Exact-SHA validation |
 |---|---|---|---|---|---|---|
 | Brain-Memory (Parent) | 66cf62baf7631a145cdad7d25ca9458f061e6678 | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Parent authority | One continuing chat: Diskusi! and Eksekusi! | No READY Parent package after completion | NOT RUN — no applicable Documentation Validation workflow in the complete live Parent tree |
-| JE X FYZ | 4906de1b5ab260d00dd1c276b516142be7bd4bab | ed865380e78161feae328e86b2c5e88665c3118f | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: NONE | SUCCESS — run 46430513079, job 141888712341, exact governance/transfer commit ed865380e78161feae328e86b2c5e88665c3118f; Python 3.12.3; 19/19 checker tests; 66 Markdown files; no broken local links or heading fragments |
-| LOGOS S10 | 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24 | 03ffd1a355c3b68ca140d0aadd61d67449587197 | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: READY_FOR_EXECUTION — LOGOS-APP-001 | SUCCESS — run 46431439220, job 141891975587, exact validation content commit a882eeea4dd39ce6db6961d712b86acba0b97300; Python 3.12.3; 12/12 checker tests; 71 Markdown files; 77 tracked files |
+| JE X FYZ | 492f0a63e417a64b5472e4185a6bdac3615f47d8 | ed865380e78161feae328e86b2c5e88665c3118f | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: NONE | SUCCESS — run 46430513079, job 141888712341, exact governance/transfer commit ed865380e78161feae328e86b2c5e88665c3118f; Python 3.12.3; 19/19 checker tests; 66 Markdown files; no broken local links or heading fragments |
+| LOGOS S10 | 44cd3a18e828887c7b82845715afc20e643f0072 | 03ffd1a355c3b68ca140d0aadd61d67449587197 | 66cf62baf7631a145cdad7d25ca9458f061e6678 | Three separate chats: Diskusi!, Eksekusi Code!, Eksekusi App! | CODE_EXECUTION_TASK: NONE; APP_EXECUTION_TASK: READY_FOR_EXECUTION — LOGOS-APP-001 | SUCCESS — run 46431439220, job 141891975587, exact validation content commit a882eeea4dd39ce6db6961d712b86acba0b97300; Python 3.12.3; 12/12 checker tests; 71 Markdown files; 77 tracked files |
 
 ### Adopted Parent/Child role contract
 
@@ -224,6 +224,11 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 - Every repository has a REPOSITORY_LOAD_MANIFEST.md. Transfer prompts point to stable manifests that recursively load the actual role folders and canonical files from live main; prompts do not duplicate mutable hardware facts, architecture summaries, current task state or source excerpts.
 - Child executor prompts are each sent once as the complete single message, without a separate command, task title or appended words. Only Diskusi! accepts additional context.
 - A Parent READY checkpoint may authorize exact Child paths without a duplicate Child task slot. Local product, technical, verification and stricter safety controls remain binding.
+
+### Status-only closeout commits
+
+- JE X FYZ: 4906de1b5ab260d00dd1c276b516142be7bd4bab records the workflow validation; 492f0a63e417a64b5472e4185a6bdac3615f47d8 normalizes Markdown line breaks in the status snapshot. Both commits are outside the documentation workflow's path filter.
+- LOGOS S10: 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24 records validation; 884a95b53ad7b0e0f72c2ce8accade32e1d8e9ad normalizes status line breaks; 44cd3a18e828887c7b82845715afc20e643f0072 reconciles the reviewed Parent revision reference. These status/checkpoint-only commits are outside the documentation workflow's path filter.
 
 ### Exact validation chronology and limitations
 
