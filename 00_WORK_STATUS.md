@@ -8,6 +8,7 @@ Last updated: 2026-11-30 (Asia/Jakarta)
 | Work status | COMPLETED — Parent one-chat/two-mode and Child three-subchat models are explicitly separated |
 | Workspace | DISKUSI |
 | Task | BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 — Parent/Child transfer prompt separation |
+| Active checkpoint | BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 — COMPLETED |
 | Parent model | One continuing chat with exactly `Diskusi!` and `Eksekusi!`; no child executor starters in Brain-Memory |
 | Child model | JE X FYZ and LOGOS S10 each have three separate subchats and prompts: `Diskusi!`, `Eksekusi Code!`, `Eksekusi App!` |
 | Current Parent topology policy pin | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` |
