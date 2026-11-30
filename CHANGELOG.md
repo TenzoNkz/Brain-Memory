@@ -111,3 +111,14 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Full baseline-to-final comparisons confirmed only `BRAIN_MEMORY.md`, `MASTER_PROMPT.md` and `CHANGELOG.md` changed in each child. Recursive trees were complete and untruncated: JE 208 entries; LOGOS 110 entries.
 - Updated `PROJECTS/ADOPTION_MATRIX.md` with per-child commits, exact validation evidence and verified parity.
 - Preserved all JE and LOGOS product-specific source, firmware, dependency, workflow, release, hardware and safety boundaries. No App/Firmware source, builds, plugin installs, account permissions, GitHub security settings or physical operations were changed or executed.
+
+
+## 2026-11-30 — Parent/Child subchat topology separated
+
+- Owner clarified that Brain-Memory (Parent Repository) uses exactly one continuing chat with only `Diskusi!` and `Eksekusi!`.
+- Child repositories do not inherit the Parent chat topology. JE X FYZ and LOGOS S10 each use three independent subchats with their own separate transfer prompts: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`.
+- Updated Parent `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `CHAT_TRANSFER_PROMPT.md` and `DECISIONS/DECISION_LOG.md` to make this boundary explicit.
+- Updated both child Master Prompts, Brain pins, three transfer starters, task dispatch slots and local navigation/status records.
+- Child execution is split into `CODE_EXECUTION_TASK` and `APP_EXECUTION_TASK`; each executor may consume only its matching READY task. Cross-lane work must use linked packages.
+- Preserved project-local responsibilities: JE Code/Firmware vs Flutter App; LOGOS ESP32-S3 Firmware/repository Code vs Kotlin/Compose App. Parent global policy does not transfer project-specific code, hardware constraints or safety permissions.
+- No App/Firmware source, tests, dependencies, workflow definitions, builds, releases, flashing, devices or physical operations were changed or performed by this documentation/governance correction.
