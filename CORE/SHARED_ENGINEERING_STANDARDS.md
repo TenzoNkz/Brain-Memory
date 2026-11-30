@@ -40,3 +40,13 @@ Use least privilege, immutable dependency/action pins where practical, no secret
 
 ## 12. Change review and read-back
 Re-fetch target SHA before writing, serialize changes to shared main, review the complete diff, preserve history and read back every changed file and final commit. Update the local inventory and canonical changelog.
+
+## 13. Android/mobile companion-App framework baseline
+
+- Flutter is the default and required framework for Android/mobile companion Apps in all registered Child repositories.
+- A non-Flutter framework requires explicit owner approval and a documented project-local exception that records the product need, rationale, trade-offs and compatibility evidence. A framework choice is not inferred from a legacy implementation or stale profile.
+- Pin Flutter/Dart SDK and package versions in each project and verify compatibility locally. The global rule does not prescribe one universal SDK/package version.
+- This standard does not convert Firmware, embedded display drivers, desktop/web interfaces or other non-mobile components to Flutter. Required platform-native interop remains allowed when it is part of a Flutter App's scoped implementation.
+- App implementation, App-owned tests, assets, Android runner/configuration, dependencies and authorized build/QC belong to the Child's Eksekusi Build App! lane and BUILD_APP_TASK. Firmware and explicitly assigned repository-Code implementation belong to Eksekusi Code Full! and CODE_WORK_PACKAGE. The slots remain separate.
+- Shared Flutter engineering practices do not transfer another project's product UI, BLE/protocol, hardware, localization, persistence, release or safety assumptions. Local requirements and stricter safety constraints remain authoritative.
+
