@@ -80,3 +80,20 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - Authorization boundary: A READY Parent package may include Child App/Firmware/code paths only when exact paths and operations are enumerated. Child technical/safety rules remain binding. Physical, production, signing, release, flashing and device actions require separate explicit owner authorization and safety gates.
 - Supersedes/clarifies: DEC-BRAIN-003 is limited to Child Diskusi; the old direct-edit permission does not apply to Parent Diskusi.
 - Rationale: Separate planning from cross-repository implementation, keep Child work practical, and make continuity prompts load real current files rather than carry stale copied text.
+
+## DEC-BRAIN-010 — Standard Child executor names and task slots — 2026-11-30
+
+- **Status:** OWNER-DECIDED.
+- **Decision:** Every currently registered Child uses three separate conversations: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`, each with its own complete starter. The first non-empty line is the exact bare command token; no `@Thinking` prefix, duplicate command or appended task title is included.
+- **Dispatch:** Code Full consumes only `CODE_WORK_PACKAGE`; Build App consumes only `BUILD_APP_TASK`. The slots are independent. `CODE_EXECUTION_TASK` and `APP_EXECUTION_TASK` are retired and are not aliases.
+- **Ownership:** Code Full owns Firmware and explicitly assigned repository-Code/tooling work. Build App owns the complete mobile App, App-owned tests, assets, platform runner/configuration, dependencies and explicitly authorized build/QC/artifacts. Child Diskusi may maintain ordinary files/non-App/non-Firmware code but may not modify App or Firmware implementation source.
+- **Boundary:** Brain-Memory remains one Parent chat with only `Diskusi!` and `Eksekusi!`. Child conversation topology never becomes a Parent mode. Local product, technical, release and stricter safety requirements remain binding.
+
+## DEC-BRAIN-011 — Flutter default for Android/mobile companion Apps — 2026-11-30
+
+- **Status:** OWNER-DECIDED.
+- **Decision:** Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child.
+- **Exception:** A different framework requires explicit owner approval and a documented project-local exception with rationale, product need and compatibility evidence. A legacy source tree or stale repository profile is not an exception.
+- **Versioning:** Flutter/Dart SDK and package versions are pinned and tested independently in each project. This decision does not prescribe one universal SDK or package version.
+- **Exclusions:** Firmware, embedded display drivers, non-mobile interfaces and explicitly required platform-native interop are not converted to Flutter by this decision.
+- **Product boundary:** Shared framework practice does not transfer another project's App code, UI, protocol, hardware, localization, persistence, release or safety assumptions. Local product truth remains canonical.
