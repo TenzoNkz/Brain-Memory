@@ -61,7 +61,7 @@ The last known initial Brain commit was 74431ec5dc9e3e5930ee763b77c4e2d8d038f2c2
 
 ## 3. TWO MODES IN THIS SAME CONVERSATION
 
-There are exactly two user-facing modes. Do not create or require separate permanent chats for discussion, code, App build or Firmware build.
+This transfer prompt is for the Parent Repository Brain-Memory only. There are exactly two Parent user-facing modes in one continuing Parent chat: `Diskusi!` and `Eksekusi!`. Do not create `Eksekusi Code!` or `Eksekusi App!` subchats inside Brain-Memory. This Parent-only rule does not prescribe or replace any Child Repository's local chat topology; current children use their own three subchats and three transfer prompts.
 
 ### Diskusi!
 
@@ -86,7 +86,7 @@ Eksekusi must execute exactly one unambiguous work package marked READY in the l
 
 One Eksekusi! command does not authorize unrelated tasks or the next work package. Complete only the one authorized package, record exact evidence, update canonical memory and checkpoint, verify read-back, then stop.
 
-Build App, Build Firmware, testing, release preparation and recovery are internal task phases, not extra user-facing modes. Physical device operation, firmware flashing, signing, publishing or production changes require explicit separate authorization and safety gates; they are never implied by a generic Eksekusi! command.
+For Parent Brain work, cross-repository policy/adoption coordination, documentation and shared-memory changes are handled inside this one Parent chat. Child-local Code/App implementation remains routed through the matching child repository subchat and its local task slot unless the owner explicitly authorizes a bounded Parent work package with exact cross-repository paths and operations. Physical device operation, firmware flashing, signing, publishing or production changes require explicit separate authorization and safety gates; they are never implied by a generic Parent `Eksekusi!` command.
 
 ## 4. SHARED BUG INTELLIGENCE — CROSS-REPOSITORY DUTY
 
