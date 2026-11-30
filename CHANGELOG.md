@@ -176,3 +176,12 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Updated the global tool registry's LOGOS Flutter applicability without installing any plugin, dependency, CLI, SDK or account permission. JE's five relevant Flutter/release skill mirrors remain byte-identical; no JE product-specific skill was copied to LOGOS.
 - No App/Firmware implementation source, product behavior tests, dependency, asset, workflow definition, build configuration, App/Firmware build, signing, release, flashing, serial/device, GPIO/load actuation or physical operation occurred. Parent Documentation Validation is NOT RUN because the complete Parent tree contains no applicable workflow.
 
+
+
+## 2026-12-01 — BRAIN-CHAT-PROMPT-BUDGET-001 completed
+
+- Added global decision DEC-BRAIN-012: maximum 10 user messages per individual Parent or Child conversation, with an independent counter per subchat.
+- Added final-response counter markers, prompt-8 warning, prompt-9 Transfer Prompt preparation and prompt-10 closeout/handoff requirements. A new conversation begins at 1/10.
+- Adopted the policy in JE X FYZ commit `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` and LOGOS S10 commit `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7`; both exact-SHA Documentation Validation runs succeeded (`46479051220` and `46479249958`).
+- Parent policy commit: `506b79c6103b28f1f14631dcb5d94bce321fd02d`. Parent/Child prompt topology and task ownership remain unchanged.
+- Documentation/governance only; no App/Firmware source, tests, dependencies, assets, workflow definitions, builds, releases or physical operations changed.

@@ -14,6 +14,7 @@ It stores reusable engineering standards, cross-project bug intelligence, tool/p
 |---|---|---|
 | Global authority | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Authority order, evidence, anti-slop and memory rules |
 | Two-mode operation | [OPERATING_MODEL.md](OPERATING_MODEL.md) | Diskusi! and Eksekusi! in one continuing conversation |
+| Prompt budget | [MASTER_BRAIN.md](MASTER_BRAIN.md) and [OPERATING_MODEL.md](OPERATING_MODEL.md) | Maximum 10 user prompts per conversation; prompt 8 warning, 9 transfer, 10 closeout |
 | Start this Brain conversation | [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Stable Parent starter prompt |\n| Load current repository files | [REPOSITORY_LOAD_MANIFEST.md](REPOSITORY_LOAD_MANIFEST.md) | Recursive folder/file loading map |
 | Current task and handover | [CHAT_TRANSFER.md](CHAT_TRANSFER.md) | Single active checkpoint and bounded work packages |
 | Current interaction state | [00_WORK_STATUS.md](00_WORK_STATUS.md) | Event-driven work/status snapshot |

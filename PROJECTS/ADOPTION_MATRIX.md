@@ -267,3 +267,24 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 - No App/Firmware implementation source, App product behavior test, dependency, asset, workflow definition, build configuration, build/release/signing, flashing, serial/device, GPIO/load actuation or physical operation was changed or performed.
 - Parent Documentation Validation remains NOT RUN because no applicable workflow exists in the complete Parent tree. Child documentation CI results are not App build, Firmware compile or physical-safety evidence.
 
+
+
+## Latest 10-prompt conversation lifecycle adoption — 2026-12-01
+
+**Global rule:** Parent decision DEC-BRAIN-012, canonical policy commit `506b79c6103b28f1f14631dcb5d94bce321fd02d`, sets a maximum of 10 separately submitted owner/user messages per individual conversation. The Parent counter is shared across all repositories discussed in that Parent chat; every Child subchat has its own counter. New conversations begin at 1/10.
+
+| Repository | Adopted commit | Files changed | Exact-SHA Documentation Validation | Adoption status |
+|---|---|---:|---|---|
+| Brain-Memory (Parent) | Policy `506b79c6103b28f1f14631dcb5d94bce321fd02d` plus Parent closeout commit recorded in current main | 4 policy files plus 6 checkpoint/navigation/status/adoption files | NOT RUN — Parent has no applicable Documentation Validation workflow | ADOPTED |
+| JE X FYZ — [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` | 8 existing Markdown files; no additions/deletions | SUCCESS — [run 46479051220](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46479051220), job `142061043090`; all workflow steps succeeded on the exact adoption commit | ADOPTED |
+| LOGOS S10 — [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7` | 8 existing Markdown files; no additions/deletions | SUCCESS — [run 46479249958](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46479249958), job `142061764891`; all workflow steps succeeded on the exact adoption commit | ADOPTED |
+
+### Verified operating contract
+
+- Every separately submitted owner/user message counts once, even when it bundles multiple instructions or spans multiple repositories. Assistant replies and tool calls do not count.
+- End every assistant reply with `PROMPT n/10 — STATUS`: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
+- Prompt 9 produces the ready-to-paste Transfer Prompt. Prompt 10 closes only the current bounded request and hands off without opening a new scope.
+- Transfer preserves source count, repository pointers, task slots, completed work, blockers and evidence. The new conversation begins at 1/10.
+- Parent current conversation count at implementation closeout: `PROMPT 2/10`. Child counters are independent and are not inferred from repository status.
+- This is a workflow/context-management convention, not a platform-enforced quota or guarantee against client lag, stalls or force-close.
+- No App/Firmware source, product tests, dependencies, assets, workflow definitions, build/release configuration or physical operation changed. The separate JE firmware artifact repository is outside the registered Child matrix and was not modified.
