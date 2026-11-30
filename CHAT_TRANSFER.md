@@ -30,7 +30,7 @@
 | Package | BRAIN-CHILD-APP-STANDARD-ALIGNMENT-001 |
 | Package status | READY_FOR_EXECUTION — one Parent Eksekusi! command may consume this complete package; no implementation has started |
 | Reviewed source baselines before the permitted Parent save-state writes | Parent 2e441d19c4047c4bcc31db36ff2707ac92b7a9c0 (27 entries); JE 492f0a63e417a64b5472e4185a6bdac3615f47d8 (209 entries); LOGOS c13b219017e85aed6f38dd8d7053ca50be61de10 (156 entries); all recursive trees were complete, truncated=false |
-| Current Parent main after this Diskusi save-state | c6f1a6c52e7faeee6c825c6a6db2ff6a65ec6322; compared with the reviewed Parent base, only CHAT_TRANSFER.md and 00_WORK_STATUS.md changed; recursive tree remains 27 entries, truncated=false |
+| Parent save-state verification | Compared with the reviewed Parent base, only CHAT_TRANSFER.md and 00_WORK_STATUS.md changed; both were read back; recursive tree remains 27 entries, truncated=false; Eksekusi must re-fetch live main before writing |
 | Child main baselines at the end of Diskusi | JE 492f0a63e417a64b5472e4185a6bdac3615f47d8; LOGOS c13b219017e85aed6f38dd8d7053ca50be61de10; neither Child was written |
 | Current Parent mode | DISKUSI — planning only; implementation requires the separate Eksekusi! command in this same Parent conversation |
 | Parent Diskusi write boundary | This marker region in CHAT_TRANSFER.md and the current interaction snapshot in 00_WORK_STATUS.md only |
