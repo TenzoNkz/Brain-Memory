@@ -59,3 +59,12 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - Decision: One parent work package in the Brain active checkpoint may authorize exact, enumerated documentation or implementation paths across multiple named child repositories; it is the single task authority for those exact paths. Local project facts, stricter safety requirements, current evidence and unlisted task scopes remain protected and must be reconciled.
 - Rationale: Shared intelligence must improve the entire repository family, not only the repository where a lesson was discovered. The target is equal access to applicable global knowledge, not identical product code or technology.
 - Operational boundary: Git repositories remain separate. Propagation is mandatory but commit-based and explicitly verified until tested automation exists. The owner remains the ultimate authority; no child is considered adopted or synchronized until its own change, pointer, read-back and validation evidence are recorded.
+
+## DEC-BRAIN-008 — Parent and Child conversation topology are separate — 2026-11-30
+
+- **Decision owner:** Project owner.
+- **Evidence class:** OWNER-DECIDED.
+- **Decision:** Brain-Memory (Parent Repository) has exactly one continuing chat with only `Diskusi!` and `Eksekusi!`. Each current Child Repository (JE X FYZ and LOGOS S10) uses three distinct subchats with three separate transfer prompts: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`.
+- **Scope:** Parent chat topology is Parent-local. Child prompt topology and execution lanes are child-local. Neither model is copied into the other repository class.
+- **Shared Brain boundary:** Global standards, reusable intelligence, evidence rules and parent-led coordination are shared. Project-local prompt names, subchat count, Code/App lane responsibilities and local task slots are not global policy.
+- **Implementation:** Update Parent governance and transfer prompt; update each child's Master Prompt, three transfer starters, task slots, navigation and status labels. Preserve local project-specific source and safety constraints.
