@@ -16,6 +16,27 @@
 | Objective | Align Parent planning/execution boundaries, Child Diskusi/Code/App responsibilities and recursive file-loading transfer prompts across all registered repositories. |
 | Scope | Governance, prompts, load manifests, navigation, checkpoint/status and adoption records only. No App/Firmware source, tests, dependencies, assets, workflows, builds or hardware operation. |
 
+
+## BRAIN-CHAT-PROMPT-BUDGET-001 — COMPLETED
+
+| Field | Value |
+|---|---|
+| Task ID | BRAIN-CHAT-PROMPT-BUDGET-001 |
+| Status | COMPLETED — the 10-prompt lifecycle is recorded in Parent policy and adopted by both registered Child repositories |
+| Parent policy commit | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — MASTER_BRAIN.md, OPERATING_MODEL.md, CORE/SHARED_ENGINEERING_STANDARDS.md and DEC-BRAIN-012 |
+| JE X FYZ adoption commit | `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` — eight governance/navigation/status files |
+| JE Documentation Validation | SUCCESS — run `46479051220`, job `142061043090`, exact commit `41840f67e53bdf1166c5c45f6ccaed0c418f71c0`; all workflow steps succeeded |
+| LOGOS S10 adoption commit | `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7` — eight governance/navigation/status files |
+| LOGOS Documentation Validation | SUCCESS — run `46479249958`, job `142061764891`, exact commit `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7`; all workflow steps succeeded |
+| Counter model | 10 separately submitted owner/user messages per individual conversation; assistant/tool activity excluded |
+| Thresholds | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED and mandatory closeout |
+| Parent conversation state | `PROMPT 2/10 — NORMAL` at this checkpoint snapshot |
+| Child conversation state | Independent per live Child subchat; no active Child counter is inferred or stored here |
+| Scope / exclusions | Documentation, policy, starters, handoff and status only. No App/Firmware source, product tests, dependencies, assets, workflow definitions, builds, releases or physical operations changed. |
+| Registered bodies | Brain-Memory, JE X FYZ and LOGOS S10. Separate JE firmware artifact repository is not registered in the Parent adoption matrix and was not changed. |
+
+Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 closes the current bounded request and emits the final handoff. A fresh conversation starts at 1/10. The counter is a workflow convention, not a client-enforced performance guarantee.
+
 <!-- PARENT_DISKUSI_STATE_START -->
 
 ## Parent Diskusi Save-State — only Parent Diskusi writable region

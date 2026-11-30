@@ -8,6 +8,7 @@ Diskusi!
 REPOSITORY: TenzoNkz/Brain-Memory
 BRANCH: main
 CHAT TOPOLOGY: ONE CONTINUING CONVERSATION
+PROMPT COUNTER: The message that pastes this complete starter into a genuinely new Parent chat is 1/10. Count every later owner message, append the counter marker to every assistant reply, warn at 8, prepare transfer at 9 and close/handoff at 10.
 AVAILABLE COMMANDS: Diskusi! and Eksekusi! ONLY
 
 1. Fetch live Parent main HEAD and the complete recursive tree. Require truncated=false.
