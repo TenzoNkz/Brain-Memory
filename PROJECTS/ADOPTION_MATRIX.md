@@ -104,3 +104,42 @@ GitHub compare reports live Brain main `25208e56e0240b01db5eef55c7eb37d2da10caf5
 Loaded the Brain canonical authority/index/sync/profile/decision/finding/bug/tool/standards/changelog/checkpoint/status files and both bodies' README, master policy, active checkpoint, work status, memory index, project state, handover and Brain pointer. Also inspected JE Codex tooling/third-party notices and LOGOS skills index.
 
 No JE or LOGOS repository was changed. No App/Firmware source, tests, dependencies, CI workflows, build/release, signing, flashing, serial/device access or physical operation was performed. The recursive repository tree inventory was NOT RUN through the available connector route. Brain documentation CI was NOT RUN; no applicable Brain validation workflow was found in the inspected repository records.
+
+
+## Cross-repository security-tooling review — 2026-11-30
+
+### Audit source revisions
+
+| Repository | Branch | Audited main HEAD |
+|---|---|---|
+| Brain-Memory | main | `fa3ae9176a132ee0ff6b78b338429d7a07d6fff7` |
+| JE X FYZ | main | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` |
+| LOGOS S10 | main | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` |
+
+### New registry entries
+
+| Tool | Version / upstream pin | JE X FYZ | LOGOS S10 | Global classification |
+|---|---|---|---|---|
+| Codex Security | Plugin changelog 0.1.32; check bundled package/plugin versions in the target Codex environment | Evaluate manual read-only repo/diff scan | Same; verify data/provider policy | RECOMMENDED |
+| zizmor | 1.33.1 / `0af0be985a4cae71ecfaa64ef574a94b35dc722a` | Evaluate against current Actions workflows | Evaluate against current Actions workflows | RECOMMENDED |
+| actionlint | 1.7.12 / `914e7df21a07ef503a81201c76d2b11c789d3fca` | Evaluate against current Actions workflows | Evaluate against current Actions workflows | RECOMMENDED |
+| OSV-Scanner | 2.7.1 / `02f96a40691c2d155fdda799af436e111231e365` | Evaluate `pubspec.lock` | Defer Gradle scanning until manifests/lockfiles exist | RECOMMENDED |
+| Dependabot | GitHub-managed | Evaluate Pub + GitHub Actions update PRs | GitHub Actions first; Gradle when App exists | RECOMMENDED |
+| CodeQL | GitHub-managed | Evaluate C/C++ Firmware and Actions; not Dart | Evaluate when Kotlin / C++ source exists | RECOMMENDED |
+| Secret Scanning + Push Protection | GitHub-managed; repository settings must be checked | Public repo eligibility; actual settings NOT VERIFIED | Public repo eligibility; actual settings NOT VERIFIED | GLOBAL_REQUIRED — verify each public body |
+
+### Body adoption state
+
+| Body | Current Brain pointer | Proposed adoption | Status |
+|---|---|---|---|
+| JE X FYZ | `a4a96884bec9964010686cbc16d87afaac218c7e` | JE-SECURITY-BASELINE-001 | DRAFT / NOT READY |
+| LOGOS S10 | `a4a96884bec9964010686cbc16d87afaac218c7e` | LOGOS-SECURITY-BASELINE-001 | DRAFT / NOT READY |
+
+The registry update is a reusable Brain change. Neither body has adopted it yet; their pointers must remain unchanged until a local adoption commit is completed and read back. Do not describe the new registry as synchronized to either body.
+
+### Verified current compatibility
+
+- JE has a live `pubspec.lock` and an existing GitHub Actions documentation workflow. No root `.github/dependabot.yml` was found.
+- LOGOS has an existing GitHub Actions documentation workflow. No root `.github/dependabot.yml` or current Gradle App manifest was found at the inspected paths. Its App candidate remains DRAFT.
+- Both bodies already have canonical GitHub Actions triage and code-review skills with Copilot mirrors. Prefer extending these skills over adding duplicate skill names.
+- No scanner was installed or run. No GitHub security setting or alert state was read. No project repo, App/Firmware source, dependency, lockfile or CI workflow was changed.
