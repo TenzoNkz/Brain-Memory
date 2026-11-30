@@ -11,8 +11,8 @@ Last updated: 2026-11-30 (Asia/Jakarta)
 | Parent model | One continuing chat with exactly `Diskusi!` and `Eksekusi!`; no child executor starters in Brain-Memory |
 | Child model | JE X FYZ and LOGOS S10 each have three separate subchats and prompts: `Diskusi!`, `Eksekusi Code!`, `Eksekusi App!` |
 | Current Parent topology policy pin | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` |
-| JE X FYZ final main | `0cce99df2da65cb84e95b5e6d75b80f80bc9c193` |
-| JE Documentation Validation | SUCCESS — run `46396018760`, job `141770905618`; exact SHA; Python 3.12.3; 19/19 tests; 65 tracked Markdown files; no broken local links/fragments |
+| JE X FYZ final main | `282aafb08994481c3952bc50672499323a59eb8b` |
+| JE Documentation Validation | SUCCESS — run `46397775860`, job `141776081927`; exact SHA; Python 3.12.3; 19/19 tests; 65 tracked Markdown files; no broken local links/fragments |
 | JE task slots | `CODE_EXECUTION_TASK: NONE`; `APP_EXECUTION_TASK: NONE` |
 | LOGOS S10 final main | `19c90718262f563075a3e761d06787338da96cdb` |
 | LOGOS Documentation Validation | SUCCESS — run `46397240355`, job `141774258257`; exact SHA; Python 3.12.3; 12/12 tests; 70 Markdown files; 76 tracked inventory entries |
