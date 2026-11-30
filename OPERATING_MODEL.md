@@ -1,128 +1,72 @@
 # Brain-Memory Operating Model
 
-This repository has exactly two modes in one continuing conversation: Diskusi! and Eksekusi!. Brain-Memory is the Parent Repository and canonical Shared Brain for all registered Child Repositories.
+Brain-Memory is the Parent Repository and canonical Shared Brain. It uses one continuing Parent conversation with exactly two commands: Diskusi! and Eksekusi!. This two-command model applies only to the Parent chat.
 
-## Mode commands
+## Parent mode contract
 
-| Command | Mode | Responsibility |
+| Command | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | DISKUSI | Research, analysis, decisions, memory maintenance, cross-repository governance and preparation of a complete execution package. |
-| Eksekusi! | EKSEKUSI | Execute exactly one READY work package from the active parent checkpoint, verify every named repository and close the task. |
+| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the Parent discussion section of CHAT_TRANSFER.md and the matching current snapshot in 00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
+| Eksekusi! | Implement the complete agreed READY package across every repository named by the Parent checkpoint. | May change every explicitly allowlisted path in Parent and named Children, including code/App/Firmware when specifically authorized and compatible with local requirements and safety controls. |
 
-A command changes the mode in this same conversation. It does not create a new sub-chat, branch, task or authorization beyond the active checkpoint.
+A command changes the mode in this same Parent conversation. It never creates a third mode or a Child subchat.
 
-## 1. Diskusi! — decide, learn and prepare
+## 1. Diskusi! — cross-repository design and planning only
 
-Diskusi! is the planning and global-learning mode.
+Diskusi is where the owner and Brain decide what should be researched, designed, corrected, added, removed or refactored across the repository family.
 
-### Responsibilities
+It must:
+- Load live Parent and affected Child repositories through their REPOSITORY_LOAD_MANIFEST.md.
+- Inspect current source, files, structure, task state, evidence, dependencies and local constraints before proposing changes.
+- Define the intended outcome, exact repositories and paths, dependencies, invariants, acceptance checks, risks and stop conditions.
+- Record the discussion/save-state and a complete execution package in the active Parent checkpoint.
+- Mark the package READY_FOR_EXECUTION only when all material decisions, scope, authorization and evidence are complete; otherwise retain DRAFT and name the concrete blocker.
 
-- Inspect Brain and any relevant registered Child Repository.
-- Research architecture, workflows, tooling, dependencies, security, reliability and engineering options.
-- Distill project findings into canonical Brain memory and evaluate cross-child applicability.
-- Decide whether a finding is GLOBAL_REQUIRED, REQUIRED_IF_AFFECTED, RECOMMENDED, PROJECT_LOCAL, NOT_APPLICABLE or UNVERIFIED.
-- Directly modify repository files outside App source and Firmware source, including documentation, memory, indexes, prompts, scripts, non-App/non-Firmware tests, tooling, configuration and workflows when within owner scope.
-- Prepare parent-led tasks that identify every affected repository and exact path.
+It must not:
+- Change code, documentation, configuration, prompts, tests, workflows, scripts, source or any other ordinary file in Parent or Child repositories.
+- Commit staged implementation changes to any Child.
+- Start implementation, builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
 
-### Mandatory handoff behavior
+The only permitted writes in Parent Diskusi are its bounded discussion/save-state area in CHAT_TRANSFER.md and the related interaction snapshot in 00_WORK_STATUS.md. No Child Repository is writable in Parent Diskusi.
 
-When the owner has clearly requested a change and the required decisions are available, Diskusi must prepare and save a complete work package marked READY in the active Brain checkpoint. Do not stop at a proposal, ask the owner to repeat an already stated objective, or require a second prompt to turn a complete decision into a READY task.
+## 2. Eksekusi! — implement the agreed cross-repository package
 
-A READY package must contain one objective, unique ID, current source baselines and re-fetch rules, exact allowed paths per repository, exclusions, local invariants, dependencies, acceptance evidence, stop conditions and a closure plan. A task remains DRAFT only when a material decision, authorization, dependency or evidence is genuinely missing. State that blocker precisely.
+Eksekusi is the Parent's implementation mode. It executes the complete active Parent package, which may contain coordinated changes across Brain-Memory and multiple named Child repositories.
 
-Diskusi must not modify App source or Firmware source. It must not trigger production deployments, releases, signing, flashing, serial/device operation or physical hardware operation.
+Before writing:
+1. Re-fetch live main HEAD and the complete recursive tree for each named repository; require truncated=false.
+2. Read each repository's current master authority, load manifest, active checkpoint, status, relevant requirements, source, tests, configuration, skills and safety records.
+3. Confirm the package's exact repository/path allowlist, operations, dependencies, invariants, acceptance criteria and stop conditions.
+4. Re-fetch each target blob SHA immediately before its write and serialize writes per repository.
+5. Stop on an unlisted path, stale baseline, unclear requirement, conflicting checkpoint or local safety/permission issue.
 
-## 2. Eksekusi! — execute one parent-authorized task
+Implementation rules:
+- One READY Parent package can contain all approved work across multiple repositories. Do not split one approved cross-repository change into redundant owner prompts.
+- Parent execution may edit a Child App/Firmware/code path only when that exact path and operation are listed in the Parent package. This is a Parent-authorized cross-repository task, not a silent takeover of a Child-local task slot. Child technical, App/Firmware ownership, testing and safety requirements remain binding.
+- Child-local work not named by the Parent package remains in the Child's own task slots and dedicated conversations.
+- Follow each repository's required validation. Repair failures within the authorized scope instead of abandoning a fixable task; never weaken tests or gates to manufacture a pass.
+- Physical hardware, firmware flashing/upload, serial/device control, power/load energization, production services, signing, release publication and irreversible external actions require separate explicit owner authorization and their own safety gates. A repository task alone does not imply them.
+- Review the full diff, prove every changed path is allowlisted, verify read-back and exact final SHAs, and record actual checks and NOT-RUN/BLOCKED evidence.
 
-Eksekusi! is the only implementation mode in Brain-Memory. It may handle repository, documentation, tooling, App, Firmware, tests, builds and operational task types only when the active READY package explicitly identifies the exact scope and required evidence.
+## 3. Child-local workflows remain distinct
 
-### Parent task authority
+Each Child Repository retains its own three independent conversations and prompts:
+- Diskusi: may modify ordinary repository files and non-App/non-Firmware implementation paths directly, but must not modify App or Firmware implementation source.
+- Eksekusi Code: owns Code and Firmware implementation through CODE_EXECUTION_TASK.
+- Eksekusi App: owns App implementation through APP_EXECUTION_TASK and must iteratively repair in-scope failures until acceptance or a genuine blocker.
 
-The active bounded section in Brain `CHAT_TRANSFER.md` is the canonical parent task authority. Exactly one complete task marked `READY` may be consumed by one Eksekusi! command.
+These are three separate conversations, not mode switches in one Child chat. Code and App slots are independent; neither authorizes the other. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology.
 
-One parent work package may cover multiple registered repositories. When it names a Child Repository and its exact allowed paths, that parent package is the single global authorization for those exact changes. Child-local checkpoints and master prompts remain mandatory sources of product facts, existing work state and safety constraints; they do not require a second owner prompt or duplicate READY task for the exact paths already authorized by the parent package.
+## 4. Transfer prompts and live loading
 
-A parent package does not authorize paths or side effects that it does not list. It does not erase a child-local task, override newer evidence or silently weaken a stricter safety rule. If local records conflict with the parent package or another task, stop and reconcile in Diskusi.
+Transfer prompts are stable loaders, not project documentation. They must point to REPOSITORY_LOAD_MANIFEST.md and the live repository structure. Do not duplicate hardware specifications, architecture descriptions, current task details or large source excerpts in a transfer prompt. The manifest points to folders recursively so source content may evolve without rewriting the prompt.
 
-### Authorization and startup gate
+The manifest is a path map, not a permission grant. Load current canonical files and recursive folder contents from live main; preserve exact source provenance and do not infer missing facts.
 
-Before the first write or side effect:
+## 5. Synchronization, evidence and closeout
 
-1. Read the current Brain master policy, active parent checkpoint and relevant global registries.
-2. Verify Brain identity, live main HEAD and the single READY package.
-3. Fetch the live main HEAD independently for every named child repository.
-4. Load each child's `BRAIN_MEMORY.md`, master policy, current checkpoint, memory index and relevant technical/safety sources.
-5. Confirm exact allowed paths, exclusions, invariants, dependencies and acceptance.
-6. Re-fetch every target blob SHA immediately before writing.
-7. Stop if the task is stale, missing, ambiguous, incomplete, conflicting or requires an unlisted path/side effect.
-
-### Execution discipline
-
-- Execute exactly the one READY parent package. Do not create or select another task.
-- Process repositories in the declared dependency order; serialize writes within each repository.
-- Review the full diff and verify every changed path is allowed.
-- Run each repository's applicable checks and workflows against the exact commit SHA.
-- Read back every changed file, verify final heads, and record separate commit and validation evidence for each repository.
-- Update Brain canonical memory, adoption matrix, changelog and active checkpoint.
-- Close only when Brain and every applicable child meets acceptance. Otherwise record PARTIALLY COMPLETED or BLOCKED without claiming ecosystem parity.
-- Stop after closeout.
-
-## 3. Two-way shared intelligence
-
-Every child must contribute reusable knowledge upward and consume applicable global knowledge downward.
-
-- A meaningful child finding is recorded locally with source evidence, then reported to Brain.
-- Brain reviews evidence and cross-child applicability and owns the global classification.
-- Brain records the canonical reusable lesson and prepares a parent-led adoption package for every affected compatible child.
-- Each child records its implementation, NOT_APPLICABLE reason or blocker with exact revision and validation evidence.
-- Brain verifies all child dispositions and closes the shared finding only when all applicable bodies are resolved.
-
-No child may silently retain an applicable shared lesson in isolation. Shared intelligence requires equal access to applicable global knowledge, not identical product implementations.
-
-## 4. Physical, security and release safety
-
-Eksekusi! does not by itself imply permission to flash a device, connect to hardware, operate high-power loads, publish a release, change production services, sign an artifact or perform an irreversible action. Such actions require explicit task-specific authorization and their own safety/acceptance gates. Firmware source implementation and firmware flashing are separate operations.
-
-A Brain-level governance mandate does not remove project-specific safety evidence or technical review. The owner remains the ultimate authority. Global standards may impose stricter controls; weakening a local safety boundary requires explicit owner authorization and engineering evidence.
-
-## 5. No third mode
-
-There is no separate Build App!, Build Firmware!, Review!, Recovery! or other permanent workspace mode in Brain-Memory. These are task types or internal phases within an explicitly authorized Eksekusi! package.
-
-Recovery is handled inside the currently selected mode and may not widen the last valid authorization or repeat a side effect blindly.
-
-## 6. Interaction lifecycle and status
-
-For each substantive interaction:
-
-- Load live Brain and relevant project authorities.
-- Mark the active request and mode in the current status record.
-- Refresh durable records after meaningful decisions, discoveries, commits, failures or blockers.
-- Before the final response, save relevant memory and verify exact read-back.
-- State current work status and unresolved evidence plainly.
-
-Status is event-driven while an interaction is active. It is not a background process and does not update GitHub while no authorized tool call is running.
-
-## 7. Parent/Child workspace topology boundary
-
-This two-mode operating model applies **only to the Parent Repository, Brain-Memory**:
-
-- One continuing Parent chat.
-- `Diskusi!` for Parent research, memory, global governance and task preparation.
-- `Eksekusi!` for exactly one READY Parent work package.
-- No `Eksekusi Code!` or `Eksekusi App!` subchat exists in Brain-Memory.
-
-A Child Repository does not inherit this chat topology. Each child maintains its own owner-approved subchats and transfer prompts in its local `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current JE X FYZ and LOGOS S10 configuration is three distinct subchats: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`. These child modes must not be added to the Parent Brain conversation.
-
-Brain's global policies are shared; local prompt topology, executor lanes and product-specific task routing are not global. Parent-led work packages may authorize exact cross-repository governance/adoption paths, but do not erase or replace a child-local Code/App task or make its execution part of a Parent chat by implication. Child-local Code and App work stays in its corresponding child subchat and task slot unless the owner explicitly approves a bounded cross-repository Parent package.
-
-| Child | Repository | Local topology |
-|---|---|---|
-| JE X FYZ | TenzoNkz/JEXFYZ-App / main | Three separate subchats: Diskusi!, Eksekusi Code!, Eksekusi App! |
-| LOGOS S10 | TenzoNkz/Logos-S10-App / main | Three separate subchats: Diskusi!, Eksekusi Code!, Eksekusi App! |
-
-Each child remains authoritative for its product evidence and local engineering facts. Adoption of global Brain policy does not mean adoption of Brain's one-chat topology. Consult `PROJECTS/ADOPTION_MATRIX.md` for global-policy adoption, and consult each child repository for its own chat topology and execution lanes.
-
-## 8. Automation boundary
-
-The mandatory Parent–Child protocol is not background synchronization. Separate Git repositories do not update themselves. Do not claim automatic background sync, webhooks, periodic monitoring or asynchronous work unless a real implementation exists and has been tested. Until then, Brain performs explicit parent-led reconciliation and coordinated commits during active, authorized interactions.
+- GitHub is durable shared memory. Parent and Child repositories are separate; each change requires its own verified commit and read-back.
+- Record owner decisions, reusable findings and adoption outcomes in their canonical owners. Keep implementation evidence local and link it from Brain.
+- Distinguish source inspection, static checks, tests, CI, builds, releases and physical validation. Never claim one as another.
+- Update Parent checkpoint, Child checkpoints/statuses and the adoption matrix after the work is verified.
+- Close only when every package acceptance criterion is met in every named repository. Otherwise record the exact blocker and partial state.

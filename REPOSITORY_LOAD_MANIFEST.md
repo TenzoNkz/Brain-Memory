@@ -1,0 +1,27 @@
+# Repository Load Manifest — Brain-Memory
+
+This file is the stable path map for loading the current repository. Transfer prompts point here; they do not copy technical facts, project specifications, current task state or source excerpts.
+
+## Loading contract
+1. Fetch live main HEAD and the complete recursive Git tree first. Require truncated=false.
+2. Load the complete files and recursive directory scopes below from that same live revision. Read full files, not search excerpts, for every file that governs the active task.
+3. Follow local links and canonical references until the relevant source of truth is reached. When a Child is in scope, fetch that Child's own REPOSITORY_LOAD_MANIFEST.md and follow it.
+4. Load current files from live main. Historical/archive material is loaded only when the active task requires its provenance.
+5. Before every write, re-fetch live branch head and target blob SHA. Reconcile concurrent movement.
+6. This manifest defines where to load, not what a file means. Policy, requirements, source, safety, tests and task state remain in their canonical files.
+
+## Parent Brain — always load
+- Root authority and continuity: README.md, MASTER_BRAIN.md, OPERATING_MODEL.md, MEMORY_INDEX.md, SYNC_PROTOCOL.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md and CHANGELOG.md.
+- Registry trees, recursively and in full: BUGS/**, CORE/**, DECISIONS/**, DISCOVERIES/**, PROJECTS/**, TEMPLATES/** and TOOLS/**.
+- Discover every registered Child from PROJECTS/INDEX.md; do not rely on a hard-coded chat summary.
+
+## Parent Diskusi! load scope
+Always load the Parent Brain set above. For cross-repository work, load each affected Child's local authority and active checkpoint, its load manifest, and the folder scopes relevant to the proposed change.
+
+Diskusi is planning-only. It may update only the Parent discussion/save-state section of CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. It must not modify any other Parent file or any Child Repository file.
+
+## Parent Eksekusi! load scope
+Load all Parent files and registry trees relevant to the READY parent package. For every named Child, load that Child's manifest and recursively load the complete folders that own the allowlisted paths, plus connected callers, tests, configuration and safety/requirements records. A Parent package may span multiple repositories and may include Child App/Firmware implementation only when exact paths and operations are explicitly listed and the Child's stricter local requirements and safety controls remain satisfied.
+
+## Authorization rule
+The active Parent checkpoint is the only authorization for Parent-led cross-repository execution. The manifest never grants write permission. Do not infer permission to modify unlisted paths or perform physical, production, signing, release, flashing, device or other external side effects.

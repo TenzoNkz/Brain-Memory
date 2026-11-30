@@ -150,3 +150,36 @@ Conversation topology is **PROJECT_LOCAL**, not a global policy that every repos
 - Future children may use a different owner-approved topology. Brain records and respects it rather than assuming that every child must mirror JE, LOGOS or Brain.
 
 Shared intelligence means shared applicable knowledge and verified adoption—not identical chat architecture or identical product execution workflow.
+
+
+## 13. Parent/Child repository workflow and transfer loading — owner decision 2026-11-30
+
+This section records the current owner-approved operating model and supersedes any older generic wording that would allow Parent Diskusi to directly edit project files.
+
+### Parent Brain — one chat, two commands
+
+- Diskusi! covers research, inspection, design and planning across Brain-Memory and every affected Child Repository. It is not an implementation lane. It may save only the bounded discussion/save-state section of the Parent CHAT_TRANSFER.md and the corresponding 00_WORK_STATUS.md snapshot. It must not modify any other Parent file or any Child Repository file.
+- Eksekusi! implements the complete approved READY package across the exact repositories and paths named in the Parent checkpoint. It may include Child App, Firmware or other code paths only when the exact paths and operations are explicitly allowlisted. Local master policies, technical contracts and stricter safety controls remain binding.
+- Parent Eksekusi is a cross-repository authorization and execution route. It does not create additional permanent modes or subchats.
+
+### Child repositories — three separate conversations
+
+Every current Child has three distinct subchats and separate prompts:
+1. Diskusi! may edit ordinary repository files, documentation, memory, prompts, indexes, task records, scripts, tooling, workflows, tests/configuration and non-App/non-Firmware code within scope. It must not modify App or Firmware implementation source.
+2. Eksekusi Code! owns the Child's Code/Firmware implementation and consumes only CODE_EXECUTION_TASK.
+3. Eksekusi App! owns the Child's App implementation and consumes only APP_EXECUTION_TASK. It must diagnose and repair fixable in-scope failures iteratively until acceptance or a concrete blocker; it may not hide failures, weaken checks or expand scope.
+
+Code and App are independent task slots. Child executor prompts are sent once as the complete single message, without a separate command, task title or appended instruction. Only the Child Diskusi starter accepts additional context.
+
+### Stable transfer and loading contract
+
+- Every repository owns REPOSITORY_LOAD_MANIFEST.md, which maps canonical files and recursive folder scopes for each role.
+- Transfer prompts point to that manifest and current live repository structure. They must not repeat project specifications, architecture facts, mutable task state, hardware details or source excerpts that belong in canonical files.
+- A prompt remains stable while file contents evolve inside the mapped folders. If a folder is added, moved or retired, update the manifest—not copied technical prose in every starter.
+- Always load from live main, verify the recursive tree is not truncated, read complete canonical files and recursively load all relevant files within the role's folder scope. Historical archives are opt-in forensic sources.
+
+### Authorization and safety
+
+A Parent READY package may authorize exact Child paths without a duplicate local task slot for those exact paths. It does not authorize unlisted paths or bypass Child safety and evidence requirements. Physical hardware, flashing, serial/device operation, load energization, signing, release publication, production changes and other irreversible external actions require separate explicit owner authorization and their own gates. No transfer prompt or manifest is an authorization by itself.
+
+See OPERATING_MODEL.md, CHAT_TRANSFER_PROMPT.md and REPOSITORY_LOAD_MANIFEST.md for operational details.
