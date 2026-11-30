@@ -2,6 +2,75 @@
 
 # Brain-Memory Active Checkpoint
 
+## BRAIN-TOOL-UPLIFT-001 — CROSS-REPOSITORY SECURITY TOOLING REVIEW
+
+| Field | Value |
+|---|---|
+| Task ID | BRAIN-TOOL-UPLIFT-001 |
+| Status | COMPLETED — cross-repository security tooling audit recorded; two local adoption proposals remain DRAFT / NOT READY |
+| Mode | DISKUSI |
+| Date | 2026-11-30 (Asia/Jakarta) |
+| Brain audit source HEAD | fa3ae9176a132ee0ff6b78b338429d7a07d6fff7 |
+| JE X FYZ audit source HEAD | f9e8d416d7fb8f4158eece53e93ee35533cee0c4 |
+| LOGOS S10 audit source HEAD | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9 |
+| Scope | Inspect global tool registry, both bodies' project skills, Actions workflows and dependency manifests; evaluate Codex Security, zizmor, actionlint, OSV-Scanner, Dependabot, CodeQL and Secret Scanning/Push Protection |
+| Registry and findings | TOOL-008 through TOOL-014 added to TOOLS/TOOL_PLUGIN_REGISTRY.md; FIND-BRAIN-010 recorded in DISCOVERIES/FINDINGS_LOG.md |
+| JE adoption state | Existing Actions/code-review skills can be extended; Pub lockfile exists; no root .github/dependabot.yml found |
+| LOGOS adoption state | Existing Actions/code-review skills can be extended; no root .github/dependabot.yml or current Gradle app manifest found at inspected paths; Gradle scanner adoption deferred |
+| Brain revision adoption | This registry update changes shared intelligence. Both local BRAIN_MEMORY.md pointers remain pinned to a4a96884bec9964010686cbc16d87afaac218c7e until each body adopts this new registry revision through a verified local commit. |
+| Project repositories changed | NONE |
+| App/Firmware source | NOT CHANGED |
+| Dependencies, CI workflows and GitHub settings | NOT CHANGED |
+| Plugin installation/account permissions | NONE — NOT INSTALLED / NOT CONNECTED / NOT VERIFIED |
+| Tool scans / project CI / builds | NOT RUN — upstream/source research and repository inspection only |
+| Recursive tree inventory | NOT RUN |
+| Brain documentation CI | NOT RUN — no applicable Brain validation workflow was present in inspected records |
+| Stop condition | SATISFIED — audit closed; no work package marked READY |
+
+### Shared security-tooling recommendation
+
+- Codex Security: RECOMMENDED for manual local read-only scans through Codex desktop/CLI; verify plugin/package version and provider data policy; no auto-applied patch.
+- zizmor 1.33.1 and actionlint 1.7.12: RECOMMENDED together for repositories with GitHub Actions workflows; they test different failure classes.
+- OSV-Scanner 2.7.1: evaluate on JE Pub lockfile; defer LOGOS Gradle until real App/Firmware manifests or lockfiles exist; partial C/C++ commit-level coverage only.
+- Dependabot: reviewed update PRs; Pub + GitHub Actions evaluation for JE, GitHub Actions initially for LOGOS; defer Gradle until files exist; no auto-merge.
+- CodeQL: evaluate for supported C/C++, Kotlin/Java and Actions only; not Dart coverage.
+- GitHub Secret Scanning/Push Protection: verify actual settings and alert state on all public bodies; eligibility alone does not prove configuration.
+- Do not add Gitleaks as a duplicate until native GitHub Secret Scanning coverage is checked. Keep Patrol/Alchemist project-local and NOT_APPLICABLE to LOGOS Kotlin/Compose.
+
+### DRAFT adoption proposal — JE-SECURITY-BASELINE-001
+
+| Field | Value |
+|---|---|
+| Status | DRAFT — DISKUSI PROPOSAL; NOT READY |
+| Target | TenzoNkz/JEXFYZ-App / main |
+| Audit baseline | f9e8d416d7fb8f4158eece53e93ee35533cee0c4; re-fetch live main and every target blob SHA before changes |
+| Objective | Extend existing GitHub Actions triage/code-review skills with pinned actionlint/zizmor workflow checks, OSV Pub lockfile review and Codex Security read-only scan guidance; add a human-reviewed Dependabot config for Pub and GitHub Actions; adopt the reviewed Brain registry revision |
+| Allowed paths | .github/dependabot.yml (new); .agents/skills/github-actions-triage/SKILL.md and .github mirror; .agents/skills/code-review/SKILL.md and .github mirror; SKILLS_INDEX.md; CODEX_AGENT_TOOLING.md; THIRD_PARTY_NOTICES.md; BRAIN_MEMORY.md; REPOSITORY_UPGRADE_PLAN.md; local checkpoint/status/changelog files only for closeout |
+| Exclusions | App/Firmware source and tests; pubspec.yaml/pubspec.lock edits; Gradle/Android configuration; BLE/P1, OTA, Firebase production; credentials/secrets; signing, APK/Release, device, flashing and physical operation |
+| Invariants | Preserve the JE hardware hold, current Flutter toolchain, App/Firmware and release contracts; dependency updates remain PRs requiring human review; no auto-merge; scanners report evidence but do not authorize code changes |
+| Acceptance | Skill mirrors byte-identical; Dependabot ecosystems verified against current support; weekly review-only PR policy; scanner versions pinned and limitations documented; Codex Security version/provider privacy checked; Brain pointer updated to the adopted registry commit; tracked-file inventory updated; exact read-back and applicable Documentation Validation evidence |
+| Stop conditions | Stop if a change crosses App/Firmware source, dependency lockfiles, protected release/OTA behavior, credentials, signing, physical device or hardware operations |
+
+### DRAFT adoption proposal — LOGOS-SECURITY-BASELINE-001
+
+| Field | Value |
+|---|---|
+| Status | DRAFT — DISKUSI PROPOSAL; NOT READY |
+| Target | TenzoNkz/Logos-S10-App / main |
+| Audit baseline | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9; re-fetch live main and every target blob SHA before changes |
+| Objective | Extend existing Actions-triage/code-review skills with pinned zizmor/actionlint and Codex Security read-only guidance; add a staged Dependabot GitHub Actions configuration; adopt the reviewed Brain registry revision |
+| Allowed paths | .github/dependabot.yml (new; GitHub Actions ecosystem only initially); .agents/skills/github-actions-triage/SKILL.md and .github mirror; .agents/skills/code-review-and-verification/SKILL.md and .github mirror; SKILLS_INDEX.md; BRAIN_MEMORY.md; REPOSITORY_UPGRADE_PLAN.md; local checkpoint/status/changelog files only for closeout |
+| Exclusions | App/Firmware source and tests; Gradle/Android files; dependencies/lockfiles; GPIO/pinout; electrical/power/thermal/hydraulic design; hardware safety; build/release, ArduinoDroid, flashing, device or physical operation |
+| Invariants | Preserve LOGOS-REQ-003 requirements-open, LOGOS-APP-001 DRAFT and EXECUTION_TASK NONE; Gradle updates only once a real build manifest/lockfile exists; preserve all project-local hardware/safety authority; no auto-merge |
+| Acceptance | Skill mirrors byte-identical; Dependabot initially covers GitHub Actions only; Gradle deferred until App/Gradle files exist; scanner false-positive and coverage limits documented; Codex Security version/provider privacy checked; Brain pointer updated to adopted registry commit; tracked-file inventory updated; exact read-back and applicable Documentation Validation evidence |
+| Stop conditions | Stop for any App/Firmware source, Gradle/App implementation, hardware design, electrical/thermal safety, firmware flashing, account permission, production or physical operation change |
+
+Neither proposal is READY. These are bounded adoption proposals only; no project sync, tool installation or execution authorization is implied.
+
+<!-- ACTIVE_CHECKPOINT_END -->
+
+## Historical checkpoint — BRAIN-LOAD-002 — COMPLETED
+
 ## BRAIN-LOAD-002 — LIVE FIRST LOAD + TWO-BODY ADOPTION RECONCILIATION
 
 | Field | Value |
@@ -56,7 +125,7 @@
 - LOGOS next action remains Diskusi requirements discovery and the App Template discussion. LOGOS-APP-001 must remain DRAFT until the owner completes that discussion and a new complete execution task is published.
 - No next bounded global work package is READY. Future work must be scoped from the next live main/checkpoint; do not revive completed documentation tidy tasks.
 
-<!-- ACTIVE_CHECKPOINT_END -->
+
 
 ## Historical checkpoint — BRAIN-DOC-ALIGN-001 — COMPLETED
 
