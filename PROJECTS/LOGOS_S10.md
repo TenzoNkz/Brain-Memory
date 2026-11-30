@@ -83,3 +83,11 @@ LOGOS already has local equivalents for several shared skills. Keep those LOGOS 
 - LOGOS now uses one conversation with Diskusi! and Eksekusi!, one unified execution task slot and a shared JE-to-LOGOS skill crosswalk. Nine LOGOS-focused skills and all LOGOS hardware/safety records remain local.
 - `LOGOS-APP-001` remains DRAFT / WAITING FOR APP TEMPLATE DISCUSSION; the active `EXECUTION_TASK` slot is NONE.
 - No App/Firmware source, App Template implementation, build, flashing or physical operation was performed by this adoption.
+
+## Current Child framework and execution profile — 2026-11-30
+
+The live LOGOS S10 repository has owner-approved Flutter as its Android companion-App framework. Its canonical `app/README.md` specifies Flutter 3.50.1, Dart 3.14.0 and standalone `material_ui` 1.11.1. Its live `CHAT_TRANSFER.md` has `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001` and `CODE_WORK_PACKAGE = NONE`. The Flutter task remains reserved for the separate Child Build App conversation; this Parent policy adoption does not consume or authorize it.
+
+The earlier Kotlin/Jetpack Compose statements in this profile are historical pre-decision snapshots and are superseded by the owner-approved Flutter specification/task. They are retained as chronology, not current architecture. The legacy Kotlin/Compose source is a migration input only and is not the target stack. No Flutter implementation, dependencies, lockfile, Android runner, build or APK has been verified by this Brain policy change.
+
+LOGOS retains its local ESP32-S3, Peltier, electrical/power/thermal/hydraulic, coolant, condensation, GPIO, ArduinoDroid and physical-safety authority. The global Flutter default changes no Firmware or hardware requirement.
