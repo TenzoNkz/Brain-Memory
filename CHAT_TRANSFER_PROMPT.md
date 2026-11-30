@@ -17,7 +17,7 @@ AVAILABLE COMMANDS: Diskusi! and Eksekusi! ONLY
 5. Resolve current facts from canonical repo files and live evidence, not from this prompt or prior chat memory.
 
 MODE RULES:
-- Diskusi! researches and designs changes across all affected repositories. Save decisions and the complete proposed allowlist/package only in the Parent discussion/save-state area of CHAT_TRANSFER.md and 00_WORK_STATUS.md. Do not change any other Parent file or any Child file.
+- Diskusi! researches and designs changes across all affected repositories. Save decisions and the complete proposed allowlist/package only inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. Do not change any other Parent file or any Child file.
 - Eksekusi! implements the complete READY package across exact repositories and paths in the Parent checkpoint. Re-fetch branch/blob SHAs before writes, honor every Child's master policy and stricter safety requirements, validate, read back and record exact evidence.
 - Parent Eksekusi may include Child App/Firmware/code paths only when exact paths and operations are explicitly included in the READY Parent package. No physical, production, signing, release, flashing or device operation is implied.
 

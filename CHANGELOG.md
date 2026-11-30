@@ -150,3 +150,13 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Added recursive REPOSITORY_LOAD_MANIFEST.md path maps to Parent and each registered Child. Transfer prompts point to canonical manifests and live folder scopes instead of duplicating mutable technical facts or source excerpts.
 - Child Code/App starters are single-message prompts; App execution explicitly uses an iterative diagnose/repair/verify loop until acceptance or a genuine blocker.
 - Existing local task readiness and project-specific safety constraints are preserved.
+
+
+## 2026-11-30 — Workflow realignment verified and adopted across Parent/Children
+
+- Parent workflow policy revision: 66cf62baf7631a145cdad7d25ca9458f061e6678; Parent remains one chat/two commands, with an explicit bounded save-state region for Diskusi.
+- JE X FYZ adopted the new Child policy and recursive loader; implementation commit ed865380e78161feae328e86b2c5e88665c3118f, final status HEAD 4906de1b5ab260d00dd1c276b516142be7bd4bab, exact-SHA Documentation Validation SUCCESS run 46430513079 / job 141888712341 (19/19 tests; 66 Markdown files).
+- LOGOS S10 adopted the new Child policy and recursive loader; implementation commit 03ffd1a355c3b68ca140d0aadd61d67449587197; inventory repair commit a882eeea4dd39ce6db6961d712b86acba0b97300; final status HEAD 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24; exact-SHA Documentation Validation SUCCESS run 46431439220 / job 141891975587 (12/12 tests; 71 Markdown files; 77 tracked files).
+- LOGOS initial inventory failure was corrected by adding REPOSITORY_LOAD_MANIFEST.md to REPOSITORY_UPGRADE_PLAN.md. The checker was not changed.
+- JE/LOGOS local task state is preserved: JE Code/App NONE; LOGOS Code NONE; LOGOS-APP-001 remains READY only in APP_EXECUTION_TASK. No App/Firmware source, tests, dependencies, build configuration, CI workflows, builds, release or physical operation occurred.
+- Parent recursive tree is complete at 27 entries. No Parent Documentation Validation workflow exists in the inspected tree; Parent CI remains NOT RUN.
