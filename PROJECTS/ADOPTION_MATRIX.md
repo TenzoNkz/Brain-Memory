@@ -275,7 +275,7 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 
 | Repository | Adopted commit | Files changed | Exact-SHA Documentation Validation | Adoption status |
 |---|---|---:|---|---|
-| Brain-Memory (Parent) | Policy `506b79c6103b28f1f14631dcb5d94bce321fd02d` plus Parent closeout commit recorded in current main | 4 policy files plus 6 checkpoint/navigation/status/adoption files | NOT RUN — Parent has no applicable Documentation Validation workflow | ADOPTED |
+| Brain-Memory (Parent) | Policy `506b79c6103b28f1f14631dcb5d94bce321fd02d`; closeout `77415770546afd9cc067066d04ae21fcb793d8ec`; status reconciliation `4bf11658da4bb66dea0205e1a142bf896125e42b` | 4 policy files plus 6 checkpoint/navigation/status/adoption files (10 unique paths) | NOT RUN — Parent has no applicable Documentation Validation workflow | ADOPTED |
 | JE X FYZ — [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` | 8 existing Markdown files; no additions/deletions | SUCCESS — [run 46479051220](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46479051220), job `142061043090`; all workflow steps succeeded on the exact adoption commit | ADOPTED |
 | LOGOS S10 — [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7` | 8 existing Markdown files; no additions/deletions | SUCCESS — [run 46479249958](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46479249958), job `142061764891`; all workflow steps succeeded on the exact adoption commit | ADOPTED |
 
