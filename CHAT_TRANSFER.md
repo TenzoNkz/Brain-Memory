@@ -2,107 +2,62 @@
 
 # Brain-Memory Active Checkpoint
 
-## BRAIN-SHARED-INTELLIGENCE-001 — PARENT BRAIN ADOPTION ACROSS JE X FYZ + LOGOS S10
+## BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 — PARENT/CHILD TRANSFER PROMPT SEPARATION
 
 | Field | Value |
 |---|---|
-| Task ID | BRAIN-SHARED-INTELLIGENCE-001 |
-| Status | COMPLETED — Parent policy adopted and exact-SHA Documentation Validation passed in both children |
-| Mode | EKSEKUSI |
-| Owner decision | OWNER-DECIDED — Brain-Memory is the Parent Repository / Shared Brain; JE X FYZ and LOGOS S10 are Child Repositories; every child contributes reusable learning upward and adopts applicable global intelligence downward |
-| Parent policy revision to adopt | `9ad898c8b55a6ddce7aa6353387e45dff694761a` |
-| Brain main at Diskusi preparation | `4f11fb9c1b616f663fe265dcbf0e54daef11d9ae` |
-| JE X FYZ main at Diskusi preparation | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` |
-| LOGOS S10 main at Diskusi preparation | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` |
-| Parent policy source files | `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md`, `OPERATING_MODEL.md` at the exact parent policy revision above; read-only for this execution |
-| Objective | Adopt the new Parent–Child authority, two-way shared-learning loop and parent-led cross-repository task dispatch into both registered child repositories, then verify and record parity centrally. |
-| Execution authorization | This single READY parent checkpoint authorizes only the exact paths listed below in all three repositories. Child-local records remain mandatory sources of local requirements, current work and technical/safety invariants; no duplicate owner prompt or local READY slot is required for these exact parent-authorized paths. |
-| Dependency order | 1) Verify Brain policy and live heads; 2) adopt in JE; 3) adopt in LOGOS; 4) update Brain adoption matrix and closeout records. Serialize writes per repository. |
+| Task ID | BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 |
+| Status | COMPLETED — recovery and final read-back verified |
+| Mode | DISKUSI |
+| Owner decision | OWNER-DECIDED — Parent Brain has one continuing chat with only Diskusi! and Eksekusi!; each current Child has three distinct subchats and three separate transfer prompts: Diskusi!, Eksekusi Code!, Eksekusi App! |
+| Parent topology policy revision | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` |
+| Objective | Correct transfer prompts, operating policies, task routing and status/navigation so the Parent and Child chat models remain distinct and do not inherit each other's subchat topology. |
+| Scope class | Documentation, memory, prompts, navigation and checkpoint/status only. No App/Firmware source or physical operation. |
 
-### Repository-specific source and write scope
+### Final repository state
 
-| Repository | Preparation baseline | Exact writable paths |
-|---|---|---|
-| TenzoNkz/Brain-Memory / main | `4f11fb9c1b616f663fe265dcbf0e54daef11d9ae` | `PROJECTS/ADOPTION_MATRIX.md`, `CHANGELOG.md`, `CHAT_TRANSFER.md`, `00_WORK_STATUS.md` |
-| TenzoNkz/JEXFYZ-App / main | `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` |
-| TenzoNkz/Logos-S10-App / main | `80b5d1289cdc58c9d65799b103f2350d26e9a0b9` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` |
+| Repository | Final main HEAD | Key changed paths | Result |
+|---|---|---|---|
+| Brain-Memory (Parent) | `31b2e9dadf1fed77459795d7a113f72354e7e53a` | `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `CHAT_TRANSFER_PROMPT.md`, `DECISIONS/DECISION_LOG.md`, `PROJECTS/ADOPTION_MATRIX.md`, `CHANGELOG.md`, `00_WORK_STATUS.md`, this checkpoint | Parent one-chat/two-mode model explicit; Child topology excluded from Parent |
+| JE X FYZ (Child) | `282aafb08994481c3952bc50672499323a59eb8b` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER_PROMPTS.md`, `CHAT_TRANSFER.md`, `README.md`, `MEMORY_INDEX.md`, `PROJECT_STATE.md`, `HANDOVER.md`, `00_WORK_STATUS.md`, `AGENTS.md`, `CHAT_RULES.md`, `CHANGELOG.md` | Three separate prompts/subchats; Code and App lanes separated |
+| LOGOS S10 (Child) | `19c90718262f563075a3e761d06787338da96cdb` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER_PROMPTS.md`, `CHAT_TRANSFER.md`, `README.md`, `MEMORY_INDEX.md`, `PROJECT_STATE.md`, `HANDOVER.md`, `00_WORK_STATUS.md`, `AGENTS.md`, `CHAT_RULES.md`, `CHANGELOG.md` | Three separate prompts/subchats; Code and App lanes separated |
 
-**Mandatory freshness rule:** these are preparation baselines, not permission to overwrite newer work. Re-fetch each live `main` HEAD and each target file/blob SHA at execution start and immediately before every write. If a branch has advanced, inspect the intervening commits and target content. Reconcile compatible metadata-only changes; stop and return to Diskusi if the new content changes scope, local authority, safety, or task readiness.
+### Verified child validation
 
-### Required implementation
+| Child | Exact final SHA | Workflow | Result |
+|---|---|---|---|
+| JE X FYZ | `282aafb08994481c3952bc50672499323a59eb8b` | Run `46397775860`, job `141776081927` | SUCCESS — Python 3.12.3; 19/19 checker tests; 65 Markdown files; no broken local links or heading fragments |
+| LOGOS S10 | `19c90718262f563075a3e761d06787338da96cdb` | Run `46397240355`, job `141774258257` | SUCCESS — Python 3.12.3; 12/12 checker tests; 70 Markdown files; 76 inventory entries |
 
-1. Load Brain `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md`, `OPERATING_MODEL.md`, this checkpoint, `PROJECTS/ADOPTION_MATRIX.md` and each child repository's live `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER.md`, `MEMORY_INDEX.md`, project state and relevant safety/authority records.
-2. Verify the exact Brain policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a` contains the approved Parent–Child policy and mandatory shared-intelligence protocol. Do not repin to later metadata-only Brain commits.
-3. In each child's `BRAIN_MEMORY.md`, update the consumed policy pin to `9ad898c8b55a6ddce7aa6353387e45dff694761a`; point global authority, operating model and sync protocol links at that immutable revision; record the Parent Repository relationship and last reconciliation.
-4. In each child's `MASTER_PROMPT.md`, align the authority hierarchy and Shared Brain duty with the Parent policy. State that Brain owns global governance and shared intelligence; every child reports reusable bugs, lessons, tool/skill discoveries and improvements upward; every child evaluates and adopts applicable Brain findings downward; and the child may report an evidence-backed incompatibility/blocker but may not silently opt out of a global policy.
-5. In each child's Eksekusi authorization gate, recognize this exact parent checkpoint as the sole authorization for the exact named cross-repository paths. Preserve local checkpoints as authorities for product-local tasks and technical facts. Do not require a duplicate local READY task for the paths explicitly authorized by this parent package. Stop on a genuine conflict with newer local work or safety evidence.
-6. Preserve all product-local requirements, architecture, safety and implementation truth. JE keeps its Flutter, ESP32-C3, BLE/P1, OTA, product and release constraints. LOGOS keeps Kotlin/Compose, ESP32-S3, Peltier, power, thermal, coolant, GPIO, condensation and ArduinoDroid constraints. No product implementation is to be copied between children.
-7. Add a concise adoption entry to each child `CHANGELOG.md` and keep the explanation in clear repository English.
-8. Update Brain `PROJECTS/ADOPTION_MATRIX.md` with each child's exact resulting main commit, adopted policy pin, documentation-validation run/job and final parity state. Do not mark a child integrated/current until its exact content is read back and its required checks are verified.
-9. Inspect each child's Documentation Validation workflow path filters before relying on CI. Run available repository documentation validators where possible; inspect the terminal workflow/job/log for the exact final commit. If a workflow is not triggered or cannot be checked, record the exact NOT RUN/BLOCKED reason and do not claim validation success.
-10. Review the full diff for each repository, prove every changed path is within its specific allowlist, read back every changed file, and re-fetch final main HEADs. Update Brain changelog, active checkpoint and work status with exact per-repository evidence, unresolved risks and remaining work.
+### Task slots and next action
 
-### Acceptance criteria
-
-- Both children pin exactly to parent policy revision `9ad898c8b55a6ddce7aa6353387e45dff694761a`, after their local adoption commits are created and verified.
-- Both child master prompts explicitly implement Parent global authority, parent-led cross-repository task dispatch and mandatory upward/downward shared learning, without creating a competing global authority.
-- Both children can report findings to Brain and receive applicable global decisions through the same documented protocol.
-- Both child prompts preserve the existing single-conversation, two-mode operating model and local source/safety authorities.
-- Both adoption commits and every changed file are read back and their exact paths/diffs are verified.
-- Applicable documentation validators and exact-SHA CI results are recorded separately per child; no test or workflow is weakened.
-- Brain adoption matrix contains exact child commits, pins, validation evidence and open gaps. Ecosystem parity is reported only if both children meet acceptance.
-- Exactly this one parent work package is closed; no subsequent WP is created or started.
-
-### Explicit exclusions
-
-- All App source, Firmware source, App/Firmware tests, assets and generated artifacts.
-- Dependency manifests, lockfiles, build scripts, package versions and executable configuration.
-- GitHub Actions workflow definitions, GitHub repository settings, permissions, secrets, protection rules and external account connections.
-- Plugin installation, tool installation, paid scanner execution or permission grants.
-- App/Firmware implementation, builds, signing, APK/release publication, firmware compilation, flashing, ArduinoDroid, serial/device access, GPIO, electrical loads and physical hardware operation.
-- Changes to project requirements, product architecture, local safety limits, hardware choices, pin maps, protocols, release contracts or production services.
-- Any path not listed in the repository-specific write scope.
-
-### Invariants and stop conditions
-
-- Owner remains the ultimate authority. Parent Brain governs global policy and coordination but does not fabricate evidence, bypass law, or silently weaken a stricter safety requirement.
-- Local project records remain authoritative for their actual product facts, implementation and physical evidence.
-- No child is considered synchronized merely because Brain changed or a pointer was edited.
-- Stop if any live head or target content has a conflicting update, a child master/safety authority cannot be reconciled, a required change exceeds the allowlist, or CI evidence reveals an in-scope failure that cannot be safely repaired within scope.
-- Stop if exactly one READY parent task is not present or if any additional task is discovered and would need execution.
-- On partial success, record each child's separate state; do not claim full Shared Brain parity.
-
-## Execution result — BRAIN-SHARED-INTELLIGENCE-001
-
-| Item | Verified result |
+| Repository / lane | Current state |
 |---|---|
-| Parent policy revision | `9ad898c8b55a6ddce7aa6353387e45dff694761a` — exact immutable revision consumed by both children |
-| JE X FYZ final main commit | `48ce803b9b1f2e650139fb7d53458eed63c6e5d8` |
-| JE changed paths | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` only |
-| JE Documentation Validation | SUCCESS — run `46389753710`, job `141748951745`, exact head SHA `48ce803b9b1f2e650139fb7d53458eed63c6e5d8`; Python 3.12.3; 19/19 checker tests; 65 tracked Markdown files; no broken local links or heading fragments |
-| JE repository tree | 208 recursive entries; `truncated=false` |
-| LOGOS S10 final main commit | `4c7d6d429b5569d0926a2124a018e8e88064cb28` |
-| LOGOS changed paths | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHANGELOG.md` only |
-| LOGOS Documentation Validation | SUCCESS — run `46389761744`, job `141748977836`, exact head SHA `4c7d6d429b5569d0926a2124a018e8e88064cb28`; Python 3.12.3; 12/12 checker tests; 70 Markdown files; 76 tracked inventory files |
-| LOGOS repository tree | 110 recursive entries; `truncated=false` |
-| Adoption parity | VERIFIED — both registered children pin the same Parent policy and implement the same upward/downward shared-intelligence duties |
-| Diff/path review | PASS — baseline comparisons show exactly three allowed paths changed in each child; no deletions or unlisted paths |
-| Local product/safety authority | PRESERVED — JE App/Firmware/BLE/P1/OTA/release and LOGOS App/Firmware/hardware/electrical/thermal/hydraulic/safety constraints remain local |
-| Brain adoption matrix | UPDATED with exact child commits, pins, CI run/job IDs and validation evidence |
-| Brain changelog | UPDATED with task closure and child-specific evidence |
-| App/Firmware source and tests | NOT CHANGED |
-| Dependencies, lockfiles, workflow definitions and GitHub settings | NOT CHANGED |
-| Plugin installation, account connection, permission grants, scanner execution | NOT PERFORMED |
-| App/Firmware builds, releases, signing, flashing, device access and physical operation | NOT RUN / NOT PERFORMED |
-| Brain documentation CI | NOT RUN — no applicable Brain documentation-validation workflow was present in the inspected repository records |
+| JE `CODE_EXECUTION_TASK` | NONE — no Code task READY |
+| JE `APP_EXECUTION_TASK` | NONE — no App task READY |
+| LOGOS `CODE_EXECUTION_TASK` | NONE — no Code task READY |
+| LOGOS `APP_EXECUTION_TASK` | DRAFT — `LOGOS-APP-001` awaits App Template discussion; NOT READY |
+| Parent Brain task | NONE — no Parent work package READY |
 
-### Acceptance and closeout
+No local executor may consume the other lane's task slot. A task spanning Code and App must be split into linked packages with explicit dependencies and separate subchats. An explicitly authorized Parent package may cover exact cross-repository paths only; it does not absorb child-local product implementation into the Parent conversation.
 
-- All named allowed paths were fetched again after their commits. Both `BRAIN_MEMORY.md` pins equal the exact Parent policy revision, both Master Prompts contain the Parent authority, upward reporting, downward adoption, parent task dispatch and automatic READY handoff requirements, and both changelogs contain the adoption record.
-- The final child main heads equal the exact CI-tested revisions above. Both hosted Documentation Validation workflows completed terminal SUCCESS on those exact SHAs.
-- Both child trees were complete and non-truncated. Full compare reports contained only the exact three allowed paths in each child.
-- No product implementation or external operation was implied by governance adoption.
-- Task state: COMPLETED. No second work package was started and no next task is READY.
+### Chat Stuck recovery disposition
+
+- Re-loaded the live Parent master policy, operating model, transfer starter, active checkpoint, work status and adoption matrix.
+- Re-fetched live main HEAD and recursive trees for Parent and both children; all three tree responses were complete and `truncated=false`.
+- Confirmed Parent has exactly Diskusi! and Eksekusi! in one chat; Child prompts remain local and separate.
+- Restored this completed topology-correction package as the active continuity checkpoint. No new work package was created or dispatched.
+- Current Parent workspace remains DISKUSI. Recovery does not switch modes or authorize execution.
+
+### Explicit non-actions
+
+- App/Firmware source and tests: NOT CHANGED.
+- Dependencies, lockfiles, workflow definitions, build scripts and GitHub settings: NOT CHANGED.
+- Plugin/tool installation, account connections, permission grants and paid scans: NONE.
+- Builds, releases, signing, flashing, ArduinoDroid, serial/device access, hardware loads and physical operation: NOT RUN / NOT PERFORMED.
+- Parent Documentation Validation: NOT RUN — no applicable Parent workflow was found in inspected records.
+
+Task state: COMPLETED. No next Parent task is READY.
 
 <!-- ACTIVE_CHECKPOINT_END -->
 
