@@ -90,3 +90,13 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Both project BRAIN_MEMORY.md pointers remain pinned to `a4a96884bec9964010686cbc16d87afaac218c7e` until each repository completes a verified adoption commit for the new registry.
 - No project body, App/Firmware source, dependency, lockfile, CI workflow or GitHub setting was changed. No plugin was installed or connected; no scanner/CI/build was run.
 - GitHub Secret Scanning/Push Protection actual settings remain NOT VERIFIED. Codex Security version, configured model-provider data handling and local environment availability must be checked before use.
+
+
+## 2026-11-30 — Parent Brain and mandatory shared-intelligence protocol
+
+- Elevated Brain-Memory as the Parent Repository and canonical Shared Brain for all registered child repositories, with the owner remaining the ultimate authority.
+- Reworked `MASTER_BRAIN.md` to establish parent-led global governance, shared intelligence parity, upward child reporting, downward adoption and one coordinated parent work package for multiple named repositories.
+- Reworked `SYNC_PROTOCOL.md` into a mandatory two-way learning loop: report to Brain, central applicability review, coordinated child adoption, per-child evidence and parent-verified closure.
+- Reworked `OPERATING_MODEL.md` so Diskusi prepares a complete READY package automatically when the owner's decision and required evidence are already sufficient; Eksekusi consumes exactly one parent task.
+- Opened `BRAIN-SHARED-INTELLIGENCE-001` as READY for documentation-only adoption in JE X FYZ and LOGOS S10. Child repositories have not yet been modified; their pointers remain pinned to the previously adopted policy until verified adoption commits.
+- No App/Firmware source, project implementation, dependencies, CI workflows, GitHub settings, plugins, account permissions, builds, releases or physical operations were changed or executed in this Diskusi preparation.
