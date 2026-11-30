@@ -18,7 +18,7 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - Consequence: There is no separate Build App conversation or third permanent workspace mode in Brain-Memory. Specialized build and verification phases are tasks within Eksekusi! when explicitly authorized.
 - Boundary: This decision applies first to the Brain-Memory workspace. JE X FYZ and LOGOS S10 local prompts currently describe three workspaces and require a separate adoption change before their behavior can be considered migrated.
 
-## DEC-BRAIN-003 — Diskusi can directly update non-App/non-Firmware files
+## DEC-BRAIN-003 — Child Diskusi can directly update non-App/non-Firmware files
 
 - Date: 2026-11-30 (Asia/Jakarta)
 - Status: OWNER-DECIDED
@@ -68,3 +68,15 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - **Scope:** Parent chat topology is Parent-local. Child prompt topology and execution lanes are child-local. Neither model is copied into the other repository class.
 - **Shared Brain boundary:** Global standards, reusable intelligence, evidence rules and parent-led coordination are shared. Project-local prompt names, subchat count, Code/App lane responsibilities and local task slots are not global policy.
 - **Implementation:** Update Parent governance and transfer prompt; update each child's Master Prompt, three transfer starters, task slots, navigation and status labels. Preserve local project-specific source and safety constraints.
+
+
+## DEC-BRAIN-009 — Repository workflow and transfer-loading model — 2026-11-30
+
+- Status: OWNER-DECIDED.
+- Parent decision: Brain-Memory has one continuing chat. Parent Diskusi! is cross-repository research/planning only and may write only the Parent discussion/save-state section in CHAT_TRANSFER.md and the matching interaction snapshot in 00_WORK_STATUS.md. It may not modify any other Parent or Child file. Parent Eksekusi! implements the complete approved READY package across every named repository and exact allowlisted path.
+- Child decision: Each Child keeps three separate subchats. Child Diskusi! may directly change ordinary repository files and non-App/non-Firmware code, but not App or Firmware implementation source. Eksekusi Code! owns Code/Firmware through CODE_EXECUTION_TASK. Eksekusi App! owns App through APP_EXECUTION_TASK and repairs fixable in-scope failures iteratively until acceptance or a genuine blocker.
+- Transfer decision: Every repository has a canonical REPOSITORY_LOAD_MANIFEST.md. Transfer prompts point to this manifest and recursively loaded live folder scopes; they must not duplicate technical specifications, mutable project facts or source excerpts.
+- Dispatch decision: Child Code/App prompts are sent once as the complete single message, without a separate command, task title or appended commentary. Only the Diskusi! Child starter accepts extra owner context.
+- Authorization boundary: A READY Parent package may include Child App/Firmware/code paths only when exact paths and operations are enumerated. Child technical/safety rules remain binding. Physical, production, signing, release, flashing and device actions require separate explicit owner authorization and safety gates.
+- Supersedes/clarifies: DEC-BRAIN-003 is limited to Child Diskusi; the old direct-edit permission does not apply to Parent Diskusi.
+- Rationale: Separate planning from cross-repository implementation, keep Child work practical, and make continuity prompts load real current files rather than carry stale copied text.

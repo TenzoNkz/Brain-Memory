@@ -14,7 +14,7 @@ It stores reusable engineering standards, cross-project bug intelligence, tool/p
 |---|---|---|
 | Global authority | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Authority order, evidence, anti-slop and memory rules |
 | Two-mode operation | [OPERATING_MODEL.md](OPERATING_MODEL.md) | Diskusi! and Eksekusi! in one continuing conversation |
-| Start this Brain conversation | [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | One copy-ready starter prompt |
+| Start this Brain conversation | [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Stable Parent starter prompt |\n| Load current repository files | [REPOSITORY_LOAD_MANIFEST.md](REPOSITORY_LOAD_MANIFEST.md) | Recursive folder/file loading map |
 | Current task and handover | [CHAT_TRANSFER.md](CHAT_TRANSFER.md) | Single active checkpoint and bounded work packages |
 | Current interaction state | [00_WORK_STATUS.md](00_WORK_STATUS.md) | Event-driven work/status snapshot |
 | Canonical file ownership | [MEMORY_INDEX.md](MEMORY_INDEX.md) | Where each category of memory belongs |
@@ -26,19 +26,19 @@ It stores reusable engineering standards, cross-project bug intelligence, tool/p
 
 Send one command as a standalone message in this same conversation.
 
-**Discuss, research or maintain non-App/non-Firmware files:**
+**Plan cross-repository changes without changing repository content:**
 
 ~~~text
 Diskusi!
 ~~~
 
-**Execute exactly one complete task already marked READY in the live checkpoint:**
+**Implement the complete cross-repository package marked READY in the live checkpoint:**
 
 ~~~text
 Eksekusi!
 ~~~
 
-An Eksekusi! command is not authorization for unrelated work, another task, a release, signing, flashing or physical operation. The live checkpoint and project safety authority remain controlling.
+Parent Diskusi! may write only the Parent discussion/save-state section and current status. Parent Eksekusi! may change exact allowlisted paths across named Child repositories. Local technical and safety authorities remain controlling; physical and production operations require separate explicit authorization.
 
 ## Registered project bodies
 
@@ -66,7 +66,7 @@ New repositories are registered only after their canonical repository, branch an
 | JE X FYZ | a4a96884bec9964010686cbc16d87afaac218c7e | 79afa0ee66863045c617781d8b5e784d04b67aad |
 | LOGOS S10 | a4a96884bec9964010686cbc16d87afaac218c7e | a6067125a9495eef0bf5e426d8bb19146bfecd5a |
 
-Both bodies use one continuing conversation with Diskusi! and Eksekusi!, one unified execution-task gate, and links to the shared bug/tool/standards registries. Exact adoption and latest documentation-maintenance validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
+The Parent has one chat with Diskusi! and Eksekusi!. Each Child has three separate chats: Diskusi!, Eksekusi Code! and Eksekusi App!. See [OPERATING_MODEL.md](OPERATING_MODEL.md) and each repository's REPOSITORY_LOAD_MANIFEST.md. Exact policy adoption and validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
 
 The commit values above identify validated content, not permanent write targets. Fetch each live main branch before every new task.
 

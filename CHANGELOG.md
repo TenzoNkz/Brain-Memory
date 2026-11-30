@@ -142,3 +142,11 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Final JE `main` is `282aafb08994481c3952bc50672499323a59eb8b`.
 - Documentation Validation run `46397775860`, job `141776081927`, exact final SHA, terminal SUCCESS: Python 3.12.3; 19/19 checker tests; 65 tracked Markdown files; no broken local links or heading fragments.
 - Adoption Matrix updated to this final SHA and run/job evidence. Both JE execution slots remain NONE.
+
+
+## 2026-11-30 — Parent/Child repository workflow and transfer-loading realignment
+
+- Recorded owner decision DEC-BRAIN-009: Parent Diskusi is planning/save-state only; Parent Eksekusi implements the complete approved cross-repository package. Child Diskusi may edit non-App/non-Firmware implementation paths; the separate Code and App subchats retain their matching implementation ownership.
+- Added recursive REPOSITORY_LOAD_MANIFEST.md path maps to Parent and each registered Child. Transfer prompts point to canonical manifests and live folder scopes instead of duplicating mutable technical facts or source excerpts.
+- Child Code/App starters are single-message prompts; App execution explicitly uses an iterative diagnose/repair/verify loop until acceptance or a genuine blocker.
+- Existing local task readiness and project-specific safety constraints are preserved.

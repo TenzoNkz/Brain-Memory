@@ -2,197 +2,42 @@
 
 # Brain-Memory Active Checkpoint
 
-## BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 — PARENT/CHILD TRANSFER PROMPT SEPARATION
+## BRAIN-REPOSITORY-WORKFLOW-REALIGNMENT-001 — COMPLETED
 
 | Field | Value |
 |---|---|
-| Task ID | BRAIN-CHAT-TOPOLOGY-ALIGNMENT-001 |
-| Status | COMPLETED — recovery and final read-back verified |
-| Mode | DISKUSI |
-| Owner decision | OWNER-DECIDED — Parent Brain has one continuing chat with only Diskusi! and Eksekusi!; each current Child has three distinct subchats and three separate transfer prompts: Diskusi!, Eksekusi Code!, Eksekusi App! |
-| Parent topology policy revision | `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479` |
-| Objective | Correct transfer prompts, operating policies, task routing and status/navigation so the Parent and Child chat models remain distinct and do not inherit each other's subchat topology. |
-| Scope class | Documentation, memory, prompts, navigation and checkpoint/status only. No App/Firmware source or physical operation. |
+| Task ID | BRAIN-REPOSITORY-WORKFLOW-REALIGNMENT-001 |
+| Status | COMPLETED — Parent and both Child workflow policies, load manifests and transfer starters updated and read-back verified |
+| Mode | EKSEKUSI |
+| Owner decision | OWNER-DECIDED — 2026-11-30; see DEC-BRAIN-009 |
+| Parent source baseline | 0fd34ff634d8089cc16a552a066676add1efe46a |
+| JE source baseline | 282aafb08994481c3952bc50672499323a59eb8b |
+| LOGOS source baseline | f07739a637f49a70e0005de749f1c625b0feec86 |
+| Objective | Align Parent planning/execution boundaries, Child Diskusi/Code/App responsibilities and recursive file-loading transfer prompts across all registered repositories. |
+| Scope | Governance, prompts, load manifests, navigation, checkpoint/status and adoption records only. No App/Firmware source, tests, dependencies, assets, workflows, builds or hardware operation. |
 
-### Final repository state
+### Final workflow contract
 
-| Repository | Final main HEAD | Key changed paths | Result |
-|---|---|---|---|
-| Brain-Memory (Parent) | `31b2e9dadf1fed77459795d7a113f72354e7e53a` | `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `CHAT_TRANSFER_PROMPT.md`, `DECISIONS/DECISION_LOG.md`, `PROJECTS/ADOPTION_MATRIX.md`, `CHANGELOG.md`, `00_WORK_STATUS.md`, this checkpoint | Parent one-chat/two-mode model explicit; Child topology excluded from Parent |
-| JE X FYZ (Child) | `282aafb08994481c3952bc50672499323a59eb8b` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER_PROMPTS.md`, `CHAT_TRANSFER.md`, `README.md`, `MEMORY_INDEX.md`, `PROJECT_STATE.md`, `HANDOVER.md`, `00_WORK_STATUS.md`, `AGENTS.md`, `CHAT_RULES.md`, `CHANGELOG.md` | Three separate prompts/subchats; Code and App lanes separated |
-| LOGOS S10 (Child) | `19c90718262f563075a3e761d06787338da96cdb` | `BRAIN_MEMORY.md`, `MASTER_PROMPT.md`, `CHAT_TRANSFER_PROMPTS.md`, `CHAT_TRANSFER.md`, `README.md`, `MEMORY_INDEX.md`, `PROJECT_STATE.md`, `HANDOVER.md`, `00_WORK_STATUS.md`, `AGENTS.md`, `CHAT_RULES.md`, `CHANGELOG.md` | Three separate prompts/subchats; Code and App lanes separated |
+- Parent: one chat, two commands. Diskusi plans for every named repository and saves only Parent discussion state/checkpoint plus current status. Eksekusi implements one complete READY Parent package across exact named repository/path allowlists.
+- Child: three independent subchats. Diskusi can directly edit ordinary files and non-App/non-Firmware code, but not App/Firmware implementation source. Eksekusi Code owns CODE_EXECUTION_TASK. Eksekusi App owns APP_EXECUTION_TASK and must iteratively repair in-scope failures until acceptance or a genuine blocker.
+- Child executor prompts are sent as the complete single prompt only, with no separate command, task title or appended words. Diskusi may include additional context.
+- Every repository has a REPOSITORY_LOAD_MANIFEST.md; transfer prompts use recursive folder scopes instead of embedded project facts/source excerpts.
+- Parent-authorized Child paths do not require duplicate local task slots for those exact paths, but Child technical and stricter safety constraints remain binding.
+- Existing Child task readiness is preserved: JE Code/App slots remain NONE; LOGOS App remains READY only in APP_EXECUTION_TASK and is not consumed by this governance task.
 
-### Verified child validation
+### Changed-path allowlists
 
-| Child | Exact final SHA | Workflow | Result |
-|---|---|---|---|
-| JE X FYZ | `282aafb08994481c3952bc50672499323a59eb8b` | Run `46397775860`, job `141776081927` | SUCCESS — Python 3.12.3; 19/19 checker tests; 65 Markdown files; no broken local links or heading fragments |
-| LOGOS S10 | `19c90718262f563075a3e761d06787338da96cdb` | Run `46397240355`, job `141774258257` | SUCCESS — Python 3.12.3; 12/12 checker tests; 70 Markdown files; 76 inventory entries |
+- Parent Brain-Memory: MASTER_BRAIN.md, OPERATING_MODEL.md, CHAT_TRANSFER_PROMPT.md, REPOSITORY_LOAD_MANIFEST.md, DECISIONS/DECISION_LOG.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, README.md, MEMORY_INDEX.md, CHANGELOG.md.
+- JE X FYZ: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, MEMORY_INDEX.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, BRAIN_MEMORY.md, CHANGELOG.md.
+- LOGOS S10: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, MEMORY_INDEX.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, BRAIN_MEMORY.md, CHANGELOG.md.
 
-### Task slots and next action
+### Execution evidence
 
-| Repository / lane | Current state |
-|---|---|
-| JE `CODE_EXECUTION_TASK` | NONE — no Code task READY |
-| JE `APP_EXECUTION_TASK` | NONE — no App task READY |
-| LOGOS `CODE_EXECUTION_TASK` | NONE — no Code task READY |
-| LOGOS `APP_EXECUTION_TASK` | DRAFT — `LOGOS-APP-001` awaits App Template discussion; NOT READY |
-| Parent Brain task | NONE — no Parent work package READY |
+Exact repository commits, final read-backs, recursive tree checks, diff allowlists and validation results are recorded in the final closeout below and in PROJECTS/ADOPTION_MATRIX.md. No source or product implementation was altered.
 
-No local executor may consume the other lane's task slot. A task spanning Code and App must be split into linked packages with explicit dependencies and separate subchats. An explicitly authorized Parent package may cover exact cross-repository paths only; it does not absorb child-local product implementation into the Parent conversation.
+### Stop condition
 
-### Chat Stuck recovery disposition
-
-- Re-loaded the live Parent master policy, operating model, transfer starter, active checkpoint, work status and adoption matrix.
-- Re-fetched live main HEAD and recursive trees for Parent and both children; all three tree responses were complete and `truncated=false`.
-- Confirmed Parent has exactly Diskusi! and Eksekusi! in one chat; Child prompts remain local and separate.
-- Restored this completed topology-correction package as the active continuity checkpoint. No new work package was created or dispatched.
-- Current Parent workspace remains DISKUSI. Recovery does not switch modes or authorize execution.
-
-### Explicit non-actions
-
-- App/Firmware source and tests: NOT CHANGED.
-- Dependencies, lockfiles, workflow definitions, build scripts and GitHub settings: NOT CHANGED.
-- Plugin/tool installation, account connections, permission grants and paid scans: NONE.
-- Builds, releases, signing, flashing, ArduinoDroid, serial/device access, hardware loads and physical operation: NOT RUN / NOT PERFORMED.
-- Parent Documentation Validation: NOT RUN — no applicable Parent workflow was found in inspected records.
-
-Task state: COMPLETED. No next Parent task is READY.
+Satisfied only after all repositories are re-fetched, every changed file is read back, each diff matches its allowlist, existing Code/App task slots are preserved, and the adoption matrix reflects the final Child commits.
 
 <!-- ACTIVE_CHECKPOINT_END -->
 
-## Historical checkpoint — BRAIN-LOAD-002 — COMPLETED
-
-## BRAIN-LOAD-002 — LIVE FIRST LOAD + TWO-BODY ADOPTION RECONCILIATION
-
-| Field | Value |
-|---|---|
-| Task ID | BRAIN-LOAD-002 |
-| Status | COMPLETED — live Brain and both registered project bodies loaded; adoption, checkpoint, bug/tool registries and execution readiness reconciled |
-| Mode | DISKUSI |
-| Date | 2026-11-30 (Asia/Jakarta) |
-| Brain audit source HEAD | 25208e56e0240b01db5eef55c7eb37d2da10caf5 |
-| JE X FYZ audit source HEAD | f9e8d416d7fb8f4158eece53e93ee35533cee0c4 |
-| LOGOS S10 audit source HEAD | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9 |
-| Scope | Load canonical global Brain authority, operating model, indexes, sync protocol, project index/profiles, decisions/findings, shared bug/tool registries, standards, changelog, checkpoint/status and README; inspect both bodies' live README, master policy, active checkpoint, work status, memory index, project state, handover, Brain pointer and relevant tool/skill references |
-| Brain policy adoption comparison | Both bodies remain pinned to a4a96884bec9964010686cbc16d87afaac218c7e. Live Brain main is 25 commits ahead of that pin across 12 documentation/memory paths. Reviewed changes reconcile adoption status, navigation, profiles, templates, findings/checkpoint/changelog and metadata-only closeout handling. No change was found in MASTER_BRAIN.md, MEMORY_INDEX.md, BUGS/SHARED_BUG_REGISTER.md, TOOLS/TOOL_PLUGIN_REGISTRY.md or CORE/SHARED_ENGINEERING_STANDARDS.md. Existing adopted policy pin remains valid; no re-pin or project-body adoption commit is required for this load. |
-| JE X FYZ integration | BRAIN_MEMORY.md exists and pins a4a96884bec9964010686cbc16d87afaac218c7e; one continuing conversation; Diskusi! / Eksekusi!; one task gate. WP-AGENT-1 is COMPLETED; no next execution WP or Build App task is READY; product/hardware remains PAUSED — WAITING_FOR_HARDWARE. |
-| LOGOS S10 integration | BRAIN_MEMORY.md exists and pins a4a96884bec9964010686cbc16d87afaac218c7e; one continuing conversation; Diskusi! / Eksekusi!; one EXECUTION_TASK slot. LOGOS-REQ-003 remains REQUIREMENTS OPEN; LOGOS-APP-001 remains DRAFT / WAITING FOR APP TEMPLATE DISCUSSION; EXECUTION_TASK is NONE. |
-| Shared bug status | SHARED_BUG_REGISTER.md exists. No cross-project defect is confirmed in the active global register. JE OTA/security and LOGOS electrical/thermal/hydraulic issues remain project-local unless independent matching evidence establishes wider applicability. |
-| Tool/plugin status | TOOL_PLUGIN_REGISTRY.md exists. No GLOBAL_REQUIRED installation is pending. Ponytail 5.3.3 remains RECOMMENDED with installation NOT VERIFIED; Elephant-Goldfish Model 0.1.1 remains OPTIONAL and requires an available isolated local executor; Dart/Flutter tooling and Patrol/Alchemist remain project-local or NOT_APPLICABLE to the current LOGOS Kotlin/Compose stack. No installation/runtime success is claimed. |
-| Shared engineering baseline | Present; includes minimal-correct / anti-AI-slop, source-of-truth, evidence, risk-adaptive review, security, memory, checkpoint and read-back discipline. |
-| Project body changes | NONE — no JE X FYZ or LOGOS S10 repository was modified during this load audit. |
-| Protected exclusions | App/Firmware source, App/Firmware tests, dependency changes, workflows, builds, releases, signing, flashing, serial/device access, production and physical hardware operation. |
-| Verification | Live main revisions and required authority/checkpoint files were fetched. Brain memory updates for this audit were read-back verified. Existing project Documentation Validation evidence remains attached to its exact content SHAs; no new project CI run is claimed. |
-| Brain documentation CI | NOT RUN — no Brain-Memory documentation-validation workflow was found in the inspected canonical records/tree evidence. |
-| Recursive tree inventory | NOT RUN — this connector path did not provide a recursive tree listing during this audit; no claim of full-tree inventory or truncation check is made. |
-| Stop condition | SATISFIED — audit closed. No work package is READY. No subsequent project task was started. |
-
-### Loaded global Brain files
-
-- README.md
-- MASTER_BRAIN.md
-- OPERATING_MODEL.md
-- MEMORY_INDEX.md
-- SYNC_PROTOCOL.md
-- PROJECTS/INDEX.md, PROJECTS/JE_X_FYZ.md, PROJECTS/LOGOS_S10.md, PROJECTS/ADOPTION_MATRIX.md
-- DECISIONS/DECISION_LOG.md
-- DISCOVERIES/FINDINGS_LOG.md
-- BUGS/SHARED_BUG_REGISTER.md
-- TOOLS/TOOL_PLUGIN_REGISTRY.md
-- CORE/SHARED_ENGINEERING_STANDARDS.md
-- CHANGELOG.md, CHAT_TRANSFER.md and 00_WORK_STATUS.md
-
-### Loaded project-local authorities and references
-
-- JE X FYZ: README.md, MASTER_PROMPT.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md, BRAIN_MEMORY.md, CODEX_AGENT_TOOLING.md and THIRD_PARTY_NOTICES.md.
-- LOGOS S10: README.md, MASTER_PROMPT.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md, BRAIN_MEMORY.md and SKILLS_INDEX.md.
-- Current project status-only closeout commits and local Documentation Validation evidence were distinguished; no project source was executed or changed.
-
-### Adoption and task disposition
-
-- Both registered bodies are INTEGRATED with shared two-mode governance and explicit Brain pointers. The adopted policy pin remains a4a96884bec9964010686cbc16d87afaac218c7e; this audit found no changes to reusable core standards or shared bug/tool registries requiring a new project adoption.
-- No confirmed cross-project bug or new GLOBAL_REQUIRED tool was identified.
-- JE next action remains owner confirmation that physical hardware is available, followed by a Diskusi hardware test plan.
-- LOGOS next action remains Diskusi requirements discovery and the App Template discussion. LOGOS-APP-001 must remain DRAFT until the owner completes that discussion and a new complete execution task is published.
-- No next bounded global work package is READY. Future work must be scoped from the next live main/checkpoint; do not revive completed documentation tidy tasks.
-
-
-
-## Historical checkpoint — BRAIN-DOC-ALIGN-001 — COMPLETED
-
-# Brain-Memory Active Checkpoint
-
-## BRAIN-DOC-ALIGN-001 — CROSS-REPOSITORY DOCUMENTATION TIDY
-
-| Field | Value |
-|---|---|
-| Task ID | BRAIN-DOC-ALIGN-001 |
-| Status | COMPLETED — key documentation, navigation, copy-ready prompts, handover and current-state records aligned across all registered bodies |
-| Mode | DISKUSI |
-| Date | 2026-11-30 (Asia/Jakarta) |
-| Scope | Brain-Memory, JE X FYZ and LOGOS S10 owner-facing documentation and operating records |
-| Brain source HEAD | ec5913fc8fd0e94832fc07befcc0b040fab05718 |
-| JE X FYZ source HEAD | 2e3b538e18dba5726e4e9686748fdd19a416daff |
-| LOGOS S10 source HEAD | 687eecbb38845917f1aa707d3a16166490e6158d |
-| Brain result commit before closeout metadata | 331f9aef077870b69e50e980e30b8b5270f8b6c6, followed by audit/finding closeout commits recorded in Brain history |
-| JE X FYZ documentation validation commit | d2f14dd573821d15a7e16066be133a301544167d |
-| LOGOS S10 documentation validation commit | b501ea140d90ef805b3703ea9c8e9e048222838e |
-| JE X FYZ status-only closeout commit | f9e8d416d7fb8f4158eece53e93ee35533cee0c4 — 00_WORK_STATUS.md only; Documentation Validation path filter excludes it |
-| LOGOS S10 status-only closeout commit | 80b5d1289cdc58c9d65799b103f2350d26e9a0b9 — 00_WORK_STATUS.md only; Documentation Validation path filter excludes it |
-| Allowed paths changed | Markdown documentation, prompts, templates, README, project state, handover, adoption/finding/checkpoint/status/changelog files only |
-| Explicit exclusions | App source, Firmware source, application/firmware tests, dependencies, lockfiles, executable configuration, workflows, assets, builds, releases, signing, flashing, serial/device access, production and physical hardware |
-| Source protection | No App/Firmware source paths changed; no device or physical operation performed |
-| Brain read-back | Exact read-back verified for all Brain files written in this task |
-| JE validation | SUCCESS — run 46312822004 / job 141502871327, exact SHA d2f14dd573821d15a7e16066be133a301544167d; Python 3.12.3; 19/19 tests; 65 tracked Markdown files, no broken links/fragments |
-| LOGOS validation | SUCCESS — run 46312828458 / job 141502891460, exact SHA b501ea140d90ef805b3703ea9c8e9e048222838e; Python 3.12.3; 12/12 tests; 70 Markdown files; 76 tracked files matched inventory |
-| Brain CI | NOT RUN — Brain-Memory has no documentation-validation workflow in the inspected repository tree; changed links were checked against the live recursive file tree |
-| Stop condition | SATISFIED — task closed, no subsequent work package marked READY |
-
-### Files aligned
-
-**Brain-Memory**
-- README.md — navigation, project matrix and copy-ready mode command blocks.
-- OPERATING_MODEL.md — replaced stale pre-adoption workspace wording with verified two-body adoption.
-- CHAT_TRANSFER_PROMPT.md — wrapped the entire starter in one copy-ready text block.
-- TEMPLATES/KNOWLEDGE_RECORD_TEMPLATE.md — converted record identity, provenance, applicability, impact and closure to tables.
-- PROJECTS/ADOPTION_MATRIX.md — recorded current documentation-maintenance commits and exact-SHA validation evidence.
-- DISCOVERIES/FINDINGS_LOG.md — closed findings 007/008 and recorded/resolved finding 009.
-- CHAT_TRANSFER.md, 00_WORK_STATUS.md and CHANGELOG.md — this task's durable closeout.
-
-**JE X FYZ**
-- README.md — added standalone copy-ready mode commands and clarified documentation-validation scope.
-- HANDOVER.md — table-based current disposition, validated evidence and hardware hold; removed volatile current-HEAD claim.
-- PROJECT_STATE.md — replaced active three-workspace wording with the two-mode model, one task route and Brain ownership summary.
-
-**LOGOS S10**
-- README.md — copy-ready mode commands and a table explaining documentation-validation coverage/limits.
-- HANDOVER.md — compact requirements/safety status tables, accurate validated revision, current open inputs and copy-ready Diskusi! command.
-- MASTER_PROMPT.md — corrected stale three-starter/Prompt 2/Prompt 3 instructions to one starter and two modes.
-- PROJECT_STATE.md — corrected inventory count, documentation validation evidence, App task dispatch state, current requirements inputs and adoption record.
-
-### Resolved documentation findings
-
-- FIND-BRAIN-007 — both handovers no longer publish stale branch HEAD values; they identify the validated content SHA and require a live branch fetch before any new work.
-- FIND-BRAIN-008 — JE PROJECT_STATE.md now reflects one continuing conversation and current task routing.
-- FIND-BRAIN-009 — LOGOS MASTER_PROMPT.md now describes one copy-ready starter, not three retired starters.
-
-### Invariants retained
-
-- Both project BRAIN_MEMORY.md pointers remain pinned to the adopted policy revision a4a96884bec9964010686cbc16d87afaac218c7e; this tidy pass changed presentation/current-state accuracy, not global engineering policy.
-- JE product and hardware hold remain unchanged.
-- LOGOS-REQ-003 remains requirements-open; LOGOS-APP-001 remains DRAFT / WAITING FOR APP TEMPLATE DISCUSSION; EXECUTION_TASK remains NONE.
-- Project-local hardware, electrical, thermal, firmware and release evidence remains authoritative.
-- No automatic synchronization, plugin installation, App/Firmware build or physical validation is claimed.
-
-### Remaining execution state
-
-No task is READY. Any future App/Firmware implementation must be defined in the target project's local checkpoint and explicitly authorized with Eksekusi!.
-
-## Historical checkpoint — BRAIN-LOAD-001 — COMPLETED
-
-First live load of Brain-Memory and both registered project bodies, with global adoption audit and findings FIND-BRAIN-007/008. Its outcome was carried forward into BRAIN-DOC-ALIGN-001.
-
-## Historical checkpoint — BRAIN-SHARED-001 — COMPLETED
-
-Initial shared Brain foundation and adoption of the first pinned global policy revision in JE X FYZ and LOGOS S10. Exact adoption commits and validation evidence remain in PROJECTS/ADOPTION_MATRIX.md.

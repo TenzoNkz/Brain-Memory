@@ -9,7 +9,7 @@ This file assigns one canonical owner to each category of global knowledge.
 | [README.md](README.md) | Entry point and current integration status. |
 | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Global authority, evidence, quality and memory rules. |
 | [OPERATING_MODEL.md](OPERATING_MODEL.md) | Only two modes in one conversation: Diskusi! and Eksekusi!. |
-| [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Single copy-ready starter for the Brain-Memory conversation. |
+| [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Stable Parent starter prompt that loads current files through the manifest. |\n| [REPOSITORY_LOAD_MANIFEST.md](REPOSITORY_LOAD_MANIFEST.md) | Canonical recursive path map for Parent and registered Child context loading. |
 | [CHAT_TRANSFER.md](CHAT_TRANSFER.md) | One active bounded Brain task. |
 | [00_WORK_STATUS.md](00_WORK_STATUS.md) | Current interaction/work/external-operation status. |
 | [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md) | Cross-repository adoption, pinning and contribution rules. |
