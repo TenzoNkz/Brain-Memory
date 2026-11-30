@@ -47,3 +47,15 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - Decision: Treat synchronization as explicit and commit-pinned until a synchronization mechanism is implemented and verified.
 - Rationale: Updating Brain-Memory does not, by itself, modify other GitHub repositories.
 - Consequence: Never claim JE X FYZ, LOGOS S10 or a future repository has adopted a Brain update until the local pointer/policy change is committed and read-back verified.
+
+
+## DEC-BRAIN-007 — Parent Brain with mandatory shared intelligence across all child repositories
+
+- Date: 2026-11-30 (Asia/Jakarta)
+- Status: OWNER-DECIDED
+- Decision: Brain-Memory is the Parent Repository and canonical Shared Brain. JE X FYZ, LOGOS S10 and every future registered project are Child Repositories. Brain owns global governance, reusable knowledge, shared bug/tool/skill intelligence, common standards and cross-repository task coordination.
+- Decision: Every child must contribute reusable bugs, root causes, solutions, skills, tool/plugin discoveries and process improvements upward to Brain. Brain must assess applicability across all registered children and distribute every applicable global lesson downward through coordinated, verified adoption.
+- Decision: Compatible children must have equal access to the same applicable global intelligence. No child may silently opt out of or remain behind on an applicable global policy or shared finding. A child must report evidence-backed incompatibilities or blockers to Brain for central review.
+- Decision: One parent work package in the Brain active checkpoint may authorize exact, enumerated documentation or implementation paths across multiple named child repositories; it is the single task authority for those exact paths. Local project facts, stricter safety requirements, current evidence and unlisted task scopes remain protected and must be reconciled.
+- Rationale: Shared intelligence must improve the entire repository family, not only the repository where a lesson was discovered. The target is equal access to applicable global knowledge, not identical product code or technology.
+- Operational boundary: Git repositories remain separate. Propagation is mandatory but commit-based and explicitly verified until tested automation exists. The owner remains the ultimate authority; no child is considered adopted or synchronized until its own change, pointer, read-back and validation evidence are recorded.
