@@ -4,11 +4,11 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | COMPLETED — Parent Eksekusi BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-04 closeout |
-| Work status | COMPLETED — LOGOS structure rebuild, App reset, canonical navigation, exact-SHA documentation validation and READY Code Full handoff verified |
-| Workspace | EKSEKUSI |
-| Conversation prompt counter | PROMPT 2/10 — NORMAL |
-| Task | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-04 |
+| Session status | IN PROGRESS — Parent Eksekusi Full BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 |
+| Work status | IN PROGRESS — repairing LOGOS GitHub-first Flutter bootstrap, App source CI and issue-triggered Android build pipeline |
+| Workspace | EKSEKUSI FULL |
+| Conversation prompt counter | PROMPT 6/10 — NORMAL |
+| Task | BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 |
 | Parent main before closeout write | 59a27414773785caa87a5b445b6614f3608b742c; recursive tree 38 entries; truncated=false |
 | Parent policy content pin | 1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c; global policy and registry sources were read from live Parent main |
 | JE X FYZ | main c139c51b609466a9cc2cff4cb1da8162c623094d; 209 entries; truncated=false; CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; PAUSED — WAITING_FOR_HARDWARE; read-only |
@@ -117,3 +117,17 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - No App/Firmware implementation, dependencies, tests, hardware, build/release, signing or physical operation changed/performed.
 - Next: wait for the active LOGOS task closeout before migrating Child governance/product paths. The global architecture task remains IN_PROGRESS.
 - Parent counter: PROMPT 6/10 — NORMAL.
+
+
+## BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 — execution snapshot — 2026-12-01
+
+- Owner direction: make LOGOS execute Flutter bootstrap, source validation and Android APK build through GitHub Actions rather than requiring internet access from the Work container.
+- Parent main before package publication: `7fad51a23f164ef3820f960ef9f1610228a600f1`; Parent tree complete, 38 entries, `truncated=false`.
+- Parent READY package/checkpoint commit: `7fad51a23f164ef3820f960ef9f1610228a600f1`; active package is in `brain/operations/CHAT_TRANSFER.md` markers.
+- LOGOS source baseline: `9cadc832d557274bc17b2fd84b40d9fa5473e760`; complete recursive tree 134 entries, `truncated=false`; `app/` absent.
+- Authorized LOGOS paths: add `.github/workflows/code-full-bootstrap.yml` and `.github/workflows/app-code-validation.yml`; modify `.github/workflows/app-validation.yml`, `.github/workflows/documentation-validation.yml`, the active checkpoint, transfer starters, status, load manifest, repository guide, tracked-file inventory and changelog.
+- Execution objective: hosted-runner Flutter 3.50.1/Dart 3.14.0 setup; owner/SHA-guarded bootstrap issue; Pub 1.11.1 reachability; separate push/PR source quality CI; exact-SHA issue-triggered Build App; debug APK artifact + SHA-256.
+- Validation pending: final LOGOS Documentation Validation; bootstrap runner verification in `MODE=verify` with no source commit and `app/` remaining absent.
+- LOGOS Code Full task remains `READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; it will use the verified GitHub Actions bootstrap and GitHub repository writes. `BUILD_APP_TASK = NONE`.
+- JE X FYZ is read-only. No App/Firmware implementation source, physical operation, signing or production release is authorized by this infrastructure package.
+- Parent prompt counter: `PROMPT 6/10 — NORMAL`.
