@@ -13,6 +13,7 @@ It stores reusable engineering standards, cross-project bug intelligence, tool/p
 | Need | Open this file | Purpose |
 |---|---|---|
 | Global authority | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Authority order, evidence, anti-slop and memory rules |
+| Repository architecture | [REPOSITORY_ARCHITECTURE_STANDARD.md](docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md) | Canonical Parent/Child directory, file-ownership, naming and migration contract |
 | Two-mode operation | [OPERATING_MODEL.md](OPERATING_MODEL.md) | Diskusi! and Eksekusi! in one continuing conversation |
 | Prompt budget | [MASTER_BRAIN.md](MASTER_BRAIN.md) and [OPERATING_MODEL.md](OPERATING_MODEL.md) | Maximum 10 user prompts per conversation; prompt 8 warning, 9 transfer, 10 closeout |
 | Start this Brain conversation | [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Stable Parent starter prompt |\n| Load current repository files | [REPOSITORY_LOAD_MANIFEST.md](REPOSITORY_LOAD_MANIFEST.md) | Recursive folder/file loading map |
@@ -48,7 +49,7 @@ Parent Diskusi! may write only the Parent discussion/save-state section and curr
 | JE X FYZ / JE Cooler | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | Flutter App, ESP32-C3 Firmware, BLE/P1, OTA, product and release evidence |
 | LOGOS S10 | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | ESP32-S3, Peltier, power, thermal, coolant, safety, App and Firmware evidence |
 
-New repositories are registered only after their canonical repository, branch and purpose are explicitly confirmed by the owner.
+New repositories are registered only after their canonical repository, branch and purpose are explicitly confirmed by the owner. All registered repositories adopt the common path and ownership contract in [REPOSITORY_ARCHITECTURE_STANDARD.md](docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md) through separate verified commits; no automatic cross-repository sync is assumed.
 
 ## Shared intelligence registries
 

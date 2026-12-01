@@ -11,6 +11,7 @@ This file is the stable path map for loading the current repository. Transfer pr
 6. This manifest defines where to load, not what a file means. Policy, requirements, source, safety, tests and task state remain in their canonical files.
 
 ## Parent Brain — always load
+- Canonical structural and path policy: docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md.
 - Root authority and continuity: README.md, MASTER_BRAIN.md, OPERATING_MODEL.md, MEMORY_INDEX.md, SYNC_PROTOCOL.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md and CHANGELOG.md.
 - Registry trees, recursively and in full: BUGS/**, CORE/**, DECISIONS/**, DISCOVERIES/**, PROJECTS/**, TEMPLATES/** and TOOLS/**.
 - Discover every registered Child from PROJECTS/INDEX.md; do not rely on a hard-coded chat summary.
@@ -21,6 +22,7 @@ Always load the Parent Brain set above. For cross-repository work, load each aff
 Diskusi is planning-only. It may update only text between the PARENT_DISKUSI_STATE_START and PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. It may not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent/Child file. It must not modify any other Parent file or any Child Repository file.
 
 ## Parent Eksekusi! load scope
+Load the active READY Parent package and its exact per-repository allowlists. For architecture work, also load docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md and the current recursive trees for every named repository.
 Load all Parent files and registry trees relevant to the READY parent package. For every named Child, load that Child's manifest and recursively load the complete folders that own the allowlisted paths, plus connected callers, tests, configuration and safety/requirements records. A Parent package may span multiple repositories and may include Child App/Firmware implementation only when exact paths and operations are explicitly listed and the Child's stricter local requirements and safety controls remain satisfied.
 
 ## Authorization rule

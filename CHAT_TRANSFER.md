@@ -50,7 +50,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Owner direction | OWNER-REQUESTED — 2026-12-01: reorganize every folder/file and the full operating method across Parent Brain-Memory and both registered Children. The result must be exceptionally tidy, predictable and consistent, with one shared route and one purpose for every file. |
 | Discussion result | Full repository inventory and role-based architecture design completed; target tree, canonical file ownership, per-file move mapping, naming, validation and guarded migration sequence refined. |
 | Package | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Package status | DRAFT — design and mapping are ready for a final source-reference audit and a bounded Parent Eksekusi package. No repository path has been moved or deleted. |
+| Package status | IN_PROGRESS — Parent Phase 01 architecture authority is being executed. Legacy directory moves and Child adoption remain separate gated phases. |
 | Parent reviewed HEAD | a2178bc3e16829750b867f12079faf54a2eba989; recursive tree 27 entries; truncated=false |
 | JE X FYZ reviewed HEAD | abdb5930b975b75c427f0503d10e670c02f6da3c; recursive tree 209 entries; truncated=false |
 | LOGOS S10 latest reviewed HEAD | 2f916c4048021a84142e72348d459dc7d1e4b7ef; recursive tree 173 entries; truncated=false |
@@ -412,3 +412,20 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 
 <!-- ACTIVE_CHECKPOINT_END -->
 
+
+
+## Parent Eksekusi Package — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-01
+
+| Field | Value |
+|---|---|
+| Status | READY — owner command `Eksekusi!` authorizes this bounded Parent-only phase |
+| Base | `main` at `e7ad46c82c035b40c62238e7e64fdb88169e7be9` |
+| Objective | Publish the authoritative architecture and Child transfer contract before directory relocation |
+| Add | `AGENTS.md`; `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` |
+| Modify | `README.md`; `DECISIONS/DECISION_LOG.md`; `REPOSITORY_LOAD_MANIFEST.md`; `CHANGELOG.md`; `CHAT_TRANSFER.md`; `00_WORK_STATUS.md` |
+| Child repositories | NONE in Phase 01 |
+| Exclusions | All App/Firmware source, App-owned tests, dependencies, assets, workflows, builds, signing, releases, flashing, device/serial access, GPIO/load actuation and physical work |
+| Acceptance | Architecture standard present; DEC-BRAIN-013/014 present; README and manifest linked; checkpoint/status/changelog reconciled; only the eight exact allowlisted paths changed; exact read-back succeeds |
+| Recovery | The phase is documentation-only. Revert by restoring the base tree if any out-of-scope path changes; never force-push. |
+
+Execution outcome: PENDING at package creation. The resulting commit and read-back determine completion.

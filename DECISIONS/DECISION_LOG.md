@@ -108,3 +108,25 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - **Uncertainty:** If count cannot be recovered, report UNVERIFIED rather than inventing it.
 - **Purpose and limitation:** Reduce uncontrolled context growth and prompt timely transfer. This is a workflow convention, not a platform-enforced limit or guarantee against lag, stalls or app force-close.
 - **Scope:** Applies to Brain-Memory and all currently/future registered Child repositories without changing their distinct conversation topology, task slots, authorization or safety boundaries.
+
+
+## DEC-BRAIN-013 — One canonical Parent–Child repository architecture — 2026-12-01
+
+- **Status:** OWNER-DECIDED.
+- **Decision:** Brain-Memory and all registered Children use one shared root-purpose contract, a common relative `brain/` governance spine, and matching role-based paths for documentation, App, Firmware, hardware, tests, scripts, evidence, archives, skills and workflows.
+- **Decision:** Each file has one canonical owner and purpose. Root directories remain clean navigators; no duplicate active authorities, orphan files, empty scaffolding or loose technical notes are retained after migration.
+- **Decision:** Parent-only global registries live under the Parent governance tree. Children link to those registries and retain local product requirements, implementation, safety and evidence without copying global records.
+- **Decision:** Both Child Flutter packages live entirely under `app/`. Firmware source deliverables are single `.ino` sketches intended for manual owner compilation in ArduinoDroid. Builds remain CI artifacts; evidence records provenance and checksums.
+- **Migration:** Apply the authoritative standard in `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` through bounded, reversible, exact-SHA phases. Preserve archives and active task allowlists. A repository is not adopted until its own move, reference updates, validation, read-back and Parent adoption record are complete.
+- **Boundary:** Structural consistency does not authorize changes to product behavior, requirements, UI, dependencies, hardware, safety, release, signing, flashing or physical operations.
+
+## DEC-BRAIN-014 — Mandatory Child App/Firmware implementation transfer sequence — 2026-12-01
+
+- **Status:** OWNER-DECIDED.
+- **Decision:** New Child App/Firmware implementation work follows `Diskusi! → Eksekusi Code Full! → Eksekusi Build App!`.
+- **Diskusi!:** May directly edit in-scope ordinary repository files and non-App/non-Firmware implementation code. It must not change App or Firmware implementation source or App-owned implementation/verification code.
+- **Eksekusi Code Full!:** Owns the approved App implementation and Firmware `.ino` source package, consumes only `CODE_WORK_PACKAGE`, performs source-level validation and closes the exact-SHA implementation before issuing a build task.
+- **Eksekusi Build App!:** Starts only after successful Code Full closeout, consumes only `BUILD_APP_TASK`, executes the actual App build/QC, and repairs fixable App-only failures within its explicit allowlist until acceptance passes or a genuine owner-only/out-of-scope blocker is recorded.
+- **Firmware:** The owner manually compiles the delivered `.ino` file in ArduinoDroid. ChatGPT cannot claim ArduinoDroid compilation, flashing or physical verification without owner-provided evidence.
+- **Legacy in-flight work:** Any task already in progress before this decision remains in its original conversation and allowlist. It must not be cancelled, reset, duplicated or re-scoped by adoption of this sequence.
+- **Handoff:** Every transfer includes repository/branch, task ID, exact source SHA, task-slot state, changed-path allowlist, completed/remaining work, validation/evidence, limitations and one next action.
