@@ -1,6 +1,6 @@
 # Cross-Repository Brain Adoption Matrix
 
-Last reconciled: 2026-11-30 (Asia/Jakarta).
+Last reconciled: 2026-12-01 (Asia/Jakarta).
 
 ## Historical baseline — original Shared Brain adoption
 
@@ -288,3 +288,24 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 - Parent current conversation count at implementation closeout: `PROMPT 2/10`. Child counters are independent and are not inferred from repository status.
 - This is a workflow/context-management convention, not a platform-enforced quota or guarantee against client lag, stalls or force-close.
 - No App/Firmware source, product tests, dependencies, assets, workflow definitions, build/release configuration or physical operation changed. The separate JE firmware artifact repository is outside the registered Child matrix and was not modified.
+
+
+## Latest Parent architecture and Child transfer adoption — 2026-12-01
+
+Parent architecture decision: **DEC-BRAIN-013** (one canonical Parent–Child repository architecture) and **DEC-BRAIN-014** (mandatory new Child transfer sequence). The architecture/policy authority commit is `ecc80aa5c8d7c18644fb61c485de17e180ba7b86`. The table below supersedes earlier historical snapshots of Child execution ownership; prior records remain historical evidence.
+
+| Body | Current main HEAD | Adopted Parent policy | Current task slots / exceptions | Exact-SHA Documentation Validation | Adoption result |
+|---|---|---|---|---|---|
+| Brain-Memory | `7a62f4023d6a5a286fcfe9952e1460d872db2402` (Phase 02 status before this matrix closeout) | `ecc80aa5c8d7c18644fb61c485de17e180ba7b86` | Parent Diskusi/Eksekusi; architecture package in progress | NOT RUN — Parent has no applicable Documentation Validation workflow | Parent authority published; cross-repository migration continues |
+| JE X FYZ — [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | `12d42557b0ffc07aab826705a4de2c6bed75cea2` | `ecc80aa5c8d7c18644fb61c485de17e180ba7b86` | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE | SUCCESS — [run 46576102227](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46576102227), job `142398869824`; 19/19 checker tests; 66 tracked Markdown files; no broken local links/fragments | ADOPTED — role, starter, checkpoint and load-manifest policy read back |
+| LOGOS S10 — [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | `31afc488487626033e95352a079acec61a9e626e` | `ecc80aa5c8d7c18644fb61c485de17e180ba7b86` | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001 in its original Build App conversation; legacy task explicitly grandfathered | SUCCESS — [run 46576789896](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46576789896), job `142401176115`; 25/25 checker tests; task-slot validator passed; 71 tracked Markdown files; inventory 112 tracked files | ADOPTED — role, starter, checkpoint, manifest and both task templates read back |
+
+### Verified execution contract
+
+- Diskusi directly maintains eligible ordinary repository files and non-App/non-Firmware implementation files. App/Firmware implementation source and App-owned implementation/verification code remain protected.
+- Code Full owns approved App implementation and Firmware source implementation. Firmware deliverable is one .ino sketch for owner-manual ArduinoDroid compilation; no ChatGPT compile/flash/physical test is claimed.
+- After successful exact-SHA Code Full closeout, Code Full issues BUILD_APP_TASK for App formatter/analyzer/tests/build/QC and minimum App-only repairs explicitly listed as repair-allowed.
+- Build App repeats repair and verification/build until acceptance or a genuine owner-only/out-of-scope blocker.
+- LOGOS-FLUTTER-001 is the sole grandfathered exception: its exact task packet is byte-identical to the pre-adoption version (13,966 characters); it remains IN_PROGRESS in its original Build App conversation. Its app/** and .github/workflows/flutter-android.yml paths were not changed.
+- JE Code/App slots remain NONE and the hardware/product hold was preserved.
+- Both Child recursive trees remained complete (JE 209 entries; LOGOS 173 entries; truncated=false). Only governance/transfer/navigation/template files changed in Phase 02. No App/Firmware source, dependencies, product tests, assets, workflows, build artifacts, release, signing or physical operation changed/performed.
