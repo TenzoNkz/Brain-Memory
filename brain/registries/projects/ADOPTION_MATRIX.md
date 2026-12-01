@@ -309,3 +309,19 @@ Parent architecture decision: **DEC-BRAIN-013** (one canonical Parent–Child re
 - LOGOS-FLUTTER-001 is the sole grandfathered exception: its exact task packet is byte-identical to the pre-adoption version (13,966 characters); it remains IN_PROGRESS in its original Build App conversation. Its app/** and .github/workflows/flutter-android.yml paths were not changed.
 - JE Code/App slots remain NONE and the hardware/product hold was preserved.
 - Both Child recursive trees remained complete (JE 209 entries; LOGOS 173 entries; truncated=false). Only governance/transfer/navigation/template files changed in Phase 02. No App/Firmware source, dependencies, product tests, assets, workflows, build artifacts, release, signing or physical operation changed/performed.
+
+
+## Parent canonical brain/ path adoption — PHASE-03 — 2026-12-01
+
+| Body | Canonical Brain content pin | Child pointer / current head | Exact-SHA Documentation Validation | Result |
+|---|---|---|---|---|
+| Brain-Memory | `1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c` | Parent migration content; tree 38 entries, complete | NOT RUN — no Parent Documentation Validation workflow exists | ADOPTED — 19 old governance paths removed; 20 canonical `brain/` destinations created; root has README.md and AGENTS.md only |
+| JE X FYZ — [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | `1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c` | `c139c51b609466a9cc2cff4cb1da8162c623094d` | SUCCESS — [run 46578179563](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/46578179563), job `142405821239` | ADOPTED — Parent pin and canonical links updated; task slots remain NONE; hardware/product hold unchanged |
+| LOGOS S10 — [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | `1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c` | `e39fe7655743f699782c6d55d93549fce02e25eb` | SUCCESS — [run 46578203138](https://github.com/TenzoNkz/Logos-S10-App/actions/runs/46578203138), job `142405902681` | ADOPTED — Parent pin and canonical links updated; LOGOS-FLUTTER-001 remains IN_PROGRESS in its original Build App chat |
+
+### PHASE-03 preserved boundaries
+
+- LOGOS-FLUTTER-001 task packet was not edited; only the Child `BRAIN_MEMORY.md` Parent pointer was updated. Its `app/**` and `.github/workflows/flutter-android.yml` remain untouched.
+- JE CODE_WORK_PACKAGE and BUILD_APP_TASK remain NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE.
+- No App/Firmware source, App-owned implementation tests, dependencies, assets, hardware, workflow, build, release, signing or physical operation changed/performed.
+- Parent Documentation Validation remains NOT RUN. Child Documentation Validation results above are exact-SHA CI evidence.
