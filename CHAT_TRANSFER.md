@@ -274,7 +274,7 @@ All repositories follow one lifecycle and reporting contract:
 1. LOAD — fetch live main and complete recursive tree; load manifest, master policy, current status, checkpoint, slots, memory index and role-specific folder contents.
 2. CLASSIFY — identify Parent/Child role, subchat, scope, canonical document owner and whether work is governance, documentation, App, Firmware, hardware, evidence or release.
 3. DISCUSS/PLAN — inspect before proposing; define package ID, objective, base SHA, exact path operations, exclusions, dependencies, invariants, risks, acceptance, validation, recovery and stop conditions.
-4. DISPATCH — Parent Eksekusi consumes only a READY Parent package; Child Code Full consumes only CODE_WORK_PACKAGE; Child Build App consumes only BUILD_APP_TASK. Diskusi never starts an executor.
+4. DISPATCH — Parent Eksekusi consumes only a READY Parent package. In each Child, Diskusi may directly maintain in-scope non-implementation files but cannot edit App/Firmware implementation source; approved App and Firmware source work goes to Eksekusi Code Full; only after Code Full closes successfully is the App build task handed to Eksekusi Build App. Build App may make bounded App-only repairs required to achieve a successful build. Diskusi does not execute either task lane.
 5. EXECUTE — re-fetch branch and target SHAs, serialize writes, move/update references in dependency order and migrate one bounded phase at a time.
 6. VALIDATE — same checker interfaces, different project pins; run links/fragments, inventory, task slots, unit tests, app build/QC and Firmware checks that genuinely apply.
 7. REVIEW — inspect full diff, allowlisted paths, move detection, broken links/imports/workflow references, duplicate source-of-truth and recursive tree.
@@ -334,6 +334,53 @@ Hard barriers:
 LOGOS BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001 in the original Build App conversation. It has moved Flutter source into app/, generated the Android runner/lockfile and dispatched exact-SHA workflow validation; latest reviewed commit: 2f916c4048021a84142e72348d459dc7d1e4b7ef. Continue that original executor through acceptance and closeout. Do not start architecture migration against the same paths.
 
 After closeout, re-fetch live trees/status and finish a per-file reference ledger for all three repositories. Then split this DRAFT design into bounded Parent Eksekusi phases with exact base SHA, exact MOVE/ADD/MODIFY/DELETE allowlists, validation, rollback and stop conditions.
+
+
+### 12. Owner-confirmed Child chat-transfer and execution contract — 2026-12-01
+
+This section records the clarified owner instruction and governs the future Child task lifecycle. It supersedes any inconsistent older Child role summary in this active architecture draft. Parent Diskusi's own write boundary remains unchanged: this active Parent save-state region and the current snapshot in 00_WORK_STATUS.md only.
+
+#### A. Diskusi! — design, documentation and non-implementation maintenance
+
+- Purpose: discuss and design changes, define requirements and acceptance criteria, review architecture, and prepare bounded work packages.
+- Diskusi is allowed to directly create, edit, move or organize any in-scope repository files that are not App or Firmware implementation source. This includes notes, documentation, product/engineering records, indexes, inventories, task packets, manifests, changelogs, workflow/documentation metadata and other non-implementation files.
+- Diskusi must not write, patch, refactor, generate or otherwise alter executable App implementation code, App test code that is part of the implementation/verification package, or Firmware implementation code. Those changes belong to Eksekusi Code Full! under an approved package.
+- "Can edit non-code files" is not blanket authority for destructive or unbounded work: every change still needs a clear scope, canonical destination, reference update, review and read-back. Preserve active task allowlists and all safety/product constraints.
+- Diskusi can prepare and approve the next work package, but does not perform App/Firmware implementation or claim that a build/compile succeeded.
+
+#### B. Eksekusi Code Full! — approved App and Firmware implementation
+
+- Purpose: implement the approved App and Firmware code package. It is the primary owner of App implementation and Firmware source creation/change.
+- It consumes only a READY CODE_WORK_PACKAGE with an exact base SHA, explicit file allowlist, requirements, exclusions, dependencies, acceptance criteria, validation and recovery/stop conditions.
+- It completes the approved App source changes and Firmware source changes in that package, runs applicable source-level checks, reviews the diff and reads back the final files. It must not silently add unapproved features or change product requirements.
+- Firmware deliverable is a single Arduino sketch source file with the .ino extension. The primary file and sketch directory use the same basename, for example firmware/sketches/SketchName/SketchName.ino. Do not deliver compiled firmware binaries or split the implementation into additional .cpp/.h source deliverables unless the owner explicitly changes this rule.
+- Firmware is intended for the owner to compile manually in ArduinoDroid. The executor may perform source inspection and any available non-device checks, but must label ArduinoDroid compilation as OWNER-MANUAL / NOT VERIFIED until the owner supplies the result. Never claim a manual compile, flash or device test was performed by ChatGPT.
+- Code Full closes only when the approved implementation package is complete, its own applicable checks pass, the exact final SHA is recorded, and the handoff package for App build is ready. It does not claim a successful Android APK build unless that build was actually performed and evidenced.
+
+#### C. Eksekusi Build App! — build, diagnose and App-only repair to success
+
+- Purpose: run the actual App build and verification commands until the requested App build succeeds.
+- It starts only after the preceding Code Full implementation has been closed successfully and a READY BUILD_APP_TASK has been issued. The task identifies the exact source SHA, target variant, commands, required checks, allowed repair paths and expected artifact.
+- It runs the real toolchain commands, diagnoses failures, fixes App code/build issues within the BUILD_APP_TASK allowlist, and repeats the relevant checks/build until successful. It must not stop at merely reporting an error that it can safely repair within the approved scope.
+- Repair authority is limited to the App and the minimum changes necessary to achieve the requested successful build while preserving approved requirements, UX, behavior, architecture, security and dependency constraints. It cannot edit Firmware source or perform firmware compilation, flashing, serial/device or hardware operations.
+- If the failure requires an unapproved requirement/architecture change, owner-only secret/signing/account action, unavailable external service, physical device, or a change outside the task allowlist, it records a precise blocker rather than disguising the failure or expanding scope.
+- Build success requires the actual requested build command to exit successfully, the expected artifact to exist and be readable, applicable formatter/analyzer/tests to pass, exact commit SHA and artifact checksum/provenance to be recorded, and the evidence to be read back. "Command attempted" is not "build succeeded".
+
+#### D. Mandatory transfer sequence and handoff payload
+
+For every new Child App/Firmware implementation request, use this order:
+
+1. Diskusi! → agree the design and create READY CODE_WORK_PACKAGE.
+2. Eksekusi Code Full! → implement approved App and .ino Firmware source; complete source-level checks and close the exact-SHA implementation.
+3. Eksekusi Code Full! → publish READY BUILD_APP_TASK only after successful Code Full closeout. Include source SHA, target build variant, exact commands/checks, app-only repair allowlist, artifact acceptance and stop conditions.
+4. Eksekusi Build App! → build, diagnose and self-repair in-scope App failures until the requested build acceptance is met; then publish exact-SHA closeout evidence.
+5. Owner → manually compile the delivered .ino in ArduinoDroid and provide the result when Firmware compile confirmation is required. This owner operation is separate from the App build lane.
+
+Every handoff must state: repository and branch; task/package ID; source/base SHA; current task-slot state; exact completed work; exact remaining work; changed-path allowlist; validation run and result; artifact/evidence references; known limitations; and the receiving chat's single next action. The sender must not imply that a task is complete merely because a prompt or transfer was written.
+
+#### E. Existing in-flight work — non-disruption exception
+
+LOGOS-FLUTTER-001 was already IN_PROGRESS in its original Eksekusi Build App! conversation before this owner clarification was recorded. Do not cancel, rewind, re-scope or duplicate that active task. Let that exact task finish under its existing allowlist and acceptance contract. Apply the clarified Diskusi → Code Full → Build App sequence to new work packages after the existing task closes.
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
