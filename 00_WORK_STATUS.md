@@ -4,10 +4,10 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | IN_PROGRESS — strict-hygiene architecture and file-placement plan saved; exact move ledger remains DRAFT pending active LOGOS Build App closeout |
-| Work status | DRAFT — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001; no files or folders moved, renamed or deleted |
-| Workspace | DISKUSI |
-| Conversation prompt counter | PROMPT 5/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
+| Session status | IN_PROGRESS — Parent architecture authority published; structural and Child adoption phases remain open |
+| Work status | IN_PROGRESS — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-01 Parent architecture authority |
+| Workspace | EKSEKUSI |
+| Conversation prompt counter | PROMPT 6/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
 | Task | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
 | Parent policy revision | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — global 10-prompt limit, thresholds and transfer lifecycle (includes prior Child-lane and Flutter policy) |
 | Parent closeout content commit | `77415770546afd9cc067066d04ae21fcb793d8ec` — checkpoint, README, changelog and adoption matrix |
@@ -20,7 +20,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Global framework / tool disposition | Flutter is the Android/mobile companion-App default; local SDK/package versions remain project-pinned. Parent tool registry updated for LOGOS Flutter applicability; no plugin, SDK, dependency or account permission installed/enabled. |
 | Parent validation | NOT RUN — complete Parent recursive tree has no applicable Documentation Validation workflow; do not infer CI success from Child runs |
 | Source/build/physical boundary | No App/Firmware implementation source, product behavior tests, dependencies, assets, workflow definitions, builds, APK, firmware compile, signing, release, flashing, serial/device, GPIO/load actuation or physical operation changed/performed |
-| Next action | Continue LOGOS-FLUTTER-001 only in its original Build App subchat. After exact-SHA acceptance and closeout, finalize the per-file path ledger and bounded architecture migration packages. |
+| Next action | Execute the next bounded Parent structural phase from the live READY package; preserve LOGOS-FLUTTER-001 app/** and flutter-android workflow lock until its original Build App conversation closes with exact-SHA acceptance. |
 
 
 
@@ -63,3 +63,18 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - Existing LOGOS-FLUTTER-001 remains grandfathered in its original active Build App conversation and must not be interrupted or duplicated. The new sequence applies to subsequent tasks.
 - Full role boundaries, acceptance gates and handoff payload are recorded in the active Parent Diskusi region of CHAT_TRANSFER.md. No Child repository or implementation source was changed.
 - Parent counter: PROMPT 5/10 — NORMAL.
+
+
+## BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 — Parent Phase 01 — 2026-12-01
+
+- Execution workspace: EKSEKUSI.
+- Phase: Parent architecture authority established.
+- Base Parent main: `e7ad46c82c035b40c62238e7e64fdb88169e7be9`.
+- Allowed Parent paths: ADD `AGENTS.md`; ADD `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`; MODIFY `README.md`, `DECISIONS/DECISION_LOG.md`, `REPOSITORY_LOAD_MANIFEST.md`, `CHANGELOG.md`, `CHAT_TRANSFER.md` and `00_WORK_STATUS.md`.
+- Excluded: all Child repositories in this phase; all App/Firmware source, tests, dependencies, assets, workflows, builds, releases, signing, firmware compilation, device and physical operations.
+- Published owner decisions: DEC-BRAIN-013 (common repository architecture) and DEC-BRAIN-014 (Child execution transfer sequence).
+- Architecture authority: `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
+- Child task barrier: JE App/Code slots are NONE and hardware hold remains PAUSED — WAITING_FOR_HARDWARE. LOGOS CODE_WORK_PACKAGE is NONE; LOGOS-FLUTTER-001 remains IN_PROGRESS in its original Eksekusi Build App! conversation. LOGOS `app/**` and `.github/workflows/flutter-android.yml` are excluded from every phase until exact-SHA acceptance and closeout.
+- Validation: commit-tree path allowlist and blob read-back to be checked after commit. Parent Documentation Validation remains NOT RUN because the Parent still has no applicable workflow.
+- Completion claim: this phase publishes the standard only. No legacy directory move or Child adoption is implied.
+- Parent counter: PROMPT 6/10 — NORMAL.

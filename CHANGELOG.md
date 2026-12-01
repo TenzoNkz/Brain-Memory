@@ -185,3 +185,12 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Adopted the policy in JE X FYZ commit `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` and LOGOS S10 commit `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7`; both exact-SHA Documentation Validation runs succeeded (`46479051220` and `46479249958`).
 - Parent policy commit: `506b79c6103b28f1f14631dcb5d94bce321fd02d`. Parent/Child prompt topology and task ownership remain unchanged.
 - Documentation/governance only; no App/Firmware source, tests, dependencies, assets, workflow definitions, builds, releases or physical operations changed.
+
+
+## 2026-12-01 — Repository architecture execution baseline
+
+- Published the canonical Parent–Child directory and file-ownership standard at `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
+- Recorded DEC-BRAIN-013 for shared repository architecture and DEC-BRAIN-014 for the mandatory Child Diskusi → Code Full → Build App transfer sequence.
+- Added the root agent entrypoint and linked the standard from the Parent README and load manifest.
+- Began bounded Phase 01 execution. This commit establishes authority and migration controls; it does not claim that legacy directories have already moved or that either Child has adopted the standard.
+- Preserved LOGOS-FLUTTER-001 in its original Build App conversation. No Child repository or App/Firmware implementation source changed in this phase.
