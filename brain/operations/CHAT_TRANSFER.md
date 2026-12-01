@@ -526,6 +526,46 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 - **Unverified by design:** Flutter/Dart dependency resolution, formatter/analyzer, App tests, Android APK/build artifact, Firmware compile, hardware and physical validation remain NOT RUN. Documentation Validation is not App build evidence.
 - **Residual out-of-scope items:** Parent `ADOPTION_MATRIX.md` and the legacy Parent `Final workflow contract` outside the marked region remain stale and require a separate exact Parent package. PHASE-04 does not claim those items were updated.
 
+
+
+## BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 — READY_FOR_EXECUTION — 2026-12-01
+
+| Field | Value |
+|---|---|
+| Task ID | BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 |
+| Owner authorization | OWNER-DIRECTED — 2026-12-01: fix LOGOS execution so Flutter bootstrap, source verification and App build use GitHub-hosted Actions rather than requiring network access from the Work container. |
+| Parent baseline | `0b61a2e84e0243c8c9aec5c2f8779134b9c3edee`; Parent recursive tree 38 entries, `truncated=false`. |
+| LOGOS baseline | `9cadc832d557274bc17b2fd84b40d9fa5473e760`; recursive tree 134 entries, `truncated=false`; `app/` absent. |
+| JE reference | `TenzoNkz/JEXFYZ-App` main `c139c51b609466a9cc2cff4cb1da8162c623094d`; read-only reference. |
+| Objective | Make LOGOS Code Full and Build App GitHub-first: issue-guarded Flutter bootstrap on a hosted runner, push/PR App source CI, issue-triggered exact-SHA APK build and downloadable Actions artifact. |
+| Parent writable paths | This active checkpoint region in `brain/operations/CHAT_TRANSFER.md`; `brain/operations/00_WORK_STATUS.md`. |
+| LOGOS writable paths | ADD `.github/workflows/code-full-bootstrap.yml`; ADD `.github/workflows/app-code-validation.yml`; MODIFY `.github/workflows/app-validation.yml`; MODIFY `.github/workflows/documentation-validation.yml`; MODIFY active checkpoint content in `brain/operations/CHAT_TRANSFER.md`; MODIFY `brain/operations/CHAT_TRANSFER_PROMPTS.md`; MODIFY `brain/operations/00_WORK_STATUS.md`; MODIFY `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; MODIFY `brain/maps/REPOSITORY_GUIDE.md`; MODIFY `brain/maps/REPOSITORY_UPGRADE_PLAN.md`; MODIFY `brain/memory/CHANGELOG.md`. |
+| Child task integration | Preserve `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; revise its execution method to bootstrap via GitHub Actions and add the exact inventory path as a required companion write. Keep `BUILD_APP_TASK = NONE` until Code Full closes. |
+| Exclusions | No JE writes; no global Brain policy/registries; no App/Firmware feature source in this infrastructure package; no signing, release publication, secrets, hardware integration, firmware, device, serial, GPIO, flashing or physical operation. The bootstrap workflow may create only the initial `app/**` scaffold under the separate Code Full package and update only `brain/maps/REPOSITORY_UPGRADE_PLAN.md` for its inventory entries. |
+| Work lane | Parent Eksekusi Full — coordinated infrastructure and handoff repair. |
+| Validation | LOGOS Documentation Validation on exact final commit; issue-triggered runner verification must prove Flutter 3.50.1/Dart 3.14.0 setup and Pub reachability without creating `app/`; workflow run and exact steps read back. |
+
+### Required behavior
+
+1. A verified owner-authored GitHub issue triggers Code Full bootstrap. It accepts only an exact title, fixed marker, explicit `MODE=verify` or `MODE=bootstrap`, and the exact live main SHA. It must reject stale SHAs, non-owner issues, unexpected existing `app/`, and concurrent/non-fast-forward pushes.
+2. `MODE=verify` installs Flutter stable 3.50.1 on `ubuntu-24.04`, confirms bundled Dart 3.14.0, confirms Android toolchain visibility and retrieves the pinned `material_ui 1.11.1` package from Pub. It makes no repository changes.
+3. `MODE=bootstrap` performs the same setup, creates the Android-only project with the canonical Flutter command, adds exact `material_ui 1.11.1`, verifies the lock and Android wrapper, adds the exact tracked-file inventory rows, checks that only `app/**` plus the inventory file are staged, and pushes a normal fast-forward commit to `main`. It must not overwrite an existing `app/`.
+4. A separate read-only App source workflow runs locked Pub resolution, formatting, fatal analyzer, App tests and repository inventory on App pushes/PRs. It uses hosted runners and never commits source.
+5. Build App supports both the existing guarded manual dispatch and an owner-authored issue trigger with an exact expected source SHA. It validates, runs tests, builds Android Debug APK, calculates SHA-256, verifies APK existence, and uploads an artifact. It does not sign or publish production releases.
+6. The Code Full starter must tell the executor not to install Flutter or run Flutter commands in Work. It must create the guarded bootstrap issue through GitHub, wait for the exact run, then create/modify source using GitHub repository writes and use hosted CI for checks.
+7. The Build App starter must use the owner-authored issue trigger after its exact-SHA READY task is published. A workflow dispatch is retained only as a controlled rerun path.
+8. Update the tracked-file inventory for the two new workflow files and keep the task-slot starter/checker contract valid.
+
+### Acceptance and stop conditions
+
+- All issue triggers have owner/title/body-token guards, SHA equality and safe fixed commands; no issue text is evaluated as shell/code.
+- Flutter SDK, Dart SDK, Pub dependency resolution, analyzer/tests and Android APK build execute only on GitHub-hosted runners.
+- Bootstrap `verify` mode causes no commit and leaves `app/` absent.
+- Bootstrap mode is only invoked by the active Code Full task; it commits `app/**` and the inventory update in one fast-forward commit.
+- App Build artifact is retained by GitHub Actions; no public release or signing is introduced.
+- Exact changed-path comparison, read-back SHAs, recursive tree, documentation workflow run/job/steps, bootstrap verification run/job/steps and artifact metadata are recorded.
+- Stop on a failed workflow, non-owner trigger, SHA drift, permissions/branch-rule rejection or any change outside the allowlist; do not weaken guards or CI checks.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
