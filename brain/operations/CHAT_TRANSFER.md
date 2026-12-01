@@ -48,14 +48,14 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
 | Owner direction | OWNER-REQUESTED — 2026-12-01: rebuild LOGOS S10 from a clean repository structure, remove the failed Flutter implementation and restart the companion App as a real Flutter Android project. Preserve valid product, requirements, hardware/safety decisions and historical evidence. JE X FYZ remains read-only. |
-| Discussion result | Owner has explicitly superseded the prior wait-for-LOGOS-FLUTTER-001 barrier. New bounded Phase 04 package authorizes the LOGOS structure rebuild and deletion of the failed App implementation; product specification and build evidence are retained separately. |
+| Discussion result | PHASE-04 completed and independently reconciled against live Child source, exact-path comparison, exact-SHA Documentation Validation and final read-back. The fresh LOGOS Flutter Code Full package is READY; no App source or APK is claimed. |
 | Package | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Package status | READY_FOR_EXECUTION — PHASE-01/02/03 are complete; PHASE-04 LOGOS repository reorganization and Flutter App reset is owner-authorized. |
-| Parent reviewed HEAD | db780da9fc4782a5d34b1b2dadcd2494da460847; recursive tree 38 entries; truncated=false |
+| Package status | COMPLETED — PHASE-04 LOGOS repository reorganization, Flutter App reset, canonical documentation correction and READY Code Full handoff verified. |
+| Parent main before PHASE-04 closeout | 59a27414773785caa87a5b445b6614f3608b742c; recursive tree 38 entries; truncated=false. Relative to package base db780da9fc4782a5d34b1b2dadcd2494da460847, only CHAT_TRANSFER.md and 00_WORK_STATUS.md changed, both inside the Parent allowlist. |
 | JE X FYZ reviewed HEAD | c139c51b609466a9cc2cff4cb1da8162c623094d; recursive tree 209 entries; truncated=false |
-| LOGOS S10 latest reviewed HEAD | bf5a0afd3ae5651e614443e8ae11ad188656457e; recursive tree 173 entries; truncated=false |
-| Parent conversation counter | PROMPT 1/10 — NORMAL — this is a genuinely new Parent conversation; Child counters remain independent. |
-| Active Child work boundary | Owner has explicitly ordered reset. LOGOS-FLUTTER-001 and LOGOS-FLUTTER-CODE-002 will be marked SUPERSEDED; old app/** implementation and .github/workflows/flutter-android.yml may be deleted. Preserve the UI specification, full failure ledger and all hardware/requirements/safety records. New package LOGOS-FLUTTER-REBUILD-001 becomes the only READY Code Full task after the structural commit. |
+| LOGOS S10 final reviewed HEAD | 9cadc832d557274bc17b2fd84b40d9fa5473e760; recursive tree 134 entries; truncated=false |
+| Parent conversation counter | PROMPT 2/10 — NORMAL — this is the current continuing Parent conversation; Child counters remain independent. |
+| Active Child work boundary | PHASE-04 reset is complete. LOGOS-FLUTTER-001 and LOGOS-FLUTTER-CODE-002 are SUPERSEDED as active dispatches; the old app/** source and .github/workflows/flutter-android.yml are absent, while the App specification and historical failure ledger are retained. LOGOS-FLUTTER-REBUILD-001 is the sole READY Code Full task. |
 | JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. |
 | Parent Diskusi write boundary | This PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. |
 
@@ -384,45 +384,40 @@ LOGOS-FLUTTER-001 was already IN_PROGRESS in its original Eksekusi Build App! co
 
 
 
-### Current live reconciliation — 2026-12-01
+### Current live reconciliation — PHASE-04 closeout — 2026-12-01
 
-| Repository | Live main HEAD | Recursive tree | Current task disposition |
+| Repository | Live main HEAD before Parent closeout | Recursive tree | Current task disposition |
 |---|---|---:|---|
-| Brain-Memory | 872ecb87d3b3ab974c5086b1da0f043998ef71e9 | 38 entries; truncated=false | Parent PHASE-01/02/03 complete; Child structural/product migration remains DRAFT and blocked |
-| JE X FYZ | c139c51b609466a9cc2cff4cb1da8162c623094d | 209 entries; truncated=false | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; PAUSED — WAITING_FOR_HARDWARE |
-| LOGOS S10 | e39fe7655743f699782c6d55d93549fce02e25eb | 173 entries; truncated=false | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001 in its original Build App conversation |
+| Brain-Memory | 59a27414773785caa87a5b445b6614f3608b742c | 38 entries; truncated=false | PHASE-01/02/03/04 complete; Parent validation NOT RUN because no applicable workflow exists |
+| JE X FYZ | c139c51b609466a9cc2cff4cb1da8162c623094d | 209 entries; truncated=false | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; PAUSED — WAITING_FOR_HARDWARE; read-only |
+| LOGOS S10 | 9cadc832d557274bc17b2fd84b40d9fa5473e760 | 134 entries; truncated=false | CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001; BUILD_APP_TASK = NONE |
 
-#### LOGOS-FLUTTER-001 — verified active blocker
+#### Historical pre-reset evidence — superseded LOGOS-FLUTTER-001
 
-- The live LOGOS active checkpoint and 00_WORK_STATUS.md both identify BUILD_APP_TASK as IN_PROGRESS and reserve it to the original Eksekusi Build App! conversation. No second executor or new task is authorized.
-- Flutter Android workflow run 46570492802 (push, source SHA aa36a15f2c7b5dad35f740d182ec45d8f679b3a6, job 142380137000) ended FAILURE. Flutter Android workflow run 46570665191 (workflow_dispatch, source SHA 2f916c4048021a84142e72348d459dc7d1e4b7ef, job 142380723626) also ended FAILURE.
-- Both runs completed dependency resolution and Dart formatting, then failed at flutter analyze --fatal-infos with two info diagnostics: prefer_const_declarations in app/test/simulation/simulator_reducer_test.dart at lines 22:7 and 36:7. Unit/widget tests, Android debug APK build, APK checksum, inventory validation and artifact upload were skipped after the analyzer failure. No APK or Actions artifact is verified by these runs.
-- The second run's preceding bootstrap committed Flutter-generated Android runner/metadata and pubspec.lock at 2f916c4048021a84142e72348d459dc7d1e4b7ef. At the current LOGOS HEAD, app/.metadata, app/pubspec.lock, Dart source/tests and Android project files exist; app/android/gradlew and gradle-wrapper.jar are absent from the recursive tree and require review by the original executor before a successful build can be claimed.
-- The live app/README.md still says Flutter source is NOT STARTED and no Flutter runner/lockfile has been committed. That conflicts with the current tree. Reconcile the stale statement only inside the original Build App task's existing allowlist; Parent Diskusi must not edit Child files.
-- The live Flutter workflow emits a non-fatal warning that cache-dependency-path is an unsupported input for the pinned subosito/flutter-action. The original executor should decide whether to correct that within the active workflow allowlist; it is not the observed cause of the analyzer failure.
-- No Flutter Android run newer than 46570665191 was present in the latest 100-run Actions listing checked during this Parent load. The later LOGOS HEAD e39fe7655743f699782c6d55d93549fce02e25eb therefore does not have verified successful App QC evidence.
+- At the PHASE-04 pre-reset baseline, BUILD_APP_TASK was IN_PROGRESS in the original Eksekusi Build App! conversation. The owner later superseded both old App task IDs and authorized the clean reset; neither is an active task now.
+- Flutter Android runs 46570492802 (source SHA aa36a15f2c7b5dad35f740d182ec45d8f679b3a6) and 46570665191 (source SHA 2f916c4048021a84142e72348d459dc7d1e4b7ef) failed at `flutter analyze --fatal-infos` on two `prefer_const_declarations` diagnostics in `app/test/simulation/simulator_reducer_test.dart` lines 22:7 and 36:7. Tests, APK build, checksum, inventory and artifact upload were skipped; no APK/artifact is evidenced.
+- The old Flutter source, Pub files, Android runner and obsolete workflow are absent from the new active tree. Git history and `evidence/app/APP_BUILD_REPORT.md` retain the historical source and failure evidence.
+- Current Flutter Android validation is NOT RUN because the new `app/` project has not yet been created. Do not confuse the successful documentation workflow with an App build.
 
-#### Governance drift requiring a later Parent Eksekusi package
+#### Remaining Parent governance drift — not authorized by PHASE-04
 
-- The current Parent brain/policy and both live Child master policies use CODE_WORK_PACKAGE and BUILD_APP_TASK, with the mandatory new-work sequence Diskusi → Code Full → Build App.
-- A duplicated Final workflow contract section after PARENT_DISKUSI_STATE_END in this Parent CHAT_TRANSFER.md still describes retired Child task names and the superseded direct three-lane wording. Parent Diskusi is not authorized to edit that section. Add it to a later exact Parent Eksekusi allowlist so the active checkpoint can be reconciled with the current Parent policy.
-- Earlier phase maps and old Parent/Child file baselines are historical; do not treat them as fresh inventories. Re-fetch all affected Child paths, content, references, workflow filters, skill mirrors and inventory after LOGOS-FLUTTER-001 closes before authorizing structural moves.
+- The duplicated `Final workflow contract` section after `PARENT_DISKUSI_STATE_END` in this Parent `CHAT_TRANSFER.md` still uses retired Child task-slot names. PHASE-04 limits Parent writes to the marked save-state region and current status snapshot, so that section remains unchanged for a separate exact Parent package.
+- The Parent `ADOPTION_MATRIX.md` has not been updated by PHASE-04 because it is outside this package's Parent allowlist. Do not claim that registry row is reconciled; a separate authorized update is required.
+- Parent Documentation Validation remains NOT RUN; the complete Parent tree has no applicable Documentation Validation workflow.
 
-#### Current readiness, allowlist and next action
+#### Current readiness and next owner action
 
-- No new Parent READY package is created by this load. BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 remains open; the next Child structural phase remains DRAFT / BLOCKED.
-- Keep the existing architecture target and migration principles in this state block, but refresh every per-file ADD/MOVE/MODIFY/DELETE decision from the post-task live trees. No Child file operation is authorized now.
-- The only Parent Diskusi save boundary remains this marked state region plus the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md. Parent Diskusi has not changed any Parent path outside this region or any Child path.
-- Next owner action: continue LOGOS-FLUTTER-001 only in its original Eksekusi Build App! conversation, repair the analyzer findings within its existing allowlist, and repeat the required formatter/analyzer/tests/debug APK/artifact and exact-SHA closeout. After that task closes, resume Parent Diskusi with fresh Child baselines and a content-reviewed, phase-bounded migration package.
-
-
+- PHASE-04 is COMPLETED. LOGOS main `9cadc832d557274bc17b2fd84b40d9fa5473e760` has a complete 134-entry recursive tree, `truncated=false`, no `app/**`, no old Flutter workflow and no Firmware `.ino`.
+- `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; validated structural baseline `5ece04b0704725204e85ee96f087ebee3a28fd79`. Before first write Code Full must fetch current main and confirm `app/` remains absent and there is no App/Firmware implementation drift.
+- `BUILD_APP_TASK = NONE` until Code Full closes the source-level package at an exact SHA and creates the linked Build App task.
+- Parent next action: dispatch the complete Eksekusi Code Full! starter exactly once in its dedicated Child conversation. Do not dispatch Build App or reopen old task IDs.
 
 ### Parent Eksekusi package — PHASE-04 LOGOS repository rebuild and Flutter App reset
 
 | Field | Value |
 |---|---|
 | Package ID | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-04 |
-| Status | READY_FOR_EXECUTION |
+| Status | COMPLETED — LOGOS structure rebuild, Flutter reset, canonical navigation reconciliation and READY Code Full handoff verified |
 | Owner authorization | Explicit owner instruction in this Parent conversation: disregard the failed active App project, delete the old implementation and rebuild LOGOS with a clean structure and a fresh Flutter App |
 | Parent base | db780da9fc4782a5d34b1b2dadcd2494da460847; recursive tree 38; truncated=false |
 | LOGOS base | TenzoNkz/Logos-S10-App main bf5a0afd3ae5651e614443e8ae11ad188656457e; recursive tree 173; truncated=false |
@@ -517,6 +512,20 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 6. Every changed path is in this package; final read-back/blob SHA and recursive tree verified. Documentation CI exact-SHA SUCCESS.
 7. No App source is claimed rebuilt and no APK is claimed until the dedicated Code Full and Build App tasks finish.
 8. Recovery is forward-only: if validation fails, repair only in-scope paths with a new commit. Git history preserves the deleted app baseline; no force-push, history rewrite or destructive repo deletion.
+
+
+#### Execution closeout — PHASE-04 — 2026-12-01
+
+- **Result:** COMPLETED — the owner-authorized LOGOS repository structure rebuild, failed Flutter source reset, evidence preservation, replacement workflow, canonical navigation correction and fresh Code Full handoff are verified.
+- **Parent baseline:** `db780da9fc4782a5d34b1b2dadcd2494da460847`; Parent main immediately before this closeout was `59a27414773785caa87a5b445b6614f3608b742c`. The difference from the package baseline comprises only the two authorized Parent files: `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`.
+- **Child baseline/final:** LOGOS base `bf5a0afd3ae5651e614443e8ae11ad188656457e`; final main `9cadc832d557274bc17b2fd84b40d9fa5473e760`; 29 commits and 89 changed-file entries, all source/destination paths within the enumerated PHASE-04 allowlist.
+- **Content validation:** final validated content SHA `70dcfd0f98ce767693405b99821d70f838c43d54`; Documentation Validation run `46682606477`, job `142767814365`, terminal SUCCESS. All steps succeeded: 25/25 checker unit tests, task-slot/packet/starter validation, Markdown link/fragment validation and tracked-file inventory.
+- **Read-back/tree:** all five post-migration navigation corrections were read back at their exact blobs. The final Child recursive tree has 134 entries and `truncated=false`; `app/` is absent; `.github/workflows/flutter-android.yml` is absent; `.github/workflows/app-validation.yml` exists; no `.ino` sketch exists. The status/changelog closeout is Child commit `9cadc832d557274bc17b2fd84b40d9fa5473e760`.
+- **Current task slots:** `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001` at validated structural baseline `5ece04b0704725204e85ee96f087ebee3a28fd79`; `BUILD_APP_TASK = NONE`.
+- **Exclusions respected:** JE X FYZ remained read-only. No Parent global policy or registry, Child App/Firmware implementation, App-owned tests, dependencies, signing, release, firmware compilation, ArduinoDroid, flashing, serial/device access, GPIO, load actuation or physical operation was changed or performed.
+- **Unverified by design:** Flutter/Dart dependency resolution, formatter/analyzer, App tests, Android APK/build artifact, Firmware compile, hardware and physical validation remain NOT RUN. Documentation Validation is not App build evidence.
+- **Residual out-of-scope items:** Parent `ADOPTION_MATRIX.md` and the legacy Parent `Final workflow contract` outside the marked region remain stale and require a separate exact Parent package. PHASE-04 does not claim those items were updated.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
