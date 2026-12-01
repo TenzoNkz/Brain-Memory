@@ -194,3 +194,12 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Added the root agent entrypoint and linked the standard from the Parent README and load manifest.
 - Began bounded Phase 01 execution. This commit establishes authority and migration controls; it does not claim that legacy directories have already moved or that either Child has adopted the standard.
 - Preserved LOGOS-FLUTTER-001 in its original Build App conversation. No Child repository or App/Firmware implementation source changed in this phase.
+
+
+## 2026-12-01 — Child architecture and transfer policy adoption completed
+
+- Parent authority: DEC-BRAIN-013 and DEC-BRAIN-014, architecture baseline commit ecc80aa5c8d7c18644fb61c485de17e180ba7b86.
+- JE X FYZ adopted the new Code Full (App/Firmware implementation) → Build App (App build/QC and bounded repair) sequence. Final governance head: 12d42557b0ffc07aab826705a4de2c6bed75cea2; Documentation Validation SUCCESS, run 46576102227 / job 142398869824, exact SHA.
+- LOGOS S10 adopted the same new sequence and updated both task templates. Final governance head: 31afc488487626033e95352a079acec61a9e626e; Documentation Validation SUCCESS, run 46576789896 / job 142401176115, exact SHA.
+- LOGOS-FLUTTER-001 remains IN_PROGRESS in its original Build App conversation. Its packet was verified unchanged, and its app/** source and active Flutter build workflow were excluded.
+- Both Children were validated with complete recursive trees and exact changed-path reviews. No implementation source, dependencies, product tests, build/release workflow, hardware or physical operation changed.
