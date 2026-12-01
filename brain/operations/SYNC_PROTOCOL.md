@@ -14,7 +14,7 @@ Shared intelligence means all compatible children receive and use the same appli
 
 Every substantive project interaction follows this loop:
 
-1. **Load global intelligence.** Read the child's `BRAIN_MEMORY.md`, fetch live Brain `main`, inspect the adopted revision and review newer relevant changes in `MASTER_BRAIN.md`, `SYNC_PROTOCOL.md`, shared standards, bug/tool registries, findings and decisions.
+1. **Load global intelligence.** Read the child's `BRAIN_MEMORY.md`, fetch live Brain `main`, inspect the adopted revision and review newer relevant changes in `brain/policy/MASTER_POLICY.md`, `brain/operations/SYNC_PROTOCOL.md`, shared standards, bug/tool registries, findings and decisions.
 2. **Contribute upward.** When the child discovers a potentially reusable bug, vulnerability, root cause, technique, quality improvement, skill, tool/plugin or process lesson, record the local source evidence first, then report a distilled record to Brain.
 3. **Assess centrally.** Brain checks the source revision, evidence class, confidence, severity, general applicability, related components and possible effects on every registered child.
 4. **Classify centrally.** Brain assigns one or more explicit dispositions: GLOBAL_REQUIRED, REQUIRED_IF_AFFECTED, RECOMMENDED, PROJECT_LOCAL, NOT_APPLICABLE or UNVERIFIED. A child cannot unilaterally mark a shared issue globally resolved.
@@ -30,7 +30,7 @@ This loop applies equally to defects, security, tools/plugins, skills, engineeri
 When a bug, vulnerability, regression or failure mechanism is found in any child:
 
 1. Create a local record with stable ID, exact source commit/path, affected component and version, reproducible evidence, severity, confidence, impact and remediation evidence.
-2. Report it to `BUGS/SHARED_BUG_REGISTER.md` with a link to the full local evidence. Never transfer secrets or private data.
+2. Report it to `brain/registries/bugs/SHARED_BUG_REGISTER.md` with a link to the full local evidence. Never transfer secrets or private data.
 3. Brain identifies every child that may share the component, dependency, workflow, interface or failure mechanism.
 4. Each potentially affected child must inspect its own live source and report one of:
    - AFFECTED — reproduce/remediate under a bounded task.

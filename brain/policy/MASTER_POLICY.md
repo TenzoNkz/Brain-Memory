@@ -112,12 +112,12 @@ Each child must reload the live Brain main and review new shared findings during
 
 The following files are canonical global references for every registered child:
 
-- `BUGS/SHARED_BUG_REGISTER.md` — defect applicability and cross-repository remediation tracking.
-- `TOOLS/TOOL_PLUGIN_REGISTRY.md` — upstream provenance, immutable pins, licenses, security, compatibility and adoption evidence.
-- `CORE/SHARED_ENGINEERING_STANDARDS.md` — common minimal-correct, anti-AI-slop, review, evidence, memory and security standards.
-- `PROJECTS/ADOPTION_MATRIX.md` — per-child Brain revision, adoption status and outstanding compatibility gaps.
-- `DISCOVERIES/FINDINGS_LOG.md` — distilled, source-linked discoveries and reusable lessons.
-- `DECISIONS/DECISION_LOG.md` — owner-approved global and cross-project decisions.
+- `brain/registries/bugs/SHARED_BUG_REGISTER.md` — defect applicability and cross-repository remediation tracking.
+- `brain/registries/tools/TOOL_PLUGIN_REGISTRY.md` — upstream provenance, immutable pins, licenses, security, compatibility and adoption evidence.
+- `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md` — common minimal-correct, anti-AI-slop, review, evidence, memory and security standards.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — per-child Brain revision, adoption status and outstanding compatibility gaps.
+- `brain/registries/discoveries/FINDINGS_LOG.md` — distilled, source-linked discoveries and reusable lessons.
+- `brain/registries/decisions/DECISION_LOG.md` — owner-approved global and cross-project decisions.
 
 A meaningful bug discovered in one child triggers an applicability review of every other child that may share its component, dependency, workflow or failure mechanism. A useful tool/plugin or skill discovered in one child must be evaluated by every compatible child. GLOBAL_REQUIRED items require adoption by every compatible child or an evidence-backed blocker. RECOMMENDED items require a documented evaluation in every registered child. Do not force incompatible technologies into a project.
 
@@ -158,22 +158,22 @@ This section records the current owner-approved operating model and supersedes a
 
 ### Parent Brain — one chat, two commands
 
-- Diskusi! covers research, inspection, design and planning across Brain-Memory and every affected Child Repository. It is not an implementation lane. It may save only the bounded discussion/save-state section of the Parent CHAT_TRANSFER.md and the corresponding 00_WORK_STATUS.md snapshot. It must not modify any other Parent file or any Child Repository file.
+- Diskusi! covers research, inspection, design and planning across Brain-Memory and every affected Child Repository. It is not an implementation lane. It may save only the bounded discussion/save-state section of the Parent brain/operations/CHAT_TRANSFER.md and the corresponding brain/operations/00_WORK_STATUS.md snapshot. It must not modify any other Parent file or any Child Repository file.
 - Eksekusi! implements the complete approved READY package across the exact repositories and paths named in the Parent checkpoint. It may include Child App, Firmware or other code paths only when the exact paths and operations are explicitly allowlisted. Local master policies, technical contracts and stricter safety controls remain binding.
 - Parent Eksekusi is a cross-repository authorization and execution route. It does not create additional permanent modes or subchats.
 
 ### Child repositories — three separate conversations
 
 Every current registered Child has three distinct subchats and separate prompts:
-1. Diskusi! may edit ordinary repository files, documentation, memory, prompts, indexes, task records, scripts, tooling, workflows, tests/configuration and non-App/non-Firmware code within scope. It must not modify App or Firmware implementation source.
-2. Eksekusi Code Full! owns the Child's Code/Firmware and explicitly assigned repository-Code implementation and consumes only CODE_WORK_PACKAGE.
-3. Eksekusi Build App! owns the Child's Flutter App implementation, App-owned tests, Android runner/configuration, App dependencies, build/QC and authorized artifacts; it consumes only BUILD_APP_TASK. It must diagnose and repair fixable in-scope failures iteratively until acceptance or a concrete blocker; it may not hide failures, weaken checks or expand scope.
+1. Diskusi! may directly maintain in-scope ordinary files and non-App/non-Firmware implementation code. It must not modify App/Firmware implementation source or App-owned implementation/verification tests.
+2. Eksekusi Code Full! owns approved Flutter App implementation and Firmware `.ino` implementation and consumes only CODE_WORK_PACKAGE.
+3. After successful exact-SHA Code Full closeout, Code Full issues the dependent BUILD_APP_TASK. Eksekusi Build App! runs App formatter/analyzer/tests/build/QC and may repair only App paths explicitly marked repair-allowed in that task, iterating until acceptance or a genuine blocker.
 
-Code and App are independent task slots. Child executor prompts are sent once as the complete single message, without a separate command, task title or appended instruction. Only the Child Diskusi starter accepts additional context.
+Code and App are sequentially dependent for new implementation work, not interchangeable authorization slots. Child executor prompts are sent once as the complete single message, without a separate command, task title or appended instruction. Only the Child Diskusi starter accepts additional context.
 
 ### Stable transfer and loading contract
 
-- Every repository owns REPOSITORY_LOAD_MANIFEST.md, which maps canonical files and recursive folder scopes for each role.
+- Every repository owns brain/maps/REPOSITORY_LOAD_MANIFEST.md, which maps canonical files and recursive folder scopes for each role.
 - Transfer prompts point to that manifest and current live repository structure. They must not repeat project specifications, architecture facts, mutable task state, hardware details or source excerpts that belong in canonical files.
 - A prompt remains stable while file contents evolve inside the mapped folders. If a folder is added, moved or retired, update the manifest—not copied technical prose in every starter.
 - Always load from live main, verify the recursive tree is not truncated, read complete canonical files and recursively load all relevant files within the role's folder scope. Historical archives are opt-in forensic sources.
@@ -182,13 +182,13 @@ Code and App are independent task slots. Child executor prompts are sent once as
 
 A Parent READY package may authorize exact Child paths without a duplicate local task slot for those exact paths. It does not authorize unlisted paths or bypass Child safety and evidence requirements. Physical hardware, flashing, serial/device operation, load energization, signing, release publication, production changes and other irreversible external actions require separate explicit owner authorization and their own gates. No transfer prompt or manifest is an authorization by itself.
 
-See OPERATING_MODEL.md, CHAT_TRANSFER_PROMPT.md and REPOSITORY_LOAD_MANIFEST.md for operational details.
+See brain/policy/OPERATING_MODEL.md, brain/operations/CHAT_TRANSFER_PROMPTS.md and brain/maps/REPOSITORY_LOAD_MANIFEST.md for operational details.
 
 ## 14. Child executor and mobile-App framework standard — owner decision 2026-11-30
 
 All currently registered Child repositories use three separate conversations and complete starters: Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each Child Code Full lane consumes only CODE_WORK_PACKAGE; each Build App lane consumes only BUILD_APP_TASK. The first non-empty line of each starter is the exact bare command token, with no @Thinking prefix, duplicate command, task title or appended text. These Child-local conversations never become Parent modes.
 
-Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Build App owns Flutter App implementation, App tests, assets, Android runner/configuration, dependencies and explicitly authorized build/QC; Code Full owns Firmware and explicitly assigned repository Code, not Flutter App implementation.
+Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Code Full owns approved Flutter App implementation and Firmware `.ino` source. After successful exact-SHA Code Full closeout, Build App owns actual App build/QC and the minimum App-only repairs explicitly listed as repair-allowed in BUILD_APP_TASK. The owner manually compiles the single `.ino` sketch in ArduinoDroid; do not claim manual compilation, flashing or physical validation without owner evidence. Existing tasks already IN_PROGRESS before adoption remain in their original conversations and allowlists.
 
 The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired, not compatibility aliases. A READY task in one lane never authorizes the other. Local product, technical, stricter safety, release and physical-operation constraints remain binding. A framework exception or changed lane boundary requires explicit owner approval and an updated local record.
 

@@ -5,7 +5,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Field | Value |
 |---|---|
 | Session status | IN_PROGRESS — Parent architecture authority published; structural and Child adoption phases remain open |
-| Work status | IN_PROGRESS — PHASE-01 Parent authority and PHASE-02 Child governance/transfer adoption completed; Parent governance relocation is next |
+| Work status | IN_PROGRESS — PHASE-01/02 completed; PHASE-03 Parent governance relocation and Child Parent-pointer updates in progress |
 | Workspace | EKSEKUSI |
 | Conversation prompt counter | PROMPT 6/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
 | Task | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
@@ -20,7 +20,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Global framework / tool disposition | Flutter is the Android/mobile companion-App default; local SDK/package versions remain project-pinned. Parent tool registry updated for LOGOS Flutter applicability; no plugin, SDK, dependency or account permission installed/enabled. |
 | Parent validation | NOT RUN — complete Parent recursive tree has no applicable Documentation Validation workflow; do not infer CI success from Child runs |
 | Source/build/physical boundary | No App/Firmware implementation source, product behavior tests, dependencies, assets, workflow definitions, builds, APK, firmware compile, signing, release, flashing, serial/device, GPIO/load actuation or physical operation changed/performed |
-| Next action | Execute READY PHASE-03 Parent governance relocation and exact Child BRAIN_MEMORY pointer updates. Preserve LOGOS-FLUTTER-001 app/** and flutter-android workflow lock. |
+| Next action | Commit and verify Parent brain/ migration, then update JE and LOGOS BRAIN_MEMORY.md to the resulting exact content SHA. Preserve LOGOS-FLUTTER-001 app/** and flutter-android workflow lock. |
 
 
 
@@ -50,7 +50,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 
 - Owner requested exceptionally tidy full reorganization. The DRAFT now defines a strict root contract, canonical brain/ hierarchy, common docs/ taxonomy, app/, firmware/, hardware/, tests/, scripts/, evidence/, archive/, skills and workflow contracts.
 - Every known loose JE and LOGOS file has an initial proposed destination; no file has been moved during Diskusi.
-- Full per-file mapping and operating method are saved in the active Parent Diskusi section of CHAT_TRANSFER.md.
+- Full per-file mapping and operating method are saved in the active Parent Diskusi section of brain/operations/CHAT_TRANSFER.md.
 - Firmware placement is constrained by the Arduino sketch specification: sketch directory and primary .ino filename must match. ArduinoDroid/tool compatibility must be confirmed before moving JE's sketch.
 - Prompt counter: PROMPT 4/10 — NORMAL.
 
@@ -61,7 +61,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - After successful Code Full closeout, it hands a READY BUILD_APP_TASK to Eksekusi Build App!. Build App runs the actual App build, repairs bounded App-only errors itself, and repeats until the requested build succeeds or a genuine out-of-scope/owner-only blocker is documented.
 - Mandatory new-work sequence: Diskusi → Code Full → Build App; owner ArduinoDroid compilation remains a separate manual Firmware step.
 - Existing LOGOS-FLUTTER-001 remains grandfathered in its original active Build App conversation and must not be interrupted or duplicated. The new sequence applies to subsequent tasks.
-- Full role boundaries, acceptance gates and handoff payload are recorded in the active Parent Diskusi region of CHAT_TRANSFER.md. No Child repository or implementation source was changed.
+- Full role boundaries, acceptance gates and handoff payload are recorded in the active Parent Diskusi region of brain/operations/CHAT_TRANSFER.md. No Child repository or implementation source was changed.
 - Parent counter: PROMPT 5/10 — NORMAL.
 
 
@@ -70,7 +70,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - Execution workspace: EKSEKUSI.
 - Phase: Parent architecture authority established.
 - Base Parent main: `e7ad46c82c035b40c62238e7e64fdb88169e7be9`.
-- Allowed Parent paths: ADD `AGENTS.md`; ADD `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`; MODIFY `README.md`, `DECISIONS/DECISION_LOG.md`, `REPOSITORY_LOAD_MANIFEST.md`, `CHANGELOG.md`, `CHAT_TRANSFER.md` and `00_WORK_STATUS.md`.
+- Allowed Parent paths: ADD `AGENTS.md`; ADD `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`; MODIFY `README.md`, `brain/registries/decisions/DECISION_LOG.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/memory/CHANGELOG.md`, `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`.
 - Excluded: all Child repositories in this phase; all App/Firmware source, tests, dependencies, assets, workflows, builds, releases, signing, firmware compilation, device and physical operations.
 - Published owner decisions: DEC-BRAIN-013 (common repository architecture) and DEC-BRAIN-014 (Child execution transfer sequence).
 - Architecture authority: `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
@@ -85,7 +85,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - Result: COMPLETED — architecture authority published.
 - Commit: `c4212b2ffc97fad0aef118d19c4241ef92d41bb5`.
 - Base: `e7ad46c82c035b40c62238e7e64fdb88169e7be9`.
-- Exact changed paths: `00_WORK_STATUS.md`, `AGENTS.md`, `CHANGELOG.md`, `CHAT_TRANSFER.md`, `DECISIONS/DECISION_LOG.md`, `README.md`, `REPOSITORY_LOAD_MANIFEST.md`, `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` — eight paths, matching the package allowlist.
+- Exact changed paths: `brain/operations/00_WORK_STATUS.md`, `AGENTS.md`, `brain/memory/CHANGELOG.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/registries/decisions/DECISION_LOG.md`, `README.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` — eight paths, matching the package allowlist.
 - Recursive Parent tree: 31 entries, `truncated=false`.
 - Exact blob read-back succeeded for all eight changed paths; baseline-to-commit comparison reports exactly one commit ahead and only the eight allowed paths changed.
 - Documentation CI: NOT RUN — no Parent Documentation Validation workflow exists yet.

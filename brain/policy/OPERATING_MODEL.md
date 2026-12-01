@@ -6,7 +6,7 @@ Brain-Memory is the Parent Repository and canonical Shared Brain. It uses one co
 
 | Command | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the bounded PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END region in CHAT_TRANSFER.md and the matching current snapshot in 00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
+| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the bounded PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END region in brain/operations/CHAT_TRANSFER.md and the matching current snapshot in brain/operations/00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
 | Eksekusi! | Implement the complete agreed READY package across every repository named by the Parent checkpoint. | May change every explicitly allowlisted path in Parent and named Children, including code/App/Firmware when specifically authorized and compatible with local requirements and safety controls. |
 
 A command changes the mode in this same Parent conversation. It never creates a third mode or a Child subchat.
@@ -16,7 +16,7 @@ A command changes the mode in this same Parent conversation. It never creates a 
 Diskusi is where the owner and Brain decide what should be researched, designed, corrected, added, removed or refactored across the repository family.
 
 It must:
-- Load live Parent and affected Child repositories through their REPOSITORY_LOAD_MANIFEST.md.
+- Load live Parent and affected Child repositories through their brain/maps/REPOSITORY_LOAD_MANIFEST.md.
 - Inspect current source, files, structure, task state, evidence, dependencies and local constraints before proposing changes.
 - Define the intended outcome, exact repositories and paths, dependencies, invariants, acceptance checks, risks and stop conditions.
 - Record the discussion/save-state and a complete execution package in the active Parent checkpoint.
@@ -27,7 +27,7 @@ It must not:
 - Commit staged implementation changes to any Child.
 - Start implementation, builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
 
-The only permitted writes in Parent Diskusi are text inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the related interaction snapshot in 00_WORK_STATUS.md. Do not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent or Child file. No Child Repository is writable in Parent Diskusi.
+The only permitted writes in Parent Diskusi are text inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in brain/operations/CHAT_TRANSFER.md and the related interaction snapshot in brain/operations/00_WORK_STATUS.md. Do not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent or Child file. No Child Repository is writable in Parent Diskusi.
 
 ## 2. Eksekusi! — implement the agreed cross-repository package
 
@@ -51,13 +51,15 @@ Implementation rules:
 ## 3. Child-local workflows remain distinct
 
 Each registered Child Repository retains three independent conversations with three separate complete starters:
-- **Diskusi!** — research and local maintenance of ordinary files/non-App/non-Firmware code. It must not modify App or Firmware implementation source.
-- **Eksekusi Code Full!** — owns Firmware and explicitly assigned repository-Code/tooling implementation through **CODE_WORK_PACKAGE**. It does not own Flutter App implementation, App tests, Android runner/configuration or App build/QC.
-- **Eksekusi Build App!** — owns the complete Flutter Android/mobile App implementation, App-owned tests/assets, Android runner/configuration, App dependencies and explicitly authorized build/QC/artifacts through **BUILD_APP_TASK**. It must repair fixable in-scope failures iteratively until acceptance or a genuine blocker. It does not own Firmware source or physical operation.
+- **Diskusi!** — research, design and direct maintenance of ordinary in-scope files and non-App/non-Firmware implementation code. App/Firmware implementation source and App-owned implementation/verification tests remain protected.
+- **Eksekusi Code Full!** — owns approved Flutter App implementation and Firmware source as a single `.ino` sketch through **CODE_WORK_PACKAGE**. It performs source-level verification and closes at an exact SHA before issuing the dependent App build task.
+- **Eksekusi Build App!** — after successful Code Full closeout, consumes **BUILD_APP_TASK** for actual App formatter/analyzer/tests/Android build/QC/artifacts. It may repair fixable App-only failures only in paths explicitly listed as repair-allowed, repeating checks/build until acceptance or a genuine blocker. It does not modify Firmware or perform physical operations.
+
+Firmware is manually compiled by the owner in ArduinoDroid. ChatGPT must report that operation as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. Existing IN_PROGRESS work remains in its original conversation and allowlist.
 
 The first non-empty line of each Child starter is exactly its bare command token: `Diskusi!`, `Eksekusi Code Full!` or `Eksekusi Build App!`. No `@Thinking` prefix, duplicate command, task title or appended words belong in a starter. Code Full and Build App starters are each sent once as the complete message; only Diskusi accepts additional owner context.
 
-These are three separate conversations, not mode switches in one Child chat. CODE_WORK_PACKAGE and BUILD_APP_TASK are independent; neither authorizes the other. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not active aliases. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology or override local safety requirements.
+These are three separate conversations, not mode switches in one Child chat. For new implementation work, CODE_WORK_PACKAGE is completed first and Code Full issues the dependent BUILD_APP_TASK only after successful exact-SHA closeout. A standalone build rerun may use a previously verified source SHA. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not active aliases. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology or override local safety requirements.
 
 ## 4. Flutter default for Android/mobile companion Apps
 
@@ -65,7 +67,7 @@ Flutter is the default and required framework for Android/mobile companion Apps 
 
 ## 5. Transfer prompts and live loading
 
-Transfer prompts are stable loaders, not project documentation. They must point to REPOSITORY_LOAD_MANIFEST.md and the live repository structure. Do not duplicate hardware specifications, architecture descriptions, current task details or large source excerpts in a transfer prompt. The manifest points to folders recursively so source content may evolve without rewriting the prompt.
+Transfer prompts are stable loaders, not project documentation. They must point to brain/maps/REPOSITORY_LOAD_MANIFEST.md and the live repository structure. Do not duplicate hardware specifications, architecture descriptions, current task details or large source excerpts in a transfer prompt. The manifest points to folders recursively so source content may evolve without rewriting the prompt.
 
 The manifest is a path map, not a permission grant. Load current canonical files and recursive folder contents from live main; preserve exact source provenance and do not infer missing facts.
 

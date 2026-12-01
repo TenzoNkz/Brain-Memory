@@ -51,20 +51,20 @@ brain/
   README.md
   policy/
     MASTER_POLICY.md
-    OPERATING_MODEL.md
+    brain/policy/OPERATING_MODEL.md
     CHAT_RULES.md                 # Children only when role rules are local
   operations/
-    00_WORK_STATUS.md
-    CHAT_TRANSFER.md
+    brain/operations/00_WORK_STATUS.md
+    brain/operations/CHAT_TRANSFER.md
     CHAT_TRANSFER_PROMPTS.md
-    SYNC_PROTOCOL.md              # Parent canonical; Child pointer if needed
+    brain/operations/SYNC_PROTOCOL.md              # Parent canonical; Child pointer if needed
   memory/
-    MEMORY_INDEX.md
-    CHANGELOG.md
+    brain/memory/MEMORY_INDEX.md
+    brain/memory/CHANGELOG.md
     PROJECT_STATE.md              # Children
     HANDOVER.md                   # Children
   maps/
-    REPOSITORY_LOAD_MANIFEST.md
+    brain/maps/REPOSITORY_LOAD_MANIFEST.md
     REPOSITORY_UPGRADE_PLAN.md
     SKILLS_INDEX.md
     REPOSITORY_GUIDE.md           # Child guide when useful

@@ -5,21 +5,22 @@ This file is the stable path map for loading the current repository. Transfer pr
 ## Loading contract
 1. Fetch live main HEAD and the complete recursive Git tree first. Require truncated=false.
 2. Load the complete files and recursive directory scopes below from that same live revision. Read full files, not search excerpts, for every file that governs the active task.
-3. Follow local links and canonical references until the relevant source of truth is reached. When a Child is in scope, fetch that Child's own REPOSITORY_LOAD_MANIFEST.md and follow it.
+3. Follow local links and canonical references until the relevant source of truth is reached. When a Child is in scope, fetch that Child's own brain/maps/REPOSITORY_LOAD_MANIFEST.md and follow it.
 4. Load current files from live main. Historical/archive material is loaded only when the active task requires its provenance.
 5. Before every write, re-fetch live branch head and target blob SHA. Reconcile concurrent movement.
 6. This manifest defines where to load, not what a file means. Policy, requirements, source, safety, tests and task state remain in their canonical files.
 
 ## Parent Brain — always load
 - Canonical structural and path policy: docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md.
-- Root authority and continuity: README.md, MASTER_BRAIN.md, OPERATING_MODEL.md, MEMORY_INDEX.md, SYNC_PROTOCOL.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md and CHANGELOG.md.
-- Registry trees, recursively and in full: BUGS/**, CORE/**, DECISIONS/**, DISCOVERIES/**, PROJECTS/**, TEMPLATES/** and TOOLS/**.
-- Discover every registered Child from PROJECTS/INDEX.md; do not rely on a hard-coded chat summary.
+- Root navigators: README.md and AGENTS.md.
+- Always load: brain/README.md; brain/policy/MASTER_POLICY.md and OPERATING_MODEL.md; brain/operations/00_WORK_STATUS.md, CHAT_TRANSFER.md and SYNC_PROTOCOL.md; brain/memory/MEMORY_INDEX.md and CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md.
+- Registry trees, recursively and in full: brain/registries/bugs/**, standards/**, decisions/**, discoveries/**, projects/**, templates/** and tools/**.
+- Discover every registered Child from brain/registries/projects/INDEX.md; do not rely on a hard-coded chat summary.
 
 ## Parent Diskusi! load scope
 Always load the Parent Brain set above. For cross-repository work, load each affected Child's local authority and active checkpoint, its load manifest, and the folder scopes relevant to the proposed change.
 
-Diskusi is planning-only. It may update only text between the PARENT_DISKUSI_STATE_START and PARENT_DISKUSI_STATE_END markers in CHAT_TRANSFER.md and the corresponding current interaction snapshot in 00_WORK_STATUS.md. It may not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent/Child file. It must not modify any other Parent file or any Child Repository file.
+Diskusi is planning-only. It may update only text between the PARENT_DISKUSI_STATE_START and PARENT_DISKUSI_STATE_END markers in brain/operations/CHAT_TRANSFER.md and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md. It may not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent/Child file. It must not modify any other Parent file or any Child Repository file.
 
 ## Parent Eksekusi! load scope
 Load the active READY Parent package and its exact per-repository allowlists. For architecture work, also load docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md and the current recursive trees for every named repository.

@@ -23,7 +23,7 @@
 |---|---|
 | Task ID | BRAIN-CHAT-PROMPT-BUDGET-001 |
 | Status | COMPLETED — the 10-prompt lifecycle is recorded in Parent policy and adopted by both registered Child repositories |
-| Parent policy commit | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — MASTER_BRAIN.md, OPERATING_MODEL.md, CORE/SHARED_ENGINEERING_STANDARDS.md and DEC-BRAIN-012 |
+| Parent policy commit | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — brain/policy/MASTER_POLICY.md, brain/policy/OPERATING_MODEL.md, brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md and DEC-BRAIN-012 |
 | JE X FYZ adoption commit | `41840f67e53bdf1166c5c45f6ccaed0c418f71c0` — eight governance/navigation/status files |
 | JE Documentation Validation | SUCCESS — run `46479051220`, job `142061043090`, exact commit `41840f67e53bdf1166c5c45f6ccaed0c418f71c0`; all workflow steps succeeded |
 | LOGOS S10 adoption commit | `9d2e5b9afea3d4526ebfa7fcaad99a0a35ec14d7` — eight governance/navigation/status files |
@@ -57,7 +57,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Parent conversation counter | PROMPT 4/10 — NORMAL |
 | Active Child work boundary | LOGOS-FLUTTER-001 is IN_PROGRESS in its original Eksekusi Build App! conversation. Its app/** source, Android runner, task packet and Flutter workflow must not be moved or altered until the active task is complete and accepted. |
 | JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. |
-| Parent Diskusi write boundary | This PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in 00_WORK_STATUS.md only. |
+| Parent Diskusi write boundary | This PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. |
 
 ### 1. Design rules — strict repository hygiene
 
@@ -105,17 +105,17 @@ Parent Brain-Memory does not need app/, firmware/ or hardware/. Do not add empty
 brain/
 - README.md
 - policy/MASTER_POLICY.md
-- policy/OPERATING_MODEL.md
+- policy/brain/policy/OPERATING_MODEL.md
 - policy/CHAT_RULES.md (Child-specific; Parent may omit if covered by operating model)
-- operations/00_WORK_STATUS.md
-- operations/CHAT_TRANSFER.md
+- operations/brain/operations/00_WORK_STATUS.md
+- operations/brain/operations/CHAT_TRANSFER.md
 - operations/CHAT_TRANSFER_PROMPTS.md
-- operations/SYNC_PROTOCOL.md (Parent canonical; Child may use a short integration pointer)
-- memory/MEMORY_INDEX.md
+- operations/brain/operations/SYNC_PROTOCOL.md (Parent canonical; Child may use a short integration pointer)
+- memory/brain/memory/MEMORY_INDEX.md
 - memory/PROJECT_STATE.md (Child-specific)
 - memory/HANDOVER.md (Child-specific)
-- memory/CHANGELOG.md
-- maps/REPOSITORY_LOAD_MANIFEST.md
+- memory/brain/memory/CHANGELOG.md
+- maps/brain/maps/REPOSITORY_LOAD_MANIFEST.md
 - maps/REPOSITORY_UPGRADE_PLAN.md
 - maps/SKILLS_INDEX.md
 - maps/REPOSITORY_GUIDE.md (optional Child guide)
@@ -129,21 +129,21 @@ brain/
 - registries/templates/ (Parent global templates)
 
 Parent exact mapping:
-- MASTER_BRAIN.md → brain/policy/MASTER_POLICY.md
-- OPERATING_MODEL.md → brain/policy/OPERATING_MODEL.md
-- SYNC_PROTOCOL.md → brain/operations/SYNC_PROTOCOL.md
-- CHAT_TRANSFER.md, CHAT_TRANSFER_PROMPT.md and 00_WORK_STATUS.md → brain/operations/ (starter renamed to plural convention)
-- MEMORY_INDEX.md and CHANGELOG.md → brain/memory/
-- REPOSITORY_LOAD_MANIFEST.md → brain/maps/
+- brain/policy/MASTER_POLICY.md → brain/policy/MASTER_POLICY.md
+- brain/policy/OPERATING_MODEL.md → brain/policy/brain/policy/OPERATING_MODEL.md
+- brain/operations/SYNC_PROTOCOL.md → brain/operations/brain/operations/SYNC_PROTOCOL.md
+- brain/operations/CHAT_TRANSFER.md, brain/operations/CHAT_TRANSFER_PROMPTS.md and brain/operations/00_WORK_STATUS.md → brain/operations/ (starter renamed to plural convention)
+- brain/memory/MEMORY_INDEX.md and brain/memory/CHANGELOG.md → brain/memory/
+- brain/maps/REPOSITORY_LOAD_MANIFEST.md → brain/maps/
 - BUGS/, CORE/, DECISIONS/, DISCOVERIES/, PROJECTS/, TEMPLATES/, TOOLS/ → brain/registries/{bugs,standards,decisions,discoveries,projects,templates,tools}/
 - README.md and AGENTS.md remain at root.
 
 Child exact mapping:
 - MASTER_PROMPT.md → brain/policy/MASTER_POLICY.md
 - CHAT_RULES.md → brain/policy/CHAT_RULES.md
-- CHAT_TRANSFER.md, CHAT_TRANSFER_PROMPTS.md and 00_WORK_STATUS.md → brain/operations/
-- MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md and CHANGELOG.md → brain/memory/
-- REPOSITORY_LOAD_MANIFEST.md, REPOSITORY_UPGRADE_PLAN.md, SKILLS_INDEX.md and LOGOS REPOSITORY_GUIDE.md → brain/maps/
+- brain/operations/CHAT_TRANSFER.md, CHAT_TRANSFER_PROMPTS.md and brain/operations/00_WORK_STATUS.md → brain/operations/
+- brain/memory/MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md and brain/memory/CHANGELOG.md → brain/memory/
+- brain/maps/REPOSITORY_LOAD_MANIFEST.md, REPOSITORY_UPGRADE_PLAN.md, SKILLS_INDEX.md and LOGOS REPOSITORY_GUIDE.md → brain/maps/
 - BRAIN_MEMORY.md → brain/integration/PARENT_BRAIN.md
 - README.md and AGENTS.md remain at root.
 
@@ -218,7 +218,7 @@ Rules:
 
 ### 5. Known-file disposition — JE X FYZ
 
-- Governance: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER.md, CHAT_TRANSFER_PROMPTS.md, 00_WORK_STATUS.md, MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md, CHANGELOG.md, BRAIN_MEMORY.md, REPOSITORY_LOAD_MANIFEST.md, REPOSITORY_UPGRADE_PLAN.md and SKILLS_INDEX.md → the corresponding brain/ folders from section 3.
+- Governance: MASTER_PROMPT.md, CHAT_RULES.md, brain/operations/CHAT_TRANSFER.md, CHAT_TRANSFER_PROMPTS.md, brain/operations/00_WORK_STATUS.md, brain/memory/MEMORY_INDEX.md, PROJECT_STATE.md, HANDOVER.md, brain/memory/CHANGELOG.md, BRAIN_MEMORY.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, REPOSITORY_UPGRADE_PLAN.md and SKILLS_INDEX.md → the corresponding brain/ folders from section 3.
 - Keep README.md and AGENTS.md at root as short navigators.
 - Entire Flutter project to app/: lib/**, assets/**, android/**, test/**, pubspec.yaml, pubspec.lock and analysis_options.yaml. Update every workflow, script, README, source/test fixture, package command, inventory, .gitignore, skill reference and task path.
 - APP_BUILD_REPORT.md → evidence/app/APP_BUILD_REPORT.md.
@@ -338,7 +338,7 @@ After closeout, re-fetch live trees/status and finish a per-file reference ledge
 
 ### 12. Owner-confirmed Child chat-transfer and execution contract — 2026-12-01
 
-This section records the clarified owner instruction and governs the future Child task lifecycle. It supersedes any inconsistent older Child role summary in this active architecture draft. Parent Diskusi's own write boundary remains unchanged: this active Parent save-state region and the current snapshot in 00_WORK_STATUS.md only.
+This section records the clarified owner instruction and governs the future Child task lifecycle. It supersedes any inconsistent older Child role summary in this active architecture draft. Parent Diskusi's own write boundary remains unchanged: this active Parent save-state region and the current snapshot in brain/operations/00_WORK_STATUS.md only.
 
 #### A. Diskusi! — design, documentation and non-implementation maintenance
 
@@ -392,19 +392,19 @@ LOGOS-FLUTTER-001 was already IN_PROGRESS in its original Eksekusi Build App! co
 - Parent: one chat, two commands. Diskusi plans for every named repository and saves only Parent discussion state/checkpoint plus current status. Eksekusi implements one complete READY Parent package across exact named repository/path allowlists.
 - Child: three independent subchats. Diskusi can directly edit ordinary files and non-App/non-Firmware code, but not App/Firmware implementation source. Eksekusi Code owns CODE_EXECUTION_TASK. Eksekusi App owns APP_EXECUTION_TASK and must iteratively repair in-scope failures until acceptance or a genuine blocker.
 - Child executor prompts are sent as the complete single prompt only, with no separate command, task title or appended words. Diskusi may include additional context.
-- Every repository has a REPOSITORY_LOAD_MANIFEST.md; transfer prompts use recursive folder scopes instead of embedded project facts/source excerpts.
+- Every repository has a brain/maps/REPOSITORY_LOAD_MANIFEST.md; transfer prompts use recursive folder scopes instead of embedded project facts/source excerpts.
 - Parent-authorized Child paths do not require duplicate local task slots for those exact paths, but Child technical and stricter safety constraints remain binding.
 - Existing Child task readiness is preserved: JE Code/App slots remain NONE; LOGOS App remains READY only in APP_EXECUTION_TASK and is not consumed by this governance task.
 
 ### Changed-path allowlists
 
-- Parent Brain-Memory: MASTER_BRAIN.md, OPERATING_MODEL.md, CHAT_TRANSFER_PROMPT.md, REPOSITORY_LOAD_MANIFEST.md, DECISIONS/DECISION_LOG.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, README.md, MEMORY_INDEX.md, CHANGELOG.md.
-- JE X FYZ: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, MEMORY_INDEX.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, BRAIN_MEMORY.md, CHANGELOG.md.
-- LOGOS S10: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, MEMORY_INDEX.md, CHAT_TRANSFER.md, 00_WORK_STATUS.md, BRAIN_MEMORY.md, CHANGELOG.md.
+- Parent Brain-Memory: brain/policy/MASTER_POLICY.md, brain/policy/OPERATING_MODEL.md, brain/operations/CHAT_TRANSFER_PROMPTS.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, brain/registries/decisions/DECISION_LOG.md, brain/operations/CHAT_TRANSFER.md, brain/operations/00_WORK_STATUS.md, README.md, brain/memory/MEMORY_INDEX.md, brain/memory/CHANGELOG.md.
+- JE X FYZ: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, brain/memory/MEMORY_INDEX.md, brain/operations/CHAT_TRANSFER.md, brain/operations/00_WORK_STATUS.md, BRAIN_MEMORY.md, brain/memory/CHANGELOG.md.
+- LOGOS S10: MASTER_PROMPT.md, CHAT_TRANSFER_PROMPTS.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, CHAT_RULES.md, AGENTS.md, README.md, brain/memory/MEMORY_INDEX.md, brain/operations/CHAT_TRANSFER.md, brain/operations/00_WORK_STATUS.md, BRAIN_MEMORY.md, brain/memory/CHANGELOG.md.
 
 ### Execution evidence
 
-Final adoption and validation evidence is recorded in PROJECTS/ADOPTION_MATRIX.md. Parent policy commit: 66cf62baf7631a145cdad7d25ca9458f061e6678 (27-entry complete tree, truncated=false). JE current main: 492f0a63e417a64b5472e4185a6bdac3615f47d8 (status-only closeout); Documentation Validation SUCCESS on exact content commit ed865380e78161feae328e86b2c5e88665c3118f (19/19 tests, 66 Markdown files). LOGOS current main: 95e3dcd3c666108e4d88151997f640964cef7bbe (status-only closeout); Documentation Validation SUCCESS on exact content commit a882eeea4dd39ce6db6961d712b86acba0b97300 (12/12 tests, 71 Markdown files, 77 tracked files). JE/LOGOS tree inventories are complete: 209/111 entries, truncated=false. Parent Documentation Validation NOT RUN because no applicable workflow exists. No App/Firmware source, tests, dependencies, workflows, builds or physical operations were changed or performed.
+Final adoption and validation evidence is recorded in brain/registries/projects/ADOPTION_MATRIX.md. Parent policy commit: 66cf62baf7631a145cdad7d25ca9458f061e6678 (27-entry complete tree, truncated=false). JE current main: 492f0a63e417a64b5472e4185a6bdac3615f47d8 (status-only closeout); Documentation Validation SUCCESS on exact content commit ed865380e78161feae328e86b2c5e88665c3118f (19/19 tests, 66 Markdown files). LOGOS current main: 95e3dcd3c666108e4d88151997f640964cef7bbe (status-only closeout); Documentation Validation SUCCESS on exact content commit a882eeea4dd39ce6db6961d712b86acba0b97300 (12/12 tests, 71 Markdown files, 77 tracked files). JE/LOGOS tree inventories are complete: 209/111 entries, truncated=false. Parent Documentation Validation NOT RUN because no applicable workflow exists. No App/Firmware source, tests, dependencies, workflows, builds or physical operations were changed or performed.
 
 ### Stop condition
 
@@ -422,7 +422,7 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 | Base | `main` at `e7ad46c82c035b40c62238e7e64fdb88169e7be9` |
 | Objective | Publish the authoritative architecture and Child transfer contract before directory relocation |
 | Add | `AGENTS.md`; `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` |
-| Modify | `README.md`; `DECISIONS/DECISION_LOG.md`; `REPOSITORY_LOAD_MANIFEST.md`; `CHANGELOG.md`; `CHAT_TRANSFER.md`; `00_WORK_STATUS.md` |
+| Modify | `README.md`; `brain/registries/decisions/DECISION_LOG.md`; `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; `brain/memory/CHANGELOG.md`; `brain/operations/CHAT_TRANSFER.md`; `brain/operations/00_WORK_STATUS.md` |
 | Child repositories | NONE in Phase 01 |
 | Exclusions | All App/Firmware source, App-owned tests, dependencies, assets, workflows, builds, signing, releases, flashing, device/serial access, GPIO/load actuation and physical work |
 | Acceptance | Architecture standard present; DEC-BRAIN-013/014 present; README and manifest linked; checkpoint/status/changelog reconciled; only the eight exact allowlisted paths changed; exact read-back succeeds |
@@ -438,10 +438,10 @@ Execution outcome: COMPLETED — commit `c4212b2ffc97fad0aef118d19c4241ef92d41bb
 | Parent base | main at ecc80aa5c8d7c18644fb61c485de17e180ba7b86 |
 | Objective | Adopt DEC-BRAIN-013/014 and align Child Diskusi / Code Full / Build App roles, package templates, recursive load paths, navigation, Parent policy pins and current handoff evidence without changing implementation |
 | JE X FYZ base | 64609c67fe2a08aa4636b21187d1959d26d847d6 |
-| JE allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, CHAT_TRANSFER.md, REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, CHANGELOG.md, 00_WORK_STATUS.md, AGENTS.md |
+| JE allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, brain/operations/CHAT_TRANSFER.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, brain/memory/CHANGELOG.md, brain/operations/00_WORK_STATUS.md, AGENTS.md |
 | LOGOS S10 base | 2f916c4048021a84142e72348d459dc7d1e4b7ef |
-| LOGOS allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, CHAT_TRANSFER.md (preserve the active LOGOS-FLUTTER-001 task packet verbatim), REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, CHANGELOG.md, 00_WORK_STATUS.md, AGENTS.md, docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md, docs/templates/BUILD_APP_TASK_TEMPLATE.md |
-| Parent allowed paths | MODIFY: CHAT_TRANSFER.md, 00_WORK_STATUS.md, PROJECTS/ADOPTION_MATRIX.md, CHANGELOG.md |
+| LOGOS allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, brain/operations/CHAT_TRANSFER.md (preserve the active LOGOS-FLUTTER-001 task packet verbatim), brain/maps/REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, brain/memory/CHANGELOG.md, brain/operations/00_WORK_STATUS.md, AGENTS.md, docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md, docs/templates/BUILD_APP_TASK_TEMPLATE.md |
+| Parent allowed paths | MODIFY: brain/operations/CHAT_TRANSFER.md, brain/operations/00_WORK_STATUS.md, brain/registries/projects/ADOPTION_MATRIX.md, brain/memory/CHANGELOG.md |
 | Exclusions | All App/Firmware source and App-owned test implementation, all dependencies/lockfiles/assets, all build/release workflows, Android runners, hardware records/design, firmware binaries, .ino source, physical/serial/GPIO/device operations, signing and release publication. Specifically LOCK Logos-S10-App/app/** and Logos-S10-App/.github/workflows/flutter-android.yml. |
 | JE task barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold stays PAUSED — WAITING_FOR_HARDWARE. |
 | LOGOS task barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001. Do not alter its task packet, allowlist, source SHA, task state, app/** or active Flutter workflow. The in-flight task is grandfathered in its original Build App conversation. |
@@ -466,8 +466,8 @@ Execution closeout:
 | Status | READY — owner Eksekusi command authorizes this exact structural migration and Child pointer update |
 | Parent base | main at f776ad37e143c1b30a3a3207e8dcca103227fcf1 |
 | Objective | Move every Parent governance/status/memory/registry source into the canonical brain/ hierarchy; keep only README.md and AGENTS.md as root navigators; repair all active relative references; update both Child Parent pins and canonical URLs |
-| Parent ADD | brain/README.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/operations/SYNC_PROTOCOL.md; brain/operations/00_WORK_STATUS.md; brain/operations/CHAT_TRANSFER.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/memory/MEMORY_INDEX.md; brain/memory/CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/registries/bugs/SHARED_BUG_REGISTER.md; brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md; brain/registries/decisions/DECISION_LOG.md; brain/registries/discoveries/FINDINGS_LOG.md; brain/registries/projects/ADOPTION_MATRIX.md; brain/registries/projects/INDEX.md; brain/registries/projects/JE_X_FYZ.md; brain/registries/projects/LOGOS_S10.md; brain/registries/templates/KNOWLEDGE_RECORD_TEMPLATE.md; brain/registries/tools/TOOL_PLUGIN_REGISTRY.md |
-| Parent DELETE | 00_WORK_STATUS.md; CHAT_TRANSFER.md; CHAT_TRANSFER_PROMPT.md; MASTER_BRAIN.md; OPERATING_MODEL.md; SYNC_PROTOCOL.md; MEMORY_INDEX.md; CHANGELOG.md; REPOSITORY_LOAD_MANIFEST.md; BUGS/SHARED_BUG_REGISTER.md; CORE/SHARED_ENGINEERING_STANDARDS.md; DECISIONS/DECISION_LOG.md; DISCOVERIES/FINDINGS_LOG.md; PROJECTS/ADOPTION_MATRIX.md; PROJECTS/INDEX.md; PROJECTS/JE_X_FYZ.md; PROJECTS/LOGOS_S10.md; TEMPLATES/KNOWLEDGE_RECORD_TEMPLATE.md; TOOLS/TOOL_PLUGIN_REGISTRY.md |
+| Parent ADD | brain/README.md; brain/policy/MASTER_POLICY.md; brain/policy/brain/policy/OPERATING_MODEL.md; brain/operations/brain/operations/SYNC_PROTOCOL.md; brain/operations/brain/operations/00_WORK_STATUS.md; brain/operations/brain/operations/CHAT_TRANSFER.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/memory/brain/memory/MEMORY_INDEX.md; brain/memory/brain/memory/CHANGELOG.md; brain/maps/brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/registries/bugs/SHARED_BUG_REGISTER.md; brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md; brain/registries/decisions/DECISION_LOG.md; brain/registries/discoveries/FINDINGS_LOG.md; brain/registries/projects/ADOPTION_MATRIX.md; brain/registries/projects/INDEX.md; brain/registries/projects/JE_X_FYZ.md; brain/registries/projects/LOGOS_S10.md; brain/registries/templates/KNOWLEDGE_RECORD_TEMPLATE.md; brain/registries/tools/TOOL_PLUGIN_REGISTRY.md |
+| Parent DELETE | brain/operations/00_WORK_STATUS.md; brain/operations/CHAT_TRANSFER.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/operations/SYNC_PROTOCOL.md; brain/memory/MEMORY_INDEX.md; brain/memory/CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/registries/bugs/SHARED_BUG_REGISTER.md; brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md; brain/registries/decisions/DECISION_LOG.md; brain/registries/discoveries/FINDINGS_LOG.md; brain/registries/projects/ADOPTION_MATRIX.md; brain/registries/projects/INDEX.md; brain/registries/projects/JE_X_FYZ.md; brain/registries/projects/LOGOS_S10.md; brain/registries/templates/KNOWLEDGE_RECORD_TEMPLATE.md; brain/registries/tools/TOOL_PLUGIN_REGISTRY.md |
 | Parent MODIFY | README.md; AGENTS.md; docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md; all moved governance files only where active canonical references or current adoption evidence must be corrected |
 | JE X FYZ base | 12d42557b0ffc07aab826705a4de2c6bed75cea2 |
 | JE X FYZ MODIFY | BRAIN_MEMORY.md only: update Parent pin and links to the canonical brain/policy, brain/operations and brain/registries paths after Parent migration commit is known |
@@ -479,6 +479,6 @@ Execution closeout:
 | Acceptance | All 19 canonical sources exist at destinations with original record content preserved except active path/link/pin reconciliation; all 19 former paths absent; root has README.md, AGENTS.md, required metadata and purpose directories only; brain/README.md and root navigators work; links and load manifest resolve; old root path references are removed from active current documents; both Child BRAIN_MEMORY pointers use the exact Parent migration content SHA; complete recursive trees/read-backs/diffs match allowlists; both Child Documentation Validation workflows pass exact new pointer commits; Parent CI remains NOT RUN if no workflow exists. |
 | Recovery | The operation is a single Git-tree relocation/contents reconciliation per repo; no force-push. If any reference/check fails, stop, restore original paths via a new forward-only repair commit, and update pins only after a verified Parent commit. Do not delete or rewrite historical evidence. |
 
-Move map: 00_WORK_STATUS.md → brain/operations/00_WORK_STATUS.md; CHAT_TRANSFER.md → brain/operations/CHAT_TRANSFER.md; CHAT_TRANSFER_PROMPT.md → brain/operations/CHAT_TRANSFER_PROMPTS.md; MASTER_BRAIN.md → brain/policy/MASTER_POLICY.md; OPERATING_MODEL.md → brain/policy/OPERATING_MODEL.md; SYNC_PROTOCOL.md → brain/operations/SYNC_PROTOCOL.md; MEMORY_INDEX.md → brain/memory/MEMORY_INDEX.md; CHANGELOG.md → brain/memory/CHANGELOG.md; REPOSITORY_LOAD_MANIFEST.md → brain/maps/REPOSITORY_LOAD_MANIFEST.md; BUGS/CORE/DECISIONS/DISCOVERIES/PROJECTS/TEMPLATES/TOOLS leaf records → their matching brain/registries/ category paths listed above.
+Move map: brain/operations/00_WORK_STATUS.md → brain/operations/brain/operations/00_WORK_STATUS.md; brain/operations/CHAT_TRANSFER.md → brain/operations/brain/operations/CHAT_TRANSFER.md; brain/operations/CHAT_TRANSFER_PROMPTS.md → brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/policy/MASTER_POLICY.md → brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md → brain/policy/brain/policy/OPERATING_MODEL.md; brain/operations/SYNC_PROTOCOL.md → brain/operations/brain/operations/SYNC_PROTOCOL.md; brain/memory/MEMORY_INDEX.md → brain/memory/brain/memory/MEMORY_INDEX.md; brain/memory/CHANGELOG.md → brain/memory/brain/memory/CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md → brain/maps/brain/maps/REPOSITORY_LOAD_MANIFEST.md; BUGS/CORE/DECISIONS/DISCOVERIES/PROJECTS/TEMPLATES/TOOLS leaf records → their matching brain/registries/ category paths listed above.
 
 Child pin updates are dependent on the final Parent migration content SHA. Do not update either Child before the Parent destination paths are committed, read back and validated.
