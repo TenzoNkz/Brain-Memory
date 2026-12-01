@@ -13,7 +13,7 @@ This file is the stable path map for loading the current repository. Transfer pr
 ## Parent Brain — always load
 - Canonical structural and path policy: docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md.
 - Root navigators: README.md and AGENTS.md.
-- Always load: brain/README.md; brain/policy/MASTER_POLICY.md and OPERATING_MODEL.md; brain/operations/00_WORK_STATUS.md, CHAT_TRANSFER.md and SYNC_PROTOCOL.md; brain/memory/MEMORY_INDEX.md and CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md.
+- Always load: `brain/README.md`; `brain/policy/MASTER_POLICY.md`; `brain/policy/OPERATING_MODEL.md`; `brain/operations/00_WORK_STATUS.md`; `brain/operations/CHAT_TRANSFER.md`; `brain/operations/SYNC_PROTOCOL.md`; `brain/memory/MEMORY_INDEX.md`; `brain/memory/CHANGELOG.md`; and `brain/maps/REPOSITORY_LOAD_MANIFEST.md`.
 - Registry trees, recursively and in full: brain/registries/bugs/**, standards/**, decisions/**, discoveries/**, projects/**, templates/** and tools/**.
 - Discover every registered Child from brain/registries/projects/INDEX.md; do not rely on a hard-coded chat summary.
 
