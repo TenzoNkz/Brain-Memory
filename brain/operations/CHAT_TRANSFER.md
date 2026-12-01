@@ -528,14 +528,14 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 
 
 
-## BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 — READY_FOR_EXECUTION — 2026-12-01
+## BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 — COMPLETED — 2026-12-01
 
 | Field | Value |
 |---|---|
 | Task ID | BRAIN-LOGOS-GITHUB-ACTIONS-EXECUTION-001 |
 | Owner authorization | OWNER-DIRECTED — 2026-12-01: fix LOGOS execution so Flutter bootstrap, source verification and App build use GitHub-hosted Actions rather than requiring network access from the Work container. |
-| Parent baseline | `0b61a2e84e0243c8c9aec5c2f8779134b9c3edee`; Parent recursive tree 38 entries, `truncated=false`. |
-| LOGOS baseline | `9cadc832d557274bc17b2fd84b40d9fa5473e760`; recursive tree 134 entries, `truncated=false`; `app/` absent. |
+| Parent baseline | `0b61a2e84e0243c8c9aec5c2f8779134b9c3edee`; Parent recursive tree 38 entries, `truncated=false`. Parent closeout base: `c53d6bc0b44c2b2d3f36e2b4483c10a95873b584`. |
+| LOGOS baseline / final infrastructure HEAD | Base `9cadc832d557274bc17b2fd84b40d9fa5473e760`; final implementation HEAD before memory closeout `9c5994ec8d9589f064c67810efb97dad7bd9b573`; final main after status/memory record `ac5021d7f7adec9ecf07e84d44aa265d08a92ff5`; recursive tree 136 entries, `truncated=false`; `app/` absent. |
 | JE reference | `TenzoNkz/JEXFYZ-App` main `c139c51b609466a9cc2cff4cb1da8162c623094d`; read-only reference. |
 | Objective | Make LOGOS Code Full and Build App GitHub-first: issue-guarded Flutter bootstrap on a hosted runner, push/PR App source CI, issue-triggered exact-SHA APK build and downloadable Actions artifact. |
 | Parent writable paths | This active checkpoint region in `brain/operations/CHAT_TRANSFER.md`; `brain/operations/00_WORK_STATUS.md`. |
@@ -543,7 +543,7 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 | Child task integration | Preserve `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; revise its execution method to bootstrap via GitHub Actions and add the exact inventory path as a required companion write. Keep `BUILD_APP_TASK = NONE` until Code Full closes. |
 | Exclusions | No JE writes; no global Brain policy/registries; no App/Firmware feature source in this infrastructure package; no signing, release publication, secrets, hardware integration, firmware, device, serial, GPIO, flashing or physical operation. The bootstrap workflow may create only the initial `app/**` scaffold under the separate Code Full package and update only `brain/maps/REPOSITORY_UPGRADE_PLAN.md` for its inventory entries. |
 | Work lane | Parent Eksekusi Full — coordinated infrastructure and handoff repair. |
-| Validation | LOGOS Documentation Validation on exact final commit; issue-triggered runner verification must prove Flutter 3.50.1/Dart 3.14.0 setup and Pub reachability without creating `app/`; workflow run and exact steps read back. |
+| Validation | Exact-SHA Documentation Validation plus owner-guarded bootstrap `MODE=verify`; Android SDK, license acceptance, Flutter 3.50.1/Dart 3.14.0 and Pub 1.11.1 must be proven without creating `app/`. Actual App source/build remains a subsequent Child task. |
 
 ### Required behavior
 
@@ -565,6 +565,22 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 - App Build artifact is retained by GitHub Actions; no public release or signing is introduced.
 - Exact changed-path comparison, read-back SHAs, recursive tree, documentation workflow run/job/steps, bootstrap verification run/job/steps and artifact metadata are recorded.
 - Stop on a failed workflow, non-owner trigger, SHA drift, permissions/branch-rule rejection or any change outside the allowlist; do not weaken guards or CI checks.
+
+
+
+### Execution closeout — verified infrastructure — 2026-12-01
+
+- **Result:** COMPLETED — LOGOS execution is GitHub-first for SDK/bootstrap, App source validation and Android debug APK build. The Work container is no longer a dependency for Flutter/Android/Pub network access.
+- **LOGOS infrastructure commits:** initial workflow/package commit `887bd9400afbd40a45cc8cab85c70462f0d249ab`; App Source CI trigger correction `cfaaf9cdb31da78c74f843dafa8dbbdbab7f4351`; bootstrap guard/SDK/version/license follow-ups culminated in verified infrastructure commit `9c5994ec8d9589f064c67810efb97dad7bd9b573`. Child status/changelog evidence commit: `ac5021d7f7adec9ecf07e84d44aa265d08a92ff5`.
+- **Workflow layout:** `.github/workflows/code-full-bootstrap.yml` (owner/title/token/exact-SHA guard; `MODE=verify|bootstrap`); `.github/workflows/app-code-validation.yml` (read-only push/PR source checks on `app/**`); `.github/workflows/app-validation.yml` (owner-authored exact-SHA Build App issue plus controlled manual rerun, Android Debug APK, SHA-256 and Actions artifact); `.github/workflows/documentation-validation.yml` (repository integrity CI).
+- **Successful bootstrap verification:** owner issue #6, closed on success; run `46699153952`, job `142827460672`, exact SHA `9c5994ec8d9589f064c67810efb97dad7bd9b573`; terminal SUCCESS. All executed steps passed, including issue authorization/exact SHA, Java 17, Flutter setup, SDK/Pub verification and successful issue close. The `MODE=verify` branch skipped project generation and repository commit by design.
+- **Hosted runner evidence:** Ubuntu 24.04; Java 17.0.21; Flutter 3.50.1; Dart SDK 3.14.0; Android SDK 37.0.0 at `/usr/local/lib/android/sdk`; sdkmanager at `cmdline-tools/latest/bin/sdkmanager`; `ANDROID_SDK_LICENSES_ACCEPTED=PASS`; Flutter Doctor reports Android toolchain [✓]. A temporary Flutter Pub package resolved and enforced standalone `material_ui 1.11.1`; `HOSTED_FLUTTER_DART_ANDROID_PUB_CHECK=PASS`.
+- **Documentation Validation:** SUCCESS — run `46699089862`, job `142827230840`, exact SHA `9c5994ec8d9589f064c67810efb97dad7bd9b573`; 25/25 repository checker tests, task-slot/packet/starter validation, Markdown links/fragments and tracked-file inventory all passed.
+- **Changed-path compliance:** LOGOS changes stayed inside the enumerated eleven infrastructure, status, starter, map and changelog paths. The follow-up fixes modified only the two authorized workflow paths; the final memory update changed only the authorized status and changelog. No unlisted path was changed. Complete recursive tree has 136 entries and `truncated=false`.
+- **Task handoff:** `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; `BUILD_APP_TASK = NONE`. The dedicated Code Full executor must now re-fetch latest main, confirm `app/` remains absent, create the owner-guarded `MODE=bootstrap` issue at the exact live SHA, generate the Android runner and proceed with the approved local-only simulator. Build App starts only after Code Full exact-SHA source acceptance.
+- **Not performed / not claimed:** no `MODE=bootstrap` execution; no App source/scaffold, Pub lock commit, App Source CI run on actual App source, Android APK build, Actions artifact, signing, release, Firmware compile, ArduinoDroid, device, serial, GPIO, hardware or physical operation. The successful Pub check was a temporary connectivity probe, not the App's final lock/build.
+- **JE X FYZ remained read-only.** No global Parent policies/registries or physical/production operations were modified. Parent Documentation Validation remains NOT RUN because Parent has no applicable workflow.
+- **Residuals outside this package:** Parent adoption matrix and legacy final workflow-contract text outside active markers were not modified; they require a separate exact Parent package.
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
