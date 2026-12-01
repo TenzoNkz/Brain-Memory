@@ -4,10 +4,10 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | IN_PROGRESS — cross-repository repository-architecture audit completed; unified target layout and phased migration plan saved |
-| Work status | DRAFT — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001; no repository layout migration executed |
+| Session status | IN_PROGRESS — strict-hygiene architecture and file-placement plan saved; exact move ledger remains DRAFT pending active LOGOS Build App closeout |
+| Work status | DRAFT — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001; no files or folders moved, renamed or deleted |
 | Workspace | DISKUSI |
-| Conversation prompt counter | PROMPT 3/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
+| Conversation prompt counter | PROMPT 4/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
 | Task | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
 | Parent policy revision | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — global 10-prompt limit, thresholds and transfer lifecycle (includes prior Child-lane and Flutter policy) |
 | Parent closeout content commit | `77415770546afd9cc067066d04ae21fcb793d8ec` — checkpoint, README, changelog and adoption matrix |
@@ -20,7 +20,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Global framework / tool disposition | Flutter is the Android/mobile companion-App default; local SDK/package versions remain project-pinned. Parent tool registry updated for LOGOS Flutter applicability; no plugin, SDK, dependency or account permission installed/enabled. |
 | Parent validation | NOT RUN — complete Parent recursive tree has no applicable Documentation Validation workflow; do not infer CI success from Child runs |
 | Source/build/physical boundary | No App/Firmware implementation source, product behavior tests, dependencies, assets, workflow definitions, builds, APK, firmware compile, signing, release, flashing, serial/device, GPIO/load actuation or physical operation changed/performed |
-| Next action | Continue LOGOS-FLUTTER-001 in its original Build App subchat. Keep the architecture proposal DRAFT until that task and exact-SHA acceptance are complete; then finalize the exact path map and bounded allowlist. |
+| Next action | Continue LOGOS-FLUTTER-001 only in its original Build App subchat. After exact-SHA acceptance and closeout, finalize the per-file path ledger and bounded architecture migration packages. |
 
 
 
@@ -44,3 +44,12 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - Major mismatch found: JE Flutter currently at repository root; LOGOS uses `app/`. JE subject documents are root-heavy; LOGOS uses `docs/` and `hardware/`. Validation workflow names and test/tool inventories differ.
 - Critical hold: LOGOS-FLUTTER-001 is IN_PROGRESS in original Build App conversation. No App/workflow moves until it closes with exact-SHA acceptance.
 - Status: DRAFT only; no file or directory move has been executed. Counter: PROMPT 3/10.
+
+
+## Strict-cleanup architecture refinement — 2026-12-01
+
+- Owner requested exceptionally tidy full reorganization. The DRAFT now defines a strict root contract, canonical brain/ hierarchy, common docs/ taxonomy, app/, firmware/, hardware/, tests/, scripts/, evidence/, archive/, skills and workflow contracts.
+- Every known loose JE and LOGOS file has an initial proposed destination; no file has been moved during Diskusi.
+- Full per-file mapping and operating method are saved in the active Parent Diskusi section of CHAT_TRANSFER.md.
+- Firmware placement is constrained by the Arduino sketch specification: sketch directory and primary .ino filename must match. ArduinoDroid/tool compatibility must be confirmed before moving JE's sketch.
+- Prompt counter: PROMPT 4/10 — NORMAL.
