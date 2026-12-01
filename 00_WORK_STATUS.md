@@ -7,7 +7,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Session status | IN_PROGRESS — strict-hygiene architecture and file-placement plan saved; exact move ledger remains DRAFT pending active LOGOS Build App closeout |
 | Work status | DRAFT — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001; no files or folders moved, renamed or deleted |
 | Workspace | DISKUSI |
-| Conversation prompt counter | PROMPT 4/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
+| Conversation prompt counter | PROMPT 5/10 — NORMAL; this Parent counter also applies when discussing Child repos in this Parent chat |
 | Task | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
 | Parent policy revision | `506b79c6103b28f1f14631dcb5d94bce321fd02d` — global 10-prompt limit, thresholds and transfer lifecycle (includes prior Child-lane and Flutter policy) |
 | Parent closeout content commit | `77415770546afd9cc067066d04ae21fcb793d8ec` — checkpoint, README, changelog and adoption matrix |
@@ -53,3 +53,13 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 - Full per-file mapping and operating method are saved in the active Parent Diskusi section of CHAT_TRANSFER.md.
 - Firmware placement is constrained by the Arduino sketch specification: sketch directory and primary .ino filename must match. ArduinoDroid/tool compatibility must be confirmed before moving JE's sketch.
 - Prompt counter: PROMPT 4/10 — NORMAL.
+
+## Child chat-transfer contract clarification — 2026-12-01
+
+- Owner clarified and confirmed the Child workflow: Diskusi! may edit all in-scope non-App/non-Firmware implementation files; App implementation source, App verification code and Firmware source are reserved for Eksekusi Code Full!.
+- Eksekusi Code Full! owns approved App + Firmware implementation. Firmware deliverable is a single .ino sketch for manual owner compilation in ArduinoDroid; no compiled Firmware binary is represented as verified.
+- After successful Code Full closeout, it hands a READY BUILD_APP_TASK to Eksekusi Build App!. Build App runs the actual App build, repairs bounded App-only errors itself, and repeats until the requested build succeeds or a genuine out-of-scope/owner-only blocker is documented.
+- Mandatory new-work sequence: Diskusi → Code Full → Build App; owner ArduinoDroid compilation remains a separate manual Firmware step.
+- Existing LOGOS-FLUTTER-001 remains grandfathered in its original active Build App conversation and must not be interrupted or duplicated. The new sequence applies to subsequent tasks.
+- Full role boundaries, acceptance gates and handoff payload are recorded in the active Parent Diskusi region of CHAT_TRANSFER.md. No Child repository or implementation source was changed.
+- Parent counter: PROMPT 5/10 — NORMAL.
