@@ -429,3 +429,23 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 | Recovery | The phase is documentation-only. Revert by restoring the base tree if any out-of-scope path changes; never force-push. |
 
 Execution outcome: COMPLETED — commit `c4212b2ffc97fad0aef118d19c4241ef92d41bb5`. Baseline-to-commit comparison shows exactly the eight allowlisted paths; recursive tree is 31 entries with truncated=false; all changed blobs were read back successfully. Parent Documentation Validation remains NOT RUN because no applicable workflow exists.
+
+## Parent Eksekusi Package — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-02
+
+| Field | Value |
+|---|---|
+| Status | IN_PROGRESS — owner Eksekusi command authorizes the exact Child governance/transfer adoption below |
+| Parent base | main at ecc80aa5c8d7c18644fb61c485de17e180ba7b86 |
+| Objective | Adopt DEC-BRAIN-013/014 and align Child Diskusi / Code Full / Build App roles, package templates, recursive load paths, navigation, Parent policy pins and current handoff evidence without changing implementation |
+| JE X FYZ base | 64609c67fe2a08aa4636b21187d1959d26d847d6 |
+| JE allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, CHAT_TRANSFER.md, REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, CHANGELOG.md, 00_WORK_STATUS.md, AGENTS.md |
+| LOGOS S10 base | 2f916c4048021a84142e72348d459dc7d1e4b7ef |
+| LOGOS allowed paths | MODIFY: MASTER_PROMPT.md, CHAT_RULES.md, CHAT_TRANSFER_PROMPTS.md, CHAT_TRANSFER.md (preserve the active LOGOS-FLUTTER-001 task packet verbatim), REPOSITORY_LOAD_MANIFEST.md, README.md, BRAIN_MEMORY.md, CHANGELOG.md, 00_WORK_STATUS.md, AGENTS.md, docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md, docs/templates/BUILD_APP_TASK_TEMPLATE.md |
+| Parent allowed paths | MODIFY: CHAT_TRANSFER.md, 00_WORK_STATUS.md, PROJECTS/ADOPTION_MATRIX.md, CHANGELOG.md |
+| Exclusions | All App/Firmware source and App-owned test implementation, all dependencies/lockfiles/assets, all build/release workflows, Android runners, hardware records/design, firmware binaries, .ino source, physical/serial/GPIO/device operations, signing and release publication. Specifically LOCK Logos-S10-App/app/** and Logos-S10-App/.github/workflows/flutter-android.yml. |
+| JE task barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold stays PAUSED — WAITING_FOR_HARDWARE. |
+| LOGOS task barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001. Do not alter its task packet, allowlist, source SHA, task state, app/** or active Flutter workflow. The in-flight task is grandfathered in its original Build App conversation. |
+| Acceptance | Both Child master policies, rules, starters, checkpoint summaries, load manifests, agent entrypoints and navigation reflect DEC-BRAIN-014; Build App task template becomes build/QC + bounded repair only; Code WP template owns App/Firmware implementation; Parent pins updated to ecc80aa5c8d7c18644fb61c485de17e180ba7b86; task slots and active LOGOS task unchanged; all changed paths read back; exact recursive trees and diffs match allowlists; Documentation Validation results checked on exact SHA where workflow filters include changed paths; Parent adoption matrix updated with evidence and limitations. |
+| Recovery | Documentation-only changes; reconcile and restore only allowlisted policy files from phase base if a regression appears. Never rewrite history or force-push. Preserve active task packet. |
+
+Notes: The three JE policy files MASTER_PROMPT.md, CHAT_RULES.md and CHAT_TRANSFER_PROMPTS.md have already been updated on JE main under this overall owner-authorized execution. Phase closeout must include them in the exact diff review. No Child structural folder moves occur in this phase.
