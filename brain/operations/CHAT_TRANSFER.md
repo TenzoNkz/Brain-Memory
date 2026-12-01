@@ -47,15 +47,15 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Field | Current value |
 |---|---|
 | Discussion ID | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Owner direction | OWNER-REQUESTED — 2026-12-01: reorganize every folder/file and the full operating method across Parent Brain-Memory and both registered Children. The result must be exceptionally tidy, predictable and consistent, with one shared route and one purpose for every file. |
-| Discussion result | Prior architecture design and migration map retained as DRAFT. Parent and both Child main HEADs and complete recursive trees were re-fetched; Child per-file migration destinations must be re-baselined after the active LOGOS App task closes. |
+| Owner direction | OWNER-REQUESTED — 2026-12-01: rebuild LOGOS S10 from a clean repository structure, remove the failed Flutter implementation and restart the companion App as a real Flutter Android project. Preserve valid product, requirements, hardware/safety decisions and historical evidence. JE X FYZ remains read-only. |
+| Discussion result | Owner has explicitly superseded the prior wait-for-LOGOS-FLUTTER-001 barrier. New bounded Phase 04 package authorizes the LOGOS structure rebuild and deletion of the failed App implementation; product specification and build evidence are retained separately. |
 | Package | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Package status | DRAFT / BLOCKED — Parent PHASE-01 authority, PHASE-02 Child policy adoption and PHASE-03 Parent brain/ relocation are complete. Child structural/product migration is not READY while LOGOS-FLUTTER-001 remains IN_PROGRESS and its App QC acceptance is failing. |
-| Parent reviewed HEAD | 872ecb87d3b3ab974c5086b1da0f043998ef71e9; recursive tree 38 entries; truncated=false |
+| Package status | READY_FOR_EXECUTION — PHASE-01/02/03 are complete; PHASE-04 LOGOS repository reorganization and Flutter App reset is owner-authorized. |
+| Parent reviewed HEAD | db780da9fc4782a5d34b1b2dadcd2494da460847; recursive tree 38 entries; truncated=false |
 | JE X FYZ reviewed HEAD | c139c51b609466a9cc2cff4cb1da8162c623094d; recursive tree 209 entries; truncated=false |
-| LOGOS S10 latest reviewed HEAD | e39fe7655743f699782c6d55d93549fce02e25eb; recursive tree 173 entries; truncated=false |
+| LOGOS S10 latest reviewed HEAD | bf5a0afd3ae5651e614443e8ae11ad188656457e; recursive tree 173 entries; truncated=false |
 | Parent conversation counter | PROMPT 1/10 — NORMAL — this is a genuinely new Parent conversation; Child counters remain independent. |
-| Active Child work boundary | LOGOS-FLUTTER-001 remains IN_PROGRESS in its original Eksekusi Build App! conversation. Preserve its task packet, app/** and .github/workflows/flutter-android.yml until the original executor records full exact-SHA acceptance and closes it. Two verified Flutter Android runs failed at flutter analyze; see live reconciliation below. |
+| Active Child work boundary | Owner has explicitly ordered reset. LOGOS-FLUTTER-001 and LOGOS-FLUTTER-CODE-002 will be marked SUPERSEDED; old app/** implementation and .github/workflows/flutter-android.yml may be deleted. Preserve the UI specification, full failure ledger and all hardware/requirements/safety records. New package LOGOS-FLUTTER-REBUILD-001 becomes the only READY Code Full task after the structural commit. |
 | JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. |
 | Parent Diskusi write boundary | This PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. |
 
@@ -416,6 +416,107 @@ LOGOS-FLUTTER-001 was already IN_PROGRESS in its original Eksekusi Build App! co
 - Next owner action: continue LOGOS-FLUTTER-001 only in its original Eksekusi Build App! conversation, repair the analyzer findings within its existing allowlist, and repeat the required formatter/analyzer/tests/debug APK/artifact and exact-SHA closeout. After that task closes, resume Parent Diskusi with fresh Child baselines and a content-reviewed, phase-bounded migration package.
 
 
+
+### Parent Eksekusi package — PHASE-04 LOGOS repository rebuild and Flutter App reset
+
+| Field | Value |
+|---|---|
+| Package ID | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-04 |
+| Status | READY_FOR_EXECUTION |
+| Owner authorization | Explicit owner instruction in this Parent conversation: disregard the failed active App project, delete the old implementation and rebuild LOGOS with a clean structure and a fresh Flutter App |
+| Parent base | db780da9fc4782a5d34b1b2dadcd2494da460847; recursive tree 38; truncated=false |
+| LOGOS base | TenzoNkz/Logos-S10-App main bf5a0afd3ae5651e614443e8ae11ad188656457e; recursive tree 173; truncated=false |
+| JE reference | TenzoNkz/JEXFYZ-App main c139c51b609466a9cc2cff4cb1da8162c623094d; read-only reference, no writes |
+| Objective | Move LOGOS governance into brain/, normalize product docs/hardware/Firmware/evidence/tests/tooling paths, clean repository root, remove the failed Flutter implementation and old Flutter workflow, preserve the approved App specification and historical failure evidence, then issue a fresh Flutter Code Full package |
+| App reset decision | Remove every tracked file currently under app/ from the active tree. Move app/README.md to docs/product/APP_SPECIFICATION.md. Delete the old Flutter Android workflow. Do not carry forward old Dart source, tests, pubspec/lock, Android runner, Gradle config or generated assets. Git history remains intact. |
+| Current local task reset | Mark LOGOS-FLUTTER-001 and LOGOS-FLUTTER-CODE-002 SUPERSEDED. Set CODE_WORK_PACKAGE to READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001 only after the final structural SHA is known. Keep BUILD_APP_TASK = NONE until Code Full closes the new source package. |
+
+#### Exact LOGOS path operations
+
+**MOVE (preserve content, then update path references):**
+- MASTER_PROMPT.md → brain/policy/MASTER_POLICY.md
+- CHAT_RULES.md → brain/policy/CHAT_RULES.md
+- 00_WORK_STATUS.md → brain/operations/00_WORK_STATUS.md
+- CHAT_TRANSFER.md → brain/operations/CHAT_TRANSFER.md
+- CHAT_TRANSFER_PROMPTS.md → brain/operations/CHAT_TRANSFER_PROMPTS.md
+- MEMORY_INDEX.md → brain/memory/MEMORY_INDEX.md
+- CHANGELOG.md → brain/memory/CHANGELOG.md
+- PROJECT_STATE.md → brain/memory/PROJECT_STATE.md
+- HANDOVER.md → brain/memory/HANDOVER.md
+- BRAIN_MEMORY.md → brain/integration/PARENT_BRAIN.md
+- REPOSITORY_LOAD_MANIFEST.md → brain/maps/REPOSITORY_LOAD_MANIFEST.md
+- REPOSITORY_UPGRADE_PLAN.md → brain/maps/REPOSITORY_UPGRADE_PLAN.md
+- REPOSITORY_GUIDE.md → brain/maps/REPOSITORY_GUIDE.md
+- SKILLS_INDEX.md → brain/maps/SKILLS_INDEX.md
+- BUILD_NOTES.md → docs/validation/APP_BUILD_PROCEDURE.md
+- APP_BUILD_REPORT.md → evidence/app/APP_BUILD_REPORT.md
+- app/README.md → docs/product/APP_SPECIFICATION.md
+- docs/ENGINEERING_GLOSSARY.md → docs/glossary/ENGINEERING_GLOSSARY.md
+- docs/FIRMWARE_PLAN.md → docs/architecture/FIRMWARE_PLAN.md
+- docs/HARDWARE_BASELINE.md → docs/requirements/HARDWARE_BASELINE.md
+- docs/POWER_THERMAL_DESIGN.md → docs/architecture/POWER_THERMAL_DESIGN.md
+- docs/PROJECT_CHARTER.md → docs/product/PROJECT_CHARTER.md
+- docs/REQUIREMENTS_TRACEABILITY.md → docs/requirements/REQUIREMENTS_TRACEABILITY.md
+- docs/SAFETY_AND_RISK_REGISTER.md → docs/safety/SAFETY_AND_RISK_REGISTER.md
+- docs/SYSTEM_ARCHITECTURE.md → docs/architecture/SYSTEM_ARCHITECTURE.md
+- docs/SYSTEM_REQUIREMENTS.md → docs/requirements/SYSTEM_REQUIREMENTS.md
+- docs/VALIDATION_PLAN.md → docs/validation/VALIDATION_PLAN.md
+- firmware/FIRMWARE_TECHNICAL_REFERENCE.md → docs/architecture/FIRMWARE_TECHNICAL_REFERENCE.md
+- firmware/RELEASE_MANIFEST_TEMPLATE.md → docs/templates/RELEASE_MANIFEST_TEMPLATE.md
+- hardware/COMPONENT_REGISTER.md → hardware/components/COMPONENT_REGISTER.md
+- hardware/PINOUT_REGISTER.md → hardware/pinout/PINOUT_REGISTER.md
+- hardware/POWER_TREE.md → hardware/power/POWER_TREE.md
+- scripts/test_check_markdown_links.py → tests/repository/test_check_markdown_links.py
+- scripts/test_check_repository_inventory.py → tests/repository/test_check_repository_inventory.py
+- scripts/test_check_task_slots.py → tests/repository/test_check_task_slots.py
+
+**MODIFY (exact paths):**
+- Root README.md and AGENTS.md.
+- All moved navigation/authority files at their destination paths: brain/policy/MASTER_POLICY.md, brain/policy/CHAT_RULES.md, brain/operations/00_WORK_STATUS.md, brain/operations/CHAT_TRANSFER.md, brain/operations/CHAT_TRANSFER_PROMPTS.md, brain/memory/MEMORY_INDEX.md, brain/memory/PROJECT_STATE.md, brain/memory/HANDOVER.md, brain/memory/CHANGELOG.md, brain/integration/PARENT_BRAIN.md, brain/maps/REPOSITORY_LOAD_MANIFEST.md, brain/maps/REPOSITORY_UPGRADE_PLAN.md, brain/maps/REPOSITORY_GUIDE.md, brain/maps/SKILLS_INDEX.md.
+- docs/README.md, docs/records/README.md, firmware/README.md, hardware/README.md, tests/README.md, scripts/check_repository_inventory.py, scripts/check_task_slots.py, all three relocated checker unit tests, .github/workflows/documentation-validation.yml.
+- docs/product/APP_SPECIFICATION.md (authority/status section updated; product behavior and Flutter 3.50.1/Dart 3.14.0/material_ui 1.11.1 baseline retained).
+- evidence/app/APP_BUILD_REPORT.md (append reset closeout; preserve all failure provenance and NOT VERIFIED outcome).
+- .github/workflows/app-validation.yml ADD: pinned Flutter 3.50.1 / JDK17, app/ working directory, runner bootstrap, locked dependency/format/analyze/tests/debug APK/checksum/artifact; no unsupported cache-dependency-path input; ensure generated android/gradlew, gradlew.bat and gradle-wrapper.jar are tracked, not ignored.
+- firmware/README.md (merge useful status from FIRMWARE_NOTES.md, update all canonical links).
+- brain/README.md, evidence/README.md, scripts/README.md ADD; tests/README.md defines repository/Firmware/integration scope and excludes Flutter tests (those belong under app/test).
+- docs/README.md is the complete category navigator and includes the new canonical App specification link.
+
+**DELETE (exact paths):**
+- Delete FIRMWARE_NOTES.md after merging its unique content into firmware/README.md.
+- Delete .github/workflows/flutter-android.yml after replacing it with .github/workflows/app-validation.yml.
+- Delete all existing Flutter implementation files under app/** after moving only app/README.md to docs/product/APP_SPECIFICATION.md. This includes .metadata, analysis_options.yaml, every android/**, every lib/**, pubspec.yaml, pubspec.lock, and every test/**. No legacy app implementation file remains active.
+- Do not delete docs/decisions/**, docs/research/**, docs/records/**, docs/templates/**, firmware/ARDUINODROID_FLASH_HANDOFF.md, hardware decisions/register contents, archives, skills or checker source scripts.
+
+#### Explicit exclusions and safety
+
+- No writes to JE X FYZ.
+- No Brain global policy, global registry, global architecture standard or Parent Phase 01–03 history changes. Parent writes are restricted to its existing Diskusi save-state region and current interaction snapshot.
+- No Firmware implementation source is added, deleted or modified. No .ino exists in the current LOGOS baseline.
+- Hardware/requirements/safety facts are relocated or linked only; no component selection, GPIO map, power/thermal/hydraulic value, control logic or physical safety claim changes.
+- No App feature implementation in Parent executor. The fresh App source belongs to the new Child Code Full package.
+- No signing, release, deployment, ArduinoDroid, firmware compilation/flashing, serial/device/GPIO/load actuation, emulator or physical test.
+- No LICENSE file is added without owner choice. Root may contain README.md, AGENTS.md, .gitignore and purpose directories only.
+
+#### New Child Code Full task to publish after structural commit
+
+LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migration base SHA/tree:
+- Objective: create a new, complete, Android-only Flutter project from an empty app/ directory using flutter create --platforms=android, pinned Flutter stable 3.50.1 / Dart 3.14.0 and official material_ui 1.11.1; implement the approved local-only simulator from docs/product/APP_SPECIFICATION.md.
+- Paths: ADD/MODIFY app/** and .github/workflows/app-validation.yml only where the package names exact workflow repairs; existing documentation/hardware/Firmware is read-only.
+- Require app/pubspec.yaml with Flutter SDK dependency, app/pubspec.lock, analysis_options.yaml, lib/, test/, complete Android runner including wrapper scripts/JAR, correct package ID com.horizon.logoss10ultra, and one consistent Flutter root under app/. Keep the App in English; no BLE/Wi-Fi/USB/serial/GPIO/hardware interfaces.
+- Preserve Control/Lighting, Peltier/Pump/Fan interlock, SIM telemetry and RGB requirements from the approved spec; do not invent real measurements or safe operating claims.
+- Validate project recognition with flutter --version, flutter doctor -v, flutter pub get, dart format, flutter analyze --fatal-infos, and flutter test; Build App receives the dependent task only after source closeout and performs the exact-SHA Android debug APK build, checksum and artifact verification.
+- No production signing/release or physical operation.
+
+#### Acceptance and recovery
+
+1. Complete recursive tree with truncated=false; root is clean and every folder has purpose.
+2. All moves use exact original blob content unless the package explicitly lists content updates; historical evidence retained.
+3. Exactly one active authority per topic; child task slots synchronize with packets/starters; old dispatches are SUPERSEDED and new rebuild package is READY only at known final SHA.
+4. New App specification survives outside deleted app folder; evidence ledger records old analyzer failures and that no APK existed.
+5. All Markdown links/fragments, checker unit tests, task-slot checker, script/test imports, skill mirrors and full tracked-file inventory pass on exact commit SHA.
+6. Every changed path is in this package; final read-back/blob SHA and recursive tree verified. Documentation CI exact-SHA SUCCESS.
+7. No App source is claimed rebuilt and no APK is claimed until the dedicated Code Full and Build App tasks finish.
+8. Recovery is forward-only: if validation fails, repair only in-scope paths with a new commit. Git history preserves the deleted app baseline; no force-push, history rewrite or destructive repo deletion.
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
