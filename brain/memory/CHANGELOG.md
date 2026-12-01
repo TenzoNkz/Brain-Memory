@@ -18,7 +18,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Added one complete copy-ready starter prompt for the single Brain-Memory conversation.
 - Defined the live-repository loading sequence for the Brain and registered project bodies.
 - Included the two-mode Diskusi!/Eksekusi! model, cross-repository bug intelligence, tool/plugin adoption policy, common engineering standards, memory intake and explicit synchronization rules.
-- Linked the starter from README.md and MEMORY_INDEX.md.
+- Linked the starter from README.md and brain/memory/MEMORY_INDEX.md.
 - The starter selects Diskusi! only; it does not itself authorize implementation or imply that the project repositories have adopted the Brain.
 
 
@@ -65,7 +65,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - No App/Firmware source, tests, dependencies, executable configuration, CI workflows, builds, releases, signing, flashing or physical operations were changed or run.
 
 
-- Status-only closeout commits: JE X FYZ `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` and LOGOS S10 `80b5d1289cdc58c9d65799b103f2350d26e9a0b9`. Each updates `00_WORK_STATUS.md` only and is excluded by its documentation-validation path filter. The CI-verified content commits remain `d2f14dd573821d15a7e16066be133a301544167d` and `b501ea140d90ef805b3703ea9c8e9e048222838e`, respectively.
+- Status-only closeout commits: JE X FYZ `f9e8d416d7fb8f4158eece53e93ee35533cee0c4` and LOGOS S10 `80b5d1289cdc58c9d65799b103f2350d26e9a0b9`. Each updates `brain/operations/00_WORK_STATUS.md` only and is excluded by its documentation-validation path filter. The CI-verified content commits remain `d2f14dd573821d15a7e16066be133a301544167d` and `b501ea140d90ef805b3703ea9c8e9e048222838e`, respectively.
 
 
 ## 2026-11-30 — BRAIN-LOAD-002 live first load and two-body reconciliation
@@ -95,9 +95,9 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 ## 2026-11-30 — Parent Brain and mandatory shared-intelligence protocol
 
 - Elevated Brain-Memory as the Parent Repository and canonical Shared Brain for all registered child repositories, with the owner remaining the ultimate authority.
-- Reworked `MASTER_BRAIN.md` to establish parent-led global governance, shared intelligence parity, upward child reporting, downward adoption and one coordinated parent work package for multiple named repositories.
-- Reworked `SYNC_PROTOCOL.md` into a mandatory two-way learning loop: report to Brain, central applicability review, coordinated child adoption, per-child evidence and parent-verified closure.
-- Reworked `OPERATING_MODEL.md` so Diskusi prepares a complete READY package automatically when the owner's decision and required evidence are already sufficient; Eksekusi consumes exactly one parent task.
+- Reworked `brain/policy/MASTER_POLICY.md` to establish parent-led global governance, shared intelligence parity, upward child reporting, downward adoption and one coordinated parent work package for multiple named repositories.
+- Reworked `brain/operations/SYNC_PROTOCOL.md` into a mandatory two-way learning loop: report to Brain, central applicability review, coordinated child adoption, per-child evidence and parent-verified closure.
+- Reworked `brain/policy/OPERATING_MODEL.md` so Diskusi prepares a complete READY package automatically when the owner's decision and required evidence are already sufficient; Eksekusi consumes exactly one parent task.
 - Opened `BRAIN-SHARED-INTELLIGENCE-001` as READY for documentation-only adoption in JE X FYZ and LOGOS S10. Child repositories have not yet been modified; their pointers remain pinned to the previously adopted policy until verified adoption commits.
 - No App/Firmware source, project implementation, dependencies, CI workflows, GitHub settings, plugins, account permissions, builds, releases or physical operations were changed or executed in this Diskusi preparation.
 
@@ -108,8 +108,8 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - JE X FYZ adoption commit: `48ce803b9b1f2e650139fb7d53458eed63c6e5d8`; exact-SHA Documentation Validation run `46389753710`, job `141748951745`, SUCCESS (19/19 checker tests; 65 tracked Markdown files; zero broken local links or heading fragments).
 - LOGOS S10 adoption commit: `4c7d6d429b5569d0926a2124a018e8e88064cb28`; exact-SHA Documentation Validation run `46389761744`, job `141748977836`, SUCCESS (12/12 checker tests; 70 Markdown files; 76 tracked inventory files).
 - Both child pointers pin the same immutable Parent policy revision. Both Master Prompts implement upward reporting, downward adoption, parent-led task authorization for exact paths and automatic READY handoff when the owner's decision is complete.
-- Full baseline-to-final comparisons confirmed only `BRAIN_MEMORY.md`, `MASTER_PROMPT.md` and `CHANGELOG.md` changed in each child. Recursive trees were complete and untruncated: JE 208 entries; LOGOS 110 entries.
-- Updated `PROJECTS/ADOPTION_MATRIX.md` with per-child commits, exact validation evidence and verified parity.
+- Full baseline-to-final comparisons confirmed only `BRAIN_MEMORY.md`, `MASTER_PROMPT.md` and `brain/memory/CHANGELOG.md` changed in each child. Recursive trees were complete and untruncated: JE 208 entries; LOGOS 110 entries.
+- Updated `brain/registries/projects/ADOPTION_MATRIX.md` with per-child commits, exact validation evidence and verified parity.
 - Preserved all JE and LOGOS product-specific source, firmware, dependency, workflow, release, hardware and safety boundaries. No App/Firmware source, builds, plugin installs, account permissions, GitHub security settings or physical operations were changed or executed.
 
 
@@ -117,7 +117,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 
 - Owner clarified that Brain-Memory (Parent Repository) uses exactly one continuing chat with only `Diskusi!` and `Eksekusi!`.
 - Child repositories do not inherit the Parent chat topology. JE X FYZ and LOGOS S10 each use three independent subchats with their own separate transfer prompts: `Diskusi!`, `Eksekusi Code!` and `Eksekusi App!`.
-- Updated Parent `MASTER_BRAIN.md`, `OPERATING_MODEL.md`, `CHAT_TRANSFER_PROMPT.md` and `DECISIONS/DECISION_LOG.md` to make this boundary explicit.
+- Updated Parent `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md` and `brain/registries/decisions/DECISION_LOG.md` to make this boundary explicit.
 - Updated both child Master Prompts, Brain pins, three transfer starters, task dispatch slots and local navigation/status records.
 - Child execution is split into `CODE_EXECUTION_TASK` and `APP_EXECUTION_TASK`; each executor may consume only its matching READY task. Cross-lane work must use linked packages.
 - Preserved project-local responsibilities: JE Code/Firmware vs Flutter App; LOGOS ESP32-S3 Firmware/repository Code vs Kotlin/Compose App. Parent global policy does not transfer project-specific code, hardware constraints or safety permissions.
@@ -131,14 +131,14 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Child lanes are independent. JE uses Code/Firmware vs Flutter App; LOGOS uses ESP32-S3 Firmware/repository Code vs Kotlin/Jetpack Compose App. Each executor consumes only its matching local READY task slot.
 - Current JE main: `0cce99df2da65cb84e95b5e6d75b80f80bc9c193`; Documentation Validation run `46396018760`, job `141770905618`, SUCCESS (19/19 tests; 65 Markdown files).
 - Current LOGOS main: `19c90718262f563075a3e761d06787338da96cdb`; Documentation Validation run `46397240355`, job `141774258257`, SUCCESS (12/12 tests; 70 Markdown files; 76 inventory entries).
-- Both child pointers now adopt Parent topology policy revision `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`; current pins/heads and local task states are in `PROJECTS/ADOPTION_MATRIX.md`.
+- Both child pointers now adopt Parent topology policy revision `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`; current pins/heads and local task states are in `brain/registries/projects/ADOPTION_MATRIX.md`.
 - LOGOS `LOGOS-APP-001` remains DRAFT awaiting App Template discussion; LOGOS Code lane is NONE. JE Code and App lanes are both NONE.
 - No App/Firmware source, tests, dependency manifests, workflow definitions, builds, releases, flashing, device operations or physical validation were changed or performed.
 
 
 ## 2026-11-30 — Final JE workspace pointer read-back
 
-- Reconciled the JE `00_WORK_STATUS.md` Brain pin to `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`; the pointer now matches JE `BRAIN_MEMORY.md`, Master Prompt and Handover.
+- Reconciled the JE `brain/operations/00_WORK_STATUS.md` Brain pin to `a4c17ab523cb3b15b7bc85a6d0c4612a1e795479`; the pointer now matches JE `BRAIN_MEMORY.md`, Master Prompt and Handover.
 - Final JE `main` is `282aafb08994481c3952bc50672499323a59eb8b`.
 - Documentation Validation run `46397775860`, job `141776081927`, exact final SHA, terminal SUCCESS: Python 3.12.3; 19/19 checker tests; 65 tracked Markdown files; no broken local links or heading fragments.
 - Adoption Matrix updated to this final SHA and run/job evidence. Both JE execution slots remain NONE.
@@ -147,7 +147,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 ## 2026-11-30 — Parent/Child repository workflow and transfer-loading realignment
 
 - Recorded owner decision DEC-BRAIN-009: Parent Diskusi is planning/save-state only; Parent Eksekusi implements the complete approved cross-repository package. Child Diskusi may edit non-App/non-Firmware implementation paths; the separate Code and App subchats retain their matching implementation ownership.
-- Added recursive REPOSITORY_LOAD_MANIFEST.md path maps to Parent and each registered Child. Transfer prompts point to canonical manifests and live folder scopes instead of duplicating mutable technical facts or source excerpts.
+- Added recursive brain/maps/REPOSITORY_LOAD_MANIFEST.md path maps to Parent and each registered Child. Transfer prompts point to canonical manifests and live folder scopes instead of duplicating mutable technical facts or source excerpts.
 - Child Code/App starters are single-message prompts; App execution explicitly uses an iterative diagnose/repair/verify loop until acceptance or a genuine blocker.
 - Existing local task readiness and project-specific safety constraints are preserved.
 
@@ -157,7 +157,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Parent workflow policy revision: 66cf62baf7631a145cdad7d25ca9458f061e6678; Parent remains one chat/two commands, with an explicit bounded save-state region for Diskusi.
 - JE X FYZ adopted the new Child policy and recursive loader; implementation commit ed865380e78161feae328e86b2c5e88665c3118f, final status HEAD 4906de1b5ab260d00dd1c276b516142be7bd4bab, exact-SHA Documentation Validation SUCCESS run 46430513079 / job 141888712341 (19/19 tests; 66 Markdown files).
 - LOGOS S10 adopted the new Child policy and recursive loader; implementation commit 03ffd1a355c3b68ca140d0aadd61d67449587197; inventory repair commit a882eeea4dd39ce6db6961d712b86acba0b97300; final status HEAD 62c7d3ab7dc2c4df92344da9e8ecc4fed3e94c24; exact-SHA Documentation Validation SUCCESS run 46431439220 / job 141891975587 (12/12 tests; 71 Markdown files; 77 tracked files).
-- LOGOS initial inventory failure was corrected by adding REPOSITORY_LOAD_MANIFEST.md to REPOSITORY_UPGRADE_PLAN.md. The checker was not changed.
+- LOGOS initial inventory failure was corrected by adding brain/maps/REPOSITORY_LOAD_MANIFEST.md to REPOSITORY_UPGRADE_PLAN.md. The checker was not changed.
 - JE/LOGOS local task state is preserved: JE Code/App NONE; LOGOS Code NONE; LOGOS-APP-001 remains READY only in APP_EXECUTION_TASK. No App/Firmware source, tests, dependencies, build configuration, CI workflows, builds, release or physical operation occurred.
 - Parent recursive tree is complete at 27 entries. No Parent Documentation Validation workflow exists in the inspected tree; Parent CI remains NOT RUN.
 
@@ -203,3 +203,11 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - LOGOS S10 adopted the same new sequence and updated both task templates. Final governance head: 31afc488487626033e95352a079acec61a9e626e; Documentation Validation SUCCESS, run 46576789896 / job 142401176115, exact SHA.
 - LOGOS-FLUTTER-001 remains IN_PROGRESS in its original Build App conversation. Its packet was verified unchanged, and its app/** source and active Flutter build workflow were excluded.
 - Both Children were validated with complete recursive trees and exact changed-path reviews. No implementation source, dependencies, product tests, build/release workflow, hardware or physical operation changed.
+
+
+## 2026-12-01 — Parent governance relocation to canonical brain/ paths
+
+- PHASE-03 moves the Parent's governance, operations, memory, maps and global registries under brain/ while keeping README.md and AGENTS.md as short root navigators.
+- The move preserves each canonical record's Git blob/content history, updates active navigational links and relative references, and standardizes the Parent starter name to CHAT_TRANSFER_PROMPTS.md.
+- Both Child BRAIN_MEMORY.md pointers are in the phase allowlist and will be advanced only after the Parent migration commit is read back.
+- This entry is a migration record; phase completion depends on exact tree, diff, read-back, link and Child workflow validation.

@@ -12,17 +12,18 @@ It stores reusable engineering standards, cross-project bug intelligence, tool/p
 
 | Need | Open this file | Purpose |
 |---|---|---|
-| Global authority | [MASTER_BRAIN.md](MASTER_BRAIN.md) | Authority order, evidence, anti-slop and memory rules |
+| Global authority | [brain/policy/MASTER_POLICY.md](brain/policy/MASTER_POLICY.md) | Authority order, evidence, anti-slop and memory rules |
 | Repository architecture | [REPOSITORY_ARCHITECTURE_STANDARD.md](docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md) | Canonical Parent/Child directory, file-ownership, naming and migration contract |
-| Two-mode operation | [OPERATING_MODEL.md](OPERATING_MODEL.md) | Diskusi! and Eksekusi! in one continuing conversation |
-| Prompt budget | [MASTER_BRAIN.md](MASTER_BRAIN.md) and [OPERATING_MODEL.md](OPERATING_MODEL.md) | Maximum 10 user prompts per conversation; prompt 8 warning, 9 transfer, 10 closeout |
-| Start this Brain conversation | [CHAT_TRANSFER_PROMPT.md](CHAT_TRANSFER_PROMPT.md) | Stable Parent starter prompt |\n| Load current repository files | [REPOSITORY_LOAD_MANIFEST.md](REPOSITORY_LOAD_MANIFEST.md) | Recursive folder/file loading map |
-| Current task and handover | [CHAT_TRANSFER.md](CHAT_TRANSFER.md) | Single active checkpoint and bounded work packages |
-| Current interaction state | [00_WORK_STATUS.md](00_WORK_STATUS.md) | Event-driven work/status snapshot |
-| Canonical file ownership | [MEMORY_INDEX.md](MEMORY_INDEX.md) | Where each category of memory belongs |
-| Cross-repository adoption | [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md) | Pinning, review and explicit synchronization |
-| Registered projects | [PROJECTS/INDEX.md](PROJECTS/INDEX.md) | Project bodies and local authorities |
-| Adoption evidence | [PROJECTS/ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md) | Per-body Brain pin, validation and adoption gaps |
+| Two-mode operation | [brain/policy/OPERATING_MODEL.md](brain/policy/OPERATING_MODEL.md) | Diskusi! and Eksekusi! in one continuing conversation |
+| Prompt budget | [brain/policy/MASTER_POLICY.md](brain/policy/MASTER_POLICY.md) and [brain/policy/OPERATING_MODEL.md](brain/policy/OPERATING_MODEL.md) | Maximum 10 user prompts per conversation; prompt 8 warning, 9 transfer, 10 closeout |
+| Start this Brain conversation | [brain/operations/CHAT_TRANSFER_PROMPTS.md](brain/operations/CHAT_TRANSFER_PROMPTS.md) | Stable Parent starter prompt |
+| Load current repository files | [brain/maps/REPOSITORY_LOAD_MANIFEST.md](brain/maps/REPOSITORY_LOAD_MANIFEST.md) | Recursive folder/file loading map |
+| Current task and handover | [brain/operations/CHAT_TRANSFER.md](brain/operations/CHAT_TRANSFER.md) | Single active checkpoint and bounded work packages |
+| Current interaction state | [brain/operations/00_WORK_STATUS.md](brain/operations/00_WORK_STATUS.md) | Event-driven work/status snapshot |
+| Canonical file ownership | [brain/memory/MEMORY_INDEX.md](brain/memory/MEMORY_INDEX.md) | Where each category of memory belongs |
+| Cross-repository adoption | [brain/operations/SYNC_PROTOCOL.md](brain/operations/SYNC_PROTOCOL.md) | Pinning, review and explicit synchronization |
+| Registered projects | [brain/registries/projects/INDEX.md](brain/registries/projects/INDEX.md) | Project bodies and local authorities |
+| Adoption evidence | [brain/registries/projects/ADOPTION_MATRIX.md](brain/registries/projects/ADOPTION_MATRIX.md) | Per-body Brain pin, validation and adoption gaps |
 
 ## Copy-ready mode commands
 
@@ -55,20 +56,20 @@ New repositories are registered only after their canonical repository, branch an
 
 | Record | Canonical file | What belongs there |
 |---|---|---|
-| Shared bugs and vulnerabilities | [BUGS/SHARED_BUG_REGISTER.md](BUGS/SHARED_BUG_REGISTER.md) | Stable findings, applicability, remediation and evidence |
-| Tools and plugins | [TOOLS/TOOL_PLUGIN_REGISTRY.md](TOOLS/TOOL_PLUGIN_REGISTRY.md) | Upstream pins, license, compatibility, security and install evidence |
-| Common engineering baseline | [CORE/SHARED_ENGINEERING_STANDARDS.md](CORE/SHARED_ENGINEERING_STANDARDS.md) | Minimal-correct, anti-AI-slop, review and evidence standards |
-| Owner decisions | [DECISIONS/DECISION_LOG.md](DECISIONS/DECISION_LOG.md) | Global decisions and consequences |
-| Findings and lessons | [DISCOVERIES/FINDINGS_LOG.md](DISCOVERIES/FINDINGS_LOG.md) | Evidence-backed discoveries with provenance |
+| Shared bugs and vulnerabilities | [brain/registries/bugs/SHARED_BUG_REGISTER.md](brain/registries/bugs/SHARED_BUG_REGISTER.md) | Stable findings, applicability, remediation and evidence |
+| Tools and plugins | [brain/registries/tools/TOOL_PLUGIN_REGISTRY.md](brain/registries/tools/TOOL_PLUGIN_REGISTRY.md) | Upstream pins, license, compatibility, security and install evidence |
+| Common engineering baseline | [brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md](brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md) | Minimal-correct, anti-AI-slop, review and evidence standards |
+| Owner decisions | [brain/registries/decisions/DECISION_LOG.md](brain/registries/decisions/DECISION_LOG.md) | Global decisions and consequences |
+| Findings and lessons | [brain/registries/discoveries/FINDINGS_LOG.md](brain/registries/discoveries/FINDINGS_LOG.md) | Evidence-backed discoveries with provenance |
 
 ## Current adoption
 
 | Body | Adopted Brain policy revision | Validated governance/content commit |
 |---|---|---|
-| JE X FYZ | ee115ead17d82d928a803ee32ff543fdce00ab13 | 6785887796a380db951ae698ee63850e02bb5248 |
-| LOGOS S10 | ee115ead17d82d928a803ee32ff543fdce00ab13 | f8367c985266eafff10f75821eef6dcfe981b623 |
+| JE X FYZ | ecc80aa5c8d7c18644fb61c485de17e180ba7b86 (architecture/transfer baseline) | 12d42557b0ffc07aab826705a4de2c6bed75cea2 |
+| LOGOS S10 | ecc80aa5c8d7c18644fb61c485de17e180ba7b86 (architecture/transfer baseline) | 31afc488487626033e95352a079acec61a9e626e |
 
-The Parent has one continuing chat with Diskusi! and Eksekusi!. Each registered Child has three separate chats: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!, using CODE_WORK_PACKAGE and BUILD_APP_TASK respectively. Flutter is the default framework for Android/mobile companion Apps; any exception requires explicit owner approval and a documented local rationale. See [OPERATING_MODEL.md](OPERATING_MODEL.md), [MASTER_BRAIN.md](MASTER_BRAIN.md) and each repository's REPOSITORY_LOAD_MANIFEST.md. Exact policy adoption and validation evidence are in [ADOPTION_MATRIX.md](PROJECTS/ADOPTION_MATRIX.md).
+The Parent has one continuing chat with Diskusi! and Eksekusi!. Each registered Child has three separate chats: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. New App/Firmware work follows CODE_WORK_PACKAGE → successful Code Full closeout → BUILD_APP_TASK; Build App performs build/QC and bounded App-only repairs. Flutter is the default framework for Android/mobile companion Apps; any exception requires explicit owner approval and a documented local rationale. See [brain/policy/OPERATING_MODEL.md](brain/policy/OPERATING_MODEL.md), [brain/policy/MASTER_POLICY.md](brain/policy/MASTER_POLICY.md) and each repository's brain/maps/REPOSITORY_LOAD_MANIFEST.md. Exact policy adoption and validation evidence are in [ADOPTION_MATRIX.md](brain/registries/projects/ADOPTION_MATRIX.md).
 
 The commit values above identify validated content, not permanent write targets. Fetch each live main branch before every new task.
 
