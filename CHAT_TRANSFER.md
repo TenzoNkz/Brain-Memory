@@ -459,3 +459,26 @@ Execution closeout:
 - JE task slots remain NONE; JE hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE.
 - Neither Child App/Firmware source, App-owned tests, dependencies, assets, workflow definitions, build artifacts, releases, signing nor physical operations were changed/performed.
 
+## Parent Eksekusi Package — BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 / PHASE-03
+
+| Field | Value |
+|---|---|
+| Status | READY — owner Eksekusi command authorizes this exact structural migration and Child pointer update |
+| Parent base | main at f776ad37e143c1b30a3a3207e8dcca103227fcf1 |
+| Objective | Move every Parent governance/status/memory/registry source into the canonical brain/ hierarchy; keep only README.md and AGENTS.md as root navigators; repair all active relative references; update both Child Parent pins and canonical URLs |
+| Parent ADD | brain/README.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/operations/SYNC_PROTOCOL.md; brain/operations/00_WORK_STATUS.md; brain/operations/CHAT_TRANSFER.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/memory/MEMORY_INDEX.md; brain/memory/CHANGELOG.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/registries/bugs/SHARED_BUG_REGISTER.md; brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md; brain/registries/decisions/DECISION_LOG.md; brain/registries/discoveries/FINDINGS_LOG.md; brain/registries/projects/ADOPTION_MATRIX.md; brain/registries/projects/INDEX.md; brain/registries/projects/JE_X_FYZ.md; brain/registries/projects/LOGOS_S10.md; brain/registries/templates/KNOWLEDGE_RECORD_TEMPLATE.md; brain/registries/tools/TOOL_PLUGIN_REGISTRY.md |
+| Parent DELETE | 00_WORK_STATUS.md; CHAT_TRANSFER.md; CHAT_TRANSFER_PROMPT.md; MASTER_BRAIN.md; OPERATING_MODEL.md; SYNC_PROTOCOL.md; MEMORY_INDEX.md; CHANGELOG.md; REPOSITORY_LOAD_MANIFEST.md; BUGS/SHARED_BUG_REGISTER.md; CORE/SHARED_ENGINEERING_STANDARDS.md; DECISIONS/DECISION_LOG.md; DISCOVERIES/FINDINGS_LOG.md; PROJECTS/ADOPTION_MATRIX.md; PROJECTS/INDEX.md; PROJECTS/JE_X_FYZ.md; PROJECTS/LOGOS_S10.md; TEMPLATES/KNOWLEDGE_RECORD_TEMPLATE.md; TOOLS/TOOL_PLUGIN_REGISTRY.md |
+| Parent MODIFY | README.md; AGENTS.md; docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md; all moved governance files only where active canonical references or current adoption evidence must be corrected |
+| JE X FYZ base | 12d42557b0ffc07aab826705a4de2c6bed75cea2 |
+| JE X FYZ MODIFY | BRAIN_MEMORY.md only: update Parent pin and links to the canonical brain/policy, brain/operations and brain/registries paths after Parent migration commit is known |
+| LOGOS S10 base | 31afc488487626033e95352a079acec61a9e626e |
+| LOGOS S10 MODIFY | BRAIN_MEMORY.md only: update Parent pin and links to the canonical brain/policy, brain/operations and brain/registries paths after Parent migration commit is known |
+| Exclusions | Both Child App/Firmware source, App-owned tests, dependency/lockfiles, assets, workflows, task packets and task slots, hardware/records, releases, signing, firmware compilation, flashing, serial/device/GPIO/load actuation and physical operations. Specifically LOCK Logos-S10-App/app/** and Logos-S10-App/.github/workflows/flutter-android.yml; preserve LOGOS-FLUTTER-001 packet and state. |
+| JE barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. |
+| LOGOS barrier | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = IN_PROGRESS — LOGOS-FLUTTER-001 in original Build App conversation. No app/** or active Flutter workflow changes. |
+| Acceptance | All 19 canonical sources exist at destinations with original record content preserved except active path/link/pin reconciliation; all 19 former paths absent; root has README.md, AGENTS.md, required metadata and purpose directories only; brain/README.md and root navigators work; links and load manifest resolve; old root path references are removed from active current documents; both Child BRAIN_MEMORY pointers use the exact Parent migration content SHA; complete recursive trees/read-backs/diffs match allowlists; both Child Documentation Validation workflows pass exact new pointer commits; Parent CI remains NOT RUN if no workflow exists. |
+| Recovery | The operation is a single Git-tree relocation/contents reconciliation per repo; no force-push. If any reference/check fails, stop, restore original paths via a new forward-only repair commit, and update pins only after a verified Parent commit. Do not delete or rewrite historical evidence. |
+
+Move map: 00_WORK_STATUS.md → brain/operations/00_WORK_STATUS.md; CHAT_TRANSFER.md → brain/operations/CHAT_TRANSFER.md; CHAT_TRANSFER_PROMPT.md → brain/operations/CHAT_TRANSFER_PROMPTS.md; MASTER_BRAIN.md → brain/policy/MASTER_POLICY.md; OPERATING_MODEL.md → brain/policy/OPERATING_MODEL.md; SYNC_PROTOCOL.md → brain/operations/SYNC_PROTOCOL.md; MEMORY_INDEX.md → brain/memory/MEMORY_INDEX.md; CHANGELOG.md → brain/memory/CHANGELOG.md; REPOSITORY_LOAD_MANIFEST.md → brain/maps/REPOSITORY_LOAD_MANIFEST.md; BUGS/CORE/DECISIONS/DISCOVERIES/PROJECTS/TEMPLATES/TOOLS leaf records → their matching brain/registries/ category paths listed above.
+
+Child pin updates are dependent on the final Parent migration content SHA. Do not update either Child before the Parent destination paths are committed, read back and validated.
