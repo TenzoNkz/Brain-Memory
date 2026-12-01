@@ -207,7 +207,7 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 
 ## 2026-12-01 — Parent governance relocation to canonical brain/ paths
 
-- PHASE-03 moves the Parent's governance, operations, memory, maps and global registries under brain/ while keeping README.md and AGENTS.md as short root navigators.
-- The move preserves each canonical record's Git blob/content history, updates active navigational links and relative references, and standardizes the Parent starter name to CHAT_TRANSFER_PROMPTS.md.
-- Both Child BRAIN_MEMORY.md pointers are in the phase allowlist and will be advanced only after the Parent migration commit is read back.
-- This entry is a migration record; phase completion depends on exact tree, diff, read-back, link and Child workflow validation.
+- PHASE-03 completed at Parent commit 1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c (base a8a11c0af8cbb1de9411c7032e1c19777ce1b855). All 19 former governance paths were removed and 20 canonical brain/ destinations now exist; the recursive tree has 38 entries and is untruncated.
+- README.md and AGENTS.md remain the only root Markdown files. Parent starter is now brain/operations/CHAT_TRANSFER_PROMPTS.md.
+- JE pointer commit c139c51b609466a9cc2cff4cb1da8162c623094d: Documentation Validation SUCCESS run 46578179563 / job 142405821239. LOGOS pointer commit e39fe7655743f699782c6d55d93549fce02e25eb: SUCCESS run 46578203138 / job 142405902681.
+- Parent CI is NOT RUN because no Parent Documentation Validation workflow exists. LOGOS-FLUTTER-001 remains protected in its original Build App conversation; app/** and its Flutter workflow were untouched.
