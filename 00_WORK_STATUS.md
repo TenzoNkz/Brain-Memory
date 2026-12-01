@@ -20,7 +20,7 @@ Last updated: 2026-12-01 (Asia/Jakarta)
 | Global framework / tool disposition | Flutter is the Android/mobile companion-App default; local SDK/package versions remain project-pinned. Parent tool registry updated for LOGOS Flutter applicability; no plugin, SDK, dependency or account permission installed/enabled. |
 | Parent validation | NOT RUN — complete Parent recursive tree has no applicable Documentation Validation workflow; do not infer CI success from Child runs |
 | Source/build/physical boundary | No App/Firmware implementation source, product behavior tests, dependencies, assets, workflow definitions, builds, APK, firmware compile, signing, release, flashing, serial/device, GPIO/load actuation or physical operation changed/performed |
-| Next action | Execute PHASE-03 Parent governance relocation into brain/ with exact link/manifest rewrites; then update both Child Parent pointers to the new canonical file paths. Preserve LOGOS-FLUTTER-001 app/** and flutter-android workflow lock. |
+| Next action | Execute READY PHASE-03 Parent governance relocation and exact Child BRAIN_MEMORY pointer updates. Preserve LOGOS-FLUTTER-001 app/** and flutter-android workflow lock. |
 
 
 
