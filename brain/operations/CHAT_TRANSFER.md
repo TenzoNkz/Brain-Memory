@@ -1187,6 +1187,27 @@ Final adoption and validation evidence is recorded in brain/registries/projects/
 
 Satisfied: all three live main branches and complete trees were re-fetched; every changed governance/transfer file was read back; baseline-to-final compares matched the approved path sets; child validation outcomes are exact-SHA linked; JE Code/App remain NONE; LOGOS Code remains NONE and LOGOS-APP-001 remains READY in its matching App slot; the adoption matrix records the final Child heads.
 
+## Parent Eksekusi activation — LOGOS closeout and Parent two-subchat migration — 2026-12-02
+
+### Closed package: BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001
+
+- Result: COMPLETED on the exact Parent-authorized path allowlist. The 12 changed paths from LOGOS base `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c` are exactly the allowed subset; no Child JE path, Firmware path, README/AGENTS, build product, signing or physical-operation path changed.
+- LOGOS final main HEAD after status-only closeout: `0190cc02ca4f70c9e07890396ef0cfb4723b4e2e`.
+- Recursive tree at the preceding final content SHA `2f015b956f0f09e18ab383824e8ee2f6cc389729`: `99159c9d85f339ece02331a454519de005133a0e`, 279 entries, `truncated=false`. Final 00_WORK_STATUS-only update was separately committed and read back at HEAD `0190cc02ca4f70c9e07890396ef0cfb4723b4e2e`.
+- Flutter Source Validation: terminal SUCCESS, run `46879212450`, job `143453503063`, exact source SHA `8971e6c0da2e45de11ea2b11769c8547a776c83e`; Java 17, Flutter 3.50.1, Dart 3.14.0, locked Pub, formatter, analyzer, all Flutter tests and inventory all passed.
+- Documentation Validation: terminal SUCCESS, run `46880773858`, job `143458928722`, exact content SHA `2f015b956f0f09e18ab383824e8ee2f6cc389729`; 32/32 repository tests, task-slot validation, 126 Markdown files and 174 tracked inventory entries passed.
+- LOGOS slots: `CODE_WORK_PACKAGE = NONE`; `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-APP-DEBUG-BUILD-001`, exact source SHA `8971e6c0da2e45de11ea2b11769c8547a776c83e`. Build App has NOT been dispatched or run. No APK, artifact, emulator, device or hardware success is claimed. Child Build App remains strictly repository read-only.
+- The historical BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 READY designation and stale source-failure summary inside the earlier Parent Diskusi save-state are superseded by this execution closeout. The historical discussion is retained.
+
+### Activated package: BRAIN-PARENT-TWO-SUBCHAT-001
+
+- Status: READY_FOR_PARENT_EKSEKUSI — owner-approved; active now that LOGOS package is closed.
+- Frozen Parent main base: `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; recursive tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`, 156 entries, `truncated=false`.
+- Exact Parent-only MODIFY allowlist: `brain/policy/MASTER_POLICY.md`; `brain/policy/OPERATING_MODEL.md`; `brain/policy/CHAT_RULES.md`; `brain/operations/CHAT_TRANSFER_PROMPTS.md`; `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`; `brain/registries/decisions/DECISION_LOG.md`; `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md`; `README.md`; `AGENTS.md`; active checkpoint/current topology in `brain/operations/CHAT_TRANSFER.md`; `brain/operations/00_WORK_STATUS.md`; append-only `brain/memory/CHANGELOG.md`.
+- Child JE X FYZ and LOGOS S10 are excluded from this migration. Their three dedicated Child conversations, starters, task slots, product sources, Firmware and local policies remain unchanged.
+- Acceptance: exactly two complete independent Parent starters with bare first-line tokens `Diskusi!` and `Eksekusi!`; role and write boundaries agree across all 13 allowed paths; each Parent conversation has its own 1–10 counter and transfer lifecycle; per-answer durable summaries are committed and read back; Diskusi remains save-state-only; Eksekusi consumes one READY package only; final Parent tree is complete; exact changed paths, layout, links, inventory and Documentation Validation pass.
+- Conversation continuity: this work continues in the current legacy Parent conversation at `PROMPT 5/10 — NORMAL`. The new dedicated Parent Diskusi and Parent Eksekusi conversations are not yet opened; each complete starter will begin at `PROMPT 1/10`.
+- Preserve the prior queued design record below as history. This activation and the later verified closeout supersede its former DRAFT/QUEUED status; do not erase the original owner decision or chronology.
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
