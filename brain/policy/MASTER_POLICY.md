@@ -208,3 +208,16 @@ A hard operating limit of **10 owner/user messages per individual conversation (
 - The ten-message rule is a workflow guard intended to limit context growth and encourage timely handoff. It is not a platform-enforced quota and does not guarantee that an app will never lag, stall or close.
 
 This count rule does not alter Parent/Child roles, task-slot ownership, authorization, local safety gates, repository boundaries or project-specific conversation topology.
+
+
+## Owner-mandated repository alignment and Child role model — 2026-12-02
+
+This rule supersedes older wording where it conflicts with the common Parent/Child layout.
+
+- Parent, JE X FYZ and LOGOS S10 use the exact shared root skeleton and canonical relative paths in `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
+- Parent has README-only `app/`, `firmware/` and `hardware/` indexes; no Child source, BOM or pin map is copied into Parent.
+- Child Diskusi may edit every repository path except `app/**` and `firmware/**`.
+- Child Code Full has full repository read/write access for the approved task. Product, safety and evidence limits remain binding.
+- Child Build App is strictly repository read-only. It executes checks/build/QC only and never changes or commits files. Any defect requiring a file change returns to Code Full.
+- No Build App repair allowlist or exception applies. `CODE_WORK_PACKAGE` precedes `BUILD_APP_TASK`.
+- Structural cleanliness is mechanically checked. New/modified text uses UTF-8 without BOM, LF and exactly one final newline; Markdown has consistent hierarchy/indentation and no trailing whitespace.
