@@ -4,8 +4,12 @@ Load the complete recursive Git tree from live `main`; require `truncated=false`
 
 ## Exact Parent roles
 
-- `Diskusi!`: research, plan and maintain Parent save-state only. Its only write boundary is the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` and the matching current snapshot in `brain/operations/00_WORK_STATUS.md`.
-- `Eksekusi!`: implement the approved READY package across exactly named repositories and paths. Re-fetch every live branch and exact base SHA before writes; use non-force commits; verify exact read-back and CI.
+Brain-Memory uses two dedicated, separate continuing conversations. Start each from its complete matching block in `brain/operations/CHAT_TRANSFER_PROMPTS.md`; never use the commands as mode switches in one chat.
+
+- `Diskusi!`: dedicated research/planning conversation. Its only write boundary is concise durable state inside the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` and the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. Persist and verify both before every reply.
+- `Eksekusi!`: dedicated implementation conversation. Consume exactly one READY Parent package. Re-fetch every live branch and exact base/blob SHA before writes; honor the exact allowlist; persist concise execution state in the active checkpoint and matching current status before every reply, using only those paths when authorized by the package. Use non-force commits; verify exact read-back and CI.
+
+Each Parent conversation has its own independent 10-message counter. Its starter message is 1/10. The Child repositories retain their separate three-conversation model.
 
 ## Child role contract
 
