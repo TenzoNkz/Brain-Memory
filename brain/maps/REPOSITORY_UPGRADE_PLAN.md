@@ -98,10 +98,12 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 | [hardware/power/README.md](../../hardware/power/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [hardware/thermal/README.md](../../hardware/thermal/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [scripts/README.md](../../scripts/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
+| [scripts/check_repository_inventory.py](../../scripts/check_repository_inventory.py) | Tracked repository file; authoritative content remains at this canonical path. | TRACKED |
 | [scripts/check_repository_layout.py](../../scripts/check_repository_layout.py) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/README.md](../../tests/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/app/README.md](../../tests/app/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/firmware/README.md](../../tests/firmware/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/integration/README.md](../../tests/integration/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/repository/README.md](../../tests/repository/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
+| [tests/repository/test_check_repository_inventory.py](../../tests/repository/test_check_repository_inventory.py) | Tracked repository file; authoritative content remains at this canonical path. | TRACKED |
 | [tests/repository/test_check_repository_layout.py](../../tests/repository/test_check_repository_layout.py) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
