@@ -46,18 +46,22 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-REPOSITORY-HARMONIZATION-001 |
-| Owner direction | OWNER-REQUESTED — 2026-12-02: standardize Parent, JE X FYZ and LOGOS S10 to one exact common repository layout and consistent file paths, while retaining their distinct roles and product content. Also adopt the revised Parent/Child transfer-role model. |
-| Discussion result | The prior BRAIN-REPOSITORY-HARMONIZATION-001 package has been executed and closed. This new Parent conversation completed a fresh live reload of Parent, JE and LOGOS, reconciled the latest CI and task-slot evidence, and recorded remaining governance drift. No Child file or non-state Parent file was changed. |
-| Package | BRAIN-REPOSITORY-HARMONIZATION-001 |
-| Package status | COMPLETED — BRAIN-REPOSITORY-HARMONIZATION-001. This reload does not create a new READY Parent execution package. |
-| Parent live base for current reload | `3eb538c1b174b1e55ce8d9b65cae6f83ccc3a69c`; tree `ee25fa99922723b0da6c5e40762b09be6d95a314`; 156 entries; truncated=false. |
-| JE X FYZ live reviewed HEAD | `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`; 337 entries; truncated=false. |
-| LOGOS S10 live reviewed HEAD | `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; tree `361de915cae68652a4de85e0705414ad8a033dc2`; 278 entries; truncated=false; app/ exists. |
-| Parent conversation counter | PROMPT 1/10 — NORMAL — this is a genuinely new Parent conversation; the prior conversation's 10/10 closeout is historical. Child counters remain independent. |
-| Active Child work boundary | JE: HOME-STATUS-ANIMATION-001 passed Code Full source validation at SHA `671360fc17e195c895353a8b9520afa2f0bc43f3` (run `46815164664`, 365/365 tests), but the later structural-head Validation Only run `46823609144` failed at `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; formatter/analyzer/tests outcomes were failures, with 324 tests passed and 3 test files failing to load. Build App remains NONE by owner deferral; hardware/product hold remains. LOGOS: `CODE_WORK_PACKAGE = SUPERSEDED` and `BUILD_APP_TASK = NONE`; Documentation Validation `46822574620` passed on live HEAD, while Source Validation `46728627595` failed at older SHA `6c293d84b35287cc8a57c90dc512cb25993e2b7e`; no source validation is recorded on current HEAD. |
-| JE active work boundary | Code Full task HOME-STATUS-ANIMATION-001 is COMPLETED at exact code SHA `671360fc17e195c895353a8b9520afa2f0bc43f3`; BUILD_APP_TASK = NONE by owner deferral; visual acceptance NOT VERIFIED; hardware/product remains PAUSED — WAITING_FOR_HARDWARE. The later validation failure on `1f68b3a` is a separate current source/test gate and is not a successful Build App or release result. |
-| Parent Diskusi write boundary | Remains this PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. Parent Eksekusi will adopt this package across exact policy/starter/checkpoint paths. |
+| Discussion ID | BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 |
+| Owner direction | OWNER-APPROVED — 2026-12-02: maximize LOGOS S10 GitHub Actions reliability and operational parity with the JE X FYZ workflow pattern, while preserving the existing Flutter App. Explicit constraint: do not bootstrap, delete, replace or recreate the existing App. |
+| Discussion result | Completed a fresh live audit of Parent, LOGOS and JE. Prepared a bounded Parent Eksekusi package for LOGOS source-gate recovery, workflow diagnostics, debug-artifact round-trip verification and stale child-governance reconciliation. No Child file, workflow, App source, Firmware or Parent non-state file was modified during Diskusi. |
+| Package | BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 |
+| Package status | READY_FOR_PARENT_EKSEKUSI — owner-approved; exact repositories, base SHA, allowlisted paths, exclusions, acceptance and stop conditions are recorded below. |
+| Parent live base | `58a194fdc3266979ea5c25688d49a3aae9d8bd82`; tree `04830ad0342c89484dec7a642863802898e06ce3`; 156 entries / 97 blobs; truncated=false. |
+| LOGOS live target | `TenzoNkz/Logos-S10-App`, branch `main`, HEAD `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; tree `361de915cae68652a4de85e0705414ad8a033dc2`; 278 entries; truncated=false; existing `app/**` present. |
+| JE reference only | `TenzoNkz/JEXFYZ-App`, branch `main`, HEAD `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`; 337 entries; truncated=false. No JE file changes are authorized. |
+| LOGOS current source evidence | Source Validation run `46728627595` failed at `app/lib/screens/control_screen.dart` formatter on SHA `6c293d84b35287cc8a57c90dc512cb25993e2b7e`; analyzer, tests and inventory were skipped. Current `main` has the identical failing file blob `167fb7e95b941ba2af3def5df159d970d9d3f6d2`; seven subsequent commits changed no App paths. There is no Source Validation result for current HEAD. |
+| LOGOS Build App evidence | Run `46570665191` failed at analyzer on superseded source SHA `2f916c4048021a84142e72348d459dc7d1e4b7ef`; tests/build/APK/checksum/artifact steps were skipped. That old source was subsequently replaced. No successful APK artifact is evidenced for current source. |
+| LOGOS documentation evidence | Documentation Validation run `46822574620` succeeded on exact current HEAD `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; all job steps passed. |
+| LOGOS task slots | `CODE_WORK_PACKAGE = SUPERSEDED — LOGOS-FLUTTER-REBUILD-001`; `BUILD_APP_TASK = NONE`. Existing App must be preserved; the stale bootstrap package must never be dispatched. |
+| JE source-gate caution | Latest Validation Only run `46823609144` on live JE HEAD completed with formatter/analyzer PASS but Flutter tests and final summary FAILED: 324 tests passed and 3 test files failed to load due malformed text appended at EOF. Historical signed-release run `46128979174` succeeded on 2026-11-28, but that does not make current JE source validation green. Reuse robust workflow patterns, not broken source or assumptions. |
+| Parent conversation counter | PROMPT 3/10 — NORMAL. Child counters remain independent. |
+| Current write boundary | Parent Diskusi changed only the marked Parent save-state region and the corresponding `brain/operations/00_WORK_STATUS.md` snapshot. The READY package below is for a subsequent Parent Eksekusi turn; no Child execution is claimed. |
+
 
 ### 1. Design rules — strict repository hygiene
 
@@ -401,7 +405,102 @@ LOGOS-FLUTTER-001 was already IN_PROGRESS in its original Eksekusi Build App! co
 
 #### Remaining Parent governance drift — not authorized by PHASE-04
 
-- The duplicated `Final workflow contract` section after `PARENT_DISKUSI_STATE_END` in this Parent `CHAT_TRANSFER.md` still uses retired Child task-slot names. PHASE-04 limits Parent writes to the marked save-state region and current status snapshot, so that section remains unchanged for a separate exact Parent package.
+- The duplicated `Final workflow contract` section after `
+
+## BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 — READY Parent Eksekusi package
+
+**Status:** READY_FOR_PARENT_EKSEKUSI  
+**Owner authorization:** OWNER-APPROVED — 2026-12-02, “Ya lakukan dengan maksimal!” in Parent Diskusi, following the proposal to harden LOGOS workflows against the JE X FYZ quality-gate pattern.  
+**Target:** `TenzoNkz/Logos-S10-App` / `main` only.  
+**Base SHA:** `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`.  
+**Base recursive tree:** `361de915cae68652a4de85e0705414ad8a033dc2`, 278 entries, `truncated=false`. Re-fetch `main`, verify `app/**` still exists and re-resolve every target blob immediately before writing. If HEAD has advanced, re-review the full delta and reconcile before continuing.  
+**Primary objective:** recover a clean, exact-SHA LOGOS Flutter source gate and make GitHub Actions diagnostics/artifact verification complete and auditable, without replacing or regenerating the existing Flutter project.
+
+### A. Exact allowed paths and operations
+
+| Path | Operation | Bound |
+|---|---|---|
+| `.github/workflows/app-code-validation.yml` | MODIFY | Read-only Source Validation workflow hardening |
+| `.github/workflows/app-validation.yml` | MODIFY | Owner-gated Build App debug-APK pipeline and artifact round-trip verification |
+| `app/lib/**` | MODIFY only if required | Formatting/analyzer/test repairs demonstrated by current hosted-runner output; no new features or UI redesign |
+| `app/test/**` | MODIFY only if required | Minimal test corrections demonstrated by current hosted-runner output; never weaken/delete tests to obtain a pass |
+| `tests/repository/test_app_workflows.py` | ADD | Standard-library workflow contract tests for Source Validation, Build App and the no-rebootstrap guard |
+| `brain/maps/REPOSITORY_UPGRADE_PLAN.md` | MODIFY | Add the new test file to the tracked-file inventory; reconcile exact tracked paths |
+| `brain/policy/MASTER_POLICY.md` | MODIFY | Remove/replace legacy contradictory Build App repair wording; align every current role section with the latest Parent rule: Build App is strictly repository read-only and all file repairs return to Code Full |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | MODIFY | Remove stale `LOGOS-FLUTTER-REBUILD-001 READY` dispatch text and Build App repair permissions; preserve the three one-message starters and their exact first-line command tokens |
+| `brain/operations/CHAT_TRANSFER.md` | MODIFY | Active checkpoint region only; keep superseded history append-only; update task slots and exact-SHA handoff |
+| `brain/operations/00_WORK_STATUS.md` | MODIFY | Current exact HEAD, source/build evidence, task slots and next action |
+| `brain/memory/HANDOVER.md` | MODIFY | Correct stale “App absent / rebuild READY” claims; hand off the existing App and new validated source baseline |
+| `brain/memory/PROJECT_STATE.md` | MODIFY | Correct current phase/App-presence/task-slot summary without deleting historical requirements or hardware evidence |
+| `brain/memory/CHANGELOG.md` | MODIFY | Record the bounded workflow/source-health improvement and exact verification evidence |
+
+No other paths are authorized. If a legitimate failure requires a path outside this list, STOP and return the exact path, evidence and proposed scope for approval; do not widen the package.
+
+### B. Required implementation behavior
+
+**B1 — Source Validation (`app-code-validation.yml`)**
+- Keep it strictly read-only: `contents: read`, checkout credentials disabled, immutable action pins, no file writes or commits.
+- Trigger on App changes and on edits to `.github/workflows/app-code-validation.yml` itself for both `push` and `pull_request`; preserve the `main` target.
+- Retain the LOGOS-pinned stack: Java 17, Flutter 3.50.1 / Dart 3.14.0, `flutter pub get --enforce-lockfile`, read-only Dart formatter check, `flutter analyze --fatal-infos`, full `flutter test --reporter expanded`, and tracked-file inventory validation.
+- Make formatter, analyzer, tests and inventory diagnostics independently observable after dependency resolution. A formatter failure must not suppress analyzer or tests. Capture each outcome, print canonical formatter diagnostics when relevant, write a readable GitHub Step Summary, then fail the job at one final gate if any required check failed. Dependency-resolution failure remains fail-closed and may skip dependent gates.
+- Keep exact source SHA visible in the job summary. No automatic format-in-place.
+
+**B2 — Build App (`app-validation.yml`)**
+- Keep the exact-`main` SHA guard and owner-gated Issue / manual `workflow_dispatch` routes. Keep locked dependencies and the same pinned LOGOS toolchain.
+- Preserve the sequential dependency: Code Full must first close Source Validation on an exact SHA; only then may it publish `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND`. The separate Build App executor remains read-only.
+- Keep the requested product output as **Android debug APK only**: formatter check, fatal analyzer, tests, `flutter build apk --debug`, SHA-256, inventory and a 14-day GitHub Actions artifact.
+- Close the owner issue only after the artifact has been downloaded again in the same run and the downloaded APK is proven byte-identical to the just-built APK (compare SHA-256 and file bytes). Pin the download action to a verified immutable commit SHA and preserve the existing pinned upload action.
+- Keep source SHA, Flutter/Dart versions, APK size and SHA-256 in the summary/report. Verify that the artifact contains exactly the expected APK.
+
+**B3 — Existing App / no-bootstrap guard**
+- Preserve the existing `app/**` project. Do not run or modify `code-full-bootstrap.yml`; retain its `test ! -e app` precondition so bootstrap cannot overwrite an existing App.
+- Do not run `flutter create`, remove/recreate Android runner files, or reset/rewrite the project tree.
+- Keep App architecture/specification, package identity, Flutter/Pub dependencies, lockfile and Android build configuration unchanged unless the owner separately approves a concrete blocker. No version upgrades or new dependencies in this package.
+
+**B4 — Workflow contract regression tests**
+- Add standard-library tests that assert the Source Validation self-trigger/path filters, read-only permissions, pinned toolchain, independent quality-gate summary/final failure gate, and no in-place formatter.
+- Assert Build App exact-SHA/owner gate, debug-only build, read-only contents permission, artifact upload/download byte-and-SHA verification, and that no production release/signing publication is introduced.
+- Assert bootstrap remains guarded by the absence of `app/` and is not made a normal Build App route.
+- Update the canonical tracked-file inventory for the new test. Existing Documentation Validation must run the repository test suite and inventory against the resulting exact SHA.
+
+### C. Governance and durable-memory reconciliation
+
+- Remove contradictory legacy prose that says Build App may repair App files. The latest Parent global policy and LOGOS operating model require Build App to be strictly read-only; a file defect returns to Code Full.
+- Remove stale starter instructions naming `LOGOS-FLUTTER-REBUILD-001` as READY. This task is SUPERSEDED because its app-absent bootstrap precondition is false.
+- Keep `CODE_WORK_PACKAGE` and `BUILD_APP_TASK` sequential. Do not dispatch the stale bootstrap package.
+- Reconcile HANDOVER, PROJECT_STATE, CHAT_TRANSFER and 00_WORK_STATUS with the live existing App, exact source SHA, workflow run outcomes and new handoff. Preserve hardware uncertainties and local-simulation safety boundaries; do not imply hardware integration.
+- Ensure all three Child starter first non-empty lines remain exactly `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`.
+
+### D. Exclusions and safety boundaries
+
+- No JE X FYZ file changes; JE is an evidence/reference comparison only.
+- No `firmware/**`, no .ino creation, no firmware compile/flash, no serial/device/GPIO or hardware activity.
+- No `hardware/**` or product electrical/thermal/hydraulic changes.
+- No production signing, signing-key/secrets setup, GitHub Release, public distribution, Play Store or production deployment. LOGOS release parity is **not** authorized by this task; only debug APK as a private Actions artifact.
+- No emulator/physical-device claims unless separately run and evidenced.
+- No App feature additions, visual redesign, product-spec changes, dependency upgrades, Android runner regeneration, destructive cleanup, force-push or history rewrite.
+- Build App must not modify any repository file; any defect returns to Code Full.
+
+### E. Acceptance and evidence
+
+1. Full live-tree recheck on the authorized base or reconciled descendant; `truncated=false`; exact changed paths limited to section A.
+2. LOGOS Documentation Validation returns terminal SUCCESS on the final exact commit SHA. Its repository tests include the new workflow contract tests; tracked-file inventory is complete with no duplicate/stale/missing paths.
+3. LOGOS Source Validation returns terminal SUCCESS on the same final App source SHA: locked dependency resolution, formatter (0 changed files), `flutter analyze --fatal-infos`, all Flutter tests, and inventory each report success. Inspect all jobs, steps, logs and final SHA; do not infer a pass from a workflow name or documentation success.
+4. Full commit diff and every changed file are reviewed; exact blobs are fetched/read back; App package identity, dependencies, lockfile and Android runner are unchanged; the existing `app/` remains present; bootstrap has not run.
+5. Code Full closes `CODE_WORK_PACKAGE` only after the exact-SHA source gate passes. It then creates the dependent `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND` for that same SHA and updates the local handover/status.
+6. In the separate Build App conversation, the owner may run the READY Build App task. Acceptance there requires terminal SUCCESS for debug APK build, checksum, artifact upload, artifact re-download and byte/SHA equality. Until that run exists, APK and artifact status remains NOT VERIFIED.
+7. Parent status records the exact final LOGOS HEAD/tree, Documentation Validation and Source Validation run IDs, Code Full closeout SHA, and Build App task state. No all-green claim before all required evidence exists.
+
+### F. Stop conditions and recovery
+
+- STOP if live main differs from the expected base in any relevant source/workflow/task file and the delta cannot be safely reconciled; do not overwrite concurrent work.
+- STOP on any required path outside section A, unapproved product/dependency/Android changes, unexpected bootstrap execution, release/signing requirement, missing authorization or workflow guard failure.
+- If a gate fails, preserve logs and fix only the demonstrated in-scope cause in Code Full; rerun affected tests and the complete exact-SHA source gate. Never loosen analyzer thresholds or remove tests.
+- Use sequential non-force-push commits; re-fetch branch head and target blob before each write. Review the full diff and read back every final blob. If any result remains unverified, record it as NOT VERIFIED rather than closing successfully.
+
+**Dependency chain:** Parent Eksekusi implementation → LOGOS Documentation Validation + Source Validation on exact SHA → Code Full source closeout → dependent Build App READY handoff → separate Build App debug-APK/artifact verification. Production Release remains a separate future owner decision.
+
+PARENT_DISKUSI_STATE_END` in this Parent `CHAT_TRANSFER.md` still uses retired Child task-slot names. PHASE-04 limits Parent writes to the marked save-state region and current status snapshot, so that section remains unchanged for a separate exact Parent package.
 - The Parent `ADOPTION_MATRIX.md` has not been updated by PHASE-04 because it is outside this package's Parent allowlist. Do not claim that registry row is reconciled; a separate authorized update is required.
 - Parent Documentation Validation remains NOT RUN; the complete Parent tree has no applicable Documentation Validation workflow.
 
