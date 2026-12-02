@@ -1,0 +1,58 @@
+# Project Profile — JE X FYZ / JE Cooler
+
+## Identity
+
+- Canonical repository: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App)
+- Canonical branch: main
+- Product: Flutter Android companion application and ESP32-C3 Firmware for a thermoelectric cooler.
+- Ecosystem role: initial reference for reusable repository governance and engineering workflow patterns.
+
+## Reusable process capabilities observed
+
+The live repository documentation establishes a mature repository-first operating model with:
+- one canonical master policy and an explicit authority order;
+- a shared GitHub memory model across separate conversations;
+- a compact active checkpoint and command-only dispatch of one bounded ready work package;
+- current work-status, project-state and handover records with distinct responsibilities;
+- evidence classification separating owner reports, source inspection, static checks, tests, CI, releases and physical-device results;
+- explicit memory retention, canonical document ownership and immutable historical records;
+- a repository inventory and review/disposition register;
+- reusable engineering skills with canonical definitions and compatibility mirrors;
+- guarded build/release operations and protected firmware/OTA/security contracts.
+
+The repository's SKILLS_INDEX.md snapshot inspected on 2026-11-30 lists 16 reusable project workflows and describes canonical .agents/skills definitions with byte-identical .github/skills compatibility mirrors.
+
+## Pre-adoption snapshot observed on 2026-11-30 — superseded by verified adoption below
+
+- The repository README identifies MASTER_PROMPT.md as the primary operating authority and points to CHAT_TRANSFER.md, HANDOVER.md, MEMORY_INDEX.md, REPOSITORY_UPGRADE_PLAN.md, CHAT_TRANSFER_PROMPTS.md and SKILLS_INDEX.md as key entrypoints.
+- Its documented workspace model at the time of this pre-adoption snapshot was three separate conversations: Diskusi, Eksekusi Code and Eksekusi Build App. The current two-mode model is recorded in the verified adoption section below.
+- Its 2026-11-29 21:14 Asia/Jakarta work-status snapshot reports WORKSPACE CODE_FULL, WAITING_OWNER, no Code WP marked READY_FOR_EXECUTION_COMMAND, and no new implementation started. The recorded main HEAD in that snapshot is f164e4b836f0b097302e9346733053b6a8cb6969.
+- This was the pre-adoption state. It is superseded by the verified single-conversation Diskusi!/Eksekusi! model documented in the adoption section below.
+
+## Reuse boundaries
+
+Reuse process discipline only. Do not transfer JE-specific Flutter UI, ESP32-C3 implementation, BLE/P1 protocol, JE electrical design, OTA contracts, device behavior, product design, dependencies or release assumptions into LOGOS S10 or another project without independent review and owner approval.
+
+## Key local references
+
+- [README](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/README.md)
+- [MASTER_PROMPT](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/MASTER_PROMPT.md)
+- [MEMORY_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/MEMORY_INDEX.md)
+- [SKILLS_INDEX](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/SKILLS_INDEX.md)
+- [00_WORK_STATUS](https://github.com/TenzoNkz/JEXFYZ-App/blob/main/00_WORK_STATUS.md)
+
+
+## Global Brain adoption target
+
+JE X FYZ is an initial process reference and a full member of the shared intelligence loop. Its reusable findings, generic tools and workflow improvements must be distilled into Brain-Memory. When Brain records a shared bug or GLOBAL_REQUIRED tool, JE must assess and adopt it through a bounded local change.
+
+The local Flutter, ESP32-C3, BLE/P1, OTA, product design and release contracts remain JE-specific. Its local skill catalogue and source records remain authoritative for JE implementation. Do not treat this profile as a live implementation snapshot; reload main before every task.
+
+
+## Verified initial Brain adoption — 2026-11-30
+
+- Adopted Brain policy revision: `a4a96884bec9964010686cbc16d87afaac218c7e`, pinned in the repository's `BRAIN_MEMORY.md`.
+- Final body commit: `79afa0ee66863045c617781d8b5e784d04b67aad`.
+- Exact-SHA Documentation Validation: run `46310241970`, job `141494757098`, SUCCESS; 19/19 checker tests and 65 tracked Markdown files checked.
+- Current governance: one conversation with Diskusi! and Eksekusi!; one unified execution task; global bug/tool intelligence is linked from local policy and memory.
+- No App/Firmware source, product behavior, release, OTA or physical-device operation was changed by this shared-brain adoption.

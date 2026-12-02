@@ -1,0 +1,93 @@
+# Project Profile — LOGOS S10
+
+## Identity
+
+- Canonical repository: [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App)
+- Canonical branch: main
+- Project: Peltier-based watercooling system.
+- Ecosystem role: apply reusable JE repository discipline while retaining an independent DIY hardware, electrical, thermal, hydraulic, firmware and application design.
+
+## Owner-selected hardware baseline
+
+The project README identifies these as owner-selected, not fully verified:
+- Controller: ESP32-S3 DevKitC-1 N16R8. Exact module suffix and PCB revision remain pending physical verification.
+- Thermoelectric module: Peltier 12708 [12 V / 8 A]. Exact manufacturer, full variant and matching datasheet remain pending verification.
+
+The exact component identities, datasheets, PSU, TEC driver, wiring, fusing, pump, heat exchanger, fans, coolant, sensors, protection topology, pinout and thermal envelope remain governed by the local LOGOS component, power, pinout and safety records. Never infer approval from a product title or owner-selected part label.
+
+## Reusable process capabilities observed
+
+The LOGOS README and Repository Guide explicitly identify JE X FYZ as the primary reusable reference for repository governance, status lifecycle, document ownership, bounded task dispatch, recovery, risk-adaptive review, validation and inventory discipline.
+
+LOGOS local documentation adapts those patterns through:
+- project-specific requirements and traceability;
+- a hardware component register, power tree and pinout register;
+- architecture, power/thermal design and safety/risk documents;
+- research, decision, inspection and validation records;
+- repository validation scripts and GitHub Actions;
+- a local skills catalogue and canonical/mirror conventions.
+
+The inspected SKILLS_INDEX.md snapshot lists nine LOGOS-focused workflows.
+
+## Pre-adoption application and physical-operation snapshot — superseded by verified adoption below
+
+The inspected active checkpoint describes LOGOS-APP-001 as a standalone native Android UI simulator using Kotlin and Jetpack Compose. It is a local preview, not a hardware-connected controller; BLE, Wi-Fi, USB, serial, sensors, GPIO and actuator integration are excluded from that task.
+
+The pre-adoption 2026-11-30 00_WORK_STATUS.md snapshot (superseded after Brain adoption) reported:
+- WORKSPACE: DISKUSI;
+- session completed, work waiting for owner;
+- LOGOS-APP-001 remains the sole CODE_WORK_PACKAGE marked READY_FOR_EXECUTION_COMMAND;
+- BUILD_APP_TASK remains NONE;
+- app source, APK, firmware build, hardware connection, flashing and physical operation have not been performed in that interaction;
+- latest substantive documentation commit recorded there: f8d8fc30eea6308bd945e20b8bdfcb5e2c6c7d09;
+- Documentation Validation for the command-name change was NOT RUN.
+
+These are pre-adoption repository snapshots, not current task authorization. BRAIN-SHARED-001 subsequently changed LOGOS-APP-001 to DRAFT / WAITING FOR APP TEMPLATE DISCUSSION and set the unified EXECUTION_TASK slot to NONE. Re-fetch the live checkpoint before any execution decision.
+
+## Safety and evidence principles
+
+- Do not drive Peltier, pump or fan loads directly from ESP32 GPIO.
+- Do not approve the power path, TEC voltage, current, driver, pump arrangement or GPIO allocation from generic product labels or unverified assumptions.
+- Keep hot-side heat rejection, coolant circulation, sensor validity, independent protection, safe output defaults and condensation control in the engineering review.
+- Owner-operated ArduinoDroid flashing is distinct from source implementation and requires its own explicit authorization.
+- A simulator or successful documentation check does not demonstrate physical thermal/electrical safety.
+
+## Key local references
+
+- [README](https://github.com/TenzoNkz/Logos-S10-App/blob/main/README.md)
+- [MASTER_PROMPT](https://github.com/TenzoNkz/Logos-S10-App/blob/main/MASTER_PROMPT.md)
+- [REPOSITORY_GUIDE](https://github.com/TenzoNkz/Logos-S10-App/blob/main/REPOSITORY_GUIDE.md)
+- [MEMORY_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/MEMORY_INDEX.md)
+- [SKILLS_INDEX](https://github.com/TenzoNkz/Logos-S10-App/blob/main/SKILLS_INDEX.md)
+
+
+## Global Brain adoption target
+
+LOGOS S10 must inherit the mature, reusable JE repository capabilities through the global Brain:
+- repository forensics and exact-HEAD/tree discipline;
+- bounded task/checkpoint/status lifecycle;
+- canonical memory ownership, current-state/handover separation and retention hygiene;
+- risk-adaptive review and fail-closed quality gates;
+- evidence classification, exact-SHA validation and full-diff/read-back discipline;
+- reusable code review, documentation governance, technical research and GitHub Actions triage;
+- cross-repository bug impact assessment and tool/plugin compatibility evaluation.
+
+LOGOS already has local equivalents for several shared skills. Keep those LOGOS definitions and strengthen them with the Brain/JE reference; do not replace ESP32-S3, Peltier, power/thermal, coolant, condensation, GPIO and ArduinoDroid safeguards. The native Kotlin/Jetpack Compose App and embedded Firmware requirements remain LOGOS-specific. Do not import JE Flutter code, ESP32-C3 code, BLE/P1 protocol, OTA contracts, pin maps, electrical design or product UI.
+
+
+## Verified initial Brain adoption — 2026-11-30
+
+- Adopted Brain policy revision: `a4a96884bec9964010686cbc16d87afaac218c7e`, pinned in the repository's `BRAIN_MEMORY.md`.
+- Final body commit: `a6067125a9495eef0bf5e426d8bb19146bfecd5a`.
+- Exact-SHA Documentation Validation: run `46310288786`, job `141494908126`, SUCCESS; 12/12 checker tests, 70 Markdown files and 76 tracked inventory files passed.
+- LOGOS now uses one conversation with Diskusi! and Eksekusi!, one unified execution task slot and a shared JE-to-LOGOS skill crosswalk. Nine LOGOS-focused skills and all LOGOS hardware/safety records remain local.
+- `LOGOS-APP-001` remains DRAFT / WAITING FOR APP TEMPLATE DISCUSSION; the active `EXECUTION_TASK` slot is NONE.
+- No App/Firmware source, App Template implementation, build, flashing or physical operation was performed by this adoption.
+
+## Current Child framework and execution profile — 2026-11-30
+
+The live LOGOS S10 repository has owner-approved Flutter as its Android companion-App framework. Its canonical `app/README.md` specifies Flutter 3.50.1, Dart 3.14.0 and standalone `material_ui` 1.11.1. Its live `CHAT_TRANSFER.md` has `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-FLUTTER-001` and `CODE_WORK_PACKAGE = NONE`. The Flutter task remains reserved for the separate Child Build App conversation; this Parent policy adoption does not consume or authorize it.
+
+The earlier Kotlin/Jetpack Compose statements in this profile are historical pre-decision snapshots and are superseded by the owner-approved Flutter specification/task. They are retained as chronology, not current architecture. The legacy Kotlin/Compose source is a migration input only and is not the target stack. No Flutter implementation, dependencies, lockfile, Android runner, build or APK has been verified by this Brain policy change.
+
+LOGOS retains its local ESP32-S3, Peltier, electrical/power/thermal/hydraulic, coolant, condensation, GPIO, ArduinoDroid and physical-safety authority. The global Flutter default changes no Firmware or hardware requirement.

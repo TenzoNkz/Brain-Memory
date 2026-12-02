@@ -1,0 +1,63 @@
+# Shared Engineering Standards
+
+These are the cross-project minimum standards for registered Tenzo repositories. Project-specific requirements and stricter safety controls remain authoritative.
+
+## 1. Repository-first truth
+Inspect the live branch, commit, tree, source, configuration, tests and workflow before making claims. Stale prompts, memory summaries and chat recollection are navigation aids, not implementation evidence.
+
+## 2. Minimal-correct / anti-AI-slop
+- Solve the demonstrated problem with the smallest maintainable change.
+- Avoid unnecessary abstractions, dependencies, duplicated frameworks, generated filler and speculative features.
+- Preserve product identity, existing architecture and owner-approved contracts.
+- Prefer measurable acceptance criteria and evidence over aesthetic claims or vague "best practices".
+
+## 3. Risk-adaptive review
+Scale review depth to failure impact. Hardware, power, thermal, physical safety, security, authentication, firmware, release and migration work requires deeper analysis and fail-closed gates than low-risk documentation changes.
+
+## 4. One canonical owner per fact
+Project-local requirements, source behavior, hardware identity and validation evidence belong in the owning project repository. Brain-Memory stores distilled reusable lessons and links to local evidence. Avoid duplicate competing truth.
+
+## 5. Bounded execution
+Every execution task specifies one repository, objective, base SHA, exact allowed paths, exclusions, invariants, dependencies, acceptance criteria, required evidence and stop conditions. One Eksekusi command consumes one task only.
+
+## 6. Evidence integrity
+Distinguish owner-reported, source-inspected, datasheet-verified, static-checked, test-verified, CI-verified, build-verified and bench-verified evidence. A tool being listed is not installed; a workflow being defined is not passed; a compile is not physical validation.
+
+## 7. Memory continuity
+Record durable owner decisions, bugs, discoveries, rejected options, tool choices and blockers in canonical files. Keep checkpoints concise and current; preserve historical evidence in append-only logs or archives. Do not dump raw transcripts.
+
+## 8. Shared bug intelligence
+A meaningful bug triggers an applicability review across every body that may share the affected component, dependency, protocol or workflow. Applicable bodies must remediate; unaffected bodies must record why. No blanket copy/paste fix.
+
+## 9. Shared tool/plugin management
+A useful plugin discovered in one project must be evaluated by all other compatible projects. GLOBAL_REQUIRED tools must be adopted or blocked with evidence; RECOMMENDED tools must be evaluated. Compatibility, license, security, version pin and actual installation evidence are mandatory.
+
+## 10. Tests and CI
+Inspect workflow triggers, path filters, permissions and commands. Verify terminal results on the exact commit SHA. Report skipped, untriggered, blocked and not-run checks distinctly. Never rerun blindly.
+
+## 11. Security and physical safety
+Use least privilege, immutable dependency/action pins where practical, no secret leakage and explicit production/release gates. Software checks never prove electrical, thermal, mechanical or physical safety.
+
+## 12. Change review and read-back
+Re-fetch target SHA before writing, serialize changes to shared main, review the complete diff, preserve history and read back every changed file and final commit. Update the local inventory and canonical changelog.
+
+## 13. Android/mobile companion-App framework baseline
+
+- Flutter is the default and required framework for Android/mobile companion Apps in all registered Child repositories.
+- A non-Flutter framework requires explicit owner approval and a documented project-local exception that records the product need, rationale, trade-offs and compatibility evidence. A framework choice is not inferred from a legacy implementation or stale profile.
+- Pin Flutter/Dart SDK and package versions in each project and verify compatibility locally. The global rule does not prescribe one universal SDK/package version.
+- This standard does not convert Firmware, embedded display drivers, desktop/web interfaces or other non-mobile components to Flutter. Required platform-native interop remains allowed when it is part of a Flutter App's scoped implementation.
+- App implementation, App-owned tests, assets, Android runner/configuration, dependencies and authorized build/QC belong to the Child's Eksekusi Build App! lane and BUILD_APP_TASK. Firmware and explicitly assigned repository-Code implementation belong to Eksekusi Code Full! and CODE_WORK_PACKAGE. The slots remain separate.
+- Shared Flutter engineering practices do not transfer another project's product UI, BLE/protocol, hardware, localization, persistence, release or safety assumptions. Local requirements and stricter safety constraints remain authoritative.
+
+
+## 14. Ten-prompt conversation lifecycle
+
+- Apply a maximum of 10 owner/user messages to every Parent or Child conversation. The counter is per actual subchat, not per repo or work package.
+- Increment once per separately submitted user message. Multiple tasks in one message remain one count. Assistant messages and tool operations are excluded.
+- The first user message containing a new conversation's transfer starter is 1/10.
+- Show `PROMPT n/10 — STATUS` at the end of every assistant response: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
+- Prompt 8 warns; prompt 9 creates the complete Transfer Prompt; prompt 10 closes the current bounded request and hands off without starting another scope.
+- Preserve exact source count, repository state, task slots, blockers, evidence and next authorized action in the transfer. Reset the counter to 1/10 only in the new conversation.
+- If the count is not verifiable, label it UNVERIFIED. Never fabricate a counter.
+- This is a workflow safeguard against uncontrolled context growth, not a technical guarantee against client lag, stalls or force-closes.
