@@ -19,7 +19,7 @@ Brain-Memory is the canonical Parent knowledge system for JE X FYZ and LOGOS S10
 
 ## Parent conversation model
 
-Brain-Memory has exactly two modes: `Diskusi!` and `Eksekusi!`. Diskusi researches and designs and writes only the bounded Parent save-state region in `brain/operations/CHAT_TRANSFER.md` plus the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. Eksekusi implements the approved READY package across exactly named repositories and paths.
+Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`. They are not mode switches within one chat. Each has its own complete starter, independent 10-message counter and transfer lifecycle. Diskusi researches and designs and writes only the bounded Parent save-state region in `brain/operations/CHAT_TRANSFER.md` plus the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. Eksekusi implements exactly one READY package at a time across its exact repository/path allowlist, with per-answer execution state saved to the authorized active checkpoint and current status snapshot.
 
 Children use three independent conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. Child Build App is strictly repository read-only; every source/configuration/workflow/script/documentation repair returns to Code Full.
 
