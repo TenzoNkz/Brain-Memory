@@ -38,7 +38,7 @@ Parent owns global registries. Child registry paths are local indexes/pointers, 
 
 ## Role boundaries
 
-Parent uses exactly Diskusi! and Eksekusi!. Parent Diskusi writes only the bounded save-state markers and matching current status. Parent Eksekusi implements the approved READY package across named repositories.
+Parent has exactly two dedicated, separate conversations: Diskusi! and Eksekusi!, each with its own starter and independent 10-message counter. Parent Diskusi writes only concise state inside the bounded save-state markers and matching current status. Parent Eksekusi implements exactly one READY package at a time and persists each answer through its allowlisted active checkpoint and current status snapshot.
 
 Child Diskusi may edit all paths except app/** and firmware/**. Child Code Full has full repository read/write for the approved task, subject to product/safety/evidence limits. Child Build App is strictly read-only: commands/build/QC only, no file changes, no repair exception. File defects return to Code Full. CODE_WORK_PACKAGE precedes BUILD_APP_TASK.
 
