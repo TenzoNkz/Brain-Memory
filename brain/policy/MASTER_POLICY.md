@@ -142,9 +142,9 @@ A new Brain commit does not modify child repositories by itself. Automatic synch
 
 Conversation topology is **PROJECT_LOCAL**, not a global policy that every repository must copy.
 
-- **Parent Repository — Brain-Memory:** exactly one continuing Parent chat, with only `Diskusi!` and `Eksekusi!`. Parent Brain does not have child-style `Eksekusi Code Full!` or `Eksekusi Build App!` subchats. Its transfer prompt and operating model govern Brain-Memory only.
+- **Parent Repository — Brain-Memory:** exactly two dedicated, separate continuing conversations: `Diskusi!` and `Eksekusi!`. Each has its own complete starter, independent 10-message counter, transfer lifecycle and persisted interaction state. They are not modes or commands switched inside one conversation. Parent does not have Child-style `Eksekusi Code Full!` or `Eksekusi Build App!` chats.
 - **Child Repositories — project bodies:** each child uses the owner-approved, project-local conversation topology recorded in that child's own `MASTER_PROMPT.md` and `CHAT_TRANSFER_PROMPTS.md`. The current registered JE X FYZ and LOGOS S10 topology is three distinct subchats with three distinct starters: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`.
-- The Parent's one-chat/two-mode model must never be imposed on a Child Repository. Likewise, the children's Code/App split must never be imported into Brain-Memory.
+- The Parent's two-conversation model must never be imposed on a Child Repository. Likewise, the children's Code/App split must never be imported into Brain-Memory.
 - Shared Brain policies govern reusable engineering standards, global memory, bug/tool/skill intelligence, evidence, safety and parent-led coordination. They do **not** make product-local chat names, subchat count, task lanes or App/Firmware execution workflow global.
 - Child-local Code and App tasks are dispatched only through their matching child task slots and matching subchats: CODE_WORK_PACKAGE for Code Full and BUILD_APP_TASK for Build App. The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired and are not aliases. A parent work package can authorize exact cross-repository paths only when it explicitly names those repositories, paths, operations and evidence; it does not silently convert a child-local task into a Parent task.
 - Future children may use a different owner-approved topology. Brain records and respects it rather than assuming that every child must mirror JE, LOGOS or Brain.
@@ -156,18 +156,25 @@ Shared intelligence means shared applicable knowledge and verified adoption—no
 
 This section records the current owner-approved operating model and supersedes any older generic wording that would allow Parent Diskusi to directly edit project files.
 
-### Parent Brain — one chat, two commands
+### Parent Brain — two separate dedicated conversations
 
-- Diskusi! covers research, inspection, design and planning across Brain-Memory and every affected Child Repository. It is not an implementation lane. It may save only the bounded discussion/save-state section of the Parent brain/operations/CHAT_TRANSFER.md and the corresponding brain/operations/00_WORK_STATUS.md snapshot. It must not modify any other Parent file or any Child Repository file.
-- Eksekusi! implements the complete approved READY package across the exact repositories and paths named in the Parent checkpoint. It may include Child App, Firmware or other code paths only when the exact paths and operations are explicitly allowlisted. Local master policies, technical contracts and stricter safety controls remain binding.
-- Parent Eksekusi is a cross-repository authorization and execution route. It does not create additional permanent modes or subchats.
+- The Parent `Diskusi!` conversation is a dedicated planning and research workspace across Brain-Memory and affected Child repositories. It may save concise durable decisions, package state and handoff notes only inside the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` and the matching current interaction snapshot in `brain/operations/00_WORK_STATUS.md`. It must not modify any other Parent or Child path.
+- The Parent `Eksekusi!` conversation is a separate implementation workspace. It consumes exactly one complete `READY` Parent package at a time and modifies only the exact repositories, paths and operations in that package. Child App, Firmware or other code paths are permitted only when explicitly allowlisted and compatible with each Child's local policies and safety controls.
+- The owner transfers work between the two Parent conversations by pasting the complete matching starter into the other dedicated conversation; a command never switches the active conversation in-place. Each conversation maintains its own counter and recovery state.
+
+### Parent persistence — every assistant response
+
+- Before every user-facing response in either Parent conversation, save a concise durable interaction note to GitHub and verify exact read-back.
+- Parent Diskusi writes only inside the bounded Parent Diskusi save-state markers in `brain/operations/CHAT_TRANSFER.md` plus the matching current snapshot in `brain/operations/00_WORK_STATUS.md`.
+- Parent Eksekusi writes only inside the active execution checkpoint in `brain/operations/CHAT_TRANSFER.md` and the matching status snapshot, and only when both paths are included in the active READY package's metadata allowlist. Every Parent execution package must include these two persistence paths. If either is absent, stop and request an explicit package-scope amendment before changing files or replying with an unpersisted execution claim.
+- Notes contain durable outcomes, decisions, exact SHAs/commits, task state, evidence, blockers, counter and next action. Never save private reasoning or verbatim chat transcripts. If write or read-back fails, say `NOT SAVED` and do not imply persistence.
 
 ### Child repositories — three separate conversations
 
-Every current registered Child has three distinct subchats and separate prompts:
+Every current registered Child keeps its existing three distinct conversations and separate prompts:
 1. Diskusi! may directly maintain in-scope ordinary files and non-App/non-Firmware implementation code. It must not modify App/Firmware implementation source or App-owned implementation/verification tests.
 2. Eksekusi Code Full! owns approved Flutter App implementation and Firmware `.ino` implementation and consumes only CODE_WORK_PACKAGE.
-3. After successful exact-SHA Code Full closeout, Code Full issues the dependent BUILD_APP_TASK. Eksekusi Build App! runs App formatter/analyzer/tests/build/QC and may repair only App paths explicitly marked repair-allowed in that task, iterating until acceptance or a genuine blocker.
+3. After successful exact-SHA Code Full closeout, Code Full issues the dependent BUILD_APP_TASK. Eksekusi Build App! is strictly repository read-only: it runs dependency, formatter-check, analyzer, test, build/QC and artifact verification only. It never repairs or writes files; all defects return to Code Full.
 
 Code and App are sequentially dependent for new implementation work, not interchangeable authorization slots. Child executor prompts are sent once as the complete single message, without a separate command, task title or appended instruction. Only the Child Diskusi starter accepts additional context.
 
@@ -188,27 +195,25 @@ See brain/policy/OPERATING_MODEL.md, brain/operations/CHAT_TRANSFER_PROMPTS.md a
 
 All currently registered Child repositories use three separate conversations and complete starters: Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each Child Code Full lane consumes only CODE_WORK_PACKAGE; each Build App lane consumes only BUILD_APP_TASK. The first non-empty line of each starter is the exact bare command token, with no @Thinking prefix, duplicate command, task title or appended text. These Child-local conversations never become Parent modes.
 
-Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Code Full owns approved Flutter App implementation and Firmware `.ino` source. After successful exact-SHA Code Full closeout, Build App owns actual App build/QC and the minimum App-only repairs explicitly listed as repair-allowed in BUILD_APP_TASK. The owner manually compiles the single `.ino` sketch in ArduinoDroid; do not claim manual compilation, flashing or physical validation without owner evidence. Existing tasks already IN_PROGRESS before adoption remain in their original conversations and allowlists.
+Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Code Full owns approved Flutter App implementation and Firmware `.ino` source. After successful exact-SHA Code Full closeout, Build App owns only repository-read-only checks, Android build/QC and artifact verification through BUILD_APP_TASK. Build App cannot create, edit, delete, move, format-in-place or commit any file; every file defect returns to Code Full. The owner manually compiles the single `.ino` sketch in ArduinoDroid; do not claim manual compilation, flashing or physical validation without owner evidence. Existing tasks already IN_PROGRESS before adoption remain in their original conversations and allowlists.
 
 The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired, not compatibility aliases. A READY task in one lane never authorizes the other. Local product, technical, stricter safety, release and physical-operation constraints remain binding. A framework exception or changed lane boundary requires explicit owner approval and an updated local record.
 
 
-## Conversation prompt budget and counter — owner decision 2026-12-01
+## Conversation prompt budget and counter — owner decision 2026-12-02
 
-A hard operating limit of **10 owner/user messages per individual conversation (subchat)** applies to the Parent Brain conversation, every registered Child subchat, and future registered Child subchats. This is a conversation-local limit, not a project-wide or repository-wide pool.
+A maximum of **10 separately submitted owner/user messages per actual conversation** applies to every Parent and Child conversation. Brain-Memory has two distinct Parent conversations, `Diskusi!` and `Eksekusi!`; each owns a separate counter. The three Child conversations in each registered Child remain unchanged and independently counted.
 
-- Count each separately submitted owner/user message as exactly one prompt, regardless of how many instructions, commands, questions or attachments it contains. Count it before processing the message.
-- Do not count assistant responses, system messages, tool calls, internal processing or background connector activity.
-- Keep one independent counter per actual conversation. The continuing Parent chat has one counter even when its subject is a Child repository or several Child repositories. Each Child Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversation has its own independent counter.
-- The first user message that starts a genuinely new conversation by pasting its transfer starter is **1/10**. A transfer to a new conversation resets that new conversation to 1/10; include the source conversation's last count in the transfer handoff for traceability, not as the new counter.
-- Append a visible counter marker as the final line of every assistant response, using `PROMPT n/10 — STATUS`. Statuses: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
-- At 8/10, warn that only two prompts remain. At 9/10, prepare a complete ready-to-paste Transfer Prompt immediately, carrying the live repository pointers, task state, completed work, pending scope, blockers, exact evidence and next authorized action. The owner may move to the new conversation at this point.
-- At 10/10, process only the current bounded request and close it safely. The response must provide the final state and a ready-to-paste Transfer Prompt. Do not begin a new independent scope in that conversation; continue in a fresh subchat.
-- The counter is local interaction state. When it is not recoverable from the visible conversation or last valid marker, never invent a number; mark it UNVERIFIED and ask the owner for the last known count before relying on the limit.
-- The ten-message rule is a workflow guard intended to limit context growth and encourage timely handoff. It is not a platform-enforced quota and does not guarantee that an app will never lag, stall or close.
+- Count each submitted owner/user message once in the conversation where it arrives. Multiple instructions in one message remain one prompt. Assistant replies, tools and connector activity do not count.
+- Parent Diskusi messages increment only the Parent Diskusi counter. Parent Eksekusi messages increment only the Parent Eksekusi counter. Work on a Child repository from either Parent chat does not increment a Child counter.
+- The first message pasting the complete starter into a genuinely new Parent or Child conversation is 1/10. Preserve the source conversation count in the handoff, but do not transfer that count into the new conversation.
+- Append `PROMPT n/10 — STATUS` to every assistant response: 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED.
+- At 8/10 warn; at 9/10 prepare the complete next starter/handoff; at 10/10 close only the current bounded request and do not begin new scope.
+- Each Parent conversation persists its own counter and durable task state in its assigned checkpoint/status write boundary. Keep the other Parent counter unchanged when updating the shared status snapshot.
+- If a counter cannot be recovered from its own conversation or last verified marker, label it UNVERIFIED; never infer or borrow the other Parent counter.
+- Ten prompts is an operating safeguard, not a platform-enforced quota or a guarantee against lag, stalls or force-close.
 
-This count rule does not alter Parent/Child roles, task-slot ownership, authorization, local safety gates, repository boundaries or project-specific conversation topology.
-
+This counter rule does not merge Parent and Child workspaces or change local authorization, task-slot ownership or safety requirements.
 
 ## Owner-mandated repository alignment and Child role model — 2026-12-02
 
