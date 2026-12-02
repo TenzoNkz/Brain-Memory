@@ -1,15 +1,15 @@
 # Brain-Memory Operating Model
 
-Brain-Memory is the Parent Repository and canonical Shared Brain. It uses one continuing Parent conversation with exactly two commands: Diskusi! and Eksekusi!. This two-command model applies only to the Parent chat.
+Brain-Memory is the Parent Repository and canonical Shared Brain. It uses exactly two dedicated, separate continuing Parent conversations: Diskusi! and Eksekusi!. Each conversation has its own complete starter, independent prompt counter and durable state. These are not modes switched inside one chat.
 
-## Parent mode contract
+## Parent conversation contract
 
-| Command | Function | Repository write boundary |
+| Dedicated conversation | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: the bounded PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END region in brain/operations/CHAT_TRANSFER.md and the matching current snapshot in brain/operations/00_WORK_STATUS.md. No other Parent or Child repository files may be changed. |
-| Eksekusi! | Implement the complete agreed READY package across every repository named by the Parent checkpoint. | May change every explicitly allowlisted path in Parent and named Children, including code/App/Firmware when specifically authorized and compatible with local requirements and safety controls. |
+| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: text inside PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END in brain/operations/CHAT_TRANSFER.md plus the matching current snapshot in brain/operations/00_WORK_STATUS.md. No other Parent or Child path may be changed. |
+| Eksekusi! | Implement exactly one complete READY package at a time across its named repositories. | Only exact repository/path/operation entries in that package. Every package also includes the active execution checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md for per-answer persistence. |
 
-A command changes the mode in this same Parent conversation. It never creates a third mode or a Child subchat.
+The owner moves between Parent conversations by pasting the complete matching starter into the other dedicated chat. A command never switches the active conversation in-place. Parent Diskusi and Parent Eksekusi have independent counters and handoff state.
 
 ## 1. Diskusi! — cross-repository design and planning only
 
@@ -19,7 +19,7 @@ It must:
 - Load live Parent and affected Child repositories through their brain/maps/REPOSITORY_LOAD_MANIFEST.md.
 - Inspect current source, files, structure, task state, evidence, dependencies and local constraints before proposing changes.
 - Define the intended outcome, exact repositories and paths, dependencies, invariants, acceptance checks, risks and stop conditions.
-- Record the discussion/save-state and a complete execution package in the active Parent checkpoint.
+- Record the discussion/save-state and a complete execution package in the bounded Parent Diskusi save-state region.
 - Mark the package READY_FOR_EXECUTION only when all material decisions, scope, authorization and evidence are complete; otherwise retain DRAFT and name the concrete blocker.
 
 It must not:
@@ -27,11 +27,11 @@ It must not:
 - Commit staged implementation changes to any Child.
 - Start implementation, builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
 
-The only permitted writes in Parent Diskusi are text inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in brain/operations/CHAT_TRANSFER.md and the related interaction snapshot in brain/operations/00_WORK_STATUS.md. Do not edit checkpoint metadata, execution evidence, the package outside those markers, or any other Parent or Child file. No Child Repository is writable in Parent Diskusi.
+The only permitted writes in Parent Diskusi are concise durable notes inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in brain/operations/CHAT_TRANSFER.md and the related interaction snapshot in brain/operations/00_WORK_STATUS.md. Before every user-facing reply, commit and read back the note. Record decisions, package state, evidence pointers, blockers, counter and next action; never record private reasoning or verbatim transcripts. Do not edit checkpoint metadata outside the bounded markers, execution evidence, other Parent files or any Child file.
 
 ## 2. Eksekusi! — implement the agreed cross-repository package
 
-Eksekusi is the Parent's implementation mode. It executes the complete active Parent package, which may contain coordinated changes across Brain-Memory and multiple named Child repositories.
+Eksekusi is a separate Parent implementation conversation. It executes exactly one active READY Parent package, which may contain coordinated changes across Brain-Memory and multiple named Child repositories.
 
 Before writing:
 1. Re-fetch live main HEAD and the complete recursive tree for each named repository; require truncated=false.
@@ -45,6 +45,8 @@ Implementation rules:
 - Parent execution may edit a Child App/Firmware/code path only when that exact path and operation are listed in the Parent package. This is a Parent-authorized cross-repository task, not a silent takeover of a Child-local task slot. Child technical, App/Firmware ownership, testing and safety requirements remain binding.
 - Child-local work not named by the Parent package remains in the Child's own task slots and dedicated conversations.
 - Follow each repository's required validation. Repair failures within the authorized scope instead of abandoning a fixable task; never weaken tests or gates to manufacture a pass.
+- Before every user-facing reply, persist a concise execution checkpoint to the active checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md. Both paths must be included in the READY package's metadata allowlist. If either is missing, do not start the package until it is explicitly amended. Commit, fetch and verify exact read-back before replying.
+- Persist outcomes, task state, exact SHAs/commits, validation evidence, blockers, current counter and next action only. Never store private reasoning or full chat transcripts. If persistence fails, report NOT SAVED.
 - Physical hardware, firmware flashing/upload, serial/device control, power/load energization, production services, signing, release publication and irreversible external actions require separate explicit owner authorization and their own safety gates. A repository task alone does not imply them.
 - Review the full diff, prove every changed path is allowlisted, verify read-back and exact final SHAs, and record actual checks and NOT-RUN/BLOCKED evidence.
 
@@ -53,7 +55,7 @@ Implementation rules:
 Each registered Child Repository retains three independent conversations with three separate complete starters:
 - **Diskusi!** — research, design and direct maintenance of ordinary in-scope files and non-App/non-Firmware implementation code. App/Firmware implementation source and App-owned implementation/verification tests remain protected.
 - **Eksekusi Code Full!** — owns approved Flutter App implementation and Firmware source as a single `.ino` sketch through **CODE_WORK_PACKAGE**. It performs source-level verification and closes at an exact SHA before issuing the dependent App build task.
-- **Eksekusi Build App!** — after successful Code Full closeout, consumes **BUILD_APP_TASK** for actual App formatter/analyzer/tests/Android build/QC/artifacts. It may repair fixable App-only failures only in paths explicitly listed as repair-allowed, repeating checks/build until acceptance or a genuine blocker. It does not modify Firmware or perform physical operations.
+- **Eksekusi Build App!** — after successful Code Full closeout, consumes **BUILD_APP_TASK** for read-only dependency, formatter-check, analyzer, tests, Android build/QC and artifact verification. It must not create, edit, delete, move, format-in-place or commit any file. Every file defect returns to Code Full; no repair exception applies.
 
 Firmware is manually compiled by the owner in ArduinoDroid. ChatGPT must report that operation as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. Existing IN_PROGRESS work remains in its original conversation and allowlist.
 
@@ -81,9 +83,9 @@ The manifest is a path map, not a permission grant. Load current canonical files
 
 ## 7. Ten-prompt maximum per conversation
 
-The Parent conversation and every Child subchat use a separate local counter with a hard operating maximum of 10 owner/user messages. One separately submitted user message equals one prompt, even when it contains multiple instructions or concerns multiple repositories. Assistant responses and tool calls do not count.
+Each Parent conversation and every Child subchat uses its own local counter with a hard operating maximum of 10 owner/user messages. One separately submitted user message equals one prompt, even when it contains multiple instructions or concerns multiple repositories. Assistant responses and tool calls do not count.
 
-A Parent message about JE and LOGOS increments the Parent counter once; it does not increment either Child counter. Each Child's Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations count independently. The first user message pasting a starter into a new conversation is 1/10.
+A message in Parent Diskusi increments only the Parent Diskusi counter; a message in Parent Eksekusi increments only the Parent Eksekusi counter. Work on JE/LOGOS inside either Parent chat does not increment a Child counter. Each Child's Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations continue counting independently. The first user message pasting each complete starter into its new conversation is 1/10.
 
 Append `PROMPT n/10 — STATUS` at the end of every assistant response. Use NORMAL for 1–7, WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10. Warn at 8; create a complete ready-to-paste Transfer Prompt at 9; at 10, close only the current bounded request, report exact state and hand off. Do not start a new scope at 10. Transfer includes source count and task/evidence state; the new conversation counter starts at 1/10.
 
