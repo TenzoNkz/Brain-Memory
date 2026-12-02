@@ -1,3 +1,14 @@
+## 2026-12-02 — Parent Diskusi and Eksekusi split into two dedicated conversations — BRAIN-PARENT-TWO-SUBCHAT-001
+
+- Adopted exactly two separate Parent conversations: `Diskusi!` and `Eksekusi!`. Each has a complete independent starter, counter, transfer lifecycle and recovery state; the command tokens are no longer mode switches within one chat.
+- Parent Diskusi remains planning-only and writes only inside the bounded Parent Diskusi save-state markers in `brain/operations/CHAT_TRANSFER.md` and the matching `brain/operations/00_WORK_STATUS.md` snapshot.
+- Parent Eksekusi consumes exactly one READY Parent package at a time and writes only its exact allowlist. Every Parent execution package must include the active execution checkpoint and matching current status as mandatory per-answer memory paths.
+- Each Parent conversation must commit and exact-read-back a concise durable result before every user-facing response. Store decisions, task status, exact SHAs/commits, evidence pointers, blockers, counter and next action only; never save private reasoning or verbatim transcripts.
+- Added DEC-BRAIN-015, superseding only Parent-topology clauses in DEC-BRAIN-002, 008, 009 and 010. Historical entries remain intact; the Child three-chat decision and boundaries remain unchanged.
+- Updated Parent MASTER_POLICY, OPERATING_MODEL, CHAT_RULES, two-starter file, load manifest, shared architecture standard, shared engineering standards, README and AGENTS. No Child repository path was modified.
+- Parent migration base: `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`, tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660` (156 entries, untruncated). Final commit and exact-SHA validation evidence are recorded in the active checkpoint and current status after validation.
+- Child JE X FYZ and LOGOS S10 retain their own three conversations and local task slots. No Child source, Firmware, hardware, workflow, dependency, build, release or physical operation was performed by this Parent migration.
+
 # Brain-Memory Changelog
 
 Notable changes to the global Brain. This is a concise chronology, not a chat transcript.
