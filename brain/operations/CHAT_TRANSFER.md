@@ -46,22 +46,20 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 |
-| Owner direction | OWNER-APPROVED — 2026-12-02: maximize LOGOS S10 GitHub Actions reliability and operational parity with the JE X FYZ workflow pattern, while preserving the existing Flutter App. Explicit constraint: do not bootstrap, delete, replace or recreate the existing App. |
-| Discussion result | Completed a fresh live audit of Parent, LOGOS and JE. Prepared a bounded Parent Eksekusi package for LOGOS source-gate recovery, workflow diagnostics, debug-artifact round-trip verification and stale child-governance reconciliation. No Child file, workflow, App source, Firmware or Parent non-state file was modified during Diskusi. |
-| Package | BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 |
-| Package status | READY_FOR_PARENT_EKSEKUSI — owner-approved; exact repositories, base SHA, allowlisted paths, exclusions, acceptance and stop conditions are recorded below. |
-| Parent live base | `58a194fdc3266979ea5c25688d49a3aae9d8bd82`; tree `04830ad0342c89484dec7a642863802898e06ce3`; 156 entries / 97 blobs; truncated=false. |
-| LOGOS live target | `TenzoNkz/Logos-S10-App`, branch `main`, HEAD `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; tree `361de915cae68652a4de85e0705414ad8a033dc2`; 278 entries; truncated=false; existing `app/**` present. |
-| JE reference only | `TenzoNkz/JEXFYZ-App`, branch `main`, HEAD `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`; 337 entries; truncated=false. No JE file changes are authorized. |
-| LOGOS current source evidence | Source Validation run `46728627595` failed at `app/lib/screens/control_screen.dart` formatter on SHA `6c293d84b35287cc8a57c90dc512cb25993e2b7e`; analyzer, tests and inventory were skipped. Current `main` has the identical failing file blob `167fb7e95b941ba2af3def5df159d970d9d3f6d2`; seven subsequent commits changed no App paths. There is no Source Validation result for current HEAD. |
-| LOGOS Build App evidence | Run `46570665191` failed at analyzer on superseded source SHA `2f916c4048021a84142e72348d459dc7d1e4b7ef`; tests/build/APK/checksum/artifact steps were skipped. That old source was subsequently replaced. No successful APK artifact is evidenced for current source. |
-| LOGOS documentation evidence | Documentation Validation run `46822574620` succeeded on exact current HEAD `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; all job steps passed. |
-| LOGOS task slots | `CODE_WORK_PACKAGE = SUPERSEDED — LOGOS-FLUTTER-REBUILD-001`; `BUILD_APP_TASK = NONE`. Existing App must be preserved; the stale bootstrap package must never be dispatched. |
-| JE source-gate caution | Latest Validation Only run `46823609144` on live JE HEAD completed with formatter/analyzer PASS but Flutter tests and final summary FAILED: 324 tests passed and 3 test files failed to load due malformed text appended at EOF. Historical signed-release run `46128979174` succeeded on 2026-11-28, but that does not make current JE source validation green. Reuse robust workflow patterns, not broken source or assumptions. |
-| Parent conversation counter | PROMPT 3/10 — NORMAL. Child counters remain independent. |
-| Current write boundary | Parent Diskusi changed only the marked Parent save-state region and the corresponding `brain/operations/00_WORK_STATUS.md` snapshot. The READY package below is for a subsequent Parent Eksekusi turn; no Child execution is claimed. |
+| Discussion ID | PARENT-DISKUSI-SESSION-001 |
+| Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
+| Session status | STARTER LOAD COMPLETE — no separate cross-repository objective has been supplied yet. |
+| Parent live base | `main` commit `709ebd55ffdc32b42d02dee2caff7659396cfe61`; tree `7b3b9af277f8147406db3991217bd994e975cbb7`; 156 entries, 97 tracked files, `truncated=false`. |
+| Canonical load | Required Parent policy, manifest, operations, memory index, architecture standard, transfer starters and relevant global registries inspected from this live base. |
+| Active Parent package | NONE — the latest active checkpoint and current status record the LOGOS Actions package and Parent two-subchat migration as closed; no Parent package remains in progress. |
+| Package status | NONE — no new DRAFT or READY execution package has been prepared in this conversation. |
+| Affected Children | NONE IDENTIFIED for this starter. No Child repository was loaded or changed; any Child later named in scope must be re-fetched from live main with its complete tree and role-relevant files. |
+| Parent Diskusi counter | PROMPT 1/10 — NORMAL. The starter is this conversation's first owner message. |
+| Parent Eksekusi counter/state | UNCHANGED — separate conversation and independent state; this Diskusi message does not increment or overwrite it. Its current counter is not inferred here. |
+| Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
+| Next action | Await a bounded owner discussion objective. Before any package can be READY, inspect each affected live repository and include both Parent persistence paths in the exact Parent Eksekusi metadata allowlist. |
 
+**Historical record notice:** The proposal and package material retained below belongs to earlier discussions. Any old READY label in that material is historical, not an active execution authorization; the current status above and the latest active checkpoint/status govern.
 
 ### 1. Design rules — strict repository hygiene
 
@@ -1158,6 +1156,8 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 **Conflict and current active package:** `BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001` remains `READY_FOR_PARENT_EKSEKUSI`. Its current allowlist already includes Parent master policy, transfer starters, active checkpoint and status, so the new topology migration is intentionally queued after it. The existing package must remain unchanged and must not be silently superseded.
 
 **Conversation counter:** this owner message is `PROMPT 4/10 — NORMAL` in Parent Diskusi. The future separate Parent Eksekusi conversation starts at `PROMPT 1/10` when its dedicated starter is pasted.
+
+
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
