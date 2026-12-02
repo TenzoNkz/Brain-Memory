@@ -500,6 +500,32 @@ No other paths are authorized. If a legitimate failure requires a path outside t
 
 **Dependency chain:** Parent Eksekusi implementation → LOGOS Documentation Validation + Source Validation on exact SHA → Code Full source closeout → dependent Build App READY handoff → separate Build App debug-APK/artifact verification. Production Release remains a separate future owner decision.
 
+
+### Interaction memory addendum — Parent/Child transfer topology and per-response GitHub persistence — 2026-12-02
+
+**Owner direction — OWNER-DECIDED:** The owner asks that every Parent Diskusi answer leave a recoverable GitHub memory note so that a conversation can be resumed after prompt-limit handoff, client stall, force-close or error. This is a prospective operating requirement for this Parent conversation and must be preserved in future Parent transfers.
+
+**Verified Parent/Child conversation topology — SOURCE-INSPECTED:**
+- Brain-Memory Parent is one continuing conversation with exactly two commands: `Diskusi!` and `Eksekusi!`. Its single Parent starter is in `brain/operations/CHAT_TRANSFER_PROMPTS.md`. These are modes in the same Parent conversation, not two separate Parent subchats.
+- Each registered Child has exactly three separate conversations, each with its own complete starter: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`. They are not mode switches inside one Child conversation.
+- JE starters: `brain/operations/CHAT_TRANSFER_PROMPTS.md`, blob `0955b6610e9a640631dd332389b4c8c7a8edfccb`. LOGOS starters: same relative path, blob `81398c4ddf8443b3cb2dc9265b3422cdb2f968eb`. Both files contain three role-specific complete starter blocks, each beginning with its matching bare command.
+- Current Child manifests are JE `brain/maps/REPOSITORY_LOAD_MANIFEST.md` blob `9ac2505bee0f5f04a9e966572d1ad1a55c942c22` and LOGOS blob `2f0e65b0299c4cd3368a357918fe976db6baf2ee`. They route role-specific recursive loading; they do not themselves grant permission.
+- Parent topology authority is `brain/policy/MASTER_POLICY.md` sections 12–14 and `brain/policy/OPERATING_MODEL.md`. Child master policies also independently confirm three distinct conversations. Parent and Child prompt counters are independent; each actual conversation starts at 1/10.
+
+**Current Build App role — SOURCE-INSPECTED:** The latest 2026-12-02 owner override in both Child policies/manifests/starter files makes Build App strictly repository read-only. It may run dependency resolution, formatter-check, analyzer, tests, Android build, QC and artifact/checksum inspection. It must not create, edit, delete, move, format-in-place or commit files; every file defect returns to Code Full. Older wording that allowed bounded App repair is superseded. Parent `OPERATING_MODEL.md` and older historical role text still contain repair language; record this as governance consistency debt for a separate, explicitly scoped Parent package, not as a reason to modify files in this Diskusi turn.
+
+**Owner-requested per-answer memory protocol — proposed operating rule for this Parent Diskusi conversation:**
+1. Before delivering every assistant answer, save a concise, durable note to GitHub in the bounded `PARENT_DISKUSI_STATE_START/END` region of this file and update the matching current interaction snapshot in `brain/operations/00_WORK_STATUS.md`.
+2. The note must capture the owner request, durable decisions, conclusions, materially relevant source evidence/SHAs, active package status, unresolved questions/blockers, exact next action and current Parent prompt counter. When no new decision is made, record a short no-change continuation note rather than inventing progress.
+3. Preserve the complete discussion outcome, not private chain-of-thought or a verbatim chat transcript. Keep canonical technical facts in their source-of-truth files; this bounded note is a recoverable interaction index/state, not a duplicate specification.
+4. Re-fetch live Parent `main` and the target blob SHA before each write; serialize the two file updates, read both exact files back, and record resulting commit/HEAD evidence. If a write or read-back fails, explicitly report `NOT SAVED` and the exact blocker. Never claim persistence without verification.
+5. This Parent Diskusi rule does not grant permission to edit any other Parent file or any Child file. A future cross-repository adoption of the same per-answer protocol requires a separately scoped Parent READY package and each Child's local authority.
+6. At prompt 8 warn, at prompt 9 prepare a complete transfer starter that points to these canonical GitHub records, and at prompt 10 close with final state and handoff. Transfer loading must reload current source from live manifests and preserve task slots; it must not rely on chat recollection alone.
+
+**Correction to the immediately preceding assistant response:** An earlier reload concluded that no Parent READY package existed. The latest live Parent checkpoint at HEAD `a4827c548f6f04c9f420d8fbfca38e5989bcf5b2` instead records `BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001 = READY_FOR_PARENT_EKSEKUSI`. This package is preserved unchanged. The current discussion concerns transfer/memory rules only and does not execute or amend that package.
+
+**Current verified baselines:** Parent `main` `a4827c548f6f04c9f420d8fbfca38e5989bcf5b2`, tree `f311a89b45b63d4f0598f66d3b88bda50d775892`, 156 entries, `truncated=false`; JE `main` `1f68b3ab610c38f81eb2dccce9099a900ad65c19`, tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`, 337 entries, `truncated=false`; LOGOS `main` `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`, tree `361de915cae68652a4de85e0705414ad8a033dc2`, 278 entries, `truncated=false`. No Child file or workflow was changed in this interaction. Parent prompt counter: `PROMPT 3/10 — NORMAL`.
+
 PARENT_DISKUSI_STATE_END` in this Parent `CHAT_TRANSFER.md` still uses retired Child task-slot names. PHASE-04 limits Parent writes to the marked save-state region and current status snapshot, so that section remains unchanged for a separate exact Parent package.
 - The Parent `ADOPTION_MATRIX.md` has not been updated by PHASE-04 because it is outside this package's Parent allowlist. Do not claim that registry row is reconciled; a separate authorized update is required.
 - Parent Documentation Validation remains NOT RUN; the complete Parent tree has no applicable Documentation Validation workflow.
