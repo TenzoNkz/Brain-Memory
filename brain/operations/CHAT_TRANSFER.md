@@ -1105,6 +1105,60 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 - **Current Child role authority:** Parent's 2026-12-02 master/operating/chat policy, architecture standard and the latest dated sections of both Child master policies and manifests agree: Child Diskusi excludes app/** and firmware/**; Code Full has full repository read/write for its approved task; Build App is strictly read-only and returns file defects to Code Full. No Build App repair allowlist exists. Older contradictory prose remains in DEC-BRAIN-014, shared engineering standards, older policy sections, Child chat rules/starters and a legacy checkpoint section outside this writable region. This is documentation consistency debt; it was not edited in this Diskusi interaction.
 - **Package disposition:** BRAIN-REPOSITORY-HARMONIZATION-001 remains COMPLETED. This load creates no new Parent READY package and dispatches no Child task. No Parent/Child App or Firmware source was changed; no build, signing, release, flashing, device, production or physical operation was performed.
 - **Conversation counter:** this is the first owner message in this new Parent conversation — PROMPT 1/10. Child counters are independent and are not inferred from this Parent counter.
+
+### Owner decision — Parent split into two independent subchats — 2026-12-02
+
+**Decision owner / class:** OWNER-DECIDED, explicitly requested in the current Parent Diskusi conversation.
+
+**New Parent topology:**
+- Brain-Memory Parent shall have exactly two dedicated, separate, continuing conversations: one dedicated to `Diskusi!` and one dedicated to `Eksekusi!`.
+- These are two actual conversations/subchats, not two modes switched within one conversation.
+- Each conversation has its own complete, role-specific starter in `brain/operations/CHAT_TRANSFER_PROMPTS.md`, its own independent 10-owner-message counter, its own transfer lifecycle and its own last-known status. Each genuinely new/renewed conversation starts at 1/10.
+- Parent Diskusi remains research/design/planning only. Its only write permission remains the bounded `PARENT_DISKUSI_STATE_START/END` region in this file and the matching `brain/operations/00_WORK_STATUS.md` snapshot. It cannot execute packages or modify other Parent/Child files.
+- Parent Eksekusi becomes a dedicated implementation-only conversation. It loads the one active Parent READY package, verifies live HEAD/tree/policies and exact paths, executes that package only, and records exact evidence/closeout. It does not become a third mode or a Child Code/Build subchat.
+- The Parent Diskusi counter and Parent Eksekusi counter are independent. Work discussed by Diskusi does not consume Eksekusi's 10 messages; execution does not consume Diskusi's counter.
+- The two-subchat split is Parent-local. JE X FYZ and LOGOS S10 retain their existing three separate conversations: `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`. Their task slots, role boundaries and independent counters do not change.
+
+**Cross-chat dispatch contract:**
+1. Diskusi researches the owner request and records a complete proposed/approved bounded package in the Parent checkpoint.
+2. Exactly one Parent package may be active READY for Parent Eksekusi. Preserve the full repository/path/operation allowlist, base SHA, exclusions, invariants, dependencies, acceptance, evidence and stop/recovery conditions.
+3. The owner starts or continues the separate Parent Eksekusi conversation by sending its complete dedicated starter once. Eksekusi reloads live main and consumes only that READY package; no package may be inferred from the Diskusi transcript.
+4. Eksekusi commits implementation and exact read-back evidence, reconciles checkpoint/status and closes or explicitly blocks the package.
+5. New planning continues in the separate Diskusi conversation. At transfer/force-close recovery, each role reloads its own starter, live manifest, active checkpoint and status. Never duplicate an IN_PROGRESS task.
+
+**Per-answer durable memory — extend owner requirement to both Parent conversations:**
+- Before every final assistant response in either Parent subchat, persist a concise durable interaction note to GitHub and fetch/read it back.
+- Parent Diskusi writes only the bounded save-state region plus current status snapshot.
+- Parent Eksekusi records the answer's verified milestone, exact changed paths/SHAs, actual checks, blockers and next action in the active checkpoint and status, using only paths authorized by its current READY package. Do not create unapproved memory paths or write outside the package.
+- Store durable decisions and factual state, not private reasoning or verbatim chat transcripts. If any commit/read-back fails, state `NOT SAVED` and the blocker before implying continuity.
+- A user-facing answer is not considered durably recorded until the GitHub write is committed and exact read-back is verified.
+
+**Migration package — BRAIN-PARENT-TWO-SUBCHAT-001:**
+- Status: `DRAFT / QUEUED AFTER BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001`. This is owner-approved design, but not yet READY for execution because a separate Parent package is already `READY_FOR_PARENT_EKSEKUSI` and the packages overlap in policy, starter, checkpoint and status files.
+- Ordering: first close or explicitly block the existing `BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001` package. Then re-fetch Parent main, resolve fresh target blob SHAs and freeze the exact base for this migration. Do not run both packages concurrently or let one overwrite the other's transfer/status updates.
+- Parent-only MODIFY allowlist proposed for migration:
+  1. `brain/policy/MASTER_POLICY.md` — replace one-continuing-chat wording with two separate Parent conversations and two independent counters; retain Child topology separately.
+  2. `brain/policy/OPERATING_MODEL.md` — separate Diskusi/Eksekusi role contracts and cross-chat dispatch/recovery.
+  3. `brain/policy/CHAT_RULES.md` — state that these are two dedicated Parent conversations and summarize their write boundaries.
+  4. `brain/operations/CHAT_TRANSFER_PROMPTS.md` — create two complete independent Parent starters, one beginning exactly `Diskusi!` and one beginning exactly `Eksekusi!`.
+  5. `brain/maps/REPOSITORY_LOAD_MANIFEST.md` — define recursive loading and separate permissions for each Parent subchat.
+  6. `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` — update Parent role/topology statement without changing Child architecture.
+  7. `brain/registries/decisions/DECISION_LOG.md` — append `DEC-BRAIN-015`, explicitly superseding only the Parent-topology clauses of DEC-BRAIN-002, 008, 009 and 010; preserve historical decision records.
+  8. `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md` — clarify the independent Parent subchat prompt counters and per-answer persistence requirement.
+  9. `README.md` — document two distinct Parent conversations.
+  10. `AGENTS.md` — make the role entrypoint route to separate Parent starters.
+  11. `brain/operations/CHAT_TRANSFER.md` — update active checkpoint/current Parent topology and migration closeout only in the authorized execution scope; retain the existing LOGOS package history and evidence.
+  12. `brain/operations/00_WORK_STATUS.md` — snapshot both Parent conversation roles/counters and the migration state.
+  13. `brain/memory/CHANGELOG.md` — append the verified adoption and exact Parent commit/validation evidence.
+- Child repositories are excluded from this Parent topology migration. Do not modify their three starters, task slots, App/Firmware source or project-specific policies. Their three-chat model is unchanged.
+- Other exclusions: no App/Firmware/hardware implementation, dependencies, workflows, builds, release/signing, flashing, device, production or physical operations.
+- Acceptance: exactly two complete Parent starter blocks; each exact first non-empty line is its bare role command; policy/operating model/manifest/README/AGENTS/architecture standard all agree; each Parent subchat has an independent 1–10 counter and role-specific transfer; Diskusi remains bounded save-state-only; Eksekusi consumes one READY package only; per-answer notes are read-back verified; no Child path changes; full diff, inventory, link/layout checks and exact-SHA Parent Documentation Validation pass.
+- Recovery: use forward-only commits; if any starter, counter, permission or task-slot test fails, do not announce adoption. Repair only allowlisted files, re-run exact-SHA validation and read back all files.
+
+**Conflict and current active package:** `BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001` remains `READY_FOR_PARENT_EKSEKUSI`. Its current allowlist already includes Parent master policy, transfer starters, active checkpoint and status, so the new topology migration is intentionally queued after it. The existing package must remain unchanged and must not be silently superseded.
+
+**Conversation counter:** this owner message is `PROMPT 4/10 — NORMAL` in Parent Diskusi. The future separate Parent Eksekusi conversation starts at `PROMPT 1/10` when its dedicated starter is pasted.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
