@@ -1208,6 +1208,20 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 - Acceptance: exactly two complete independent Parent starters with bare first-line tokens `Diskusi!` and `Eksekusi!`; role and write boundaries agree across all 13 allowed paths; each Parent conversation has its own 1–10 counter and transfer lifecycle; per-answer durable summaries are committed and read back; Diskusi remains save-state-only; Eksekusi consumes one READY package only; final Parent tree is complete; exact changed paths, layout, links, inventory and Documentation Validation pass.
 - Conversation continuity: this work continues in the current legacy Parent conversation at `PROMPT 5/10 — NORMAL`. The new dedicated Parent Diskusi and Parent Eksekusi conversations are not yet opened; each complete starter will begin at `PROMPT 1/10`.
 - Preserve the prior queued design record below as history. This activation and the later verified closeout supersede its former DRAFT/QUEUED status; do not erase the original owner decision or chronology.
+## Parent Eksekusi closeout — BRAIN-PARENT-TWO-SUBCHAT-001 — 2026-12-02
+
+- Result: COMPLETED — exactly two dedicated Parent conversations are now the adopted operating model: `Diskusi!` and `Eksekusi!`. They have separate complete starters, independent 10-message counters and separate transfer/recovery lifecycle. They are not modes in one conversation.
+- Frozen base: `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; base tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`; 156 entries, `truncated=false`.
+- Content commit at validation: `aead4bbef9a561ec76018482d92b169140808f10`; tree `0376ac4300d70bb867c2e424df28d4c059d5a822`; 156 entries, `truncated=false`.
+- Exact changed paths from frozen base: `AGENTS.md`; `README.md`; `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; `brain/memory/CHANGELOG.md`; `brain/operations/00_WORK_STATUS.md`; `brain/operations/CHAT_TRANSFER.md`; `brain/operations/CHAT_TRANSFER_PROMPTS.md`; `brain/policy/CHAT_RULES.md`; `brain/policy/MASTER_POLICY.md`; `brain/policy/OPERATING_MODEL.md`; `brain/registries/decisions/DECISION_LOG.md`; `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md`; `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` — 13 paths, exactly the migration allowlist. No Child repository path changed.
+- Parent Documentation and Layout Validation: SUCCESS — run `46882406143`, job `143464637855`, exact content SHA `aead4bbef9a561ec76018482d92b169140808f10`; all job steps succeeded, 6 layout-checker tests passed and repository layout validation passed for 97 tracked paths.
+- Decision `DEC-BRAIN-015` records the owner-approved two-subchat topology and supersedes only the Parent-topology clauses of DEC-BRAIN-002, 008, 009 and 010. Historical decision records remain intact.
+- Both complete starters in `brain/operations/CHAT_TRANSFER_PROMPTS.md` have exactly one bare first line: `Diskusi!` and `Eksekusi!`. Each sets its own starter as 1/10 and includes role boundary, load scope, counter thresholds, transfer and durable response persistence.
+- Diskusi writes only inside the bounded Parent Diskusi save-state region in `CHAT_TRANSFER.md` and matching `00_WORK_STATUS.md`. Eksekusi consumes one READY package only, modifies exact allowlisted paths, and must include active execution checkpoint plus status snapshot for every-response persistence. Both commit and verify a concise durable note before each user-facing reply; no private reasoning or verbatim transcripts are stored.
+- Child repositories retain their three distinct conversations, starters and task slots. No Child files or local policies changed in this migration.
+- This migration was completed in the current legacy Parent conversation at `PROMPT 5/10 — NORMAL`. The new dedicated Parent Diskusi and Eksekusi conversations have not been opened by this commit; owner starts each separately using its matching full starter, each at `PROMPT 1/10`.
+- Prior DRAFT/QUEUED and READY/IN_PROGRESS records above are retained as history; this closeout supersedes their former status. No new task remains active in Parent.
+
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
