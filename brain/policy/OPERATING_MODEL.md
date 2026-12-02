@@ -88,3 +88,16 @@ A Parent message about JE and LOGOS increments the Parent counter once; it does 
 Append `PROMPT n/10 — STATUS` at the end of every assistant response. Use NORMAL for 1–7, WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10. Warn at 8; create a complete ready-to-paste Transfer Prompt at 9; at 10, close only the current bounded request, report exact state and hand off. Do not start a new scope at 10. Transfer includes source count and task/evidence state; the new conversation counter starts at 1/10.
 
 If a counter cannot be verified, say UNVERIFIED rather than guessing. The limit is an operating convention intended to reduce context growth; it is not enforced by the ChatGPT client and cannot guarantee freedom from lag or force-close.
+
+
+## Owner-mandated repository alignment and Child role model — 2026-12-02
+
+This rule supersedes older wording where it conflicts with the common Parent/Child layout.
+
+- Parent, JE X FYZ and LOGOS S10 use the exact shared root skeleton and canonical relative paths in `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
+- Parent has README-only `app/`, `firmware/` and `hardware/` indexes; no Child source, BOM or pin map is copied into Parent.
+- Child Diskusi may edit every repository path except `app/**` and `firmware/**`.
+- Child Code Full has full repository read/write access for the approved task. Product, safety and evidence limits remain binding.
+- Child Build App is strictly repository read-only. It executes checks/build/QC only and never changes or commits files. Any defect requiring a file change returns to Code Full.
+- No Build App repair allowlist or exception applies. `CODE_WORK_PACKAGE` precedes `BUILD_APP_TASK`.
+- Structural cleanliness is mechanically checked. New/modified text uses UTF-8 without BOM, LF and exactly one final newline; Markdown has consistent hierarchy/indentation and no trailing whitespace.
