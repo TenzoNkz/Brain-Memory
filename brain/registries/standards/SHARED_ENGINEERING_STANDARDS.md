@@ -61,3 +61,13 @@ Re-fetch target SHA before writing, serialize changes to shared main, review the
 - Preserve exact source count, repository state, task slots, blockers, evidence and next authorized action in the transfer. Reset the counter to 1/10 only in the new conversation.
 - If the count is not verifiable, label it UNVERIFIED. Never fabricate a counter.
 - This is a workflow safeguard against uncontrolled context growth, not a technical guarantee against client lag, stalls or force-closes.
+
+## 15. Parent dedicated conversations and durable response memory
+
+- Brain-Memory has exactly two separate Parent conversations: `Diskusi!` and `Eksekusi!`. They each use a complete independent starter and a separate 10-message counter; a command is not a mode switch inside one chat.
+- Parent Diskusi writes durable planning state only inside the bounded Parent Diskusi save-state region of `brain/operations/CHAT_TRANSFER.md` and the matching `brain/operations/00_WORK_STATUS.md` snapshot.
+- Parent Eksekusi consumes one READY package at a time and writes only its exact allowlist. Each package includes the active execution checkpoint in `brain/operations/CHAT_TRANSFER.md` and matching `brain/operations/00_WORK_STATUS.md` as mandatory per-answer persistence paths.
+- Before each user-facing response, each Parent conversation commits and verifies a concise outcome/state note in its assigned checkpoint and status. Notes retain decisions, source SHAs, commits, task state, evidence, blockers, counter and next action—not private reasoning or verbatim transcripts.
+- If a required persistence path is not in the READY package, Eksekusi stops for an explicit scope amendment. If write/read-back fails, report `NOT SAVED` and do not imply durable continuity.
+- Parent Diskusi and Eksekusi counters never increment one another. Their genuinely new starter messages each begin at 1/10. Every Child retains its own local three-conversation topology and counters.
+- Transfer is explicit: Diskusi prepares READY package; the owner starts the distinct Eksekusi conversation using its full starter; Eksekusi reloads live state and executes; closeout is saved before handoff.
