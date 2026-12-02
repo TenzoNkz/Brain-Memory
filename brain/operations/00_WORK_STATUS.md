@@ -4,22 +4,22 @@ Last updated: 2026-12-02 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | IN PROGRESS — Parent Diskusi BRAIN-CHAT-TRANSFER-TOPOLOGY-001 design saved; ready for Parent Eksekusi adoption |
-| Work status | READY_FOR_PARENT_EKSEKUSI — owner-approved Parent 2-subchat / Child 3-subchat role changes documented; no policy/starter or Child files changed yet |
+| Session status | IN PROGRESS — Parent Diskusi BRAIN-REPOSITORY-HARMONIZATION-001 ready for Parent Eksekusi; PROMPT 9 transfer prepared |
+| Work status | READY_FOR_PARENT_EKSEKUSI — common exact-path layout designed for Parent, JE and LOGOS; role topology adoption integrated; no Child or non-save-state files changed |
 | Workspace | DISKUSI! |
-| Conversation prompt counter | PROMPT 8/10 — WARNING |
-| Task | BRAIN-CHAT-TRANSFER-TOPOLOGY-001 |
-| Parent main before Diskusi save-state | 8db871434739f46c1820afc87a189af732a01286; recursive tree 38 entries; truncated=false |
+| Conversation prompt counter | PROMPT 9/10 — TRANSFER PREPARED |
+| Task | BRAIN-REPOSITORY-HARMONIZATION-001 |
+| Parent base at start of repository harmonization design | 4d46ddea8dfd0ff6dd1fb7ed83552f270ebab65c; recursive tree 38 entries; truncated=false |
 | Parent policy content pin | 1dcadc441a2cb8f1bb7bf6c9099a95ff0bc7b92c; global policy and registry sources were read from live Parent main |
-| JE X FYZ | main 85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3; 209 entries; truncated=false; Code Full HOME-STATUS-ANIMATION-001 complete; source CI passed 365/365; BUILD_APP_TASK = NONE by owner deferral; hardware PAUSED |
-| LOGOS S10 | main 6c293d84b35287cc8a57c90dc512cb25993e2b7e; 200 entries; truncated=false; app/ present; latest App Source Validation fails at formatter; Build App not ready |
+| JE X FYZ | main 85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3; 209 entries; complete; root-heavy Flutter/docs legacy layout; latest source CI passes 365/365 on 671360fc17e195c895353a8b9520afa2f0bc43f3; Build App deferred; hardware paused |
+| LOGOS S10 | main 6c293d84b35287cc8a57c90dc512cb25993e2b7e; 200 entries; complete; app/ present; latest App Source Validation 46728627595 fails at formatter; checkpoint incorrectly says app/ absent |
 | LOGOS Documentation Validation | SUCCESS — run 46699089862, job 142827230840, exact infrastructure SHA 9c5994ec8d9589f064c67810efb97dad7bd9b573; 25/25 checker tests, task-slot/starter validation, Markdown links and inventory all passed |
-| LOGOS CODE_WORK_PACKAGE | READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001; requires checkpoint reconciliation: app/ already exists and current source SHA 6c293d84... has a formatter failure at app/lib/screens/control_screen.dart |
+| LOGOS CODE_WORK_PACKAGE | READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001; stale bootstrap preconditions; must reconcile to existing app/ and current source SHA before execution/migration |
 | LOGOS BUILD_APP_TASK | NONE — Build App waits for successful Code Full source closeout |
 | Parent validation | NOT RUN — no applicable Parent Documentation Validation workflow exists |
 | Physical/production operation | NONE — no firmware compile, ArduinoDroid, flash, serial/device, GPIO, load actuation, signing, release or physical test |
-| Change boundary | This Diskusi changed only the active PARENT_DISKUSI_STATE region in CHAT_TRANSFER.md and this 00_WORK_STATUS snapshot. No Parent policy/operating model/registry, JE file, LOGOS file, App source or Firmware source was changed. |
-| Next action | Send `Eksekusi!` in this continuing Parent conversation to apply BRAIN-CHAT-TRANSFER-TOPOLOGY-001 across Parent, JE and LOGOS. This package updates policies/starters/checkers only; no App/Firmware source changes. |
+| Change boundary | This Diskusi changed only the active PARENT_DISKUSI_STATE region in CHAT_TRANSFER.md and this 00_WORK_STATUS snapshot. No Parent architecture standard/policy/registry, JE file, LOGOS file, App source or Firmware source was changed. |
+| Next action | Send `@Thinking Eksekusi!` in this same Parent conversation to execute BRAIN-REPOSITORY-HARMONIZATION-001 in ordered phases across Parent, JE and LOGOS. This is a structural/governance migration; preserve product App/Firmware behavior and all hardware/release gates. |
 
 
 
@@ -160,3 +160,19 @@ Last updated: 2026-12-02 (Asia/Jakarta)
 - Parent Diskusi state was saved in checkpoint commit 8db871434739f46c1820afc87a189af732a01286. Parent status snapshot will be read back after commit.
 - This is a policy/starter adoption design, not implementation. Parent/Child master policies, starters, checkers, handovers, memory and manifests are unchanged in this Diskusi.
 - Parent prompt counter: PROMPT 8/10 — WARNING.
+
+
+## BRAIN-REPOSITORY-HARMONIZATION-001 — Diskusi audit and package — 2026-12-02
+
+- Owner goal: Parent, JE X FYZ and LOGOS S10 must share the same exact root skeleton and canonical relative paths for every equivalent governance, docs, tooling, tests, evidence, hardware, App and Firmware role — “one brain, two bodies.”
+- Parent live reviewed baseline: `4d46ddea8dfd0ff6dd1fb7ed83552f270ebab65c`; recursive tree 38 entries / complete.
+- JE live reviewed baseline: `85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3`; 209 entries / complete.
+- LOGOS live reviewed baseline: `6c293d84b35287cc8a57c90dc512cb25993e2b7e`; 200 entries / complete.
+- Existing `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` is the starting authority and conflicts with the new owner instruction where it requires Parent to omit app/firmware/hardware. The new package defines intentional README-only Parent directories and one shared exact root skeleton.
+- JE is the major migration: Flutter package currently resides at repository root; root governance/product notes need canonical brain/docs/evidence paths; primary Firmware sketch needs Arduino-compatible `firmware/sketches/<name>/<name>.ino` placement. Preserve source bytes/behavior and release/security checks.
+- LOGOS already has app/, brain/, docs/, evidence/, firmware/, hardware/, scripts/ and tests/, but lacks full category parity. Its task/status memory is stale: `app/` exists, while old packet says bootstrap/app-absent; App Source Validation #46728627595 fails formatter on `app/lib/screens/control_screen.dart`; analyzer/tests did not run.
+- Parent currently has only 38 tree entries and lacks the full common root/tooling/tests/evidence/app/firmware/hardware scaffold. It must be normalized as well.
+- Previous `BRAIN-CHAT-TRANSFER-TOPOLOGY-001` role decision is retained and integrated as Phase 0: Parent = two modes; Child = Diskusi (all except app/**, firmware/**), Code Full (full-repository writes for approved tasks), Build App (read-only command/build execution; no file changes).
+- Canonical tree, exact role paths, migration candidates, exact three-repository scope, staged phases, task conflicts, stop conditions and completion gates are in `brain/operations/CHAT_TRANSFER.md` under `BRAIN-REPOSITORY-HARMONIZATION-001`.
+- This Diskusi changed only the Parent active checkpoint and current status. No architecture standard, policy, registry, README outside markers, JE, LOGOS, App or Firmware file was modified.
+- Parent prompt counter: PROMPT 9/10 — TRANSFER PREPARED.
