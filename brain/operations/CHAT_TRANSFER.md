@@ -46,17 +46,17 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-CHAT-TRANSFER-TOPOLOGY-001 |
-| Owner direction | OWNER-REQUESTED — 2026-12-02: simplify the transfer-prompt operating model. Parent remains two subchats (Diskusi!, Eksekusi!); every Child retains Diskusi!, Eksekusi Code Full!, Eksekusi Build App!, with broadened Code Full authority and a build-only Build App lane. |
-| Discussion result | Audited live Parent/JE/LOGOS policies, starters, checkpoints and current task/CI state. New role model is specified below and a cross-repository adoption package is READY for Parent Eksekusi. No Child or policy files changed in this Diskusi. |
-| Package | BRAIN-CHAT-TRANSFER-TOPOLOGY-001 |
-| Package status | READY_FOR_PARENT_EKSEKUSI — update Parent and both Child transfer policies/starters/checkers/status handoffs to the owner-approved two-lane Parent / three-lane Child model. |
-| Parent live base for topology design | f39693f18ca4453d2b72dab0a35755ceedbab986; recursive tree 38 entries; truncated=false. |
+| Discussion ID | BRAIN-REPOSITORY-HARMONIZATION-001 |
+| Owner direction | OWNER-REQUESTED — 2026-12-02: standardize Parent, JE X FYZ and LOGOS S10 to one exact common repository layout and consistent file paths, while retaining their distinct roles and product content. Also adopt the revised Parent/Child transfer-role model. |
+| Discussion result | Completed full recursive-tree audit of all three repositories, reviewed the existing architecture standard and live manifests/inventories, identified the Parent skeleton gap and JE root-heavy legacy layout, and designed a common exact-path skeleton plus staged migration. Combined the prior role-topology decision into one READY cross-repository package. No Child, policy, source or non-save-state Parent files changed in this Diskusi. |
+| Package | BRAIN-REPOSITORY-HARMONIZATION-001 |
+| Package status | READY_FOR_PARENT_EKSEKUSI — adopt the revised roles and normalize all three repositories to the same canonical root, brain, docs, tools, tests, evidence, skills and workflow layout through gated migration phases. |
+| Parent live base for harmonization package | 19339e7a4a764c0e412c1d1d898e2d3f3ff30565; recursive tree 38 entries; truncated=false. |
 | JE X FYZ live reviewed HEAD | 85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3; recursive tree 209 entries; truncated=false |
-| LOGOS S10 live reviewed HEAD | 6c293d84b35287cc8a57c90dc512cb25993e2b7e; recursive tree 200 entries; truncated=false; app/ now exists. |
-| Parent conversation counter | PROMPT 8/10 — WARNING — this is the current continuing Parent conversation; Child counters remain independent. |
-| Active Child work boundary | JE: HOME-STATUS-ANIMATION-001 Code Full completed, exact-SHA source CI passed, BUILD_APP_TASK = NONE by owner deferral, product/hardware PAUSED — WAITING_FOR_HARDWARE. LOGOS: app/ has been created; current source validation run 46728627595 fails only at formatter (`app/lib/screens/control_screen.dart`); analyzer/tests were skipped; existing Code Work Package/checkpoint still contains stale app-absent/bootstrap preconditions and must be reconciled before continuation. |
-| JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE (Build App deferred); hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. Latest CI #46815164664 passes 365/365 tests on SHA 671360fc17e195c895353a8b9520afa2f0bc43f3; visual acceptance NOT VERIFIED. |
+| LOGOS S10 live reviewed HEAD | 6c293d84b35287cc8a57c90dc512cb25993e2b7e; recursive tree 200 entries; truncated=false; app/ exists. |
+| Parent conversation counter | PROMPT 9/10 — TRANSFER PREPARED — this is the current continuing Parent conversation; Child counters remain independent. |
+| Active Child work boundary | JE: source Code Full change HOME-STATUS-ANIMATION-001 is complete and exact-SHA validation passed; BUILD_APP_TASK = NONE by owner deferral; hardware/product hold stays. LOGOS: app/ exists; source validation #46728627595 fails only at formatter (`app/lib/screens/control_screen.dart`), so analyzer/tests did not run; old checkpoint still falsely says app/ absent/bootstrap pending. These task states must be reconciled before overlapping paths are migrated. |
+| JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE (deferred); hardware/product PAUSED — WAITING_FOR_HARDWARE. Validation Only #46815164664 passes 365/365 tests on SHA 671360fc17e195c895353a8b9520afa2f0bc43f3; visual acceptance not verified. Do not trigger a new release. |
 | Parent Diskusi write boundary | Remains this PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. Parent Eksekusi will adopt this package across exact policy/starter/checkpoint paths. |
 
 ### 1. Design rules — strict repository hygiene
@@ -581,7 +581,7 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 - **Not performed / not claimed:** no `MODE=bootstrap` execution; no App source/scaffold, Pub lock commit, App Source CI run on actual App source, Android APK build, Actions artifact, signing, release, Firmware compile, ArduinoDroid, device, serial, GPIO, hardware or physical operation. The successful Pub check was a temporary connectivity probe, not the App's final lock/build.
 - **JE X FYZ remained read-only.** No global Parent policies/registries or physical/production operations were modified. Parent Documentation Validation remains NOT RUN becau
 
-## BRAIN-CHAT-TRANSFER-TOPOLOGY-001 — OWNER-APPROVED DESIGN — READY_FOR_PARENT_EKSEKUSI
+## BRAIN-CHAT-TRANSFER-TOPOLOGY-001 — OWNER-APPROVED DESIGN — INTEGRATED INTO BRAIN-REPOSITORY-HARMONIZATION-001
 
 Owner direction (2026-12-02): simplify and clarify the transfer-prompt roles. Preserve the Parent/Child split and implement the following as the new canonical model.
 
@@ -617,7 +617,7 @@ Parent remains one persistent conversation with two command modes; do not create
 - Starter first non-empty line remains the exact bare command token; each starter is a complete single-message loader. Keep mutable project facts in canonical repository files, not duplicated in the prompts.
 - All Flutter SDK/Pub/format/analyze/test/build activity for LOGOS must use GitHub-hosted Actions; never require Work-container network access.
 - Full repository access does not remove task relevance, evidence, review, product, security, local policy, signing, production, firmware or physical safety restrictions. No release, signing, flashing, serial/device operation, GPIO actuation, load energization or physical test is implied without separate owner authorization.
-- Parent Diskusi may not implement this package. Parent Eksekusi applies it after the next explicit `Eksekusi!` command.
+- Parent Diskusi may not implement this package. Parent Eksekusi applies it as Phase 0 of BRAIN-REPOSITORY-HARMONIZATION-001 after the next explicit `Eksekusi!` command.
 
 ### E. Current project state to preserve during adoption
 
@@ -645,7 +645,282 @@ Parent Eksekusi may update the policy, operating model, project registry, task/p
 - Reconcile the stale LOGOS source/bootstrap task state using live HEAD and the CI evidence above.
 - Update task-slot validators/tests if they encode the obsolete roles.
 - Validate all three repositories independently; check exact changed paths, task slots, starter first lines, local Markdown links and inventories; read back final SHAs and record evidence.
-- Do not change App/Firmware implementation source during this topology/governance adoption. That work belongs to the Child Code Full task after policy adoption.
+- Do not change App/Firmware implementation source during this topology/governance 
+
+## BRAIN-REPOSITORY-HARMONIZATION-001 — ONE BRAIN / THREE IDENTICALLY ORGANIZED REPOSITORIES — READY_FOR_PARENT_EKSEKUSI
+
+Owner instruction: “rapikan semua repo termasuk Parent; semua file/folder dengan tata letak yang sama, JE dan LOGOS harus memiliki path yang plek ketiplek sama.” This package supersedes the older repository architecture rule where it conflicts with this owner direction. Structural equality means **the same canonical root folders, subfolders, shared file names and relative paths** in Parent, JE and LOGOS. Project payload and source contents remain distinct.
+
+### 1. Audited live baselines
+
+| Repository | Exact base SHA | Recursive tree | Current structural condition |
+|---|---|---:|---|
+| `TenzoNkz/Brain-Memory` | `19339e7a4a764c0e412c1d1d898e2d3f3ff30565` | 38 entries, complete | Only root README/AGENTS, brain governance and one architecture document. No .gitignore, .github, skills, archive, app, firmware, hardware, tests, scripts or evidence scaffold. |
+| `TenzoNkz/JEXFYZ-App` | `85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3` | 209 entries, complete | Legacy root-heavy layout: Flutter package at repository root (`android/`, `assets/`, `lib/`, `test/`, `pubspec.*`), many root Markdown authority files, Firmware .ino at `firmware/`, no `brain/`, `docs/`, `hardware/`, `tests/` or `evidence/`. |
+| `TenzoNkz/Logos-S10-App` | `6c293d84b35287cc8a57c90dc512cb25993e2b7e` | 200 entries, complete | Closest to target: has app/, brain/, docs/, evidence/, firmware/, hardware/, scripts/, tests/. Missing the complete shared subfolder/file skeleton and local registry structure; status/handover/checkpoint is stale against current App source. |
+
+### 2. Canonical root contract — exact across all three
+
+The following top-level paths MUST exist in all three repositories. Root MUST contain no other tracked technical files or project-specific directories.
+
+**Root files — all three:**
+- `.gitignore`
+- `AGENTS.md`
+- `README.md`
+
+**Root directories — all three, exact order in navigators:**
+- `.agents/` — canonical local skill definitions.
+- `.github/` — compatibility skill mirrors and GitHub workflows.
+- `archive/` — immutable historical snapshots and retired records.
+- `app/` — Flutter package in Child repos; Parent has an explanatory README only.
+- `brain/` — governance, role prompts, status, memory, maps, integrations and registries.
+- `docs/` — product/engineering specifications, decisions and procedures.
+- `evidence/` — actual execution, validation, build, inspection and hardware evidence.
+- `firmware/` — Child firmware project; Parent has an explanatory README only.
+- `hardware/` — Child hardware records; Parent has common engineering references/indexes only.
+- `scripts/` — maintainer and repository-integrity tools.
+- `tests/` — repository, integration and host-side firmware tests. Flutter unit/widget tests remain in `app/test/`.
+
+No root-level loose technical Markdown, root-level Flutter files, duplicate status/transfer files, or untracked-by-inventory artifacts are allowed. Do not add LICENSE or other legal declarations until their content is explicitly approved.
+
+### 3. Canonical shared directory tree — same relative paths everywhere
+
+Every directory in the tree below must contain a useful README/index or real content; no empty folder scaffolding. The exact files are not required to contain identical project text, but every shared role must have the same path/name in all three repositories.
+
+```text
+.
+├── .gitignore
+├── AGENTS.md
+├── README.md
+├── .agents/
+│   └── skills/<skill-slug>/SKILL.md
+├── .github/
+│   ├── skills/<skill-slug>/SKILL.md
+│   └── workflows/
+│       └── documentation-validation.yml
+├── archive/
+│   └── README.md
+├── app/
+│   └── README.md
+├── brain/
+│   ├── README.md
+│   ├── policy/
+│   │   ├── MASTER_POLICY.md
+│   │   ├── OPERATING_MODEL.md
+│   │   └── CHAT_RULES.md
+│   ├── operations/
+│   │   ├── 00_WORK_STATUS.md
+│   │   ├── CHAT_TRANSFER.md
+│   │   ├── CHAT_TRANSFER_PROMPTS.md
+│   │   └── SYNC_PROTOCOL.md
+│   ├── memory/
+│   │   ├── MEMORY_INDEX.md
+│   │   ├── PROJECT_STATE.md
+│   │   ├── HANDOVER.md
+│   │   └── CHANGELOG.md
+│   ├── maps/
+│   │   ├── REPOSITORY_LOAD_MANIFEST.md
+│   │   ├── REPOSITORY_UPGRADE_PLAN.md
+│   │   ├── REPOSITORY_GUIDE.md
+│   │   ├── REPOSITORY_LAYOUT_PROFILE.md
+│   │   └── SKILLS_INDEX.md
+│   ├── integration/
+│   │   └── PARENT_BRAIN.md
+│   └── registries/
+│       ├── README.md
+│       ├── bugs/README.md
+│       ├── decisions/README.md
+│       ├── discoveries/README.md
+│       ├── projects/README.md
+│       ├── standards/README.md
+│       ├── templates/README.md
+│       └── tools/README.md
+├── docs/
+│   ├── README.md
+│   ├── architecture/README.md
+│   ├── decisions/README.md
+│   ├── design/README.md
+│   ├── engineering/README.md
+│   ├── glossary/README.md
+│   ├── interfaces/README.md
+│   ├── legal/README.md
+│   ├── product/README.md
+│   ├── records/README.md
+│   ├── research/README.md
+│   ├── requirements/README.md
+│   ├── safety/README.md
+│   ├── templates/README.md
+│   └── validation/README.md
+├── evidence/
+│   ├── README.md
+│   ├── app/README.md
+│   ├── firmware/README.md
+│   ├── hardware/README.md
+│   └── repository/README.md
+├── firmware/
+│   ├── README.md
+│   └── sketches/<SketchName>/<SketchName>.ino
+├── hardware/
+│   ├── README.md
+│   ├── components/README.md
+│   ├── datasheets/README.md
+│   ├── interfaces/README.md
+│   ├── pinout/README.md
+│   ├── power/README.md
+│   ├── thermal/README.md
+│   └── hydraulic/README.md
+├── scripts/
+│   └── README.md
+└── tests/
+    ├── README.md
+    ├── app/README.md
+    ├── firmware/README.md
+    ├── integration/README.md
+    └── repository/README.md
+```
+
+**Important interpretation of exact parity:**
+- The shared scaffold and equivalent role files use the exact same relative paths in all three repositories.
+- Parent `app/README.md`, `firmware/README.md`, `hardware/README.md` explicitly state that implementation belongs to Child bodies; these are intentional indexes, not fake source or empty placeholders.
+- Parent owns the authoritative global `brain/registries/`. Each Child has the same registry directory structure but stores only local indexes/links or explicitly project-local records; never duplicate a second active copy of Parent global registries.
+- `brain/integration/PARENT_BRAIN.md` has the same path in Parent and Children. Parent identifies itself as canonical; Children pin the adopted Parent policy/architecture SHAs.
+- `.agents/skills/` is canonical; `.github/skills/` must be byte-identical mirrors. Common skill folders should be shared where applicable; project-specific skill additions are permitted inside the same shared skill root.
+- `docs/*`, `hardware/*`, `evidence/*` and `tests/*` category folders exist in all three. If no project record exists, their README explains the boundary and links to the correct canonical source; do not invent project data.
+- Flutter tests stay under `app/test/`; `tests/app/` is reserved for cross-package/integration contract tests only, not a second Flutter unit-test root.
+- Firmware primary source stays one sketch per folder, with folder and `.ino` basename exactly matching. Parent has no product firmware sketch.
+- The contents of `app/lib/`, hardware registers, product requirements, project state and Firmware sketches remain specific to their product; they are not copied across projects.
+
+### 4. Identical role-file paths and ownership
+
+All three repositories must contain these exact relative governance paths:
+- `brain/policy/MASTER_POLICY.md`, `OPERATING_MODEL.md`, `CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`, `CHAT_TRANSFER.md`, `CHAT_TRANSFER_PROMPTS.md`, `SYNC_PROTOCOL.md`
+- `brain/memory/MEMORY_INDEX.md`, `PROJECT_STATE.md`, `HANDOVER.md`, `CHANGELOG.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `REPOSITORY_UPGRADE_PLAN.md`, `REPOSITORY_GUIDE.md`, `REPOSITORY_LAYOUT_PROFILE.md`, `SKILLS_INDEX.md`
+- `brain/integration/PARENT_BRAIN.md`
+- `brain/registries/**` with the same category directories
+- all common `docs/`, `evidence/`, `hardware/`, `tests/` README indexes named above.
+
+The three Parent/Child roles are adopted during the same migration:
+- **Parent:** one continuing chat, two modes. Diskusi! research/design only and saves only the Parent discussion markers + current status. Eksekusi! applies the complete approved cross-repository package.
+- **Child Diskusi!:** can read and edit all repository files EXCEPT `app/**` and `firmware/**`.
+- **Child Eksekusi Code Full!:** full repository read/write access for the approved task, including App/Firmware source, tests, workflows, scripts, configs, docs and any supporting files needed. There is no narrow technical path allowlist. The task objective and product/safety controls still bind the work.
+- **Child Eksekusi Build App!:** read-only to repository content and command/build execution only. Run dependency resolution, formatter, analyzer, tests, Android build/QC, retry and verify APK/artifact/checksum until genuine success or a concrete blocker. It MUST NOT write or change any repository file. Source/config/workflow fixes go back to Code Full.
+
+Child work sequence remains `Diskusi → CODE_WORK_PACKAGE → Code Full closeout → BUILD_APP_TASK → Build App command/QC closeout`. `CODE_WORK_PACKAGE` and `BUILD_APP_TASK` remain the only Child authorization slots. No Build App repair allowlist survives this decision.
+
+### 5. Project-specific migration map
+
+**Parent — Brain-Memory**
+- Preserve all existing canonical registry records under `brain/registries/`.
+- Add the exact shared root skeleton, root `.gitignore`, `.agents/skills/`, byte-identical `.github/skills/` mirrors, `.github/workflows/documentation-validation.yml`, `archive/`, `app/`, `firmware/`, `hardware/`, `tests/`, `scripts/`, `evidence/`.
+- Add shared brain files currently missing in Parent: `brain/policy/CHAT_RULES.md`; `brain/memory/PROJECT_STATE.md` and `HANDOVER.md`; `brain/maps/REPOSITORY_UPGRADE_PLAN.md`, `REPOSITORY_GUIDE.md`, `REPOSITORY_LAYOUT_PROFILE.md`, `SKILLS_INDEX.md`; `brain/integration/PARENT_BRAIN.md`; indexes for standard category directories.
+- Populate the shared `docs/` taxonomy with useful category indexes. Keep `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` as the canonical structural standard, rewritten to this owner-approved layout.
+- Parent app/firmware/hardware contain only purposeful README indexes and shared cross-project standards; no copied Child product source/BOM.
+
+**JE X FYZ**
+- Preserve active App source behavior. Move the complete existing Flutter root package as one logical unit into `app/`: `android/**`, `assets/**`, `lib/**`, `test/**`, `analysis_options.yaml`, `pubspec.yaml`, `pubspec.lock`. Do not create `app/app/`.
+- Move Flutter test support fixtures with `test/**` into `app/test/**`; move repository-maintainer test `scripts/test_check_markdown_links.py` to `tests/repository/` and adjust discovery.
+- Move `firmware/JEXFYZ-V7.2.ino` to `firmware/sketches/JEXFYZ-V7.2/JEXFYZ-V7.2.ino`; retain its exact single-sketch content and separately audit firmware reference links. Do not alter behavior, compile, flash or publish Firmware.
+- Candidate root governance moves to the shared brain paths: `00_WORK_STATUS.md`, `CHANGELOG.md`, `CHAT_RULES.md`, `CHAT_TRANSFER.md`, `CHAT_TRANSFER_PROMPTS.md`, `HANDOVER.md`, `MASTER_PROMPT.md`, `MEMORY_INDEX.md`, `PROJECT_STATE.md`, `REPOSITORY_LOAD_MANIFEST.md`, `REPOSITORY_UPGRADE_PLAN.md`, `SKILLS_INDEX.md`, `BRAIN_MEMORY.md`. Use `MASTER_PROMPT.md → brain/policy/MASTER_POLICY.md` and `BRAIN_MEMORY.md → brain/integration/PARENT_BRAIN.md`.
+- Candidate product/document moves require full content and duplicate review, then place each single canonical source at the appropriate identical category: `APP_NOTES.md → docs/product/`; `APP_PREBUILD_AUDIT.md → evidence/app/audits/`; `APP_BUILD_REPORT.md → evidence/app/`; `BLE_APP_AUTH.md → docs/interfaces/`; `BUILD_NOTES.md → docs/validation/APP_BUILD_PROCEDURE.md` only after comparing for duplicate authority; `DESIGN_NOTES.md` and `PRODUCT_DESIGN_CONSTITUTION.md → docs/design/`; `FIRMWARE_NOTES.md` and `firmware/FIRMWARE_TECHNICAL_REFERENCE.md` → firmware/docs/architecture after provenance and overlap review; `OTA_PROTECTION.md → docs/safety/`; `OTA_REGRESSION_MEMORY.md → evidence/app/regressions/` only if content is App evidence; `THIRD_PARTY_NOTICES.md → docs/legal/`; `VISUAL_QUALITY_GATE.md → docs/validation/`; `VOLTAGE_TRANSITION_MEMORY.md → evidence/firmware/regressions/` only if review confirms Firmware evidence; `CODEX_AGENT_TOOLING.md → docs/engineering/`.
+- Keep `archive/**` immutable and update only active references outside the archive. Do not merge or delete similar-looking notes until actual content/provenance and replacement authority are proven.
+- Update all workflow paths, working directories, script commands, imports if needed, release source archives, task references, README links and skill paths for the `app/` move. Preserve every existing JE security, architecture, dependency, test, signing, certificate, source-archive, release/tag and download-verification gate.
+
+**LOGOS S10**
+- Keep the already-canonical `app/**` package in place; never rerun bootstrap or recreate app/.
+- Keep project-specific `docs/product/`, requirements, architecture, safety, hardware and evidence in the same shared category paths.
+- Add missing common indexes/category directories, local registry links, Parent-style manifest/profile and any missing common governance files; reconcile all README/AGENTS, memory index, handover, project state, status, changelog, task packet, prompts, scripts and inventory.
+- Reconcile `LOGOS-FLUTTER-REBUILD-001` against live source and exact CI evidence. The current App Source Validation failure on `app/lib/screens/control_screen.dart` must not be described as passed; first run the canonical formatter on a hosted runner, then analyzer, tests and inventory on the exact resulting SHA.
+- Do not move or rewrite App/Firmware implementation except as part of the separately approved Code Full continuation. Do not invent a Firmware sketch or unresolved hardware values. Preserve the current local-simulator boundary and all WTC/electrical safety holds.
+
+### 6. Repository-wide naming, link, inventory and mirror rules
+
+1. Root has only the three common root files and the eleven common top-level directories; tool-required files remain in their standard location and are not moved just to satisfy style.
+2. Directory names are lowercase kebab-case; Markdown governance/technical names UPPER_SNAKE_CASE.md, except ADR IDs and tool-required names.
+3. A single current fact has one canonical file. Other locations contain a link or an index, not copied competing prose.
+4. Every tracked file appears exactly once in `brain/maps/REPOSITORY_UPGRADE_PLAN.md` with path, role and disposition. Inventory uses the same columns/meaning and checker CLI across all three repos.
+5. Markdown local links and fragments pass. Active docs reference canonical paths. Immutable archive files are excluded from path rewrite except an explicit archival correction.
+6. `.agents/skills/<slug>/SKILL.md` is canonical and `.github/skills/<slug>/SKILL.md` is byte-identical; mirror checker passes in all repositories.
+7. Shared checker/test filenames and CLI contracts are identical across repositories: `scripts/check_markdown_links.py`, `scripts/check_repository_inventory.py`, `scripts/check_task_slots.py`, `scripts/check_repository_layout.py`; matching unit tests live at `tests/repository/test_*.py`. Profiles may specify Parent/Child and project differences, but not divergent command names.
+8. Common workflow `.github/workflows/documentation-validation.yml` exists in all three and runs the same compatible repository checks. Child App workflows live only under `.github/workflows/` and use the same role names; release workflows remain project-specific and owner-gated.
+9. Flutter package commands always run from `app/`. No root-level `pubspec.yaml`, `analysis_options.yaml`, `lib/`, `test/`, `assets/` or `android/` remains after JE migration.
+10. No generated APK, Gradle cache, `.dart_tool/`, SDK, downloaded dependency or build output is tracked.
+11. Update every manifest, README, AGENTS, skill index, task/checkpoint, CI path filter, package command, release archive path and internal link that depends on a moved file.
+12. A moved path is retired only after its destination is read back and all active consumers are confirmed updated. Preserve archives, history, release artifacts and forensic evidence.
+
+### 7. Required migration phases and commit discipline
+
+**Phase 0 — role and architecture authority**
+- Adopt the revised Parent/Child role model in Parent Master Policy, Operating Model, architecture standard and Parent starter.
+- Adopt the same Child roles in JE and LOGOS master policy/chat rules, three complete starters and task-slot checkers.
+- Replace Child Diskusi's previous narrow ordinary-file description with all files except app/** and firmware/**.
+- Replace Code Full's narrow path-only wording with full-repository read/write tied to approved task.
+- Make Build App read-only. Remove Build App source-repair permissions and all repair-allowlist language from active policies, templates, tasks and starters.
+- Make a full copy/read-back of all starter first lines and role scope before any repository move.
+
+**Phase 1 — Parent canonical skeleton and standards**
+- Update the architecture standard, Parent manifest, guide, upgrade plan, memory index, READMEs and validation workflow/checker.
+- Add all common directories/files at Parent, including README-only app/firmware/hardware bodies.
+- Validate Parent root exactness, complete inventory, links, tests and skill mirrors.
+
+**Phase 2 — LOGOS alignment**
+- Reconcile actual task/source state first; preserve app/** contents.
+- Add the shared governance, docs, hardware, test, archive, evidence and skill structures that are missing.
+- Align scripts/checkers/workflow paths and exact common files.
+- Run full documentation/layout/slot validation and App source CI after the authorized source repair; do not trigger Build App unless a new task is explicitly issued.
+
+**Phase 3 — JE full migration**
+- Relocate Flutter project to app/ and tests to app/test.
+- Relocate documentation/status/memory into brain/, docs/, evidence/ and firmware/ based on a per-file content/provenance audit.
+- Relocate Firmware sketch to matching sketches/<name>/<name>.ino.
+- Update package/workflow/release/source-archive paths, all script references, links and inventory.
+- Run JE Documentation Validation, App Validation, complete Flutter tests, build validation needed for path-move acceptance. Preserve release workflow gates; do not automatically publish a Release or change live tags.
+
+**Phase 4 — cross-repository parity and adoption**
+- Read back all three complete recursive trees and require exact common root directory/file paths.
+- Compare canonical shared subtree paths. Report intentional project-specific differences separately (App implementation, Firmware sketch presence, project docs, evidence, skill extensions).
+- Require identical checker names/CLI semantics and common documentation-validation workflow contract.
+- Update Parent adoption matrix and all three status/handover/changelog records with exact final commits, trees and CI run IDs.
+- Close only after no loose root files, stale active paths, duplicate authorities, missing indexes, missing inventory rows or broken mirrors remain.
+
+Each phase is a separate commit or tightly related commit set with live re-fetch, exact base SHA, full changed path list, content/read-back, recursive tree and exact-SHA CI. Stop on any active task conflict, failed tests/build, unverified file owner, duplicated canonical content, missing hardware evidence, release gate regression or path outside the phase scope. No unsafe/irreversible operation is implied.
+
+### 8. Exact Parent Eksekusi package scope
+
+Parent Eksekusi is authorized to implement this harmonization across exactly:
+- `TenzoNkz/Brain-Memory` branch `main`
+- `TenzoNkz/JEXFYZ-App` branch `main`
+- `TenzoNkz/Logos-S10-App` branch `main`
+
+Writable path scope is the full repository tree in these three named repositories **only for the structural/policy/handoff operations defined above**. This includes root entrypoints/metadata; `.agents/**`; `.github/**`; `archive/**` (read-only except new README/index; existing archive records immutable); `app/**` (JE path migration only; LOGOS content preserved; no feature/behavior redesign); `brain/**`; `docs/**`; `evidence/**`; `firmware/**` (JE sketch relocation only, exact content preserved; LOGOS/Parent no invented source); `hardware/**`; `scripts/**`; `tests/**`.
+
+No repository outside these three is authorized. No production signing, release publication, tag mutation, Firmware compilation, BIN publication, ArduinoDroid, flashing, serial/device/GPIO, power/load energization or physical test is authorized.
+
+**Delete policy:** do not delete content to make the tree look clean. Only retire a moved legacy path after complete link/import/workflow reference search, destination read-back, passing checks and inventory update. Preserve all archival records and source Git history. If content duplicates, mark one candidate and resolve its owner/provenance before merge/removal.
+
+### 9. Current blockers and preserved work
+
+- LOGOS latest source SHA `6c293d84b35287cc8a57c90dc512cb25993e2b7e`: source CI run `46728627595` failed only because formatter reports `app/lib/screens/control_screen.dart` would change. Analyzer/tests did not run at that SHA. A succeeding Source Validation must be recorded before claiming source acceptance.
+- LOGOS active task packet `LOGOS-FLUTTER-REBUILD-001` still includes obsolete app-absent/bootstrap preconditions. Reconcile it against actual source/tree/CI; never re-run bootstrap or overwrite existing app/.
+- JE code validation SHA `671360fc17e195c895353a8b9520afa2f0bc43f3` run `46815164664` passed formatter/analyzer/365 tests. The visual Home animation has not been owner-visually accepted; Build App is deferred and hardware/product is paused. Do not publish a new build/release by implication.
+- Hardware requirements and Firmware work remain distinct from repository moves. No physical design decision can be inferred from moving their documents.
+
+### 10. Completion definition
+
+The result is not “similar structure.” It is complete only when:
+- Parent, JE and LOGOS have exactly the same common root files/directories and the same shared canonical directory/file paths listed in this package.
+- JE Flutter source/test/config lives wholly under `app/` and its Firmware sketch is in the Arduino sketch-compatible nested path.
+- LOGOS remains under `app/`, its status/task memory reflects actual source/CI, and no bootstrap precondition incorrectly claims app/ absent.
+- Parent has the same full path skeleton, with explicit README indexes in Child-owned app/firmware/hardware areas.
+- Each repo's canonical docs/brain/evidence/tests/scripts files occupy the same relative path; no unclassified root technical file remains.
+- All three share common checker names/contracts, exact inventory/links/skill mirrors and documentation validation.
+- All work is read back from live `main`, with complete recursive trees, exact changed-path comparison and passing exact-SHA repository CI.
+- Product-specific App/Firmware/hardware content remains authoritative in its own Child and is not copied into Parent or the sibling Child.
+
+Parent Eksekusi must perform the phases in order, recording an explicit NOT RUN/BLOCKED state for any gate that cannot be completed. Do not claim “all repositories identical” if any common path is missing or any unresolved migration remains.
+
+adoption. That work belongs to the Child Code Full task after policy adoption.
 
 se Parent has no applicable workflow.
 - **Residuals outside this package:** Parent adoption matrix and legacy final workflow-contract text outside active markers were not modified; they require a separate exact Parent package.
