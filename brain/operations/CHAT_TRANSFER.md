@@ -925,6 +925,39 @@ adoption. That work belongs to the Child Code Full task after policy adoption.
 se Parent has no applicable workflow.
 - **Residuals outside this package:** Parent adoption matrix and legacy final workflow-contract text outside active markers were not modified; they require a separate exact Parent package.
 
+
+
+## Parent Eksekusi closeout — BRAIN-REPOSITORY-HARMONIZATION-001 — 2026-12-02
+
+### Execution result
+
+Structural harmonization is applied to all three named repositories. The exact shared root shape is verified from their complete live Git trees: tracked root files are `.gitignore`, `AGENTS.md`, `README.md`; root directories are `.agents/`, `.github/`, `archive/`, `app/`, `brain/`, `docs/`, `evidence/`, `firmware/`, `hardware/`, `scripts/`, `tests/`. All three trees returned `truncated=false`.
+
+Shared governance/path parity: PASS. All canonical policy, operation, memory, map, integration, architecture, workflow, checker and test paths in the shared contract exist in all three repositories. Architecture standard, layout profile, layout checker and its test, inventory checker and its test, plus the repository-hygiene skill source/mirror, use matching blob SHA across the three repositories. Each repository's .agents skill files have corresponding .github mirrors with matching blob SHA.
+
+Tracked-file inventory: Parent, JE and LOGOS each include the canonical inventory checker and unit tests. Documentation workflows execute layout, links (where configured), task-slot/starter and complete inventory checks. No inventory or root-parity gate is bypassed.
+
+### Repository closeout pins
+
+- Parent Brain-Memory: `b7ed2bde1c40f24cb5f62e7ea806ab38363ace0d`; Documentation/Layout/Inventory CI SUCCESS, run `46823475341`, exact SHA.
+- JE X FYZ: `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; Documentation validation SUCCESS, run `46822335036` at `6f46aa45f7d8d134017881d8f89172ccbcc90704`. Flutter Validation Only run `46823609144` is IN_PROGRESS on the exact current SHA; formatter/analyzer/test outcomes are not yet asserted here.
+- LOGOS S10: `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c`; Documentation/Layout/Inventory CI SUCCESS, run `46822574620`, exact SHA. Its App source validation remains independently FAILED at run `46728627595` due formatter output for `app/lib/screens/control_screen.dart`; analyzer and tests were skipped at that SHA.
+
+### Path migration and preservation
+
+- JE Flutter package is under `app/`; the 81 moved Flutter files remain in the standalone App package. The primary sketch is now `firmware/sketches/JEXFYZ-V7.2/JEXFYZ-V7.2.ino`, with directory/basename equality. Three test fixtures were updated to use the new relative Firmware/workflow paths; App feature implementation was not redesigned.
+- LOGOS App was preserved under `app/`; its old app-absent bootstrap package `LOGOS-FLUTTER-REBUILD-001` is marked SUPERSEDED because the precondition was already false. `CODE_WORK_PACKAGE` is not READY and `BUILD_APP_TASK=NONE`.
+- Parent has index-only `app/`, `firmware/`, `hardware/` and no copied Child source, BOM or pin maps.
+- No Firmware compile, ArduinoDroid, BIN publication, flash, serial/device/GPIO, load energization, physical test, signing or release publication was run.
+
+### Owner's additional cleanliness rule
+
+The visual "equal margins" requirement is encoded as a mechanical contract, not a subjective note: exact root names/case/depth; canonical common relative paths; stable category hierarchy; one canonical fact location; exact mirror hashes; UTF-8/LF/final newline and Markdown indentation/table rules; one unique inventory row for every tracked file. All unpassed gates remain explicit.
+
+### Remaining gate
+
+The only current in-progress source-quality gate is JE Flutter Validation Only `46823609144` at `1f68b3ab610c38f81eb2dccce9099a900ad65c19`. LOGOS formatter failure is a separate outstanding Code Full source task and was not concealed by structural CI. No Build App execution or signed release was initiated.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
