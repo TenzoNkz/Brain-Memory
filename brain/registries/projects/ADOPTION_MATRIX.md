@@ -325,3 +325,16 @@ Parent architecture decision: **DEC-BRAIN-013** (one canonical Parent–Child re
 - JE CODE_WORK_PACKAGE and BUILD_APP_TASK remain NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE.
 - No App/Firmware source, App-owned implementation tests, dependencies, assets, hardware, workflow, build, release, signing or physical operation changed/performed.
 - Parent Documentation Validation remains NOT RUN. Child Documentation Validation results above are exact-SHA CI evidence.
+
+
+## BRAIN-REPOSITORY-HARMONIZATION-001 — execution closeout — 2026-12-02
+
+| Repository | Current main SHA | Root/common path parity | Documentation and inventory | App/Firmware boundary |
+|---|---|---|---|---|
+| Brain-Memory | `b7ed2bde1c40f24cb5f62e7ea806ab38363ace0d` | PASS — exactly 3 root files and 11 root directories; complete tree | SUCCESS — run `46823475341` on this SHA | Parent indexes only; no Child implementation payload |
+| JE X FYZ | `1f68b3ab610c38f81eb2dccce9099a900ad65c19` | PASS — same root names, case and depth; complete tree | SUCCESS — run `46822335036` on `6f46aa45f7d8d134017881d8f89172ccbcc90704`; inventory/links/layout passed | Flutter under `app/`; sketch under `firmware/sketches/JEXFYZ-V7.2/`; Flutter Validation Only run `46823609144` in progress |
+| LOGOS S10 | `6112bdec4499ebd8df7bacd5ee4ad7dea3d4a24c` | PASS — same root names, case and depth; complete tree | SUCCESS — run `46822574620` on this SHA | Existing App preserved under `app/`; source formatter still failed in run `46728627595`; analyzer/tests skipped on that older SHA; no Firmware sketch recorded |
+
+Common architecture standard, layout profile, layout checker/test, inventory checker/test and repository-hygiene skill source/mirror have identical blob SHA across the three repositories. Every local skill has a same-content mirror. Product-specific content remains local.
+
+Role adoption is consistent: Parent Diskusi/Eksekusi; Child Diskusi excludes `app/**` and `firmware/**`; Child Code Full has task-scoped full repository writes; Child Build App is strictly read-only with no repair exception. The stale LOGOS app-absent bootstrap packet is superseded. No Android release, signed APK publication, Firmware compile/flash, device interaction, energized load or physical test is claimed.
