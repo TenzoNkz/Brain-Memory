@@ -9,7 +9,7 @@ Last updated: 2026-12-02 (Asia/Jakarta)
 | Workspace | LEGACY PARENT CONVERSATION — migration completed here; owner should now open separate Parent Diskusi and Parent Eksekusi conversations from their matching starters. |
 | Legacy conversation prompt counter | PROMPT 5/10 — NORMAL |
 | Task | Owner decision adopted: Parent has two dedicated separate conversations (Diskusi! and Eksekusi!), each with its own complete starter, independent 10-message counter and per-answer durable persistence. Child JE/LOGOS retain their three existing independent conversations. |
-| Parent checkpoint commit | `e72e4fe885101c8576eef86f76f552334a46fbb8` — active checkpoint closeout with all trailing whitespace removed. |
+| Parent checkpoint commit | `8d8c3d2d2d26979cc4df27e8dc767b58f0be313f` — final execution closeout with exact post-validation and inventory evidence. |
 | Parent migration frozen base | `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`; 156 entries; `truncated=false`. |
 | Parent policy content pin | `47e81101bd4cf36f2fea623f709749d60a3d09f1`; Parent now uses two dedicated conversations and Child Build App remains strictly repository read-only. |
 | JE X FYZ | main `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`; 337 entries; truncated=false; no work authorized. |
@@ -42,6 +42,8 @@ Last updated: 2026-12-02 (Asia/Jakarta)
 - Frozen Parent base: `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; base tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660` (156 entries, untruncated).
 - Final content commit validated before closeout metadata: `aead4bbef9a561ec76018482d92b169140808f10`; tree `0376ac4300d70bb867c2e424df28d4c059d5a822` (156 entries, untruncated). Exact 13 changed paths matched the migration allowlist; no Child path changed.
 - Parent Documentation/Layout Validation: SUCCESS — run `46882406143`, job `143464637855`, exact content SHA `aead4bbef9a561ec76018482d92b169140808f10`; all steps succeeded, 6 layout-checker tests passed and layout validation reported 97 tracked paths.
+- Final post-closeout Documentation/Layout Validation: SUCCESS — run `46883193865`, job `143467393482`, exact status SHA `4cee86b1a424f6813cb72376d86b5782cb0caed7`; all job steps succeeded, 6 layout-checker tests passed and layout validation reported 97 tracked paths.
+- Exact inventory reconciliation: 97 tracked files and 97 inventory links; no missing, stale or duplicate paths. All 13 changed text files passed UTF-8/LF/final-newline/no-trailing-whitespace checks.
 - DEC-BRAIN-015 supersedes Parent-topology clauses in DEC-BRAIN-002, 008, 009 and 010 only. Original decisions remain as historical records; Child chat topology and local task boundaries remain unchanged.
 - Parent Diskusi writes only bounded save-state markers plus current status. Parent Eksekusi consumes one READY package and writes only its exact allowlist; every package must include active checkpoint and status paths for per-answer persistence. Both save concise outcomes, exact SHAs/commits, evidence, blockers, their own counter and next action; no private reasoning or full transcripts.
 - This execution remains in the legacy Parent conversation at `PROMPT 5/10 — NORMAL`. Dedicated Parent Diskusi and Eksekusi conversations are not created automatically; the owner starts each separately using its matching starter, each at 1/10.
