@@ -1225,6 +1225,15 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 - This migration was completed in the current legacy Parent conversation at `PROMPT 5/10 — NORMAL`. The new dedicated Parent Diskusi and Eksekusi conversations have not been opened by this commit; owner starts each separately using its matching full starter, each at `PROMPT 1/10`.
 - Prior DRAFT/QUEUED and READY/IN_PROGRESS records above are retained as history; this closeout supersedes their former status. No new task remains active in Parent.
 
+## Chat recovery note — 2026-12-02
+
+- Owner reported `Chat Stuck!` in the legacy Parent conversation after execution. Recovery source of truth is GitHub `main`, not the stalled chat surface.
+- Verified live Parent HEAD before this note: `b8ca93d45c098d53ea32f3c99eddfeb8153e91cb`; checkpoint and status blobs were fetched from that exact live ref.
+- Confirmed `BRAIN-LOGOS-GITHUB-ACTIONS-PARITY-001` and `BRAIN-PARENT-TWO-SUBCHAT-001` are both closed; Parent closeout and post-closeout validation evidence are present; exactly one Diskusi starter and one Eksekusi starter are present and each first non-empty line is the matching bare command.
+- Parent recursive tree and exact final Documentation/Layout Validation: tree had 156 entries with `truncated=false`; run `46883640915` is SUCCESS on the live recovery head before this note.
+- Legacy Parent conversation is now `PROMPT 6/10 — NORMAL`. This counter applies only to this legacy conversation; the new dedicated Parent Diskusi and Eksekusi conversations each start at 1/10 when their respective complete starter is pasted.
+- Recovery result: no task needs to be re-executed from the stalled surface. Continue from the verified GitHub closeout and use the separate Parent starters.
+
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
