@@ -46,18 +46,18 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Owner direction | OWNER-REQUESTED — 2026-12-01: rebuild LOGOS S10 from a clean repository structure, remove the failed Flutter implementation and restart the companion App as a real Flutter Android project. Preserve valid product, requirements, hardware/safety decisions and historical evidence. JE X FYZ remains read-only. |
-| Discussion result | PHASE-04 completed and independently reconciled against live Child source, exact-path comparison, exact-SHA Documentation Validation and final read-back. The fresh LOGOS Flutter Code Full package is READY; no App source or APK is claimed. |
-| Package | BRAIN-REPOSITORY-ARCHITECTURE-UNIFICATION-001 |
-| Package status | COMPLETED — PHASE-04 LOGOS repository reorganization, Flutter App reset, canonical documentation correction and READY Code Full handoff verified. |
-| Parent main before PHASE-04 closeout | 59a27414773785caa87a5b445b6614f3608b742c; recursive tree 38 entries; truncated=false. Relative to package base db780da9fc4782a5d34b1b2dadcd2494da460847, only CHAT_TRANSFER.md and 00_WORK_STATUS.md changed, both inside the Parent allowlist. |
-| JE X FYZ reviewed HEAD | c139c51b609466a9cc2cff4cb1da8162c623094d; recursive tree 209 entries; truncated=false |
-| LOGOS S10 final reviewed HEAD | 9cadc832d557274bc17b2fd84b40d9fa5473e760; recursive tree 134 entries; truncated=false |
-| Parent conversation counter | PROMPT 2/10 — NORMAL — this is the current continuing Parent conversation; Child counters remain independent. |
-| Active Child work boundary | PHASE-04 reset is complete. LOGOS-FLUTTER-001 and LOGOS-FLUTTER-CODE-002 are SUPERSEDED as active dispatches; the old app/** source and .github/workflows/flutter-android.yml are absent, while the App specification and historical failure ledger are retained. LOGOS-FLUTTER-REBUILD-001 is the sole READY Code Full task. |
-| JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE; hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. |
-| Parent Diskusi write boundary | This PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. |
+| Discussion ID | BRAIN-CHAT-TRANSFER-TOPOLOGY-001 |
+| Owner direction | OWNER-REQUESTED — 2026-12-02: simplify the transfer-prompt operating model. Parent remains two subchats (Diskusi!, Eksekusi!); every Child retains Diskusi!, Eksekusi Code Full!, Eksekusi Build App!, with broadened Code Full authority and a build-only Build App lane. |
+| Discussion result | Audited live Parent/JE/LOGOS policies, starters, checkpoints and current task/CI state. New role model is specified below and a cross-repository adoption package is READY for Parent Eksekusi. No Child or policy files changed in this Diskusi. |
+| Package | BRAIN-CHAT-TRANSFER-TOPOLOGY-001 |
+| Package status | READY_FOR_PARENT_EKSEKUSI — update Parent and both Child transfer policies/starters/checkers/status handoffs to the owner-approved two-lane Parent / three-lane Child model. |
+| Parent live base for topology design | f39693f18ca4453d2b72dab0a35755ceedbab986; recursive tree 38 entries; truncated=false. |
+| JE X FYZ live reviewed HEAD | 85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3; recursive tree 209 entries; truncated=false |
+| LOGOS S10 live reviewed HEAD | 6c293d84b35287cc8a57c90dc512cb25993e2b7e; recursive tree 200 entries; truncated=false; app/ now exists. |
+| Parent conversation counter | PROMPT 8/10 — WARNING — this is the current continuing Parent conversation; Child counters remain independent. |
+| Active Child work boundary | JE: HOME-STATUS-ANIMATION-001 Code Full completed, exact-SHA source CI passed, BUILD_APP_TASK = NONE by owner deferral, product/hardware PAUSED — WAITING_FOR_HARDWARE. LOGOS: app/ has been created; current source validation run 46728627595 fails only at formatter (`app/lib/screens/control_screen.dart`); analyzer/tests were skipped; existing Code Work Package/checkpoint still contains stale app-absent/bootstrap preconditions and must be reconciled before continuation. |
+| JE active work boundary | CODE_WORK_PACKAGE = NONE; BUILD_APP_TASK = NONE (Build App deferred); hardware/product hold remains PAUSED — WAITING_FOR_HARDWARE. Latest CI #46815164664 passes 365/365 tests on SHA 671360fc17e195c895353a8b9520afa2f0bc43f3; visual acceptance NOT VERIFIED. |
+| Parent Diskusi write boundary | Remains this PARENT_DISKUSI_STATE_START / END region and the corresponding current interaction snapshot in brain/operations/00_WORK_STATUS.md only. Parent Eksekusi will adopt this package across exact policy/starter/checkpoint paths. |
 
 ### 1. Design rules — strict repository hygiene
 
@@ -579,7 +579,75 @@ LOGOS-FLUTTER-REBUILD-001 — READY_FOR_EXECUTION_COMMAND, with exact post-migra
 - **Changed-path compliance:** LOGOS changes stayed inside the enumerated eleven infrastructure, status, starter, map and changelog paths. The follow-up fixes modified only the two authorized workflow paths; the final memory update changed only the authorized status and changelog. No unlisted path was changed. Complete recursive tree has 136 entries and `truncated=false`.
 - **Task handoff:** `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001`; `BUILD_APP_TASK = NONE`. The dedicated Code Full executor must now re-fetch latest main, confirm `app/` remains absent, create the owner-guarded `MODE=bootstrap` issue at the exact live SHA, generate the Android runner and proceed with the approved local-only simulator. Build App starts only after Code Full exact-SHA source acceptance.
 - **Not performed / not claimed:** no `MODE=bootstrap` execution; no App source/scaffold, Pub lock commit, App Source CI run on actual App source, Android APK build, Actions artifact, signing, release, Firmware compile, ArduinoDroid, device, serial, GPIO, hardware or physical operation. The successful Pub check was a temporary connectivity probe, not the App's final lock/build.
-- **JE X FYZ remained read-only.** No global Parent policies/registries or physical/production operations were modified. Parent Documentation Validation remains NOT RUN because Parent has no applicable workflow.
+- **JE X FYZ remained read-only.** No global Parent policies/registries or physical/production operations were modified. Parent Documentation Validation remains NOT RUN becau
+
+## BRAIN-CHAT-TRANSFER-TOPOLOGY-001 — OWNER-APPROVED DESIGN — READY_FOR_PARENT_EKSEKUSI
+
+Owner direction (2026-12-02): simplify and clarify the transfer-prompt roles. Preserve the Parent/Child split and implement the following as the new canonical model.
+
+### A. Parent Repository — exactly two subchats in one continuing Parent conversation
+
+| Subchat | Purpose | Permission |
+|---|---|---|
+| `Diskusi!` | Discuss, inspect, research and design work across Parent and Children; prepare complete implementation plans and handoffs. | Save-state only in the Parent Diskusi marker region and current status snapshot. No implementation or other repository writes. |
+| `Eksekusi!` | Apply the owner's approved designs and agreed decisions across the Parent and explicitly named Child repositories. | Implement the complete approved package, including relevant docs, policy, prompts, scripts, workflows and code when required. Re-fetch and validate each repository before writing. |
+
+Parent remains one persistent conversation with two command modes; do not create a third Parent chat or import the Child commands into Parent.
+
+### B. Every Child Repository — exactly three permanent subchats
+
+| Subchat | Purpose | Permission |
+|---|---|---|
+| `Diskusi!` | Discuss all designs, inspect implementation, maintain notes/requirements/designs/memory, prepare handoffs and save information for execution. | May read and modify any repository files EXCEPT the App project tree `app/**` and Firmware project tree `firmware/**`. In particular, ordinary docs, records, prompts, task descriptions, configuration, scripts, repository tooling, CI workflows and repository-level tests are writable. |
+| `Eksekusi Code Full!` | Implement all approved code changes and any additional code changes demonstrably required to complete the approved task. It is the sole Child lane for App/Firmware implementation and supporting code changes. | Full repository read/write access; may modify `app/**`, `firmware/**`, App/Firmware/repository tests, workflows, scripts, configs, documentation and any other files needed for the task. No old narrow path-only executor restriction. Changes must remain tied to the approved task, must be diff-reviewed and verified, and must preserve local product/safety/physical-operation controls. |
+| `Eksekusi Build App!` | Run the App validation/build pipeline and keep executing/rerunning the required build commands until the requested App build is genuinely successful or a concrete external blocker is established. | Build/command lane only. Read source, run hosted CI, dependency/format/analyze/test/build/QC commands, inspect logs, verify APK/artifact/checksum and retry safe transient failures. MUST NOT edit App source, Firmware, build configuration, workflow, scripts or any repository file. A source/config/workflow defect goes back to Code Full for repair; Build App then reruns the pipeline. |
+
+### C. Child task sequence and transfer contract
+
+1. Child Diskusi prepares the implementation/design record and a complete `CODE_WORK_PACKAGE` for new code work. The package describes objective, requirements, invariants, exact baseline, acceptance, evidence, non-goals and stop conditions. Its allowlist is descriptive of scope, not a technical fence restricting Code Full to a handful of files.
+2. Code Full consumes `CODE_WORK_PACKAGE`, may access and change any repository file needed, implements the approved work, runs hosted source checks, reviews the complete diff and closes at an exact SHA.
+3. Only after successful Code Full closeout does Code Full publish the dependent `BUILD_APP_TASK` with the exact source SHA, build/QC commands and expected artifacts.
+4. Build App consumes only `BUILD_APP_TASK`. It runs build/QC only; it does not repair source or alter repository files. If a source, test, Gradle, workflow or configuration change is required, it returns the finding to Code Full. Code Full repairs and validates a new SHA, then issues/updates the dependent Build App handoff.
+5. Do not run Build App while its task slot is NONE. Do not create a Build App repair allowlist. Build App has no source-write permission.
+6. Keep the existing task-slot names `CODE_WORK_PACKAGE` and `BUILD_APP_TASK` unless the adoption pass proves a rename is required. They remain the only Child execution authorizations; no task is inferred from another chat's history.
+
+### D. Common rules retained
+
+- Parent prompt budget remains 10 owner messages per conversation: prompt 8 warns, 9 prepares a ready transfer, 10 closes/hands off. Child subchats keep independent counters under the same rule.
+- Starter first non-empty line remains the exact bare command token; each starter is a complete single-message loader. Keep mutable project facts in canonical repository files, not duplicated in the prompts.
+- All Flutter SDK/Pub/format/analyze/test/build activity for LOGOS must use GitHub-hosted Actions; never require Work-container network access.
+- Full repository access does not remove task relevance, evidence, review, product, security, local policy, signing, production, firmware or physical safety restrictions. No release, signing, flashing, serial/device operation, GPIO actuation, load energization or physical test is implied without separate owner authorization.
+- Parent Diskusi may not implement this package. Parent Eksekusi applies it after the next explicit `Eksekusi!` command.
+
+### E. Current project state to preserve during adoption
+
+**JE X FYZ**
+- Live main: `85ee3a6e8e210f29f8e3e54b3c0f5afefa2ddbc3`; tree 209 entries, complete.
+- `HOME-STATUS-ANIMATION-001` Code Full is COMPLETED; exact-SHA Validation Only #46815164664 passed (formatter 63 files clean, analyzer no warnings/errors, Flutter tests 365/365).
+- Visual acceptance of the restored Home Voltage pulse is NOT VERIFIED.
+- `BUILD_APP_TASK = NONE` by owner deferral; no current Build App authorization. Hardware/product remains PAUSED — WAITING_FOR_HARDWARE.
+- Build #174 is a previous release on a different source SHA; do not misrepresent it as the artifact built from the new animation source. Issue #51 is an open administrative trigger whose run succeeded; review/close it as cleanup if appropriate, without creating a new release.
+
+**LOGOS S10**
+- Live main: `6c293d84b35287cc8a57c90dc512cb25993e2b7e`; tree 200 entries, complete; `app/**` is present and implementation source has been committed.
+- The latest App Source Validation run #46728627595 failed at read-only Dart formatting because `app/lib/screens/control_screen.dart` would be reformatted. Analyzer/tests did not run on that SHA in the failed run.
+- Existing `CODE_WORK_PACKAGE = READY_FOR_EXECUTION_COMMAND — LOGOS-FLUTTER-REBUILD-001` and `BUILD_APP_TASK = NONE`, but its old precondition/checkpoint text still says `app/` must be absent and bootstrap has not run. Adoption must reconcile it with the live source and actual hosted bootstrap evidence before Code Full continues. Do not rerun the bootstrap or recreate `app/`.
+- Next technical Code Full work is to canonical-format the one reported file, push via GitHub, then rerun exact-SHA source CI through formatter, analyzer, tests and inventory. If further issues surface, Code Full owns them. Build App remains blocked until source-level acceptance.
+- Firmware `.ino` does not yet exist; hardware requirements/design inputs remain open. Do not invent hardware details or perform physical operations.
+
+### F. Parent Eksekusi adoption scope
+
+Parent Eksekusi may update the policy, operating model, project registry, task/permission/checker rules, all transfer prompts, checkpoints, status, handover, project state, memory and manifests in Parent/JE/LOGOS so all three repositories express this same model. The implementation package must:
+- Replace obsolete Child Build App repair permissions everywhere.
+- Replace old Code Full narrow-path/strict allowlist wording with full-repository implementation authority tied to the approved task.
+- Expand Child Diskusi's permission statement to all paths except `app/**` and `firmware/**`.
+- Preserve the Parent's two-chat model and save-state-only Parent Diskusi write boundary.
+- Reconcile the stale LOGOS source/bootstrap task state using live HEAD and the CI evidence above.
+- Update task-slot validators/tests if they encode the obsolete roles.
+- Validate all three repositories independently; check exact changed paths, task slots, starter first lines, local Markdown links and inventories; read back final SHAs and record evidence.
+- Do not change App/Firmware implementation source during this topology/governance adoption. That work belongs to the Child Code Full task after policy adoption.
+
+se Parent has no applicable workflow.
 - **Residuals outside this package:** Parent adoption matrix and legacy final workflow-contract text outside active markers were not modified; they require a separate exact Parent package.
 
 <!-- PARENT_DISKUSI_STATE_END -->
