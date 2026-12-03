@@ -9,7 +9,7 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 | Parent Eksekusi prompt counter | PROMPT 1/10 — BLOCKED historical preflight state; independent counter unchanged. Latest owner directive resolves the access-model conflict; Parent Eksekusi can resume after live reload. |
 | Current workspace | PARENT DISKUSI! — cross-repository research/planning; separate from PARENT EKSEKUSI!. |
 | Active package | BRAIN-GLOBAL-EXECUTION-LANES-001 — READY_FOR_PARENT_EKSEKUSI; includes full Read/Write by role and pointer-only refresh of all three transfer-prompt files. |
-| Parent live baseline before this metadata update | `main` `8b8e9acdf4abf69c34bc13bf7529133c3512cc8e`; tree `a25e6909cb84e91fe364c7dbb18391304d39dc43`; 156 entries; `truncated=false`. |
+| Parent live baseline before this metadata update | `main` `20590e713351b6f933df5a6f5f739e6baeb5e3e1`; tree `2f1c46d2efb411f251c6134a4e2aad4a6f04bc42`; 156 entries; `truncated=false`. |
 | JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Code Full task COMPLETED; Build App NONE; hardware PAUSED. |
 | LOGOS live baseline | `main` `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`; 279 entries; `truncated=false`. Code Full regression COMPLETED; task 003 DRAFT; no verified APK/artifact. |
 | Migration scope | 76 MODIFY paths: 22 Parent, 27 JE and 27 LOGOS. Five JE paths once marked ADD already exist on current main; all target blobs refreshed. No ADD/MOVE/DELETE. |

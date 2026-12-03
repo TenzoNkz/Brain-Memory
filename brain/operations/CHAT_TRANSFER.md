@@ -329,7 +329,7 @@ Parent Eksekusi continues its existing separate conversation, reloads this READY
 
 #### Parent `brain/operations/CHAT_TRANSFER_PROMPTS.md`
 
-~~~markdown
+~~~~markdown
 # Parent Transfer Prompts
 
 ## Parent Diskusi!
@@ -385,11 +385,11 @@ CONTINUE:
 - Follow its exact repository/path/operation list and the loaded Parent/Child canonical rules.
 - Persist execution state to the two Parent metadata paths listed in the package.
 ~~~
-~~~
+~~~~
 
 #### JE `brain/operations/CHAT_TRANSFER_PROMPTS.md`
 
-~~~markdown
+~~~~markdown
 # JE X FYZ — Transfer Prompts
 
 ## Diskusi!
@@ -470,11 +470,11 @@ CONTINUE:
 - Consume the live Build App task and follow its build/QC/artifact acceptance fields.
 - Follow the loaded Build App role, write and validation rules.
 ~~~
-~~~
+~~~~
 
 #### LOGOS `brain/operations/CHAT_TRANSFER_PROMPTS.md`
 
-~~~markdown
+~~~~markdown
 # LOGOS S10 — Transfer Prompts
 
 ## Diskusi!
@@ -565,7 +565,7 @@ CONTINUE:
 - Consume the live Build App task and follow its build/QC/artifact acceptance fields.
 - Follow the loaded Build App role, write and validation rules.
 ~~~
-~~~
+~~~~
 
 #### Acceptance
 
