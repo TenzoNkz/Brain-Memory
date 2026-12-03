@@ -4,7 +4,7 @@ Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `
 
 ## Parent Diskusi!
 
-Researches, inspects, reasons, plans and prepares complete READY packages across Parent and affected Child repositories. Its only write boundary is concise durable state inside the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` plus the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. It does not implement packages or edit any other Parent/Child file.
+Researches, inspects, reasons, plans and prepares complete READY packages across Parent and affected Child repositories. It has full role-relevant repository READ/WRITE across assigned repos without folder deny-list, but does not take over Code Full implementation or Child Build App execution. It also persists concise discussion state in its bounded checkpoint and matching status.
 
 ## Parent Eksekusi!
 
@@ -19,6 +19,8 @@ Implements exactly one complete READY Parent package at a time. It writes only t
 
 ## Child repositories — DEC-BRAIN-017
 
-JE X FYZ and LOGOS S10 retain three separate conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. Every role reads the full repository. Diskusi writes decision/checkpoint/status/memory and approved task-packet records only; it does not implement App/Firmware or trigger workflows. Code Full consumes CODE_WORK_PACKAGE and has task-scoped repository write access. Build App consumes BUILD_APP_TASK, runs the authorized Flutter/Android checks and may make minimum build-blocking repairs only within exact REPAIR_ALLOWLIST paths/operations; default maximum is three cycles.
+JE X FYZ and LOGOS S10 retain three separate conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. Every role reads the full repository. Diskusi writes decision/checkpoint/status/memory and approved task-packet records only; it does not implement App/Firmware or trigger workflows. Code Full consumes CODE_WORK_PACKAGE and has task-scoped repository write access. Build App is Child-local, consumes BUILD_APP_TASK, runs authorized Flutter/Android checks/build/QC/artifact work, and may make minimum evidence-led repairs only within exact task WRITE_OBJECTIVE/WRITE_SCOPE; WRITE_SCOPE=NONE is run-only, otherwise the task declares a 1–3 repair-cycle cap (default 3).
 
 A Parent READY package is the single authorization for its exact named cross-repository paths, without duplicate Child approvals. Keep product, release, security, Firmware, hardware, OTA, device and physical-safety exclusions binding. No task allows an unlisted path. Preserve immutable completed history and use new IDs for replacements.
+
+DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi; Parent Eksekusi is global Child Code Full and never runs App builds; Child Build App retains Child-local, task-scoped WRITE_OBJECTIVE/WRITE_SCOPE repairs.

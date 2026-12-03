@@ -97,3 +97,7 @@ LOGOS retains its local ESP32-S3, Peltier, electrical/power/thermal/hydraulic, c
 LOGOS adopts the Parent-led shared-team contract. All Child roles read the complete repository. Diskusi writes decision/checkpoint/status/memory and approved task-packet records only; Code Full implements exact CODE_WORK_PACKAGE scope; Build App executes BUILD_APP_TASK and repairs minimum build blockers only within exact task REPAIR_ALLOWLIST paths/operations, default maximum three cycles. A Parent READY package is the single authorization for its exact named LOGOS paths; no duplicate Child approval is required.
 
 The LOGOS ESP32-S3, Peltier, power, thermal, hydraulic, coolant, condensation, GPIO, ArduinoDroid, firmware and physical-safety controls remain local and binding. No high-impact or physical action is implied.
+
+## DEC-BRAIN-019 current Parent-led reset
+
+Parent Diskusi is global discussion authority and Parent Eksekusi is global Code Full for exact named LOGOS paths in a READY Parent package. Parent Eksekusi never runs the LOGOS App build. The Child-local Build App lane owns its own build/QC/artifacts and may make only minimum task-scoped repairs described by WRITE_OBJECTIVE/WRITE_SCOPE; no folder wildcard. This reset supersedes LOGOS task 003 and clears both current Child slots to NONE while preserving completed regression and Source Validation evidence. Exact commits and validations are added after Child closeout.

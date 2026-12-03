@@ -51,3 +51,11 @@ New/modified text uses UTF-8 without BOM, LF and exactly one final newline. Mark
 ## Evidence and acceptance
 
 .agents/skills/<slug>/SKILL.md is canonical; .github/skills mirror bytes exactly. Archives are immutable. Every tracked file has one inventory row. Generated outputs, caches, binaries, machine-local config and credentials are not committed. A phase passes only after exact-SHA read-back, changed-path comparison, complete tree, parity, mirror, link, inventory and exact-SHA CI checks. Skipped or failed gates are not passes.
+
+## DEC-BRAIN-019 — current Parent/Child execution role boundaries
+
+- Parent Brain-Memory retains two separate conversations: Diskusi! (global Child-Diskusi equivalent) and Eksekusi! (global Child Code Full equivalent). Parent Diskusi may read/write role-relevant discussion artifacts across assigned repositories without folder deny-list; Parent Eksekusi implements only one exact READY Parent package at a time.
+- Parent Eksekusi may modify Child App/Firmware/code paths only when explicitly listed in that Parent package and may run source-level validation. It must not invoke App build workflows, Android/Gradle/Flutter build commands or APK/AAB artifact operations.
+- JE X FYZ and LOGOS S10 retain three Child-local conversations. Child Build App remains Child-owned and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE. A run-only task uses WRITE_SCOPE=NONE and zero repair cycles; otherwise exact path/operation entries and a 1–3 retry cap are required.
+- Role capability is not blanket task authorization. Preserve product interfaces, requirements, source ownership, security, release, Firmware and physical-safety constraints. No role may modify an unlisted path or perform a high-impact external action by implication.
+- This current section supersedes older active architecture wording that makes Parent Diskusi save-state-only or Child Build App universally repository-read-only.

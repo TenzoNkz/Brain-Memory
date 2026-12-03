@@ -6,8 +6,8 @@ Load the complete recursive Git tree from live `main`; require `truncated=false`
 
 Brain-Memory uses two dedicated, separate continuing conversations. Start each from its complete matching block in `brain/operations/CHAT_TRANSFER_PROMPTS.md`; never use the commands as mode switches in one chat.
 
-- `Diskusi!`: dedicated research/planning conversation. Its only write boundary is concise durable state inside the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` and the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. Persist and verify both before every reply.
-- `Eksekusi!`: dedicated implementation conversation. Consume exactly one READY Parent package. Re-fetch every live branch and exact base/blob SHA before writes; honor the exact allowlist; persist concise execution state in the active checkpoint and matching current status before every reply, using only those paths when authorized by the package. Use non-force commits; verify exact read-back and CI.
+- `Diskusi!`: global Child-Diskusi equivalent across registered repositories. Full repository READ/WRITE for discussion-owned requirements, research, specs, decisions, docs, governance, task packets and memory; no folder deny-list. It does not take over Code Full implementation or App-build execution. Persist concise durable discussion state in the bounded Parent Diskusi region and current status.
+- `Eksekusi!`: global Child Code Full equivalent across all named repositories. Consume exactly one READY Parent package and write only its exact allowlisted paths/operations. Re-fetch live heads/blobs, preserve history, serialize commits, validate exact SHAs and read back every changed path. It may run source-level checks/tests but never an App build or Child Build App workflow.
 
 Each Parent conversation has its own independent 10-message counter. Its starter message is 1/10. The Child repositories retain their separate three-conversation model.
 
@@ -15,7 +15,7 @@ Each Parent conversation has its own independent 10-message counter. Its starter
 
 - Child `Diskusi!` may modify all Child repository files except `app/**` and `firmware/**`.
 - Child `Eksekusi Code Full!` has full task-scoped repository read/write.
-- Child `Eksekusi Build App!` is strictly repository read-only and performs checks/build/QC only. It never repairs or commits files; return every file defect to Code Full.
+- Child `Eksekusi Build App!` remains Child-local. It runs its own READY BUILD_APP_TASK and App build/QC/artifact work. A task may authorize minimum evidence-led repairs only through exact `WRITE_OBJECTIVE` and `WRITE_SCOPE`; `WRITE_SCOPE=NONE` is run-only. Parent Eksekusi never runs or triggers App builds.
 
 ## Non-negotiable repository hygiene
 
@@ -26,3 +26,6 @@ New/modified text uses UTF-8 without BOM, LF, exactly one final newline and no t
 ## DEC-BRAIN-017 — registered Child execution contract
 
 Parent remains Diskusi!/Eksekusi!. Registered Children retain three independent conversations. All Child roles read the full recursive repository. Diskusi writes decisions, checkpoints, task packets and memory only; Code Full implements its exact CODE_WORK_PACKAGE; Build App executes BUILD_APP_TASK and repairs only paths/operations in its REPAIR_ALLOWLIST, normally for no more than three cycles. A READY Parent package is the single authorization for its exact cross-repository paths; do not ask for duplicate Child approval. Preserve each project's product, technical, security and safety constraints.
+
+## DEC-BRAIN-019 — Parent global roles and Child Build App write contract
+Parent Diskusi is global Child-Diskusi equivalent; Parent Eksekusi is global Child Code Full equivalent and never executes App builds. Child Build App is Child-local and uses task-declared WRITE_OBJECTIVE/WRITE_SCOPE. Product, Firmware, security, release and physical safety gates remain binding.

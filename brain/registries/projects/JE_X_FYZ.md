@@ -62,3 +62,7 @@ The local Flutter, ESP32-C3, BLE/P1, OTA, product design and release contracts r
 JE adopts the Parent-led shared-team contract. All Child roles read the complete repository. Diskusi is limited to decision, discussion checkpoint, status/memory and approved task-packet writes; Code Full implements exact CODE_WORK_PACKAGE paths; Build App performs the authorized Flutter/Android build/QC and repairs only exact BUILD_APP_TASK REPAIR_ALLOWLIST paths/operations, default maximum three cycles. A Parent READY package is the single authorization for its exact named JE paths; no duplicate JE approval is required. JE BLE/P1, ESP32-C3, OTA, security, signing/release, firmware and physical-safety boundaries remain local and binding.
 
 Current execution facts are maintained in JE live status/checkpoint, not inferred from this profile. This Parent adoption does not create a JE Build App task; the current JE BUILD_APP_TASK remains NONE.
+
+## DEC-BRAIN-019 current Parent-led reset
+
+Parent Diskusi/Parent Eksekusi can perform their respective discussion and Code Full roles across exact named JE paths under one READY Parent package; no duplicate JE Code Full task slot is required for those paths. Parent Eksekusi does not run App builds. JE Child Build App remains Child-local and may repair minimum build blockers only under an exact task WRITE_OBJECTIVE/WRITE_SCOPE and declared retry cap. This reset preserves the JE hardware/product hold and sets both Child task slots to NONE; current exact task and issue status is recorded in live JE checkpoint/status after adoption.
