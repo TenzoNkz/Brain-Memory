@@ -4,11 +4,11 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Diskusi PROMPT 5: owner requires all old Child-local execution packages retired so the new cross-repository update is executed solely by Parent Eksekusi. |
-| Parent Diskusi prompt counter | PROMPT 5/10 — NORMAL. |
+| Session status | Parent Diskusi PROMPT 6: owner expands Parent Diskusi to global Child-Diskusi equivalence and Parent Eksekusi to global Code Full equivalence; Child Build App remains Child-owned. |
+| Parent Diskusi prompt counter | PROMPT 6/10 — NORMAL. |
 | Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; independent counter. Previous preflight stop is superseded by the latest owner instruction and new READY Parent package. |
 | Current workspace | PARENT DISKUSI! — planning and durable package preparation; separate from PARENT EKSEKUSI!. |
-| Active package | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — READY_FOR_PARENT_EKSEKUSI; clear JE/LOGOS task slots, retire Child duplicate execution packets, close obsolete JE trigger issues and perform global governance/prompt updates centrally. |
+| Active package | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — READY_FOR_PARENT_EKSEKUSI; amended for Parent global Diskusi/Code Full authority, while App build remains Child-local. |
 | Previous package | BRAIN-GLOBAL-EXECUTION-LANES-001 — SUPERSEDED; do not execute. |
 | Parent live baseline | `main` `bc45a1e2c32feebe634805a2a4d2e6c36a23adff`; tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5`; 156 entries; `truncated=false`. |
 | JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Current Code recovery COMPLETED, Build App NONE, hardware PAUSED. |
@@ -16,9 +16,18 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 | Child reset outcome | Both Children must finish with CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE; completed history retained; drafts/duplicate Parent mirrors SUPERSEDED. No Child-local executor may run this Parent package. |
 | External stale triggers | 17 JE Build App issue triggers (#33,#35–#44,#46–#51) verified open and old; zero LOGOS open issues; zero queued/in-progress Actions runs in either Child. Parent package authorizes conditional closure as NOT_PLANNED after live recheck. |
 | Migration scope | 76 MODIFY paths: 22 Parent, 27 JE, 27 LOGOS, plus 17 conditional JE issue closures. No repository file ADD/MOVE/DELETE. |
-| Access model | All three Child roles have full repository READ/WRITE capability across any registered repo when assigned by Parent. Role purpose, acceptance and safety controls remain; no global Read Only or folder deny-list. |
-| Parent write boundary | Parent Diskusi updates only bounded save-state and matching status. Parent Eksekusi consumes this package and performs all Parent/Child changes. |
-| Next action | Parent Eksekusi reloads live heads/blobs and consumes BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001. Do not dispatch any Child task. |
+| Access model | Parent Diskusi: full repository READ/WRITE across all registered repos for discussion-owned work, no folder deny-list. Parent Eksekusi: full cross-repo Code Full READ/WRITE, but cannot run or trigger App builds. Child Build App remains responsible for App build/QC/artifacts. Child roles retain their own repository-wide role access. |
+| Parent persistence | This current Diskusi chat still saves to its bounded state/status until revised policy adoption. Target Parent Diskusi role has full cross-repo READ/WRITE for discussion work. Parent Eksekusi uses the READY package for Code Full implementation and never runs App builds. |
+| Next action | Parent Eksekusi reloads live heads/blobs and consumes the amended BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001. Do not run an App build; any required build belongs to the Child Build App lane. |
+
+
+## Parent Diskusi — Parent global Diskusi/Code Full role amendment — PROMPT 6/10
+
+- Owner decision: Parent Diskusi becomes the global Child-Diskusi equivalent with full repository READ/WRITE capability across every registered repo and no folder deny-list; it remains focused on discussion, research, planning and decisions.
+- Owner decision: Parent Eksekusi becomes the global Child Code Full equivalent with full cross-repository implementation access. A single READY Parent package authorizes all named repos/scopes; no duplicate Child Code Full approval is required.
+- Explicit boundary: Parent Eksekusi may run source checks/tests/analyzers that do not perform an App build, but cannot execute/trigger App build workflows or generate/verify APK/AAB artifacts. Those actions remain in the matching Child repository's own Build App lane.
+- Both Parent chats remain separate and maintain independent counters. Child Diskusi and Code Full chats remain available; Child Build App remains Child-local.
+- Amendment is included in active package `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001`; no policy, Child file, workflow or build has been changed by this Diskusi turn. Parent Eksekusi must adopt the amendment from the current READY package and re-fetch all live bases before writes.
 
 ## Parent Diskusi — Child execution-package reset — PROMPT 5/10
 
