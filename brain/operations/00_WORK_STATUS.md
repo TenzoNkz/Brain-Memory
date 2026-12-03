@@ -4,21 +4,21 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Eksekusi PROMPT 3: Parent governance phase of `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` completed on two allowlisted commits and exact-SHA CI SUCCESS; JE reset/adoption next. Overall package remains IN_PROGRESS. |
+| Session status | Parent Eksekusi PROMPT 4: Parent governance and JE reset phases completed; JE Documentation Validation SUCCESS on exact SHA; JE Source Validation is still IN_PROGRESS. Overall package remains IN_PROGRESS. |
 | Parent Diskusi prompt counter | PROMPT 7/10 — NORMAL. |
-| Parent Eksekusi prompt counter | PROMPT 3/10 — NORMAL; active Parent package `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` is IN_PROGRESS. |
+| Parent Eksekusi prompt counter | PROMPT 4/10 — NORMAL; active Parent package `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` is IN_PROGRESS. |
 | Current workspace | PARENT EKSEKUSI! — executing one live READY cross-repository Parent package. |
 | Active package | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — IN_PROGRESS after v2 preflight; Parent governance → JE reset → LOGOS reset → conditional JE issue closure → exact-SHA validation. |
 | Previous package | BRAIN-GLOBAL-EXECUTION-LANES-001 — SUPERSEDED; do not execute. |
 | Parent live baseline | `main` `2eabb749b8ce1cec80c046de8e6fec6de74df431`; tree pending final status commit verification; 156 entries; `truncated=false`. Parent governance commits `7309b4c4a071536558423e9fb97ff4e51064395c` + `4bb2d49895a1ded8cf57e1d4fa06224b0a766d77`; compare to READY snapshot shows exactly 22 allowlisted paths. |
-| JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Current Code recovery COMPLETED, Build App NONE, hardware PAUSED. |
+| JE live baseline | `main` `1c2fc118cb1d74d054ed3cb787c47eecb67cab72`; tree `b156137252d8929e63c8fa6e034e568eb86e1ff7`; 342 entries; `truncated=false`. Current Code/Build App slots NONE/NONE; Docs Validation SUCCESS; Source Validation IN_PROGRESS on exact SHA. |
 | LOGOS live baseline | `main` `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`; 279 entries; `truncated=false`. Current Code Full regression COMPLETED; Build App task 003 DRAFT; no APK/artifact. |
 | Child reset outcome | Both Children must finish with CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE; completed history retained; drafts/duplicate Parent mirrors SUPERSEDED. No Child-local executor may run this Parent package. |
 | External stale triggers | 17 JE Build App issue triggers (#33,#35–#44,#46–#51) verified open and old; zero LOGOS open issues; zero queued/in-progress Actions runs in either Child. Parent package authorizes conditional closure as NOT_PLANNED after live recheck. |
-| Migration scope | 76 paths: 70 ordinary MODIFY + 6 dynamic PERSISTENCE_MERGE (Parent 20+2, JE 25+2, LOGOS 25+2), plus 17 conditional JE issue closures. Parent 20/20 complete; JE/LOGOS not yet changed. |
+| Migration scope | 76 paths: 70 ordinary MODIFY + 6 dynamic PERSISTENCE_MERGE (Parent 20+2, JE 25+2, LOGOS 25+2), plus 17 conditional JE issue closures. Parent 20/20 and JE 25/25 ordinary paths complete; LOGOS pending. |
 | Access model | Parent Diskusi: global Child-Diskusi equivalent. Parent Eksekusi: global Child Code Full equivalent for exact READY package paths; never runs/triggers App builds or creates/verifies APK/AAB. Child Build App stays Child-local with task-scoped WRITE_OBJECTIVE/WRITE_SCOPE repairs only. |
 | Parent persistence | This current Diskusi chat still saves to its bounded state/status until revised policy adoption. Target Parent Diskusi role has full cross-repo READ/WRITE for discussion work. Parent Eksekusi uses the READY package for Code Full implementation and never runs App builds. |
-| Next action | JE reset/adoption using its exact 25 ordinary paths plus two dynamic metadata merges; then LOGOS reset/adoption; then re-fetch/conditionally close 17 stale JE trigger issues; run exact-SHA task checker/tests and Documentation Validation. No App builds. |
+| Next action | Verify terminal JE Source Validation on exact SHA `1c2fc118cb1d74d054ed3cb787c47eecb67cab72`; then reset LOGOS task slots/policies/checkers/workflow and validate exact SHA; conditionally close the 17 stale JE trigger issues only after fresh per-issue rechecks. No App builds. |
 
 
 ## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
@@ -89,3 +89,10 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 - Parent recursive tree: 156 entries; `truncated=false`. All 20 ordinary target files read back. Documentation and Layout Validation run `47202946477` / job `144599266668` on exact final governance commit `4bb2d49895a1ded8cf57e1d4fa06224b0a766d77` — terminal SUCCESS.
 - DEC-BRAIN-019 adopted. Parent Eksekusi does not run/trigger Child App builds; Child Build App remains Child-local and repair-capable only under task WRITE_OBJECTIVE/WRITE_SCOPE. Parent Diskusi counter remains PROMPT 7/10; Parent Eksekusi remains PROMPT 3/10.
 - Overall package remains IN_PROGRESS; next phase is JE reset/adoption. No Child path, task slot, workflow, issue, App build, release or physical operation has yet been modified/performed.
+
+## Parent Eksekusi — JE phase — PROMPT 4/10
+
+- JE reset/adoption committed and read back on exact final SHA `1c2fc118cb1d74d054ed3cb787c47eecb67cab72`; changed path set exactly 25 ordinary JE allowlist paths plus the two dynamic metadata paths. JE tree has 342 entries and is complete.
+- JE Documentation Validation SUCCESS: run `47206061569`, job `144610422193`, 49 Python tests, 137 Markdown files, no broken local links/fragments. JE Validation Only run `47206061744` / job `144610422395` remains IN_PROGRESS at Flutter setup; do not assert Source Validation success yet.
+- JE CODE_WORK_PACKAGE and BUILD_APP_TASK are NONE/NONE with exact NONE placeholders. Parent Eksekusi does not run/trigger an App build. No APK/release/physical operation performed; JE hardware/product remains PAUSED — WAITING_FOR_HARDWARE.
+- Parent Eksekusi counter PROMPT 4/10; Parent Diskusi counter remains PROMPT 7/10. Overall global reset package remains IN_PROGRESS; LOGOS is next.
