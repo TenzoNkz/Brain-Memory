@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — retire Child-local execution packages; Parent-only update queue |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 6/10 — owner expands Parent Diskusi to global Child-Diskusi equivalence and Parent Eksekusi to global Code Full equivalence, with Child-owned App builds. |
-| Parent live base | Current Parent `main` HEAD `bc45a1e2c32feebe634805a2a4d2e6c36a23adff`; tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5`; 156 entries; `truncated=false`. |
+| Session status | PROMPT 7/10 — owner reports recurring READY-to-SAFE-STOP failures across Parent and Child; diagnose and repair package preflight, authority conflicts, task schema and workflow contracts. |
+| Parent live base | READY snapshot Parent `main` HEAD `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`; root tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8`; 156 entries; `truncated=false`. The next Diskusi persistence commit touches only the two dynamic metadata paths and is expected drift. |
 | Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
-| Active Parent package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — READY_FOR_PARENT_EKSEKUSI; amended with Parent global Diskusi and Code Full authority; Child Build App remains Child-local. |
+| Active Parent package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — READY_FOR_PARENT_EKSEKUSI; v2 preflight/base reconciliation + global Parent Diskusi/Code Full + Child-owned Build App task-scoped write contract. |
 | Package status | Previous `BRAIN-GLOBAL-EXECUTION-LANES-001` is SUPERSEDED. New package is the sole Parent execution authority; all three Child roles retain full Read/Write by role across registered repositories. |
-| Affected repositories reviewed | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
-| Parent Diskusi counter | PROMPT 6/10 — NORMAL. |
-| Parent Eksekusi counter/state | PROMPT 1/10 — NORMAL; separate conversation and independent counter. The previous preflight stop is superseded by the new owner-directed package; reload before execution. |
+| Affected repositories reviewed | Parent `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f` / tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries; all recursive trees `truncated=false`. |
+| Parent Diskusi counter | PROMPT 7/10 — NORMAL. |
+| Parent Eksekusi counter/state | PROMPT 2/10 — SAFE STOP in its separate conversation; previous blockers are addressed by this amendment. Preserve its counter and reload the amended READY package. |
 | Current-chat persistence | Until the amended Parent policy/starter is adopted by Parent Eksekusi, this conversation still persists only its bounded save-state and matching status snapshot. The target operating model grants Parent Diskusi full cross-repository READ/WRITE capability for discussion-owned work, without a folder deny-list; role purpose remains discussion/planning. |
-| Next action | Parent Eksekusi reloads all live heads/blobs, adopts the amended global Parent Diskusi/Code Full model, resets Child Code task slots and retires stale Child packages; Child App-build execution remains with the corresponding Child Build App lane. |
+| Next action | Parent Eksekusi reloads all three live heads/trees and exact allowlist; auto-reconciles metadata-only drift; adopts the amended Parent/Child role contract; resets Child task slots, updates task checkers/workflows and closes verified stale JE triggers. It must not run or trigger an App build. |
 
 
 ### Parent Diskusi — Child execution-package reset audit — 2026-12-04 — PROMPT 5/10
@@ -72,11 +72,11 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Value |
 |---|---|
-| Status | READY_FOR_PARENT_EKSEKUSI — owner instruction 2026-12-04; supersedes the blocked and duplicated Child-local execution-package model. |
+| Status | READY_FOR_PARENT_EKSEKUSI — owner instruction 2026-12-04; v2 amendment resolves the current base-drift and Build App authority blockers. |
 | Parent task ID | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 |
 | Repositories | Parent `TenzoNkz/Brain-Memory`; JE X FYZ `TenzoNkz/JEXFYZ-App`; LOGOS S10 `TenzoNkz/Logos-S10-App`. |
-| Current main bases | Parent `bc45a1e2c32feebe634805a2a4d2e6c36a23adff` / tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2f7f5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries. All trees complete (`truncated=false`). |
-| File scope | 76 MODIFY paths: Parent 22, JE 27, LOGOS 27. No ADD/MOVE/DELETE. |
+| READY snapshot bases | Parent `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f` / root tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries. Every recursive tree is complete (`truncated=false`). Parent HEAD is a provenance snapshot, not a lock; see §10 metadata-drift protocol. |
+| File scope | 76 paths: 70 ordinary MODIFY paths (Parent 20, JE 25, LOGOS 25) plus 6 `PERSISTENCE_MERGE` paths (two per repo). No ADD/MOVE/DELETE. The six persistence paths use dynamic SHA refresh. |
 | External issue cleanup | Close the 17 stale JE Build App trigger issues listed in §6 as `not_planned` after re-fetching them and confirming no active/queued/in-progress Actions run. Do not delete issues or rewrite their bodies. |
 | Previous package | `BRAIN-GLOBAL-EXECUTION-LANES-001` is SUPERSEDED. Child-local execution packets and mirrored Parent task copies are removed from active dispatch; this package is the sole active cross-repository execution authority. |
 
@@ -104,22 +104,22 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 ### 2. Resolve Parent authority and starter conflict first
 
 - This package supersedes `BRAIN-GLOBAL-EXECUTION-LANES-001`; do not consume its older status or copied Child task state.
-- The previous Parent Eksekusi preflight stopped because its starter said Build App was repository read-only, conflicting with the latest owner direction. The owner expressly confirmed repository-wide READ/WRITE capability for Diskusi, Code Full and Build App across any of the three registered repositories when assigned by Parent.
-- Update Parent policy/operating/rules/starters to state full Read/Write by role. Role/task objective decides relevant work; no universal read-only or blanket folder deny-list exists.
-- Use pointer-only replacement starters exactly as saved under `### Owner request — pointer-only transfer prompts — 2026-12-04 — PROMPT 3/10` in this Parent checkpoint. Do not copy policy, product specifications, execution instructions or long role definitions into starters.
-- Preserve separate Parent Diskusi/Eksekusi conversations and three distinct Child role conversations. This Parent package is executed only in Parent Eksekusi.
+- Previous Parent Eksekusi preflight stopped for (1) package HEAD/blob drift caused solely by per-answer Parent metadata commits and (2) a stale Parent starter that incorrectly made Child Build App read-only. The latest owner decisions resolve both conflicts: Parent Eksekusi is global Code Full and never runs App builds; Child Build App remains the sole App-build executor and may perform only task-scoped repairs.
+- Parent Diskusi is global Child-Diskusi equivalent with full cross-repository READ/WRITE and no folder deny-list; it remains discussion/research/planning. Parent Eksekusi is global Child Code Full equivalent with full cross-repository READ/WRITE for the READY Parent objective, without duplicate Child Code Full approval.
+- Parent Eksekusi may run source-level validation, tests, analyzers, formatter-check and documentation checks, but MUST NOT run Flutter/Gradle/Android build commands, dispatch/re-run Child Build App workflows, or create/verify APK/AAB artifacts.
+- Child Build App remains Child-local and is not globally read-only. Its own READY BUILD_APP_TASK may permit bounded repair writes by exact WRITE_OBJECTIVE and WRITE_SCOPE. This does not grant Parent Eksekusi build authority. Preserve the Parent two-chat and Child three-chat topology.
 - Parent Eksekusi must reload this live READY package and all repository heads/blobs. Replace its old BLOCKED active checkpoint with IN_PROGRESS only after preflight passes; preserve the actual independent Parent Eksekusi counter.
 
 ### 3. Parent — TenzoNkz/Brain-Memory
 
-- Base `main` `bc45a1e2c32feebe634805a2a4d2e6c36a23adff`; tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5`.
+- READY snapshot `main` `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`; root tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8`. This is a provenance snapshot, not a strict HEAD lock; apply §10 before writing.
 - Adopt global role access and record DEC-BRAIN-019 in the decision log.
 - Retire `BRAIN-GLOBAL-EXECUTION-LANES-001` as SUPERSEDED by this task. Preserve old content as historical; it must not remain the active READY task.
 - Update Master Policy, Operating Model, Chat Rules, AGENTS, manifest, architecture/shared standards, project adoption records, registry indexes, synchronization and memory handover.
 - Replace Parent transfer starters with the exact pointer-only draft already saved in this Parent checkpoint. Parent Eksekusi starter must no longer contain Child Build App read-only wording.
 - Parent `CHAT_TRANSFER.md`: update only the active Parent Eksekusi checkpoint/handoff outside the bounded Diskusi Save-State. Never change content inside `PARENT_DISKUSI_STATE_START/END`.
-- Parent `00_WORK_STATUS.md`: update Parent Eksekusi state and active package. Preserve Parent Diskusi PROMPT 5/10 and the independent Parent Eksekusi counter.
-- Exact Parent allowlist — 22 MODIFY:
+- Parent `00_WORK_STATUS.md`: update Parent Eksekusi state and active package. Preserve Parent Diskusi PROMPT 7/10 and independent Parent Eksekusi PROMPT 2/10.
+- Exact Parent allowlist — 22 paths (20 MODIFY + 2 dynamic PERSISTENCE_MERGE):
 | Path | Live base blob SHA | Operation |
 |---|---|---|
 | `AGENTS.md` | `b7ded660441409c66a568cc4c103aba7c42ebc45` | MODIFY |
@@ -142,8 +142,8 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 | `brain/operations/SYNC_PROTOCOL.md` | `4a4bb8e5a7efd5462e623fb22126ec9595d6af3a` | MODIFY |
 | `brain/registries/bugs/SHARED_BUG_REGISTER.md` | `67aa1ec552d0f504118027af10b2706189301e50` | MODIFY |
 | `brain/registries/discoveries/FINDINGS_LOG.md` | `d146a159c869bee734bfd3278c4993453ce67039` | MODIFY |
-| `brain/operations/CHAT_TRANSFER.md` | `8277d58004eb2529d23ab4005d725081ece641b3` | MODIFY |
-| `brain/operations/00_WORK_STATUS.md` | `f6cda6ac6245bf87d0774b43da54ac7df6498c95` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — active execution checkpoint only; preserve bounded Diskusi state |
+| `brain/operations/00_WORK_STATUS.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — own counter/status only; preserve the other Parent counter |
 
 ### 4. JE X FYZ — TenzoNkz/JEXFYZ-App
 
@@ -153,7 +153,7 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 - The 17 old Build App trigger issues are listed in §6. They are historical trigger artifacts, not current task authorization.
 - Do not create or dispatch any JE Build App task. Preserve JE product, Firmware, BLE/P1, OTA and hardware hold.
 - JE task checker returns early for `BUILD_APP_TASK = NONE`; verify tests and Documentation Validation pass with pointer-only starters. Historical task content must not be parsed as active package.
-- Exact JE allowlist — 27 MODIFY:
+- Exact JE allowlist — 27 paths (25 MODIFY + 2 dynamic PERSISTENCE_MERGE):
 | Path | Live base blob SHA | Operation |
 |---|---|---|
 | `AGENTS.md` | `1579b8fdc9b4d6b87dad0b9d0fa1bc8e94368a28` | MODIFY |
@@ -163,8 +163,8 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 | `brain/policy/OPERATING_MODEL.md` | `7448eec685c3a89791fde9e3f11775620535a10a` | MODIFY |
 | `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `005a894550290683b6facc3fff22ef2c8ea3106d` | MODIFY |
 | `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `61d43947ca5024c5b5fc6e8e96d05f07fc0bbc71` | MODIFY |
-| `brain/operations/CHAT_TRANSFER.md` | `d782d7fe170de8274852a18b28cd435f6a1f960b` | MODIFY |
-| `brain/operations/00_WORK_STATUS.md` | `dff685775ea77bc7ed3f4582632da0a3668cb5ca` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — active marker region only; preserve history |
+| `brain/operations/00_WORK_STATUS.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — current status only; preserve other counters |
 | `brain/memory/HANDOVER.md` | `1d4d87e41c1291f5f3c6b3c3f887d0c9b8dfb0b2` | MODIFY |
 | `brain/memory/MEMORY_INDEX.md` | `b9cb47784afb58f0642ee57a0e041574d229a312` | MODIFY |
 | `brain/memory/CHANGELOG.md` | `5e03742cbac57aea956b625dd47f32069ce31c14` | MODIFY |
@@ -194,7 +194,7 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 - Update `app-validation.yml` so no old task can dispatch while both slots are NONE; future tasks must validate the canonical Build App packet and exact source-validation provenance. This reset commit must not trigger an old Build App task because both current slots are NONE.
 - Update `HANDOVER.md`, `PROJECT_STATE.md` and append a new current-state snapshot to `APP_BUILD_REPORT.md`: no Child Code or Build App task active; no APK/artifact verified; task 003 SUPERSEDED; prior Source Validation remains historical evidence and is not a build.
 - Preserve simulator-only App behavior, Flutter identity and LOGOS electrical/thermal/hydraulic, Firmware and physical safety invariants. Do not run an App build in this reset package.
-- Exact LOGOS allowlist — 27 MODIFY:
+- Exact LOGOS allowlist — 27 paths (25 MODIFY + 2 dynamic PERSISTENCE_MERGE):
 | Path | Live base blob SHA | Operation |
 |---|---|---|
 | `AGENTS.md` | `e51904cadc820722f466ba4eacef40c65e623d90` | MODIFY |
@@ -204,8 +204,8 @@ The owner instructs Parent to forcibly retire all old Child-local execution pack
 | `brain/policy/OPERATING_MODEL.md` | `5f800b93e4e985f24d18ef95371fc9c56ef01244` | MODIFY |
 | `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `04c0e43239c2f0c40cbb0bbe338aedb296f091b5` | MODIFY |
 | `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `526953ec44a700bcec4dd9d82bd75179f6448696` | MODIFY |
-| `brain/operations/CHAT_TRANSFER.md` | `c542908284e1bff511814fe82a85a1cecd813997` | MODIFY |
-| `brain/operations/00_WORK_STATUS.md` | `56bc29ad3d0aafa6f7501dfec61e8619f83f3ccb` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — active marker region only; preserve history |
+| `brain/operations/00_WORK_STATUS.md` | `DYNAMIC_REFETCH_EACH_WRITE` | PERSISTENCE_MERGE — current status only; preserve other counters |
 | `brain/memory/HANDOVER.md` | `63f8f10aef40874e99cad85182de5d697b46f62b` | MODIFY |
 | `brain/memory/MEMORY_INDEX.md` | `b2ab41b38c40732973e3da91d7922d925b01f59f` | MODIFY |
 | `brain/memory/CHANGELOG.md` | `b450601b4d50ae9124f23642ce861f0512467edd` | MODIFY |
@@ -2471,6 +2471,66 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 
 **Package status:** `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` remains `READY_FOR_PARENT_EKSEKUSI`, amended with the Parent role authority above. Its existing 22 Parent + 27 JE + 27 LOGOS path allowlists already contain the policy, starter, manifest, architecture, decision, checkpoint and status files needed to adopt this amendment. Parent Eksekusi must re-fetch live HEADs/blobs before writing and retain the Child Build App boundary exactly as stated here.
 
+
+
+### Owner-requested recovery amendment — eliminate READY-to-SAFE-STOP loops — 2026-12-04 — PROMPT 7/10
+
+**Disposition:** Keep `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` as the sole active work order. It remains `READY_FOR_PARENT_EKSEKUSI`. This amendment supersedes earlier conflicting starter and package clauses. No Child execution has started.
+
+#### 9. Canonical Parent/Child role authority
+
+1. **Parent Diskusi! = global Child Diskusi.** Full repository READ/WRITE across Brain-Memory and every registered Child, with no repository or folder deny-list. Its function remains discussion, research, inspection, requirements, design, planning and decisions. It may maintain any repository records/files needed for that discussion objective; it is not the Code Full implementation conversation.
+2. **Parent Eksekusi! = global Child Code Full.** Full repository READ/WRITE across all named repos and paths needed by its READY objective. It may implement App/Firmware source, tests, documentation, scripts, configuration and workflow definitions when included in the Parent work order. No duplicate Child Diskusi or Code Full approval, task slot or local package is required for the exact Parent-authorized paths.
+3. **Parent Eksekusi is not Build App.** It may run source-level validation, tests, analyzers, formatter-check and documentation/workflow-contract validation that do not perform an Android App build. It MUST NOT run/trigger/re-run Child Build App workflows, execute Flutter Android/Gradle build commands, create/package APK/AAB, or claim App build/QC/artifact results.
+4. **Build App remains Child-local.** After a Parent Code Full closeout that requires App build/QC, the Child repository owns its own `BUILD_APP_TASK`, Build App conversation, build workflow trigger and artifact evidence. Parent Eksekusi may prepare/update the exact Child task packet as part of an authorized code closeout, but stops before dispatching the build workflow. This current reset creates no new Build App task; both Child slots end at NONE.
+5. **Child roles are not folder permission walls.** Child Diskusi and Child Code Full retain their role purposes and full repository access. Child Build App also has full repository read and task-scoped write for the repair objective in its own Child `BUILD_APP_TASK`. Remove active blanket read-only statements. A task with `WRITE_SCOPE: NONE` is run-only; that is a task choice, not a permanent role restriction.
+
+#### 10. Preflight and stale-base reconciliation — mandatory for Parent and Child execution
+
+- A package recorded base HEAD/tree and ordinary target blob SHAs are review/provenance snapshots, not locks and not proof that main must remain static.
+- Before work, fetch actual live branch HEAD and complete recursive tree; require `truncated=false`. Re-fetch every allowlisted target file and record live blob SHA.
+- Compare READY-base to live HEAD and enumerate every intervening changed path. HEAD drift alone is never a blocker. The six persistence files marked `PERSISTENCE_MERGE` are expected to change during per-answer checkpoint saves; refresh their live blobs and merge the relevant active section without overwriting the other conversation, counters or historical records.
+- This Parent preflight found base `bc45a1e2c32feebe634805a2a4d2e6c36a23adff` four commits behind live `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`. Git comparison identified only `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md` changed. Both are authorized persistence paths. This is a safe metadata-only rebase, not a blocker.
+- The 70 ordinary path/blob entries across Parent, JE and LOGOS match their current live recursive trees. Only the six persistence files are dynamic. Correct LOGOS base SHA: `7378f5b91797d0da6ea5fd9478d50b2f7f5b8d`; the former package value was a typo and is not a valid commit.
+- If a non-persistence allowlisted path changed since READY, inspect the intervening diff and current file. Refresh/reconcile the blob and continue when task intent, acceptance, dependencies and invariants are unchanged. Stop only for a real content conflict that cannot be merged safely, a missing/deleted target, changed requirement/safety invariant, or unavailable required dependency. Do not stop merely because a SHA differs.
+- Changes outside the write allowlist are not a blocker when unrelated and not overwritten. Inspect them only if they affect a named dependency, caller, acceptance criterion, safety invariant or required evidence. Never write an unlisted path.
+- Immediately before each write, fetch latest HEAD and exact target blob; merge with current content and use expected-HEAD lease. If HEAD moves, restart the short diff/reconcile cycle. Never force-push or overwrite a newer commit.
+- The six persistence entries are `DYNAMIC_REFETCH_EACH_WRITE` / `PERSISTENCE_MERGE`: Parent `CHAT_TRANSFER.md` active execution checkpoint only outside Parent Diskusi markers; Child `CHAT_TRANSFER.md` active marker region only; each `00_WORK_STATUS.md` current snapshot only while preserving the other conversation counters.
+
+#### 11. One Build App write contract for both Child repositories
+
+Replace `REPAIR_ALLOWLIST` as the primary authorization field with one consistent task schema:
+- `WRITE_OBJECTIVE:` exact evidence-backed reason for a permitted build-blocking repair, or `NONE — no file repair authorized`.
+- `WRITE_SCOPE:` `NONE` or semicolon-separated exact path/operation entries, for example `MODIFY app/lib/example.dart; ADD app/test/example_test.dart`. No directory wildcard, inferred path or unlisted file.
+- `MAX_REPAIR_CYCLES:` zero when `WRITE_SCOPE=NONE`; otherwise 1–3, default 3.
+- `REPAIR_RETRY_ENABLED:` `NO` while READY; may become `YES` only after the same task is IN_PROGRESS and a real failing-step log justifies another attempt.
+- `REPAIR_COMMIT_MARKER:` exact task-specific commit subject marker used by the workflow to identify/count repair commits.
+
+A non-empty `WRITE_SCOPE` permits only minimum changes needed to fix the failure evidenced in the current Build App run. It is not feature authority. The Child Build App executor may commit only exact listed paths/operations with the required marker; the workflow must verify the full diff from the task source base, reject unmarked App/build changes, reject paths outside scope, count marked repair commits and enforce the cap. Then rerun required checks/build and preserve exact evidence. If `WRITE_SCOPE=NONE`, the task is run-only and grants no file writes or retries; the role itself is not globally read-only.
+
+Keep Firmware, signing/secrets, production publishing, permission escalation, physical/device/serial/GPIO/flashing, dependencies/lockfiles and other high-impact actions excluded unless separately owner-authorized and gated. Update both Child templates, task-slot checkers/tests, Build App starters, operating models, manifests, AGENTS, master/chat policy and App-build workflow contracts to use the same fields. Remove duplicated/contradictory `REPAIR_ALLOWLIST` parsing and old blanket read-only rules.
+
+For JE, update `.github/workflows/jexfyz-app-debug-build.yml` to support task-marked repair-push validation only when the same Child Build App task is IN_PROGRESS and retries are enabled. Ordinary Parent/Code commits or unmarked App pushes must never launch an Android build. Keep the owner-authored initial issue/workflow-dispatch guard. For LOGOS, update `.github/workflows/app-validation.yml` to parse WRITE_OBJECTIVE/WRITE_SCOPE and enforce exact changed-path/cycle validation for marked Child Build App repairs. Parent Eksekusi may edit these workflow definitions and contract tests as Code Full work, but MUST NOT dispatch either workflow or run an App build. Both Child slots remain NONE during this reset.
+
+#### 12. Deterministic blocker reporting and READY gate
+
+- Authority precedence: latest explicit owner instruction/decision -> current Parent canonical policy and READY package -> current Child product/technical/safety evidence -> compatible local policy -> starters and historical records. Preserve real product/safety invariants; an outdated role sentence cannot override the owner-approved package.
+- Preflight checks package completeness, repository identity, tree completeness, role authority, task scope, live target paths, dependencies, invariants and required evidence. If all pass, mark IN_PROGRESS and execute; do not demand another owner message or duplicate Child Code Full approval.
+- A preflight rejection must include `BLOCKER_ID`, severity, exact observed value, source file/commit, conflicting rule, why it materially blocks this objective, exact minimum remediation and resolver (Parent Diskusi, Parent Eksekusi or owner).
+- Categorize findings as `EXPECTED_METADATA_DRIFT` (auto-reconcile), `COMPATIBLE_DRIFT` (refresh and continue), `TRUE_CONFLICT` (stop with a concrete remediation), or `SAFETY/AUTHORIZATION_GATE` (stop and identify the required authorization/safety evidence). Never emit a generic SAFE STOP or claim no permission without structured evidence.
+- Do not label a package BLOCKED for an already-resolved contradiction. Update stale starter/policy text as part of the authorized work order, then rerun the checker against the canonical contract.
+
+#### 13. Execution sequence and acceptance additions
+
+1. Parent governance and Parent starters first; Parent Diskusi is global Diskusi, Parent Eksekusi is global Code Full, and Child Build App is expressly Child-only.
+2. JE and LOGOS: reconcile active policy, operating model, chat rules, manifests, starter prompts, templates, checker/tests, status, active checkpoints and workflow contracts. Remove stale contradictions. Child Code Full tasks are not duplicated for Parent-authorized work.
+3. Clear both Child task slots in each repo to NONE as previously required; retain completed evidence/history and supersede retired mirrors/task 003. No Child Build App task is opened for this reset.
+4. Re-fetch and conditionally close the 17 JE legacy Build App triggers only after exact live issue revalidation and confirmation that no current task/run exists. Preserve issue history.
+5. Run repository checker/unit tests, workflow contract tests, documentation/link/inventory validation and Source Validation where relevant. Parent Eksekusi MUST NOT run either Child Build App workflow or any Android APK/AAB build.
+6. Verify all 76 paths (70 MODIFY + six PERSISTENCE_MERGE) against exact live diffs; read back each changed blob; confirm full recursive trees and record separate commits and exact-SHA validation evidence.
+7. Close only when each repo has one consistent canonical role/preflight/build contract, both Child slots are NONE, stale triggers are safely closed or individually explained, tests/docs pass and exact read-back is complete. If a genuine blocker remains, retain PARTIALLY_BLOCKED and record the structured blocker; do not claim full adoption.
+
+**No Child paths, task slots, issues, workflows or builds have been changed by Parent Diskusi.** This is a READY package amendment only.
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
