@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | HANDOFF READY — owner requested move to separate Parent Eksekusi!; exact starter and execution order verified from live main. |
+| Session status | HANDOFF READY — owner explicitly delegates the remediation work to the separate Parent Eksekusi! conversation; use the active READY package below. |
 | Parent live base | main commit 51c09e3b23d81fcf687cd87ed68a26a65158d49f; tree 6c1a8702be8d59837302237d2aff3b858c0167d0; 156 entries; truncated=false. |
 | Canonical load | Required Parent policy, manifest, operations, memory index, architecture standard, transfer starters and relevant global registries inspected from this live base. |
 | Active Parent package | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 remains READY_FOR_PARENT_EKSEKUSI and unchanged. BRAIN-GLOBAL-EXECUTION-LANES-001 is OWNER-APPROVED / QUEUED, not yet active READY. |
 | Package status | Existing LOGOS closeout retained. BRAIN-GLOBAL-EXECUTION-LANES-001 is OWNER-APPROVED / QUEUED_AFTER_BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001; exact execution package is recorded below. |
 | Affected repositories reviewed | Brain-Memory Parent, JE X FYZ and LOGOS S10. JE and LOGOS were read-only inspected from live main with complete recursive trees; no Child files were modified. |
-| Parent Diskusi counter | PROMPT 7/10 — NORMAL. |
+| Parent Diskusi counter | PROMPT 8/10 — WARNING. |
 | Parent Eksekusi counter/state | UNCHANGED — separate conversation and independent state; this Diskusi message does not increment or overwrite it. Its current counter is not inferred here. |
 | Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
-| Next action | Owner opens a NEW/EXISTING separate Parent Eksekusi! conversation and pastes the complete starter from `brain/operations/CHAT_TRANSFER_PROMPTS.md` (section 2; current blob `61cfba3b93afe52d6fe8d2087c1dea60241410d2`). First consume `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` only. After COMPLETED or explicitly BLOCKED, re-fetch all three repositories and activate `BRAIN-GLOBAL-EXECUTION-LANES-001`. Do not start LOGOS Child Build App before the global migration updates its task contract. |
+| Next action | In the existing separate Parent Eksekusi! conversation, continue from live `main` and execute `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` within its exact Parent/LOGOS allowlists. Do not treat this as a direct cross-chat dispatch; owner must paste the directive there. After COMPLETED or explicitly BLOCKED, reload all three repositories and only then activate queued `BRAIN-GLOBAL-EXECUTION-LANES-001`. |
 
 
 ### LOGOS complaint intake — live repository audit — 2026-12-03 — PROMPT 2/10
@@ -1476,6 +1476,17 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 - Affected Child scope: none is yet declared by a new technical request. Both Child current status/checkpoint/task-slot records were inspected; role-specific implementation source and deeper requirements/evidence folders were not opened because no Child implementation scope is active. No Child path was modified.
 - Write boundary: only this marked Parent Diskusi region and `brain/operations/00_WORK_STATUS.md` may be changed by this conversation. No source, policy, prompt, ordinary documentation, workflow, test or Child file was changed.
 - Next action: continue research/planning when the owner defines the next bounded subject; if it names a Child, reload that Child's role-specific requirements, evidence and source paths from its then-live main before preparing a package.
+
+## Parent Diskusi — delegation to Parent Eksekusi — 2026-12-03 — PROMPT 8/10
+
+- Owner instruction: “Tolong disuruh perbaiki dari sub Eksekusi!” The remediation is to be handled by the separate Parent Eksekusi! conversation, not implemented from Parent Diskusi.
+- Active first package remains `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` — `READY_FOR_PARENT_EKSEKUSI`. It is the exact-scope administrative reconciliation/closeout package for LOGOS, including mandatory Parent checkpoint/status persistence and the ten explicitly allowlisted LOGOS administrative paths. It does not authorize changing the original LOGOS Code Full source allowlist.
+- The next owner message to paste into the separate Parent Eksekusi! conversation is:
+
+  > Continue from the live Parent Brain-Memory `main` checkpoint. Execute the active READY package `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` now, strictly within its exact Parent and LOGOS path allowlists and recorded acceptance criteria. Re-fetch and verify every base SHA before writing; serialize commits; run the required final exact-SHA Documentation Validation; commit and read back all required records. Do not widen the original LOGOS Code Full implementation allowlist, do not dispatch Build App or claim an APK, and do not begin the queued global migration concurrently. Mark the package COMPLETED only with verified evidence, otherwise record the precise BLOCKED reason. After that, reload Parent, JE and LOGOS live state before activating `BRAIN-GLOBAL-EXECUTION-LANES-001`.
+- Parent Diskusi cannot send a message directly into a different conversation. This is a prepared handoff directive for the owner to paste there; no Child repository or workflow was changed or executed here.
+- Parent Diskusi counter: PROMPT 8/10 — WARNING. Parent Eksekusi has its own independent counter; it is not inferred or modified by this message.
+
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
