@@ -4,18 +4,25 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Diskusi PROMPT 2: owner confirmed full repository READ/WRITE for all three Child commands according to distinct role responsibilities. The revised cross-repository package is READY_FOR_PARENT_EKSEKUSI. |
-| Parent Diskusi prompt counter | PROMPT 2/10 — NORMAL. |
+| Session status | Parent Diskusi PROMPT 3: owner requests concise pointer-only transfer prompts. Exact replacement content for eight starters across Parent, JE and LOGOS is attached to the READY package. |
+| Parent Diskusi prompt counter | PROMPT 3/10 — NORMAL. |
 | Parent Eksekusi prompt counter | PROMPT 1/10 — BLOCKED historical preflight state; independent counter unchanged. Latest owner directive resolves the access-model conflict; Parent Eksekusi can resume after live reload. |
 | Current workspace | PARENT DISKUSI! — cross-repository research/planning; separate from PARENT EKSEKUSI!. |
-| Active package | BRAIN-GLOBAL-EXECUTION-LANES-001 — READY_FOR_PARENT_EKSEKUSI, owner-confirmed full Read/Write by role across Parent, JE X FYZ and LOGOS S10. |
+| Active package | BRAIN-GLOBAL-EXECUTION-LANES-001 — READY_FOR_PARENT_EKSEKUSI; includes full Read/Write by role and pointer-only refresh of all three transfer-prompt files. |
 | Parent live baseline before this metadata update | `main` `8b8e9acdf4abf69c34bc13bf7529133c3512cc8e`; tree `a25e6909cb84e91fe364c7dbb18391304d39dc43`; 156 entries; `truncated=false`. |
 | JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Code Full task COMPLETED; Build App NONE; hardware PAUSED. |
 | LOGOS live baseline | `main` `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`; 279 entries; `truncated=false`. Code Full regression COMPLETED; task 003 DRAFT; no verified APK/artifact. |
 | Migration scope | 76 MODIFY paths: 22 Parent, 27 JE and 27 LOGOS. Five JE paths once marked ADD already exist on current main; all target blobs refreshed. No ADD/MOVE/DELETE. |
 | Access model | All three roles have full READ/WRITE capability across any of the three registered repos when assigned by the Parent task. Build App may write role-relevant build repairs; no universal Read Only, repository exclusion or fixed folder-denial policy. Role/task/objective and high-impact safety gates remain. |
 | Parent write boundary | Parent Diskusi persists only within its bounded Save-State and current status snapshot. Parent Eksekusi consumes the READY package and performs cross-repository implementation. |
-| Next action | Parent Eksekusi reloads all three current heads/blobs, changes its own active checkpoint to IN_PROGRESS, then executes the exact 76-path migration. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance pass, then allow automatic Debug APK/QC/artifact validation. |
+| Next action | Parent Eksekusi reloads all three current heads/blobs, changes its own active checkpoint to IN_PROGRESS, executes the exact 76-path migration and replaces all three transfer-prompt files. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance pass, then allow automatic Debug APK/QC/artifact validation. |
+
+## Parent Diskusi — pointer-only transfer prompt refresh — PROMPT 3/10
+
+- Owner request: all eight starters across Parent, JE and LOGOS become concise canonical-file/folder pointers with no duplicated policy, project or execution explanations.
+- Exact replacement content is stored in the active `BRAIN-GLOBAL-EXECUTION-LANES-001` package.
+- All three prompt docs are already among the 76 authorized MODIFY paths. No additional path is added.
+- Parent Eksekusi verifies all three replacement files after commit. No Child file is modified by this Diskusi.
 
 ## Parent Diskusi — owner correction and READY package — PROMPT 2/10
 
