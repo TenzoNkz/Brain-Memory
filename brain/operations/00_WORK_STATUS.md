@@ -4,14 +4,14 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | ACTIVE — global three-lane repository policy proposal prepared; no cross-repository policy migration executed. |
-| Parent Diskusi prompt counter | PROMPT 5/10 — NORMAL. |
+| Session status | OWNER APPROVED — global Child execution-lane migration queued behind the active LOGOS administrative closeout; no policy migration executed yet. |
+| Parent Diskusi prompt counter | PROMPT 6/10 — NORMAL. |
 | Parent Eksekusi counter/state | Unchanged by this Diskusi update; independent counter not inferred or modified. |
-| Parent live load reviewed | `517e8d1f0ee4064d17a9e6195da68c1856beac95`; tree `563be1229b9eb1c63aac15b4483b1afbee56dc42`; 156 entries, truncated=false. |
-| Work status | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 remains READY_FOR_PARENT_EKSEKUSI. BRAIN-GLOBAL-EXECUTION-LANES-001 is a proposal queued behind that package, not yet execution-ready. |
+| Parent live load reviewed | `2ae23cc44e7a57fb127fc816818e5702e3eb7983`; tree `5e5bc5cf0bffd1b37d47d7cda373a36c83f23f9b`; 156 entries, truncated=false. |
+| Work status | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 remains READY_FOR_PARENT_EKSEKUSI. BRAIN-GLOBAL-EXECUTION-LANES-001 is OWNER-APPROVED / QUEUED, not active READY. |
 | Workspace | PARENT DISKUSI! — dedicated planning subchat; separate from Parent Eksekusi!. |
 | Legacy Parent prompt counter (historical; unrelated to this subchat) | PROMPT 6/10 — NORMAL |
-| Current task | BRAIN-GLOBAL-EXECUTION-LANES-001 — propose one common Child role model with durable repo-memory recovery; owner confirmation pending. |
+| Current task | BRAIN-GLOBAL-EXECUTION-LANES-001 — owner-approved global Child role/memory/workflow migration; waiting for preceding LOGOS closeout. |
 | Prior Parent execution checkpoint commit (historical) | `8d8c3d2d26979cc4df27e8dc767b58f0be313f` — final execution closeout with exact post-validation and inventory evidence. |
 | Parent migration frozen base | `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`; 156 entries; `truncated=false`. |
 | Parent policy content pin | `47e81101bd4cf36f2fea623f709749d60a3d09f1`; Parent now uses two dedicated conversations and Child Build App remains strictly repository read-only. |
@@ -24,10 +24,10 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 | LOGOS Build App history | Build App has NOT RUN by owner direction. No APK or artifact is claimed. BUILD_APP_TASK remains READY for later dedicated Child Build App execution at exact source SHA `8971e6c0da2e45de11ea2b11769c8547a776c83e`. |
 | LOGOS task slots | `CODE_WORK_PACKAGE = NONE`; `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-APP-DEBUG-BUILD-001`, exact source SHA `8971e6c0da2e45de11ea2b11769c8547a776c83e`; Build App is strictly read-only and not yet run. |
 | Parent write boundary | This Parent Eksekusi migration changed exactly the 13 paths allowlisted by BRAIN-PARENT-TWO-SUBCHAT-001 in Brain-Memory. No Child path changed. |
-| Latest discussion memory | DEC-BRAIN-015 Parent topology remains adopted. New global Child execution-lane redesign is only a proposal; no Parent or Child policy adoption has occurred. |
-| Latest Parent topology decision | Parent keeps two dedicated Diskusi/Eksekusi chats. Proposed common Child model: Diskusi memory/packet only; Code Full task implementation; Build App Flutter workflow plus bounded code repair. |
+| Latest discussion memory | DEC-BRAIN-015 Parent topology remains adopted. DEC-BRAIN-016 is prepared for the approved three-lane Child model; not yet adopted until Parent Eksekusi migration closes. |
+| Latest Parent topology decision | Owner approved common Child model: full read for all roles; Diskusi memory/task packet only; Code Full task-scoped repo implementation; Build App Flutter Actions plus task-scoped App repair. Parent remains Diskusi/Eksekusi. |
 | Physical/production operation | NONE — no App build, production signing, GitHub Release, Firmware compile/flash, serial/device/GPIO, load energization or physical test. |
-| Next action | Owner reviews/accepts the proposed safeguards. After the existing READY LOGOS closeout is completed or explicitly blocked, Parent Eksekusi can consume one cross-repository migration package. Parent Eksekusi counter/state remains unchanged. |
+| Next action | Parent Eksekusi first consumes BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001. After COMPLETED/BLOCKED, refresh all Child SHAs and activate BRAIN-GLOBAL-EXECUTION-LANES-001. Parent Eksekusi counter/state remains unchanged. |
 
 
 
@@ -114,3 +114,13 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 - Current READY `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` is unchanged. Do not overlap it with the global policy migration; migrate Parent, JE and LOGOS only after it is completed or explicitly blocked.
 - No policy, starter, workflow, source, Child task slot or permission has been changed. No Build App workflow executed.
 - Parent discussion save: transfer checkpoint commit `620fba5471065ba5152274bdfc78c6e27b62a164`.
+
+## Owner-approved global Child execution lanes — 2026-12-03
+
+- `BRAIN-GLOBAL-EXECUTION-LANES-001` is OWNER-APPROVED / QUEUED_AFTER_BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001. The complete package, Parent/JE/LOGOS exact path lists and observed base blob SHAs are in the bounded Parent Diskusi section of `CHAT_TRANSFER.md`.
+- Accepted model: full-repository read for all three Child roles; Diskusi writes discussion decisions/task packets/memory only; Code Full performs approved task-scoped repository implementation; Build App runs the Flutter GitHub Actions pipeline and performs task-scoped App/build/test/config/workflow repairs with a finite retry budget.
+- Build App default mode is non-publishing Debug APK. JE's existing `jexfyz-app-build-trigger.yml` remains a signed production release workflow and must not be repurposed; migration proposes a separate debug build workflow. LOGOS `app-validation.yml` gains guarded repair-push retry behavior. Signing/release/production/physical operations remain separately authorized.
+- Memory rule: persist every substantive reply and milestone to canonical GitHub checkpoint/status/evidence, commit and exact-read-back before claiming saved. Recover new chats from live main/checkpoint/Actions, not transcript memory.
+- Queue: current Parent package `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` stays READY and must close or be explicitly blocked first. LOGOS Build App must not start until the global migration updates its task to the new repair-capable contract. JE current live Source Validation failure needs separate Code Full recovery before a new Build App task.
+- No Child or Parent policy, starter, task slot, workflow or source was changed in this Diskusi turn. No GitHub Actions workflow was run. Parent Eksekusi counter/state remains unchanged.
+- Parent checkpoint migration package commit: `2ae23cc44e7a57fb127fc816818e5702e3eb7983`.
