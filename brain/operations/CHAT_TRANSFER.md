@@ -46,19 +46,29 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 |
+| Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — re-scope required |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 4 — owner requested full restoration of the three-lane workflow. The existing global package is re-confirmed READY_FOR_PARENT_EKSEKUSI with explicit command-routing and automatic dependent Build App changes. Parent Eksekusi must replace stale read-only starter clauses first, then execute the exact Parent/JE/LOGOS allowlists. |
-| Parent live base | `main` HEAD before this metadata update `be2213d0198967bce06f0033c24e9c17eab20b57`; tree `8784e58ff29f05af0b7da3db176bcc963a4b4d27`, 156 entries, `truncated=false`. Only the two permitted Parent metadata paths are changed by this Diskusi save. |
-| Canonical load | Rechecked Parent starters/policy/operating model/decision log/adoption matrix and current active checkpoint; both Child role policies, starters, manifests, templates/checkers, Build App workflows, task slots, exact-HEAD CI and issue state; complete recursive trees are untruncated. |
-| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — OWNER-RECONFIRMED / READY_FOR_PARENT_EKSEKUSI under DEC-BRAIN-017 plus the owner-directed DEC-BRAIN-018 amendment below. The previous safe-stop conflict is resolved by the latest owner instruction; the Parent Eksekusi starter and legacy operating clauses are explicitly included in the package allowlist for correction before Child writes. |
-| Package status | DEC-BRAIN-017 is the controlling owner decision for bounded Build App repairs. The owner now explicitly directs sequential Code Full → automatic App build/QC/artifact verification and commands accepted in their matching Child chats. The prior Parent Eksekusi BLOCKED checkpoint must be advanced to IN_PROGRESS after it reads this updated mandate and corrects its starter/operating rules. |
-| Affected repositories reviewed | Parent `d0ad8299b20414c66aacb399a252a1108501fe94` / tree `44b25601850151162b871a483f44718186c22804` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries; all `truncated=false`. |
-| Parent Diskusi counter | PROMPT 4/10 — NORMAL. |
-| Parent Eksekusi counter/state | PROMPT 1/10 — NORMAL; separate conversation is ready to resume the same package from this explicit owner resolution. Its counter is independent and remains unchanged. |
-| Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
-| Next action | Parent Eksekusi consumes the updated READY package: correct Parent starter/policy; standardize command routing and task-state messages; implement auto Build App trigger from the linked READY task + exact Source Validation pass; align JE/LOGOS templates/checkers/workflows/memory; validate and read back all allowlisted files; then run LOGOS task 003 through the automated Debug APK/QC/artifact loop. Preserve JE hardware hold and all high-risk operation gates. |
+| Session status | PROMPT 1/10 — initial live load completed. The owner's latest instruction keeps Child Build App strictly repository read-only and prohibits changing Child role boundaries in this Diskusi. The inherited repair-capable package is therefore BLOCKED / DRAFT — NOT READY. |
+| Parent live base | Before this metadata save, Parent `main` HEAD `5e27cc88226d7bd2ed8f47a64d55ce85dafc1e57`; tree `edb9d7ca98a804196f0d55b6ac40fafdcdc95a04`, 156 entries, `truncated=false`. |
+| Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
+| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — BLOCKED / DRAFT — NOT READY. Its prior Child role/repair provisions cannot be executed under the latest owner instruction. |
+| Package status | DEC-BRAIN-017/018 and several Parent/Child active records still describe bounded Build App repairs (`REPAIR_ALLOWLIST`, retry cycles), while the current owner instruction preserves strict repository read-only Build App. This conflict is not resolved by changing Child role boundaries here. The previous Parent Eksekusi safe-stop remains valid. |
+| Affected repositories reviewed | Parent `5e27cc88226d7bd2ed8f47a64d55ce85dafc1e57` / tree `edb9d7ca98a804196f0d55b6ac40fafdcdc95a04` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
+| Parent Diskusi counter | PROMPT 1/10 — NORMAL. |
+| Parent Eksekusi counter/state | PROMPT 1/10 — BLOCKED; separate conversation, independent counter; unchanged by this Diskusi. |
+| Write boundary | Only this bounded state region and the matching Parent `brain/operations/00_WORK_STATUS.md` interaction snapshot. No other Parent path and no Child path is writable. |
+| Next action | Re-scope the global package to preserve Child Build App as strictly read-only. Keep JE `BUILD_APP_TASK = NONE`, LOGOS task 003 DRAFT, and all Child role boundaries unchanged. Re-fetch exact current baselines and task/evidence records before classifying any replacement package READY. |
 
+### Parent Diskusi initial live load — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-04 — PROMPT 1/10
+
+- Owner instruction: Child `Eksekusi Build App!` remains strictly repository read-only. It may run the already-authorized checks/build/QC/artifact verification for its matching task, but must not create, edit, delete, move, format-in-place or commit repository files. File defects remain outside this lane. This Diskusi will not alter Child role boundaries.
+- The previously persisted DEC-BRAIN-017/018 model and the old `BRAIN-GLOBAL-EXECUTION-LANES-001` package include bounded Build App file repairs and retry cycles. Parent `MASTER_POLICY.md`, `OPERATING_MODEL.md`, `CHAT_RULES.md`, transfer starters and Child governance records are not fully consistent with the latest instruction. Treat the old package as BLOCKED / DRAFT — NOT READY; do not infer an override or consume it.
+- Parent live baseline: `main` `5e27cc88226d7bd2ed8f47a64d55ce85dafc1e57`, tree `edb9d7ca98a804196f0d55b6ac40fafdcdc95a04`, 156 entries, `truncated=false`.
+- JE X FYZ live baseline: `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`, 342 entries, `truncated=false`. Active state inspected: Code Full recovery task COMPLETED; `BUILD_APP_TASK = NONE`; product/hardware remains `PAUSED — WAITING_FOR_HARDWARE`. Seventeen historical Build App trigger issues remain recorded as open and were not changed or re-triggered.
+- LOGOS S10 live baseline: `main` `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`, 279 entries, `truncated=false`. Code Full regression is COMPLETED; `LOGOS-APP-DEBUG-BUILD-003` remains DRAFT and not dispatchable. The prior Android Validation record was skip-only for ordinary push; no Debug APK, checksum or artifact is evidenced.
+- Parent Eksekusi active checkpoint was read: its separate conversation remains PROMPT 1/10 — BLOCKED from the 2026-12-04 safe-stop. Preserve that counter/state; this message does not advance it.
+- No Child file, workflow, task slot, issue or Actions run was modified or triggered. No APK/build, signing/release, Firmware flash, device/serial/GPIO or physical operation was performed.
+- Re-scope condition: any replacement package must preserve the Child Build App read-only boundary and must not authorize repair writes, repair retries or edits to Child role definitions in this Diskusi. The existing child tasks remain unchanged.
 
 ### Owner-directed restoration — sequential self-running Child lanes — 2026-12-04 — PROMPT 4/10
 
@@ -1680,7 +1690,9 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 - No JE Build App task is created because its slot is NONE and the owner-deferred project has no current build objective. Completed tasks are preserved.
 - Parent Eksekusi had a preflight BLOCKED record because its copied package listed incomplete allowlists. Diskusi package now explicitly adds Parent SHARED_BUG_REGISTER/FINDINGS_LOG; JE brain/memory/PROJECT_STATE.md; LOGOS brain/memory/PROJECT_STATE.md, evidence/app/APP_BUILD_REPORT.md and .github/workflows/app-validation.yml. JE debug-build workflow is explicitly ADD. Execution copy must be replaced from this amended single package and preflight rerun.
 - Parent Eksekusi counter/state remains independently PROMPT 2/10 — NORMAL / preflight BLOCKED. Parent Diskusi counter advances to 5/10. No Child file/task/workflow/issue/Actions/build was changed by this Diskusi update.
-<!-- PARENT_DISKUSI_STATE_END -->
+
+
+
 
 
 
