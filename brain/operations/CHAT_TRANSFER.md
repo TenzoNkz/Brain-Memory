@@ -101,7 +101,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 ### 1. Owner-approved access and role contract
 
-All three Child commands — `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!` — have full-repository READ and WRITE capability in their registered Child repository. No command is globally READ ONLY. No role is denied write access merely because a file is under `app/**`, `firmware/**`, `docs/**`, `tests/**`, `.github/**` or another repository directory. Every role may read the complete repository, including source, tests, configuration, dependencies, workflows, evidence and docs.
+All three Child commands — `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!` — have full-repository READ and WRITE capability across any of the three currently registered repositories whenever the Parent task assigns that repository to their role. No command is globally READ ONLY, and no registered repository is excluded by default. No role is denied write access merely because a file is under `app/**`, `firmware/**`, `docs/**`, `tests/**`, `.github/**` or another repository directory. Every role may read the complete assigned repository, including source, tests, configuration, dependencies, workflows, evidence and docs.
 
 Permissions are role-based, not a blanket invitation to perform unrelated work. The role objective, active task, acceptance and safety contract decide what change is appropriate. There is no universal folder deny-list. The exact path tables below authorize this one Parent migration; they do not narrow the standing repository access of the three Child roles.
 
