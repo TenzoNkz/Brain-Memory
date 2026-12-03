@@ -2712,6 +2712,15 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 - No Child repository, task slot, workflow or issue has been modified yet. Current phase: Parent governance first; then JE reset/adoption; then LOGOS reset/adoption; then issue closure; then exact-SHA tests, Docs validation, full diff and read-back.
 - Counters: Parent Eksekusi PROMPT 3/10 — NORMAL. Preserve Parent Diskusi PROMPT 7/10 unchanged.
 - Next: commit/read-back this Parent active checkpoint and matching status; then implement Parent governance within the 20 ordinary Parent paths, retaining exact package allowlist and all three repository histories.
+
+## Parent Eksekusi phase closeout — Parent governance — BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — 2026-12-04 — PROMPT 3/10
+
+- Parent governance phase: COMPLETED on two serialized commits, within the 20 ordinary Parent allowlisted paths. Commit `7309b4c4a071536558423e9fb97ff4e51064395c` changed 16 policy/navigation/decision/standard/adoption paths; commit `4bb2d49895a1ded8cf57e1d4fa06224b0a766d77` changed the remaining four memory/sync/bug/finding paths. No unlisted Parent path changed.
+- Adopted DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi equivalent for discussion-owned cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full for exact READY paths and source-level checks, but never runs/triggers Child App builds; Child Build App remains Child-local and task-scoped through WRITE_OBJECTIVE/WRITE_SCOPE.
+- Parent exact diff from READY snapshot `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f` is exactly 22 authorized paths: 20 ordinary MODIFY plus the two dynamic PERSISTENCE_MERGE paths `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`. Recursive tree `fefd344ae0c6e41656b3cd0f45f0bf601db6c0b6`: 156 entries, `truncated=false`.
+- Exact read-back verified all 20 ordinary Parent blobs. Parent Documentation and Layout Validation: SUCCESS, run `47202946477`, job `144599266668`, exact commit `4bb2d49895a1ded8cf57e1d4fa06224b0a766d77`; every workflow step SUCCESS.
+- Parent metadata before this closeout: `CHAT_TRANSFER.md` blob `89460c95dbc6bbd9e111a9dc609411b447087f12`; `00_WORK_STATUS.md` blob `2bd39639cbb816f5c206d51e5e788b75beabcbb2`. This note is a dynamic merge; preserve the bounded Parent Diskusi state byte-for-byte and preserve PROMPT 7/10.
+- Current overall package remains IN_PROGRESS. Next dependency: JE repository reset/adoption, then LOGOS reset/adoption, then conditional JE stale issue closures, then exact-SHA validation and cross-repository closeout. No Child paths/issues/workflows/builds have yet been modified.
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
