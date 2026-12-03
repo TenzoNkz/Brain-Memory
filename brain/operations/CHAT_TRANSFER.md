@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | CURRENT INTERACTION COMPLETED — owner correction accepted; unified Parent-led cross-repository operating-model package is READY_FOR_PARENT_EKSEKUSI. JE recovery prerequisite is already complete. No Child repo was modified in this Diskusi turn. |
-| Parent live base | `main` pre-write HEAD `7e6508e5d0186f217443964746d0f16f8dd5e92e`; tree `2bc506e771cd069e766082181e8cdcda49eff6de`; 156 entries; `truncated=false`. |
+| Session status | CURRENT INTERACTION COMPLETED — amended one global Parent package with exact missing Parent/JE/LOGOS paths and a goal-preserving task reset plan. Parent Eksekusi must rerun preflight against the amended package. No Child repo was modified in Diskusi. |
+| Parent live base | `main` pre-write HEAD `bca3e982ebec6d1cd46bc3ec9c1de3f5eb163e68`; tree remains 156 entries, `truncated=false`. |
 | Canonical load | Required Parent authority, manifest, operations, memory index, architecture standard, transfer starters and global registries read from live main. Both registered Child live trees and relevant role/task evidence inspected. |
 | Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — READY_FOR_PARENT_EKSEKUSI, revised for the owner-approved shared-team model across Parent, JE and LOGOS. LOGOS closeout and JE Source Validation recovery are both COMPLETED. |
 | Package status | READY_FOR_PARENT_EKSEKUSI — one Parent mandate covers the three registered repositories; no duplicate Child task-slot/approval is required for named Parent-directed work. Parent Eksekusi must refresh all live SHAs before executing the consolidated migration. |
 | Affected repositories reviewed | Brain-Memory Parent, JE X FYZ and LOGOS S10; all live main recursive trees complete and untruncated. |
-| Parent Diskusi counter | PROMPT 4/10 — NORMAL (new dedicated conversation; prior PROMPT 8/10 remains historical). |
+| Parent Diskusi counter | PROMPT 5/10 — NORMAL (new dedicated conversation; prior PROMPT 8/10 remains historical). |
 | Parent Eksekusi counter/state | PROMPT 4/10 — NORMAL; `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` COMPLETED; independent counter preserved unchanged. |
 | Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
-| Next action | Paste the revised BRAIN-GLOBAL-EXECUTION-LANES-001 handoff into the separate Parent Eksekusi! chat. It covers Parent + JE + LOGOS together; do not create separate owner approval rounds per Child. After migration, Parent directly manages authorized non-publishing App/build work. |
+| Next action | Continue in the existing Parent Eksekusi! chat: load this amended package from the bounded markers, replace the stale 11-path copy, refresh live SHAs and rerun preflight. Do not write until the exact allowlists pass. |
 
 
 ### LOGOS complaint intake — live repository audit — 2026-12-03 — PROMPT 2/10
@@ -181,6 +181,8 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | `brain/memory/HANDOVER.md` | `27d3d7f240abcb2b2a66fac5828fe5f16e26123d` | MODIFY |
 | `brain/memory/MEMORY_INDEX.md` | `4b41c9b32c4819754c70175bca4113142fe8adae` | MODIFY |
 | `brain/operations/SYNC_PROTOCOL.md` | `3ca453b998b63fa24343e07eb71ad45db6ea49d8` | MODIFY |
+| `brain/registries/bugs/SHARED_BUG_REGISTER.md` | `2a6b4f59625c6b911d8ba6d4faa3de5d3884337b` | MODIFY |
+| `brain/registries/discoveries/FINDINGS_LOG.md` | `4d28eb397b2660de0898e13bbffac25d5065e5b7` | MODIFY |
 
 #### JE X FYZ allowlist — MODIFY only unless marked ADD
 
@@ -212,6 +214,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | `scripts/check_task_slots.py` | NOT PRESENT AT BASE | ADD |
 | `tests/repository/test_check_task_slots.py` | NOT PRESENT AT BASE | ADD |
 | `.github/workflows/jexfyz-app-debug-build.yml` | NOT PRESENT AT BASE | ADD |
+| `brain/memory/PROJECT_STATE.md` | `ec305e20628c630df0cf563bf94980a905874842` | MODIFY |
 
 #### LOGOS S10 allowlist — MODIFY only
 
@@ -241,6 +244,26 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | `tests/repository/README.md` | `72e26a81f11a7fd7e1546a266ae4a43cc8869fef` | MODIFY |
 | `.github/workflows/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
 | `docs/templates/README.md` | `b6da0f06132a3024aa59df2a1934f95e8f7aebb3` | MODIFY |
+| `brain/memory/PROJECT_STATE.md` | `aa98e465df3d321256fea8ef4d590831efb71f5c` | MODIFY |
+| `evidence/app/APP_BUILD_REPORT.md` | `431faae440cf7e77c84e7254801574bbcae49345` | MODIFY |
+| `.github/workflows/app-validation.yml` | `ee54bc043f029b89a7eb606825e5f65440e75c0c` | MODIFY |
+
+#### Exact package authorization amendment — resolves Parent Eksekusi preflight BLOCKED
+
+- The prior Parent Eksekusi preflight checkpoint remains preserved as a historical blocker record. Its older copied package contains incomplete Child path allowlists and is not the active authorization source. This Diskusi package is the current source of exact repository/path/operation authorization after this amendment.
+- Parent paths: retain every row in the Parent governance/adoption allowlist, including MASTER_POLICY, OPERATING_MODEL, CHAT_RULES, architecture standard, DECISION_LOG, shared standards, adoption matrix/project profiles, SYNC_PROTOCOL, HANDOVER, MEMORY_INDEX and CHANGELOG. The SHARED_BUG_REGISTER and FINDINGS_LOG paths are explicitly added above. Parent metadata paths remain mandatory; Parent Eksekusi may edit only its own active checkpoint region and the status snapshot. Parent Diskusi markers remain protected.
+- JE paths: all listed MODIFY and ADD paths in the JE allowlist are explicit. The only new workflow ADD is `.github/workflows/jexfyz-app-debug-build.yml`, a non-publishing Debug APK workflow; do not change JE production signing/release workflow. `brain/memory/PROJECT_STATE.md` is explicitly included.
+- LOGOS paths: all listed MODIFY paths in the LOGOS allowlist are explicit. Additional paths `.github/workflows/app-validation.yml`, `brain/memory/PROJECT_STATE.md` and `evidence/app/APP_BUILD_REPORT.md` are explicitly included above. The current Build App task packet is embedded in `brain/operations/CHAT_TRANSFER.md`; do not create a parallel ledger.
+- At Parent Eksekusi restart, fetch the latest main heads and every target blob. Existing table SHAs are planning references; update the execution checkpoint with exact live blob SHAs before writing. Verify every target exists and the declared ADD/MODIFY operation is correct. If a required path is outside these lists, stay BLOCKED and amend this same package before touching it.
+- Exact allowlist purpose includes policy/operating model/rules, starters/manifests, role/task templates, task-slot checkers/tests, skill source/mirror, designated non-publishing Build App workflow, task/status/checkpoint/handover/project-state, shared bug/finding registries and adoption evidence. No App/Firmware product implementation source is included in the governance migration.
+- Parent Eksekusi must replace its copied 11-path package with this amended Diskusi package and rerun preflight. It may mark its execution READY only after all paths/operations and preconditions pass; its own blocked history and prompt counter remain unchanged until resumed.
+
+#### Goal-preserving task replacement rules
+
+- Old task IDs are never reused. Set the old active task to SUPERSEDED/CANCELLED and record its old ID, reason, replacement ID, preserved objective, changed execution contract and exact replacement commit.
+- Replacement IDs are new and monotonic. For the present LOGOS case: `LOGOS-APP-DEBUG-BUILD-002` becomes SUPERSEDED; `LOGOS-APP-DEBUG-BUILD-003` replaces it for the same Debug APK/QC/artifact-verification objective.
+- Retire old aliases/commands from current dispatch tables and starters; keep historical strings only with RETIRED/SUPERSEDED annotation. A command must resolve to exactly one current task, otherwise stop without guessing.
+- A replacement is READY only after its task-slot checker validates the packet, workflow contract tests pass, all required fields/paths are present, source SHA/tree and Source Validation evidence match, and no duplicate READY task exists. Parent-authorized global work does not require a duplicate Child approval.
 
 #### Repository-specific workflow requirements
 
@@ -248,12 +271,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - **LOGOS S10:** modify `.github/workflows/app-validation.yml` to support guarded repair-push retries for the active IN_PROGRESS BUILD_APP_TASK. Keep initial owner-trigger guard, exact source ancestry, build-only permissions and debug-only artifact flow. Do not weaken the existing locked dependency, formatter, analyzer, test, inventory or artifact checks. Extend `scripts/check_task_slots.py` and repository tests to require repair fields and validate that only explicitly allowed App/build paths can be changed by Build App.
 - **Both Children:** canonical `.agents/skills/github-actions-triage/SKILL.md` and `.github/skills/...` mirror must remain byte-identical; update starter and manifest loading to cover full repository access and role-specific repair/task scope.
 
-#### Preserved existing tasks and sequencing
+#### Preserved existing tasks, reset and sequencing
 
-1. First complete or explicitly BLOCK the already READY Parent package `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001`; do not change its original Code Full implementation allowlist or mix this migration into it.
-2. That closeout may publish `LOGOS-APP-DEBUG-BUILD-002` as READY, but the owner must NOT start the LOGOS Build App conversation until this global migration has been adopted and that exact BUILD_APP_TASK is upgraded to the new repair-capable fields/permissions. Refresh every changed LOGOS base path after the closeout.
-3. JE remains source/build NOT authorized by this policy package. The current Parent status records a newer Source Validation failure on live JE HEAD (`46823609144`); reconcile that source/test issue in a separate Code Full task before any Debug Build task is started. Do not rewrite JE source or claim validation success in this migration.
-4. Existing Child task slots, completed source work, firmware/hardware holds and independent chat counters must be preserved. Do not automatically trigger Actions, create owner issues, build APKs or run release workflows during migration.
+1. `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` is COMPLETED and remains immutable history. JE source recovery is also COMPLETED with exact-SHA Source Validation SUCCESS; do not recreate or rerun either task.
+2. Inventory active task slots, embedded checkpoint packets, task templates/checkers, active owner-trigger issues and workflow triggers in Parent, JE and LOGOS. Classify each using live GitHub state as COMPLETED, IN_PROGRESS, READY_VALID, READY_BUT_BROKEN, BLOCKED, DUPLICATE, STALE/SUPERSEDED or DRAFT.
+3. Preserve COMPLETED tasks and all failure/success evidence. Resume valid IN_PROGRESS work in its original execution context. Never cancel a running Actions job or repeat an external trigger blindly.
+4. Retire broken, stale, contradictory, duplicate or non-executable tasks from active dispatch using SUPERSEDED/CANCELLED, explicit reason and REPLACED_BY. Create a fresh ID only when the original goal is still required. Preserve the original objective and acceptance; repair only execution mechanics, scope metadata, workflow/trigger, dependencies, source/tree pins and recovery rules. Do not physically erase Git history or useful task records.
+5. Retire obsolete command aliases from active starters and task slots only. Keep historical command strings labelled RETIRED/SUPERSEDED for traceability. Close obsolete trigger issues only after confirming they are not running; link the replacement task. A missing task slot is not itself a defect and must not be filled with invented work.
+6. Current audit: JE source-recovery task COMPLETED; JE `HOME-STATUS-ANIMATION-001` COMPLETED; JE Code/Build slots NONE. LOGOS `LOGOS-APP-REGRESSION-001` COMPLETED; `LOGOS-APP-DEBUG-BUILD-001` and `LOGOS-FLUTTER-REBUILD-001` already SUPERSEDED; `LOGOS-APP-DEBUG-BUILD-002` READY but held under the legacy read-only contract and stale Documentation Validation=PENDING status. Replace only the latter with `LOGOS-APP-DEBUG-BUILD-003`, preserving the same non-publishing Android Debug APK, QC, checksum and artifact round-trip goal while updating the repair-capable contract. Do not create a JE Build App task; its slot is NONE and no current JE build objective exists.
+7. `LOGOS-APP-DEBUG-BUILD-003` uses live source/tree ancestry after revalidation. Initial candidate: source `ab8001c671ded5eca19cdf696878d79b0cd891ca`, tree `9297f4b9fa82ad1d6c239c50c7a0406f791c10f3`, Source Validation `47058826393` / `144088908336` SUCCESS (15/15). Repair allowlist covers only task-relevant App source/tests, Android build configuration and non-publishing App validation/debug-build workflow. Default maximum: 3 repair cycles. Dependencies/lockfiles, new packages, secrets, permission escalation, release/signing, Firmware and physical operations remain excluded. Do not set READY or trigger before checker/workflow tests and exact provenance pass.
+8. Do not create task-trigger issues, dispatch Actions, build APKs or run release/physical workflows until the replacement task and workflow contracts pass exact-path review and tests.
 
 #### Acceptance and stop conditions
 
@@ -1555,6 +1582,15 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 **Parent Eksekusi action:** consume this single READY cross-repository package; re-fetch current main/tree/blobs; execute all named repositories under this one mandate; commit and validate each repo; then read back and close the shared finding. Do not ask the owner to approve the same work separately in JE and LOGOS.
 
 
+
+### Owner request — goal-preserving task reset and allowlist amendment — 2026-12-03 — PROMPT 5/10
+
+- Owner requested that broken/non-executable tasks be removed from active dispatch and recreated with the same original purpose. Removal means SUPERSEDED/CANCELLED plus REPLACED_BY lineage; never erase Git history, completed records or CI evidence.
+- Audit: Parent LOGOS closeout COMPLETED; the global-lanes package remains the sole Parent work order. JE source-recovery and HOME-STATUS-ANIMATION tasks COMPLETED; JE Code/Build slots NONE. LOGOS regression Code Full COMPLETED; LOGOS Build App 002 READY but held under legacy read-only rules and stale Documentation Validation=PENDING; LOGOS Build App 001 and app-absent rebuild tasks already SUPERSEDED.
+- Proposed exact replacement: LOGOS-APP-DEBUG-BUILD-002 → SUPERSEDED; create LOGOS-APP-DEBUG-BUILD-003 for the same non-publishing Android Debug APK + QC + checksum/artifact round-trip objective, now with bounded repair fields (maximum 3 cycles). Do not set READY or trigger until workflow/checker and exact source provenance pass.
+- No JE Build App task is created because its slot is NONE and the owner-deferred project has no current build objective. Completed tasks are preserved.
+- Parent Eksekusi had a preflight BLOCKED record because its copied package listed incomplete allowlists. Diskusi package now explicitly adds Parent SHARED_BUG_REGISTER/FINDINGS_LOG; JE brain/memory/PROJECT_STATE.md; LOGOS brain/memory/PROJECT_STATE.md, evidence/app/APP_BUILD_REPORT.md and .github/workflows/app-validation.yml. JE debug-build workflow is explicitly ADD. Execution copy must be replaced from this amended single package and preflight rerun.
+- Parent Eksekusi counter/state remains independently PROMPT 2/10 — NORMAL / preflight BLOCKED. Parent Diskusi counter advances to 5/10. No Child file/task/workflow/issue/Actions/build was changed by this Diskusi update.
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
