@@ -223,3 +223,8 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 
 - Recovery commit `60a9a438d692cc666d304452a5e435eb956d9723` changes only `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`; Parent Diskusi region unchanged; tree 156 entries, `truncated=false`; both blobs read back exactly.
 - Parent Documentation/Layout Validation SUCCESS — run `47135363310`, job `144355870418`, exact commit `60a9a438d692cc666d304452a5e435eb956d9723`; every job step passed. This is Parent metadata validation only, not Child migration evidence.
+
+
+### Final recovery persistence validation — verified 2026-12-03
+
+- Final recovery HEAD: `e9f39b89deac207e9b4d249e25eb07b0d4a6ecbd`; Parent Documentation/Layout Validation SUCCESS — run `47135592330`, job `144356688143`, exact SHA; all six steps passed. Final recursive tree: 156 entries, `truncated=false`. Exact Parent metadata blobs: CHAT_TRANSFER `b3a33f5b49e3aba3166de187e3b7952d71f51e65`; 00_WORK_STATUS `06bb52172bc2f057e7c06b10551719f97fe28a42`.
