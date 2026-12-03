@@ -46,18 +46,230 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — role-access correction; READY package prepared |
+| Discussion ID | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — retire Child-local execution packages; Parent-only update queue |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 3/10 — owner requests pointer-only transfer prompts; exact replacement text for eight starters is attached to the READY cross-repository package. |
-| Parent live base | Before this metadata save, Parent `main` HEAD `76ad3dbbb1ef7ac6033349300b4bce9e04a9a830`; tree `7965d4fb1501dcda56692fa44adab6939dc483d8`, 156 entries, `truncated=false`. |
+| Session status | PROMPT 5/10 — owner requests forced retirement of old Child-local execution packages so the new cross-repository update is executed only by Parent Eksekusi. |
+| Parent live base | Current Parent `main` HEAD `bc45a1e2c32feebe634805a2a4d2e6c36a23adff`; tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5`; 156 entries; `truncated=false`. |
 | Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
-| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — READY_FOR_PARENT_EKSEKUSI; includes role-access correction and pointer-only replacement of all three transfer-prompt files. |
-| Package status | Owner clarified that all three Child lanes may read/write according to role; blanket read-only and folder-level permission denials are superseded. DEC-BRAIN-019 adoption is included in the READY package. Task and action-safety gates remain. |
+| Active Parent package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — READY_FOR_PARENT_EKSEKUSI; clears Child-local task slots, supersedes stale task packets, closes old JE trigger issues and executes the current governance/prompt update centrally. |
+| Package status | Previous `BRAIN-GLOBAL-EXECUTION-LANES-001` is SUPERSEDED. New package is the sole Parent execution authority; all three Child roles retain full Read/Write by role across registered repositories. |
 | Affected repositories reviewed | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
-| Parent Diskusi counter | PROMPT 3/10 — NORMAL. |
-| Parent Eksekusi counter/state | PROMPT 1/10 — BLOCKED; separate conversation, independent counter; unchanged by this Diskusi. |
+| Parent Diskusi counter | PROMPT 5/10 — NORMAL. |
+| Parent Eksekusi counter/state | PROMPT 1/10 — NORMAL; separate conversation and independent counter. The previous preflight stop is superseded by the new owner-directed package; reload before execution. |
 | Write boundary | This Parent Diskusi conversation may write only this bounded state region and matching current status snapshot. This is a conversation-role boundary, not a repository-wide restriction on Child Diskusi, Code Full or Build App; the separate Parent Eksekusi package authorizes the listed cross-repository paths. |
-| Next action | Parent Eksekusi reloads all three live heads/blobs, updates its active checkpoint, executes the 76-path package and replaces all three transfer-prompt files with the exact contents below. |
+| Next action | Parent Eksekusi reloads all live heads/blobs, resets both Child task queues to NONE, retires old Child mirrors, closes the 17 obsolete JE issues and completes the 76-path migration; no Child executor is dispatched. |
+
+
+### Parent Diskusi — Child execution-package reset audit — 2026-12-04 — PROMPT 5/10
+
+- JE X FYZ current CODE_WORK_PACKAGE is COMPLETED (recovery), BUILD_APP_TASK is NONE; preserve completed recovery as history but clear the current Code slot to NONE. Hardware remains PAUSED — WAITING_FOR_HARDWARE.
+- LOGOS S10 current CODE_WORK_PACKAGE is COMPLETED (LOGOS-APP-REGRESSION-001), BUILD_APP_TASK is DRAFT (LOGOS-APP-DEBUG-BUILD-003). Clear both slots to NONE; mark task 003 SUPERSEDED. The older APP_BUILD_REPORT current table still names task 002 as READY.
+- Both Child active checkpoints contain an IN_PROGRESS mirror of BRAIN-GLOBAL-EXECUTION-LANES-001; mark both copies SUPERSEDED because Parent is sole owner of the global task.
+- JE has 17 open Build App trigger issues (#33,#35–#44,#46–#51); all match the old trigger marker. LOGOS has zero open issues. Actions audit found zero queued/in-progress runs in either Child. New Parent package authorizes conditional closure of those 17 JE issues as NOT_PLANNED while preserving bodies and history.
+- Audit only; no Child file, issue or Actions run was changed. No CI evidence or completed task history was deleted.
+- Child baselines: JE e25ef170015df2d9e6986fa21df2d9ffcec2537c / 342 entries; LOGOS 7378f5b91797d0da6ea5fd9478d50b2f7f5b8d / 279 entries; both recursive trees complete.
+## BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — PARENT-ONLY UPDATE QUEUE — READY_FOR_PARENT_EKSEKUSI
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — owner instruction 2026-12-04; supersedes the blocked and duplicated Child-local execution-package model. |
+| Parent task ID | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 |
+| Repositories | Parent `TenzoNkz/Brain-Memory`; JE X FYZ `TenzoNkz/JEXFYZ-App`; LOGOS S10 `TenzoNkz/Logos-S10-App`. |
+| Current main bases | Parent `bc45a1e2c32feebe634805a2a4d2e6c36a23adff` / tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2f7f5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries. All trees complete (`truncated=false`). |
+| File scope | 76 MODIFY paths: Parent 22, JE 27, LOGOS 27. No ADD/MOVE/DELETE. |
+| External issue cleanup | Close the 17 stale JE Build App trigger issues listed in §6 as `not_planned` after re-fetching them and confirming no active/queued/in-progress Actions run. Do not delete issues or rewrite their bodies. |
+| Previous package | `BRAIN-GLOBAL-EXECUTION-LANES-001` is SUPERSEDED. Child-local execution packets and mirrored Parent task copies are removed from active dispatch; this package is the sole active cross-repository execution authority. |
+
+### 1. Owner instruction and exact reset outcome
+
+The owner instructs Parent to forcibly retire all old Child-local execution packages because they came from earlier Diskusi and must not compete with the new Parent update package. Parent Eksekusi is the only executor for this cross-repository update.
+
+**Required final task-slot state in BOTH Children:**
+
+| Repository | CODE_WORK_PACKAGE | BUILD_APP_TASK |
+|---|---|---|
+| JE X FYZ | NONE — Child-local dispatch disabled during Parent migration | NONE — no Child Build App task |
+| LOGOS S10 | NONE — Child-local dispatch disabled during Parent migration | NONE — task 003 retired; no Child Build App task |
+
+- Replace every current Child task slot that is READY, DRAFT or IN_PROGRESS with `NONE`. No Child Code Full or Build App task may remain READY or IN_PROGRESS for this Parent migration.
+- Mark the Child-local copies of `BRAIN-GLOBAL-EXECUTION-LANES-001`, currently IN_PROGRESS, as `SUPERSEDED — Parent-owned work order; do not dispatch from this Child checkpoint`.
+- JE's completed `JE-SOURCE-VALIDATION-LOG-APPEND-RECOVERY-001` remains historical COMPLETED evidence, but its current executable slot becomes NONE.
+- LOGOS's completed `LOGOS-APP-REGRESSION-001` remains historical COMPLETED evidence, but its current executable slot becomes NONE. Mark `LOGOS-APP-DEBUG-BUILD-003` SUPERSEDED (currently DRAFT and never dispatch it). Preserve earlier 002/001 and Flutter bootstrap records as historical/SUPERSEDED.
+- Retain completed task packet contents, CI evidence, source SHAs, report entries and old issue bodies as audit history. Do not erase Git history or evidence. The forced reset means these records are no longer active or dispatchable.
+- Create one matching placeholder packet per slot inside each Child active checkpoint, using heading `### CODE_WORK_PACKAGE — NONE` / `### BUILD_APP_TASK — NONE` and exactly one `- Status: `NONE` line per placeholder. Ensure each active slot table row is also NONE and retains its correct consumer column. This is required for LOGOS `scripts/check_task_slots.py` to distinguish an intentionally empty slot from a missing packet.
+- Update current `00_WORK_STATUS.md`, `HANDOVER.md` and `PROJECT_STATE.md` to say Child-local slots are empty and Parent Eksekusi owns the current global package. Update LOGOS `evidence/app/APP_BUILD_REPORT.md` with a new latest current-state snapshot so it no longer reports task 002 READY or task 003 DRAFT; preserve the older report tables as explicitly historical.
+- The three Child starter files are pointer-only as drafted under the previous Parent checkpoint section `Owner request — pointer-only transfer prompts`. Apply those exact replacements; preserve numbered headings `## 1.`, `## 2.`, `## 3.` for JE/LOGOS checker compatibility.
+- No Child-local task may be created for this reset. Parent Eksekusi consumes this Parent package directly. After closeout, future Child tasks may be created only for new explicitly assigned Child objectives; no retired packet may be revived.
+
+### 2. Resolve Parent authority and starter conflict first
+
+- This package supersedes `BRAIN-GLOBAL-EXECUTION-LANES-001`; do not consume its older status or copied Child task state.
+- The previous Parent Eksekusi preflight stopped because its starter said Build App was repository read-only, conflicting with the latest owner direction. The owner expressly confirmed repository-wide READ/WRITE capability for Diskusi, Code Full and Build App across any of the three registered repositories when assigned by Parent.
+- Update Parent policy/operating/rules/starters to state full Read/Write by role. Role/task objective decides relevant work; no universal read-only or blanket folder deny-list exists.
+- Use pointer-only replacement starters exactly as saved under `### Owner request — pointer-only transfer prompts — 2026-12-04 — PROMPT 3/10` in this Parent checkpoint. Do not copy policy, product specifications, execution instructions or long role definitions into starters.
+- Preserve separate Parent Diskusi/Eksekusi conversations and three distinct Child role conversations. This Parent package is executed only in Parent Eksekusi.
+- Parent Eksekusi must reload this live READY package and all repository heads/blobs. Replace its old BLOCKED active checkpoint with IN_PROGRESS only after preflight passes; preserve the actual independent Parent Eksekusi counter.
+
+### 3. Parent — TenzoNkz/Brain-Memory
+
+- Base `main` `bc45a1e2c32feebe634805a2a4d2e6c36a23adff`; tree `c2fedca0a63189b7c6896264a0e445ebc931a7c5`.
+- Adopt global role access and record DEC-BRAIN-019 in the decision log.
+- Retire `BRAIN-GLOBAL-EXECUTION-LANES-001` as SUPERSEDED by this task. Preserve old content as historical; it must not remain the active READY task.
+- Update Master Policy, Operating Model, Chat Rules, AGENTS, manifest, architecture/shared standards, project adoption records, registry indexes, synchronization and memory handover.
+- Replace Parent transfer starters with the exact pointer-only draft already saved in this Parent checkpoint. Parent Eksekusi starter must no longer contain Child Build App read-only wording.
+- Parent `CHAT_TRANSFER.md`: update only the active Parent Eksekusi checkpoint/handoff outside the bounded Diskusi Save-State. Never change content inside `PARENT_DISKUSI_STATE_START/END`.
+- Parent `00_WORK_STATUS.md`: update Parent Eksekusi state and active package. Preserve Parent Diskusi PROMPT 5/10 and the independent Parent Eksekusi counter.
+- Exact Parent allowlist — 22 MODIFY:
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `b7ded660441409c66a568cc4c103aba7c42ebc45` | MODIFY |
+| `README.md` | `1e41d71cb0fa58d93af8becc344e4f78dee5a67e` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `bc4d238c30304429c118c7b7cec9b4ede6063bc1` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `911c06d2af5277422121fe589508ad52600af321` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `91f515976f3d758e732958502b16a27f8eb71f87` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `640da76ce39dd46ec83a7e2b4801bacfd228cb3c` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `0277a226d40f53c3082df11e286a80be687f5624` | MODIFY |
+| `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` | `65b03e714261d653e334594b8500e8c8c36c5ae7` | MODIFY |
+| `brain/registries/decisions/DECISION_LOG.md` | `4b9108b54678cca070d5f5542417db4aac4eb57b` | MODIFY |
+| `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md` | `f9c1a7c8c6be2d065b9fa9b77698794268cf720d` | MODIFY |
+| `brain/registries/projects/ADOPTION_MATRIX.md` | `4def604a1e6c765b4a8f54d5c9de43a92b5a1bb0` | MODIFY |
+| `brain/registries/projects/INDEX.md` | `5f27b0314c55660ffde71c5bb8794b947addbc61` | MODIFY |
+| `brain/registries/projects/JE_X_FYZ.md` | `b429fb1437ea838120e5ebe565a6803a518db19e` | MODIFY |
+| `brain/registries/projects/LOGOS_S10.md` | `f30f098729870c1e60334ebd377b27e9237230a6` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `3472d98f0cf3d970663adf81841c6bc07627716c` | MODIFY |
+| `brain/memory/HANDOVER.md` | `5c154db0f9a63d7d589de78b12cf01c8d2ee7bad` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `f1704a0652dd514c31676d3a4b40cf457d1b4d0a` | MODIFY |
+| `brain/operations/SYNC_PROTOCOL.md` | `4a4bb8e5a7efd5462e623fb22126ec9595d6af3a` | MODIFY |
+| `brain/registries/bugs/SHARED_BUG_REGISTER.md` | `67aa1ec552d0f504118027af10b2706189301e50` | MODIFY |
+| `brain/registries/discoveries/FINDINGS_LOG.md` | `d146a159c869bee734bfd3278c4993453ce67039` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `8277d58004eb2529d23ab4005d725081ece641b3` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `f6cda6ac6245bf87d0774b43da54ac7df6498c95` | MODIFY |
+
+### 4. JE X FYZ — TenzoNkz/JEXFYZ-App
+
+- Base `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`.
+- Current audit: `CODE_WORK_PACKAGE = COMPLETED` for `JE-SOURCE-VALIDATION-LOG-APPEND-RECOVERY-001`; `BUILD_APP_TASK = NONE`; product/hardware `PAUSED — WAITING_FOR_HARDWARE`. Keep recovery evidence, but clear both current slots to NONE.
+- Mark the Child mirrored Parent execution-lanes section SUPERSEDED. Update active checkpoint/status/handover/project state with Parent-centralized task ownership and no Child-local packet.
+- The 17 old Build App trigger issues are listed in §6. They are historical trigger artifacts, not current task authorization.
+- Do not create or dispatch any JE Build App task. Preserve JE product, Firmware, BLE/P1, OTA and hardware hold.
+- JE task checker returns early for `BUILD_APP_TASK = NONE`; verify tests and Documentation Validation pass with pointer-only starters. Historical task content must not be parsed as active package.
+- Exact JE allowlist — 27 MODIFY:
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `1579b8fdc9b4d6b87dad0b9d0fa1bc8e94368a28` | MODIFY |
+| `README.md` | `9de4b8988ca745b280677611de252e119a6bf22f` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `b5bae22e5bb65e94d97ac79056c54477d25e36cb` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `e5f3ff48ab90de330fefc0fa70a6632d8360aee6` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `7448eec685c3a89791fde9e3f11775620535a10a` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `005a894550290683b6facc3fff22ef2c8ea3106d` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `61d43947ca5024c5b5fc6e8e96d05f07fc0bbc71` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `d782d7fe170de8274852a18b28cd435f6a1f960b` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `dff685775ea77bc7ed3f4582632da0a3668cb5ca` | MODIFY |
+| `brain/memory/HANDOVER.md` | `1d4d87e41c1291f5f3c6b3c3f887d0c9b8dfb0b2` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `b9cb47784afb58f0642ee57a0e041574d229a312` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `5e03742cbac57aea956b625dd47f32069ce31c14` | MODIFY |
+| `docs/validation/APP_BUILD_NOTES.md` | `1570ff2bd974f69a2f1a818ea7664a87a3d219ef` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `29ec14718cc5721fda8344c80ba3741a8f084fc9` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `29ec14718cc5721fda8344c80ba3741a8f084fc9` | MODIFY |
+| `tests/repository/test_je_app_workflow_contract.py` | `b98908a803228edc14b2a3f8640b8708f0eaca8e` | MODIFY |
+| `app/test/github_actions_workflow_contract_test.dart` | `1411c3afb537cabef8f14c93687a304771bca179` | MODIFY |
+| `docs/templates/README.md` | `2fa2b9cddba67eae118179a8a95e15d72b7ea39f` | MODIFY |
+| `scripts/README.md` | `12ecaadc267461bedff275cfe1af0aee2e069ea4` | MODIFY |
+| `tests/repository/README.md` | `cd3f4b4ebb581ec759ce623a95c405adb6263405` | MODIFY |
+| `.github/workflows/README.md` | `9c245d84dc51412f83ce4847718442ad3c9708a1` | MODIFY |
+| `brain/memory/PROJECT_STATE.md` | `6f17e07e0757dbb2cccc77d42885322d2f591b3e` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | `5e23101d39272296aff60d8fb349735276bc313a` | MODIFY |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | `eaa387994ba9066f7ad8118c87fcaa7ca454a985` | MODIFY |
+| `scripts/check_task_slots.py` | `017657fd491804809e4ed0273bbd973da4208830` | MODIFY |
+| `tests/repository/test_check_task_slots.py` | `e868197f5ab25eef3c2f7c1f2dd90c8673f1af93` | MODIFY |
+| `.github/workflows/jexfyz-app-debug-build.yml` | `5d4d970de117ce3ee722cfa27365ec9211fa252f` | MODIFY |
+
+### 5. LOGOS S10 — TenzoNkz/Logos-S10-App
+
+- Base `main` `7378f5b91797d0da6ea5fd9478d50b2f7f5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`.
+- Current audit: `CODE_WORK_PACKAGE = COMPLETED — LOGOS-APP-REGRESSION-001`; `BUILD_APP_TASK = DRAFT — LOGOS-APP-DEBUG-BUILD-003`. Clear both current slots to NONE. Keep completed regression report as historical; mark task 003 SUPERSEDED. The old report table claiming task 002 READY must be superseded by a new latest current-state snapshot.
+- Mark the Child mirrored Parent execution-lanes section SUPERSEDED. Add exact NONE placeholder packets in the active checkpoint for both slots and update the slot table plus `00_WORK_STATUS.md`.
+- Modify `scripts/check_task_slots.py` and `tests/repository/test_check_task_slots.py` so pointer-only starters are accepted. Keep exact command detection and numbered headings, but move task authorization details to canonical policy/task packet. A NONE slot is valid only with exactly one matching NONE placeholder packet and one matching NONE status row; no stale task ID may remain in either current slot.
+- Align Build App checker/template/workflow with task `WRITE_OBJECTIVE`/`WRITE_SCOPE` and evidence-based changed-path accountability. Remove static `REPAIR_ALLOWLIST`/folder-denial as a universal permission gate. Keep source/task provenance, declared retry budget, tests and high-impact safety gates. Do not permit unrelated feature, Firmware, safety or production work.
+- Update `app-validation.yml` so no old task can dispatch while both slots are NONE; future tasks must validate the canonical Build App packet and exact source-validation provenance. This reset commit must not trigger an old Build App task because both current slots are NONE.
+- Update `HANDOVER.md`, `PROJECT_STATE.md` and append a new current-state snapshot to `APP_BUILD_REPORT.md`: no Child Code or Build App task active; no APK/artifact verified; task 003 SUPERSEDED; prior Source Validation remains historical evidence and is not a build.
+- Preserve simulator-only App behavior, Flutter identity and LOGOS electrical/thermal/hydraulic, Firmware and physical safety invariants. Do not run an App build in this reset package.
+- Exact LOGOS allowlist — 27 MODIFY:
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `e51904cadc820722f466ba4eacef40c65e623d90` | MODIFY |
+| `README.md` | `3aa433f357e8e7bb6c0120fa1efb530fb71af2b2` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `bad4ef1b86c7e975bb1166024ea83738b3bf0732` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `5fa6a3a2ec7e3f1fd023ca30da32aed01bc917bb` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `5f800b93e4e985f24d18ef95371fc9c56ef01244` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `04c0e43239c2f0c40cbb0bbe338aedb296f091b5` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `526953ec44a700bcec4dd9d82bd75179f6448696` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `c542908284e1bff511814fe82a85a1cecd813997` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `56bc29ad3d0aafa6f7501dfec61e8619f83f3ccb` | MODIFY |
+| `brain/memory/HANDOVER.md` | `63f8f10aef40874e99cad85182de5d697b46f62b` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `b2ab41b38c40732973e3da91d7922d925b01f59f` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `b450601b4d50ae9124f23642ce861f0512467edd` | MODIFY |
+| `docs/validation/APP_BUILD_PROCEDURE.md` | `ad86074bf23fe8771556aad7e0c0ae82894c1467` | MODIFY |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | `970ad4a0f3a012ca5b5e9fb14174440827f01a73` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | `165af6e71505e1eb65790e2c0465fe6acede2941` | MODIFY |
+| `scripts/check_task_slots.py` | `85fe1e1772420bace5b8c9a4218d6f0ad3845d20` | MODIFY |
+| `tests/repository/test_check_task_slots.py` | `88e9ff016832ba4e544a4cb10ac8e5c9d72d0eab` | MODIFY |
+| `tests/repository/test_app_workflows.py` | `7602e37070611d8b4e7e9b96c7ee5ce8f39402c2` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `aadf5e1cb68bb15c42c7317701d9142373751f61` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `aadf5e1cb68bb15c42c7317701d9142373751f61` | MODIFY |
+| `scripts/README.md` | `9aa5397f3aeb43a6a2611fa409d5b8ec6c91b489` | MODIFY |
+| `tests/repository/README.md` | `94913c352f2df22a2195d4ec4c45c1ea854eb321` | MODIFY |
+| `.github/workflows/README.md` | `1171eb23c8401700d1b8ab5468aa484a933d49f4` | MODIFY |
+| `docs/templates/README.md` | `644010306635c318e44d4cfc61ff3f139dd72281` | MODIFY |
+| `brain/memory/PROJECT_STATE.md` | `b8bb3112bbd099111c9e4ebdb6dd39d49b21940d` | MODIFY |
+| `evidence/app/APP_BUILD_REPORT.md` | `857a8b8431ddade9c894f6dc4b685ea80f1fb779` | MODIFY |
+| `.github/workflows/app-validation.yml` | `a5f1f89acb15ce98753367bb91319e34fd466704` | MODIFY |
+
+### 6. Obsolete JE trigger issue cleanup — exact list
+
+All 17 JE issues below are open and carry the old Build App trigger title/marker, created 2026-11-13 through 2026-11-28. They cannot represent a current task because the live JE Build App slot is NONE. Latest Actions audit found zero queued/in-progress runs in JE and LOGOS.
+
+Parent Eksekusi must re-fetch each issue immediately before mutation, verify the exact title `JE X FYZ — EKSEKUSI BUILD APP TRIGGER` and historical body marker `JEXFYZ_EKSEKUSI_BUILD_TRIGGER_V1`, re-confirm no current Build App task or active run exists, then close it with state reason `not_planned`. Do not delete the issue, alter its body/title, reopen it or create a replacement issue. If an issue no longer matches or links to new active work, do not close it; report it as a blocker.
+
+| Issue | Action |
+|---:|---|
+| #33 | CLOSE — `not_planned`; preserve body and timeline |
+| #35 | CLOSE — `not_planned`; preserve body and timeline |
+| #36 | CLOSE — `not_planned`; preserve body and timeline |
+| #37 | CLOSE — `not_planned`; preserve body and timeline |
+| #38 | CLOSE — `not_planned`; preserve body and timeline |
+| #39 | CLOSE — `not_planned`; preserve body and timeline |
+| #40 | CLOSE — `not_planned`; preserve body and timeline |
+| #41 | CLOSE — `not_planned`; preserve body and timeline |
+| #42 | CLOSE — `not_planned`; preserve body and timeline |
+| #43 | CLOSE — `not_planned`; preserve body and timeline |
+| #44 | CLOSE — `not_planned`; preserve body and timeline |
+| #46 | CLOSE — `not_planned`; preserve body and timeline |
+| #47 | CLOSE — `not_planned`; preserve body and timeline |
+| #48 | CLOSE — `not_planned`; preserve body and timeline |
+| #49 | CLOSE — `not_planned`; preserve body and timeline |
+| #50 | CLOSE — `not_planned`; preserve body and timeline |
+| #51 | CLOSE — `not_planned`; preserve body and timeline |
+
+LOGOS S10 has zero open issues in the current audit; no issue mutation is required there.
+
+### 7. Acceptance and stop conditions
+
+1. Create separate commits on each repository main; no force-push, history rewrite or parallel main writes.
+2. All old Child-local execution packages are absent from active dispatch. JE and LOGOS each have exactly two current slots, both NONE, each with a checker-compliant placeholder and correct consumer. No Child READY or IN_PROGRESS package remains.
+3. Completed task evidence remains readable as history. LOGOS 003 is SUPERSEDED. Both Child copies of the old Parent execution-lanes package are SUPERSEDED.
+4. Close the 17 stale JE trigger issues as `not_planned`, unless an issue fails live verification. Do not delete, rewrite or reopen any issue.
+5. All eight transfer starters are pointer-only and command-first. JE/LOGOS numbered headings remain compatible with task-checker parsing.
+6. JE and LOGOS task-slot checker/tests, workflow contract tests, Markdown/link checks, repository inventory and Documentation Validation pass on exact resulting SHAs. Run Source Validation only where task changes affect the validation contract; do not run Android Debug builds for this reset.
+7. Verify complete diffs against all 76 MODIFY rows, read back every changed path, confirm final trees `truncated=false`, and update Parent/Child handovers/project state/adoption records with exact commit/tree/CI evidence.
+8. No APK, Android build, release, signing, Firmware compile/flash, device, hardware, serial, GPIO, load energization or physical success is claimed. This package resets dispatch and reconciles governance only.
+9. Close the Parent package only after both Child slot checkers confirm empty local slots and global/adoption tests plus exact read-back pass. Parent retains the sole active cross-repository update package until then.
+
+### 8. Handoff
+
+Parent Eksekusi continues its existing separate conversation, reloads this complete READY package, replaces its prior BLOCKED checkpoint with IN_PROGRESS after exact preflight, then executes in order: Parent governance → JE reset/adoption → LOGOS reset/adoption → obsolete JE trigger issue closure → cross-repository exact-SHA validation/read-back. No Child executor is dispatched.
+
+
 
 ### Parent Diskusi initial live load — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-04 — PROMPT 1/10
 
@@ -88,11 +300,11 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - The revised package below supersedes the previous BLOCKED interpretation and is READY_FOR_PARENT_EKSEKUSI. It uses current live blob SHAs for 22 Parent, 27 JE and 27 LOGOS MODIFY paths. Five JE paths previously marked ADD now exist on main and are correctly recorded MODIFY.
 - Current Child task states remain unchanged: JE Build App NONE and hardware PAUSED; LOGOS task 003 DRAFT until updated checker/workflow/provenance gates pass. No Child files have been changed by this Diskusi.
 
-## BRAIN-GLOBAL-EXECUTION-LANES-001 — OWNER-APPROVED ROLE-BASED READ/WRITE MODEL — READY_FOR_PARENT_EKSEKUSI
+## BRAIN-GLOBAL-EXECUTION-LANES-001 — SUPERSEDED BY BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001
 
 | Field | Value |
 |---|---|
-| Status | READY_FOR_PARENT_EKSEKUSI — owner confirmed on 2026-12-04 that all three Child commands may READ and WRITE according to their distinct roles; no lane is universally repository-read-only. |
+| Status | SUPERSEDED — replaced by `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001`; preserve as historical package, do not execute. |
 | Decision | Proposed DEC-BRAIN-019 — role-based repository access without blanket read-only or folder-level write denials. Parent Eksekusi records and adopts this instruction across all currently registered repositories. |
 | Repositories | Parent `TenzoNkz/Brain-Memory`; JE X FYZ `TenzoNkz/JEXFYZ-App`; LOGOS S10 `TenzoNkz/Logos-S10-App`. |
 | Live bases | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries. All recursive trees returned `truncated=false`. |
