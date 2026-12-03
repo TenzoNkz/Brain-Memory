@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — re-scope required |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 1/10 — initial live load completed. The owner's latest instruction keeps Child Build App strictly repository read-only and prohibits changing Child role boundaries in this Diskusi. The inherited repair-capable package is therefore BLOCKED / DRAFT — NOT READY. |
-| Parent live base | Before this metadata save, Parent `main` HEAD `5e27cc88226d7bd2ed8f47a64d55ce85dafc1e57`; tree `edb9d7ca98a804196f0d55b6ac40fafdcdc95a04`, 156 entries, `truncated=false`. |
+| Session status | PROMPT 2/10 — owner confirmed all three Child commands have repository-wide READ/WRITE by distinct role; revised cross-repository package is READY_FOR_PARENT_EKSEKUSI. |
+| Parent live base | Before this metadata save, Parent `main` HEAD `76ad3dbbb1ef7ac6033349300b4bce9e04a9a830`; tree `7965d4fb1501dcda56692fa44adab6939dc483d8`, 156 entries, `truncated=false`. |
 | Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
-| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — BLOCKED / DRAFT — NOT READY. Its prior Child role/repair provisions cannot be executed under the latest owner instruction. |
-| Package status | DEC-BRAIN-017/018 and several Parent/Child active records still describe bounded Build App repairs (`REPAIR_ALLOWLIST`, retry cycles), while the current owner instruction preserves strict repository read-only Build App. This conflict is not resolved by changing Child role boundaries here. The previous Parent Eksekusi safe-stop remains valid. |
-| Affected repositories reviewed | Parent `5e27cc88226d7bd2ed8f47a64d55ce85dafc1e57` / tree `edb9d7ca98a804196f0d55b6ac40fafdcdc95a04` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
-| Parent Diskusi counter | PROMPT 1/10 — NORMAL. |
+| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — READY_FOR_PARENT_EKSEKUSI — owner-approved role-based full Read/Write across all three registered repositories. |
+| Package status | Owner clarified that all three Child lanes may read/write according to role; blanket read-only and folder-level permission denials are superseded. DEC-BRAIN-019 adoption is included in the READY package. Task and action-safety gates remain. |
+| Affected repositories reviewed | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
+| Parent Diskusi counter | PROMPT 2/10 — NORMAL. |
 | Parent Eksekusi counter/state | PROMPT 1/10 — BLOCKED; separate conversation, independent counter; unchanged by this Diskusi. |
 | Write boundary | Only this bounded state region and the matching Parent `brain/operations/00_WORK_STATUS.md` interaction snapshot. No other Parent path and no Child path is writable. |
-| Next action | Re-scope the global package to preserve Child Build App as strictly read-only. Keep JE `BUILD_APP_TASK = NONE`, LOGOS task 003 DRAFT, and all Child role boundaries unchanged. Re-fetch exact current baselines and task/evidence records before classifying any replacement package READY. |
+| Next action | Parent Eksekusi reloads all three live heads/blobs, updates its own active checkpoint to IN_PROGRESS, and consumes the READY 76-path package. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance gates pass, then allow its automatic Debug APK/QC/artifact run. |
 
 ### Parent Diskusi initial live load — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-04 — PROMPT 1/10
 
