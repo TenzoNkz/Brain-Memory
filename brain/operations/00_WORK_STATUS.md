@@ -4,23 +4,32 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Eksekusi PROMPT 2: BLOCKED — new Parent package base is stale by two metadata commits, and package Build App write/repair scope conflicts with this starter's strict Child Build App read-only boundary. |
-| Parent Diskusi prompt counter | PROMPT 6/10 — NORMAL. |
-| Parent Eksekusi prompt counter | PROMPT 2/10 — NORMAL; execution BLOCKED by stale package base and Child Build App authority conflict. |
+| Session status | Parent Eksekusi PROMPT 2: prior SAFE STOP is superseded by Parent Diskusi PROMPT 7 amendment; base drift is auto-reconciled and Child Build App is Child-owned with task-scoped WRITE_SCOPE. Ready for reload; no implementation has started. |
+| Parent Diskusi prompt counter | PROMPT 7/10 — NORMAL. |
+| Parent Eksekusi prompt counter | PROMPT 2/10 — SAFE STOP from prior preflight; independent counter unchanged. The amended package is READY for reload. |
 | Current workspace | PARENT EKSEKUSI! — preflight of the one live READY Parent package; safe-stopped before implementation. |
-| Active package | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — READY_FOR_PARENT_EKSEKUSI in Parent Diskusi Save-State; execution BLOCKED pending refreshed base/blob SHAs and reconciliation of Build App read-only conflict. |
+| Active package | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — READY_FOR_PARENT_EKSEKUSI; v2 amendment resolves base drift and Parent-versus-Child Build App role conflict. Reload required. |
 | Previous package | BRAIN-GLOBAL-EXECUTION-LANES-001 — SUPERSEDED; do not execute. |
-| Parent live baseline | `main` `5d31570af6e0c2a2a03e4ac495ab8505ac92123f`; tree `ea4f2f72f93ba66bf8b0daaed6d48abf1cb3bb27`; 156 entries; `truncated=false` before this status commit. |
+| Parent live baseline | READY snapshot: `main` `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`; root tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8`; 156 entries; `truncated=false`. The next Diskusi persistence commit is expected metadata drift and must be merged, not rejected. |
 | JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Current Code recovery COMPLETED, Build App NONE, hardware PAUSED. |
 | LOGOS live baseline | `main` `7378f5b91797d0da6ea5fd9478d50b2f7f5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`; 279 entries; `truncated=false`. Current Code Full regression COMPLETED; Build App task 003 DRAFT; no APK/artifact. |
 | Child reset outcome | Both Children must finish with CODE_WORK_PACKAGE = NONE and BUILD_APP_TASK = NONE; completed history retained; drafts/duplicate Parent mirrors SUPERSEDED. No Child-local executor may run this Parent package. |
 | External stale triggers | 17 JE Build App issue triggers (#33,#35–#44,#46–#51) verified open and old; zero LOGOS open issues; zero queued/in-progress Actions runs in either Child. Parent package authorizes conditional closure as NOT_PLANNED after live recheck. |
-| Migration scope | Active package lists 76 MODIFY paths: 22 Parent, 27 JE, 27 LOGOS, plus 17 conditional JE issue closures. No implementation or issue mutation has started. |
-| Access model | Parent Diskusi: global Child-Diskusi-equivalent discussion access. Parent Eksekusi: global Code-Full-equivalent cross-repo implementation; cannot run/trigger App builds or produce APKs. Child Build App remains Child-local and the current starter sets it strictly repository read-only; the READY package still contains Build App write/repair contract changes, so execution is BLOCKED until amended. |
+| Migration scope | Active package lists 76 paths: 70 MODIFY + 6 dynamic PERSISTENCE_MERGE (Parent 20+2, JE 25+2, LOGOS 25+2), plus 17 conditional JE issue closures. No Child file/issue/workflow/build changed. |
+| Access model | Parent Diskusi: full cross-repository READ/WRITE for discussion work, no folder deny-list. Parent Eksekusi: full cross-repository Code Full implementation, but cannot run/trigger App builds or create APK/AAB. Child Build App remains Child-local and may make only task-declared WRITE_OBJECTIVE/WRITE_SCOPE repairs; not globally read-only. |
 | Parent persistence | This current Diskusi chat still saves to its bounded state/status until revised policy adoption. Target Parent Diskusi role has full cross-repo READ/WRITE for discussion work. Parent Eksekusi uses the READY package for Code Full implementation and never runs App builds. |
-| Next action | Parent Diskusi refreshes the READY package base and mandatory metadata blob SHAs against current main, and explicitly amends any Build App checker/template/workflow changes to preserve its strict read-only boundary. Parent Eksekusi then reloads every named repository and target path before any implementation. |
+| Next action | Parent Eksekusi reloads Parent/JE/LOGOS live main and full trees, applies metadata-only rebase, re-fetches ordinary target blobs, then consumes the amended package. Do not trigger or run a Build App workflow; future App builds remain in Child Build App. |
 
 
+## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
+
+- Verified live main/tree: Parent `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f` / `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / `446726c331de2031b0388c14716e1d26900bd14a` / 342; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279. All recursive trees complete.
+- Parent package base `bc45a1e2c32feebe634805a2a4d2e6c36a23adff` is four commits behind live Parent. Compare confirms only the two authorized persistence files changed: `CHAT_TRANSFER.md` and `00_WORK_STATUS.md`. This is safe metadata-only drift.
+- The 70 ordinary target paths match their live blob SHAs. The six checkpoint/status paths are dynamic PERSISTENCE_MERGE entries and must be re-fetched/merged on every write.
+- Corrected the malformed LOGOS base SHA in the package. Correct live head is `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`.
+- Root authority resolution: Parent Eksekusi is global Code Full and never runs App builds; Child Build App remains sole App build/QC/artifact executor and may commit only task-scoped repairs using WRITE_OBJECTIVE/WRITE_SCOPE.
+- Active package `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` remains READY_FOR_PARENT_EKSEKUSI with preflight rebase, dynamic metadata merge, consistent Child Build App task schema and structured blocker reporting.
+- No Child path, task slot, issue, workflow or build changed in this Diskusi. Parent Eksekusi remains PROMPT 2/10 SAFE STOP; Parent Diskusi is PROMPT 7/10.
 ## Parent Diskusi — Parent global Diskusi/Code Full role amendment — PROMPT 6/10
 
 - Owner decision: Parent Diskusi becomes the global Child-Diskusi equivalent with full repository READ/WRITE capability across every registered repo and no folder deny-list; it remains focused on discussion, research, planning and decisions.
