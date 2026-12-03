@@ -1659,6 +1659,16 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 - Legacy Parent conversation is now `PROMPT 6/10 — NORMAL`. This counter applies only to this legacy conversation; the new dedicated Parent Diskusi and Eksekusi conversations each start at 1/10 when their respective complete starter is pasted.
 - Recovery result: no task needs to be re-executed from the stalled surface. Continue from the verified GitHub closeout and use the separate Parent starters.
 
+
+
+## Parent Eksekusi preflight — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-03 — PROMPT 2/10
+
+- Package state: the Parent Diskusi save-state declares `BRAIN-GLOBAL-EXECUTION-LANES-001` `READY_FOR_PARENT_EKSEKUSI` under owner decision `DEC-BRAIN-017`. The prior JE recovery prerequisite is satisfied: Source Validation SUCCESS run `47096590590` / job `144219080147` on `100fef0960061d4e312e4684b9c81aa41866b29a` (365/365); Documentation Validation SUCCESS run `47103293196` / job `144242357932` on `31487fbc0ad79cbbdca0fe1964bf25be7d7ef816`.
+- Fresh preflight: Parent `main` `7d87fe0d5c2623dc82ad5dba08ff0afb30c9c950`, recursive tree 156 entries, `truncated=false`; JE `main` `ebd29756f33fd5a6a2a5a4d9cb8957914c07b352`, 337 entries, `truncated=false`; LOGOS `main` `7268d6cdb1658d599996066acc3718edb47655b1`, 279 entries, `truncated=false`.
+- Preflight blocker: the package narrative requires updates beyond its published exact changed-path allowlists. Parent scope prose calls for `brain/policy/CHAT_RULES.md`, `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`, `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md`, `brain/registries/bugs/SHARED_BUG_REGISTER.md`, `brain/registries/discoveries/FINDINGS_LOG.md`, `brain/registries/projects/ADOPTION_MATRIX.md` and `brain/operations/SYNC_PROTOCOL.md`, but the listed Parent allowlist does not contain them. The Child scope calls for local policy/operating-model, task-template, checker/test, skill and App workflow migration (including a separate non-publishing JE debug-build workflow), but the published JE/LOGOS allowlists omit those exact paths and any required ADD operations. The Child allowlists currently enumerate only eleven paths each.
+- The older Child read-only/App path rules are explicitly superseded by the owner decision and are not the blocker. The blocker is missing exact repository/path/operation authorization in the package metadata. No unlisted path was inferred.
+- Result: `BLOCKED — explicit package allowlist amendment required`. No Child repository was modified; no policy/template/checker/workflow change or Build App dispatch occurred. No APK/artifact, production release/signing, secrets/permission escalation, Firmware flash, device/GPIO or physical operation was performed.
+- Next action: Parent Diskusi must amend this same single global package with complete exact Parent/JE/LOGOS MODIFY and ADD paths/operations for every required policy, starter, manifest, task template, checker/test, skill, workflow, memory, checkpoint and status change; retain mandatory Parent metadata paths and all safety exclusions. Parent Eksekusi then reloads live heads/blobs and executes the one amended package. Parent Eksekusi counter: `PROMPT 2/10 — NORMAL`; Parent Diskusi counter remains `PROMPT 4/10 — NORMAL`.
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
