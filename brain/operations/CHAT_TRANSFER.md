@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROPOSAL READY — global three-lane repository operating model prepared; owner confirmation pending; no cross-repository policy migration executed. |
+| Session status | OWNER APPROVED — global three-lane Child repository model accepted; migration package queued behind the active LOGOS administrative closeout. |
 | Parent live base | main commit 517e8d1f0ee4064d17a9e6195da68c1856beac95; tree 563be1229b9eb1c63aac15b4483b1afbee56dc42; 156 entries; truncated=false. |
 | Canonical load | Required Parent policy, manifest, operations, memory index, architecture standard, transfer starters and relevant global registries inspected from this live base. |
-| Active Parent package | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 remains READY_FOR_PARENT_EKSEKUSI and unchanged; global lane migration is queued behind its closeout or explicit blocked disposition. |
-| Package status | Existing LOGOS closeout package retained. New BRAIN-GLOBAL-EXECUTION-LANES-001 is PROPOSAL ONLY / OWNER CONFIRMATION PENDING, not an execution authorization. |
+| Active Parent package | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 remains READY_FOR_PARENT_EKSEKUSI and unchanged. BRAIN-GLOBAL-EXECUTION-LANES-001 is OWNER-APPROVED / QUEUED, not yet active READY. |
+| Package status | Existing LOGOS closeout retained. BRAIN-GLOBAL-EXECUTION-LANES-001 is OWNER-APPROVED / QUEUED_AFTER_BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001; exact execution package is recorded below. |
 | Affected repositories reviewed | Brain-Memory Parent, JE X FYZ and LOGOS S10. JE and LOGOS were read-only inspected from live main with complete recursive trees; no Child files were modified. |
 | Parent Diskusi counter | PROMPT 5/10 — NORMAL. |
 | Parent Eksekusi counter/state | UNCHANGED — separate conversation and independent state; this Diskusi message does not increment or overwrite it. Its current counter is not inferred here. |
 | Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
-| Next action | Owner reviews/accepts the proposed global lane model. After the already-READY LOGOS administrative closeout is completed or explicitly blocked, prepare one cross-repository migration package for Parent governance and all registered Child adopters. |
+| Next action | Parent Eksekusi first consumes the existing READY LOGOS administrative closeout. After it is COMPLETED or explicitly BLOCKED, re-fetch all repositories and activate BRAIN-GLOBAL-EXECUTION-LANES-001; keep LOGOS Build App unstarted until its task is migrated to the new repair-capable contract. |
 
 
 ### LOGOS complaint intake — live repository audit — 2026-12-03 — PROMPT 2/10
@@ -111,7 +111,174 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - Use one canonical current-state marker (`00_WORK_STATUS.md`), one bounded active task/recovery checkpoint (`CHAT_TRANSFER.md`), subject-specific current facts, append-only evidence for Build App attempts, and append-only decision/change history. Preserve independent per-conversation 10-message counters and exact starters. Chat memory is a cache; GitHub repo state is the durable source of truth.
 - Scope: apply this common model to all registered Child repositories that have an App/build lane, currently JE X FYZ and LOGOS S10, and future registered adopters. Parent Brain-Memory keeps its two-chat Diskusi/Eksekusi topology and cross-repository execution package. A repository without a Flutter App marks Build App `NOT APPLICABLE`; do not force an artificial lane. The separate `JEXFYZ-Firmware` artifact repository remains outside the current registered Child matrix unless the owner explicitly registers it.
 - Migration sequencing: do not overlap the current READY `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` package. Complete it or explicitly block/close it first; then create one fresh cross-repository adoption package that reconciles Parent policy, JE policy/chat rules/manifest/starters/checkpoint, LOGOS policy/chat rules/manifest/starters/checkpoint/task template/checkers as applicable, and the project adoption matrix. Before Build App is started under the new model, its task must be reconciled to include its authorized repair envelope.
-- Status: proposal prepared in Parent Diskusi. No Parent policy, Child policy, Child starter, task slot, workflow, source or Build App permission has yet been changed. No Build App workflow has been run. Await owner acceptance of the safeguards and migration sequence.
+- Owner acceptance: confirmed 2026-12-03. Proposal is now OWNER-APPROVED / QUEUED; no Parent policy, Child policy, Child starter, task slot, workflow, source or Build App permission has yet been changed. No Build App workflow has been run.
+
+### BRAIN-GLOBAL-EXECUTION-LANES-001 — OWNER-APPROVED / QUEUED
+
+| Field | Value |
+|---|---|
+| Task ID | BRAIN-GLOBAL-EXECUTION-LANES-001 |
+| Status | OWNER-APPROVED / QUEUED_AFTER_BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 — not active READY until the earlier package is COMPLETED or explicitly BLOCKED. |
+| Owner decision | Explicitly approved 2026-12-03: adopt the recommended common Child model across all currently registered Child repositories, including Build App repair capability and durable repository memory. |
+| Repositories | Parent `TenzoNkz/Brain-Memory`; registered Children `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App`. Future registered Child adopters follow the same contract. The Parent remains two-chat Diskusi/Eksekusi. |
+| Parent base | `main` `089174cedacd00f9e7595c4f46ca162657761e13`; tree `041bef7743da27ede5df06f153ee62c790bc401c`; 156 entries; `truncated=false`. |
+| JE base | `main` `1f68b3ab610c38f81eb2dccce9099a900ad65c19`; tree `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570`; 337 entries; `truncated=false`. |
+| LOGOS observed base | `main` `ab8001c671ded5eca19cdf696878d79b0cd891ca`; tree `9297f4b9fa82ad1d6c239c50c7a0406f791c10f3`; 279 entries; `truncated=false`. This is provisional only: the preceding LOGOS closeout package is expected to change several of these files; re-fetch every Child head/tree/blob after that closeout and update the frozen base before execution. |
+| Objective | Replace conflicting repository role rules with one consistent three-lane Child execution model and durable GitHub-memory recovery process; add task-slot enforcement and a non-publishing debug-build repair loop. |
+
+#### Approved role model
+
+1. **All three Child conversations — full repository read.** Each role loads the complete recursive tree and may read any file in the repository. Load contents progressively for the task; perform full-content audits only when the task requires them.
+2. **Diskusi! — decision, discussion and memory only.** It may write only the canonical discussion checkpoint, status/memory records and approved task packets/decision records. It records accepted decisions, exact objective, requirements, trade-offs, acceptance tests, risk/invariants, task scope and next action for Code Full. It does not implement App/Firmware code, edit app/build workflows, run builds or trigger external effects.
+3. **Eksekusi Code Full! — implementation executor.** It consumes the complete approved Code Full work package from Diskusi and may read/write any repository area needed by that objective, including App/Firmware source, tests, docs, configs, scripts and workflows when explicitly included. Task scope and protected product/security/safety rules remain binding. It validates, reviews full diff, commits and records exact SHA/evidence.
+4. **Eksekusi Build App! — Flutter build and repair executor.** It consumes only a valid BUILD_APP_TASK, runs the authorized GitHub Actions workflow for Flutter dependency/format/analyzer/tests/Android build/QC/artifact checks, and may repair build-blocking App source, tests, Android configuration and the designated App build/validation workflow inside its task REPAIR_ALLOWLIST. It commits repairs, revalidates and repeats the build loop until acceptance or a defined blocker. It does not add features, reinterpret product requirements or perform Firmware work.
+5. **Parent boundary.** Brain-Memory stays two separate Parent chats, Diskusi! and Eksekusi!, with cross-repository package dispatch. This decision does not create Parent Code Full/Build App conversations. Repositories without a Flutter App mark the Build App lane NOT APPLICABLE.
+
+#### Build App task and repair contract
+
+- Every BUILD_APP_TASK must identify `BUILD_MODE` (default DEBUG_APK / NON_PUBLISHING), exact source SHA/tree, toolchain/lockfile, workflow file and workflow identity, trigger method, expected artifact, QC gates, repair allowlist, exclusions, `MAX_REPAIR_CYCLES` (default 3; finite; a higher value requires explicit task authorization), and evidence/stop conditions.
+- Default repair envelope is task-declared and may include exact `app/**` subpaths, App-owned tests, the App's Android/build configuration and the exact App-specific validation/debug-build workflow. Every path and allowed operation must be named or covered by a bounded glob in the task. Dependency/lockfile changes, workflow permission changes, secret handling or new dependencies require explicit task-specific approval.
+- Build App must not weaken tests, remove safety gates, hide failures, add features or change requirements to force a pass. Each repair is minimal and backed by the observed Action logs. Re-run affected checks and the full required workflow against the new exact commit. Record each repair commit, run/job, attempts, artifact checksum and next action.
+- Build App is not the production release/signing lane by default. Signing, tags, releases, publication, production services, repository/Actions permission escalation and secret/key changes require separate explicit owner authorization and separate task type. Existing JE signed release workflow remains release-only and must never be used as the routine Debug APK workflow.
+- Firmware `.ino`, firmware tests affecting hardware behavior, BLE/P1, OTA, electrical/thermal/hydraulic safety, hardware, GPIO, serial/device operations, flashing, loads and physical tests are never included in the default Build App repair envelope. Stop and return to Diskusi/Code Full or owner authorization when such changes are required.
+- Workflow retry design: an owner-authored exact task trigger starts the first authorized build; a subsequent push from a Build App repair commit may auto-trigger the same non-publishing App build only when the active BUILD_APP_TASK is IN_PROGRESS, its repair-retry gate is enabled, the run SHA is on main, and the complete diff since the task's source base stays inside REPAIR_ALLOWLIST. Transient runner failures may use an authorized failed-job rerun. Never rerun a signed release merely to obtain a debug APK.
+- Build App updates its active task/checkpoint/status and evidence ledger during each repair milestone. The build workflow checks the active task/retry guard and exact source ancestry before running. Every produced artifact must name the exact source SHA; checksum and round-trip checks remain mandatory where the workflow uploads an artifact.
+
+#### Mandatory repository memory and recovery
+
+- GitHub `main` is the durable source of truth; chat memory/transcripts are not. Before extended work, set the current interaction/task to `IN_PROGRESS` with repo, branch, HEAD/tree, role, task ID, last verified milestone, external Actions state and next action.
+- After each substantive discussion/decision, implementation milestone, commit, validation result, failure, trigger, run/artifact transition and task completion/blocker, update canonical memory/checkpoint/status and read it back. Every substantive assistant response ends only after its durable note is committed and exact-read-back verified. If persistence fails, state `NOT SAVED` and preserve the last verified checkpoint.
+- Use the canonical bounded `CHAT_TRANSFER.md` active checkpoint, `00_WORK_STATUS.md` current pointer, `HANDOVER.md` next action, `PROJECT_STATE.md` current project truth, `MEMORY_INDEX.md` authority map, `CHANGELOG.md` append-only chronology, and `APP_BUILD_REPORT.md` append-only build/run/artifact evidence. Do not create parallel status ledgers or store raw transcripts/private reasoning.
+- Recovery from stuck/error/limit: new chat loads current live `main`, complete recursive tree, role starter, `00_WORK_STATUS.md`, bounded active checkpoint, relevant subject notes and live GitHub Actions/issue/artifact state. It resumes from the last read-back verified milestone, never repeats commits/triggers blindly, and preserves the independent per-conversation 10-message counter. Prompt 8 warning, 9 transfer, 10 bounded closeout.
+
+#### Parent metadata allowlist
+
+| Path | Base blob SHA | Operation |
+|---|---|---|
+| `brain/operations/CHAT_TRANSFER.md` | `d8d0b6f657b2abcccc41e304014a53c2d622bd72` | MODIFY active Parent Eksekusi checkpoint only; do not alter the bounded Parent Diskusi markers. |
+| `brain/operations/00_WORK_STATUS.md` | `6c2e87b47fe6dbfbaba52e1cc123b18e9c3e4536` | MODIFY matching Parent snapshot; preserve independent Parent counters. |
+
+#### Parent governance and adoption allowlist
+
+| Path | Base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `64bf1cdf8a32e8c296a104605c6575a9a194c5e0` | MODIFY |
+| `README.md` | `834d81fc5846a495c451188d8ca9f8682f70a7dd` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `47e81101bd4cf36f2fea623f709749d60a3d09f1` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `91c39c0c1f2430b8f8b8fef06efb6e9b336a953c` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `87b8934041935084d57d9bccb35440df76baf070` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `61cfba3b93afe52d6fe8d2087c1dea60241410d2` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `a4b4addefb42004f73f7ae0e75c0ffcfe1f22d33` | MODIFY |
+| `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` | `15c805928c3126d40b8d140f4f1a73a0e4070092` | MODIFY |
+| `brain/registries/decisions/DECISION_LOG.md` | `cdddf0500fed898804d6bf91117fba7211938cac` | MODIFY |
+| `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md` | `a849c96bf526d551f7dc3bbd38c56450dfc5f0f9` | MODIFY |
+| `brain/registries/projects/ADOPTION_MATRIX.md` | `0dbe016f1cb988f2ca0e76c4ed92f0ecddee2e85` | MODIFY |
+| `brain/registries/projects/INDEX.md` | `997e6cff3c5c9cffa5c27a21707041a284f296f9` | MODIFY |
+| `brain/registries/projects/JE_X_FYZ.md` | `36326a1768fb4598199719ac21196d5f4360426f` | MODIFY |
+| `brain/registries/projects/LOGOS_S10.md` | `ac1cf9e6610e6853edf038c1163ab018a1236da1` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `ee0204ef7bca0a30a8115d83e2849fd062b4474a` | MODIFY |
+| `brain/memory/HANDOVER.md` | `27d3d7f240abcb2b2a66fac5828fe5f16e26123d` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `4b41c9b32c4819754c70175bca4113142fe8adae` | MODIFY |
+| `brain/operations/SYNC_PROTOCOL.md` | `3ca453b998b63fa24343e07eb71ad45db6ea49d8` | MODIFY |
+
+#### JE X FYZ allowlist — MODIFY only unless marked ADD
+
+| Path | Base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `26dbdb4c3392d958e99fffadca8eae88152a207d` | MODIFY |
+| `README.md` | `6bfecbe41c1a899d10811c73e408070441a8f90c` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `d86d9004860e01953c74727425a18355d0886dd7` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `e223be561632f421d4bdedfd7817a85c22301233` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `f89e675841e184226e89b0125cc7b72d1d87d214` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `0955b6610e9a640631dd332389b4c8c7a8edfccb` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `9ac2505bee0f5f04a9e966572d1ad1a55c942c22` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `23f6e85224f8972ac9cdd5fb5ff49811b1fcf121` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `d4f843d6e182cc3e31cd0c940471706a54a02511` | MODIFY |
+| `brain/memory/HANDOVER.md` | `7a104b8f693201dbc5658f3cbd0aa05f051dc3bb` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `f106712c04b3f46d6a7e2f0537c26bbbc9fba3f6` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `96f862f4e790a8ac1a8309adbb307c9665950669` | MODIFY |
+| `docs/validation/APP_BUILD_NOTES.md` | `891b44dce230fe696f145375fce0a86fbe71672b` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `252cbf1ac50edac89c5fbda7c57ac2261aefdf91` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `252cbf1ac50edac89c5fbda7c57ac2261aefdf91` | MODIFY |
+| `tests/repository/test_je_app_workflow_contract.py` | `ad4e4c6ef4b741445375487dc7f6f2b86aeb1249` | MODIFY |
+| `app/test/github_actions_workflow_contract_test.dart` | `eb509f951eed3583316e26bfce98dc635a99126d` | MODIFY |
+| `docs/templates/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
+| `scripts/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
+| `tests/repository/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
+| `.github/workflows/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | NOT PRESENT AT BASE | ADD |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | NOT PRESENT AT BASE | ADD |
+| `scripts/check_task_slots.py` | NOT PRESENT AT BASE | ADD |
+| `tests/repository/test_check_task_slots.py` | NOT PRESENT AT BASE | ADD |
+| `.github/workflows/jexfyz-app-debug-build.yml` | NOT PRESENT AT BASE | ADD |
+
+#### LOGOS S10 allowlist — MODIFY only
+
+| Path | Base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `cf32185026dec241b0fae592f6f7afcb9627fcbc` | MODIFY |
+| `README.md` | `b81c76b0265b5760dd84c7c34047e30ebb51794a` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `2a52598c832d2775daa69ce1e05426f2d5a887bd` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `42dbf72f7f6018a1b3f45087238faada80970801` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `1844f4ff4aed055778247f708c0efc3f7f9bfdaf` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `50276271cad159f05624440ea68c87e444e3274f` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `2f0e65b0299c4cd3368a357918fe976db6baf2ee` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `767f4621ea3d4e4964389f036c5848e4a1489b3d` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `34db5492e4b7e3fbc18aaf7b9e85bb4705b99a12` | MODIFY |
+| `brain/memory/HANDOVER.md` | `fcdedc2cd76f90407fa70764b34b2aa38dc9a1d6` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `80a83439e45057152ff15f977d6a8d89eb105e78` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `b0032590ff99324259c94d977363278d60952f0e` | MODIFY |
+| `docs/validation/APP_BUILD_PROCEDURE.md` | `d34bb199aa1ff4d0c4c6e24edf16bb4b59a11478` | MODIFY |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | `402b4049e27f64659f3c7784d2fd62481952974f` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | `7fc19a9e3c2dadaf23d751607fc307748d0d4465` | MODIFY |
+| `scripts/check_task_slots.py` | `01d0ac2122e0f7920ea6837e2b4fc8f86720b026` | MODIFY |
+| `tests/repository/test_check_task_slots.py` | `22d251b57f16b88d92b968e73e19feb729143845` | MODIFY |
+| `tests/repository/test_app_workflows.py` | `1be9d2314d78e2219787f5bc274652da9bc8b290` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `ebd58d131b618251770a93685e1c6b6d90093c27` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `ebd58d131b618251770a93685e1c6b6d90093c27` | MODIFY |
+| `scripts/README.md` | `41a562bdf54d6b5694ec7709d7bfa3b69be27344` | MODIFY |
+| `tests/repository/README.md` | `72e26a81f11a7fd7e1546a266ae4a43cc8869fef` | MODIFY |
+| `.github/workflows/README.md` | `e5e438dabf2b4cc2a5a9e951e77c2438daf057a0` | MODIFY |
+| `docs/templates/README.md` | `b6da0f06132a3024aa59df2a1934f95e8f7aebb3` | MODIFY |
+
+#### Repository-specific workflow requirements
+
+- **JE X FYZ:** add a dedicated non-publishing `.github/workflows/jexfyz-app-debug-build.yml` for Debug APK validation/artifact only, with minimal `contents: read` permissions, exact task/source-SHA guard, locked dependencies, formatter, analyzer, Flutter tests, debug APK, artifact checksum and round-trip verification. Do not repurpose or edit `.github/workflows/jexfyz-app-build-trigger.yml`; it is a production signing/release pipeline. Keep `jexfyz-app-validation.yml` as non-publishing Source Validation. Test the new workflow and task-slot contract in repository tests.
+- **LOGOS S10:** modify `.github/workflows/app-validation.yml` to support guarded repair-push retries for the active IN_PROGRESS BUILD_APP_TASK. Keep initial owner-trigger guard, exact source ancestry, build-only permissions and debug-only artifact flow. Do not weaken the existing locked dependency, formatter, analyzer, test, inventory or artifact checks. Extend `scripts/check_task_slots.py` and repository tests to require repair fields and validate that only explicitly allowed App/build paths can be changed by Build App.
+- **Both Children:** canonical `.agents/skills/github-actions-triage/SKILL.md` and `.github/skills/...` mirror must remain byte-identical; update starter and manifest loading to cover full repository access and role-specific repair/task scope.
+
+#### Preserved existing tasks and sequencing
+
+1. First complete or explicitly BLOCK the already READY Parent package `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001`; do not change its original Code Full implementation allowlist or mix this migration into it.
+2. That closeout may publish `LOGOS-APP-DEBUG-BUILD-002` as READY, but the owner must NOT start the LOGOS Build App conversation until this global migration has been adopted and that exact BUILD_APP_TASK is upgraded to the new repair-capable fields/permissions. Refresh every changed LOGOS base path after the closeout.
+3. JE remains source/build NOT authorized by this policy package. The current Parent status records a newer Source Validation failure on live JE HEAD (`46823609144`); reconcile that source/test issue in a separate Code Full task before any Debug Build task is started. Do not rewrite JE source or claim validation success in this migration.
+4. Existing Child task slots, completed source work, firmware/hardware holds and independent chat counters must be preserved. Do not automatically trigger Actions, create owner issues, build APKs or run release workflows during migration.
+
+#### Acceptance and stop conditions
+
+- Parent policy contains a new owner decision `DEC-BRAIN-016` and all Parent standards/architecture/navigation/adoption records agree that it applies to registered Child roles only; Parent remains Diskusi/Eksekusi.
+- JE and LOGOS Master Policies, Chat Rules, Operating Models, starters, manifests, handovers and current checkpoints express the exact same Child role contract. Search all active policy text for contradictory read-only/App-protection statements; mark old rules as superseded history, not active policy.
+- Diskusi starter explicitly says full-repository read, discussion/memory/task-packet writes only. Code Full starter consumes the complete approved discussion package and task-scoped full repository writes. Build App starter permits the authorized App/build repair loop and requires BUILD_APP_TASK repair fields.
+- Each Child has a functioning task-slot checker and regression tests for task status, source SHA, repair allowlist, retry cap and forbidden Firmware/release/physical paths. JE template/checker is introduced; LOGOS checker is extended.
+- JE debug-build workflow and LOGOS repair-push workflow are workflow-contract tested; neither can run the routine Build App task through a signed release/publishing path. Minimal token permissions and pinned actions are retained.
+- Memory/recovery rules are consistent and every current checkpoint/status/next-action record is read-back verified. Active task details must remain exact and no historical evidence is rewritten.
+- Fetch full recursive trees after migration with `truncated=false`; compare complete diffs to the exact per-repository allowlists; read back every modified/added path; task-slot, repo validation and exact-SHA Documentation Validation must pass on both Children. Parent tree/read-back must pass; Parent CI may be NOT APPLICABLE only if no workflow exists.
+- STOP on unexpected base/blob drift, any current Child executor IN_PROGRESS, Source Validation/build failure unrelated to the migration, workflow permission escalation, attempted release/signing/physical operations, or a task requiring App feature decisions. Reconcile bases and request a fresh bounded scope rather than widening paths silently.
+
+#### Exclusions
+
+- No App/Firmware implementation source, App-owned product behavior, dependencies, lockfiles, Android runner, Firmware `.ino`, hardware records, product requirements, BLE/P1, OTA, thermal/electrical/hydraulic safety or physical operations are modified by this governance migration.
+- Workflow changes are limited to the exact JE debug-build workflow ADD and LOGOS `app-validation.yml` MODIFY paths above. No release/signing workflow or secrets are touched.
+- No issue trigger, Actions dispatch/re-run, APK build, artifact, signing, Release/tag publication, emulator/device, flashing, serial, GPIO, load energization, production or physical action is performed.
+- No new repository is included unless it is registered in Parent `brain/registries/projects/INDEX.md`; future repositories adopt the model through a separate compatibility assessment.
+
+#### Handoff
+
+- Parent Eksekusi consumes this package only after the earlier LOGOS closeout is COMPLETED or explicitly BLOCKED. It must re-fetch all three live repositories, verify the exact path/operation allowlists and update frozen base SHAs for any path changed by the preceding closeout.
+- On successful migration, publish the exact Parent/JE/LOGOS final commits, trees, changed-path lists, checker/test results and Documentation Validation run/job IDs in Parent checkpoint/status and both Child current memory records.
+- After adoption, route current JE validation recovery through its own fresh Code Full packet; then create/use its Debug Build task. LOGOS Build App may start only with migrated `LOGOS-APP-DEBUG-BUILD-002` and its exact repair envelope.
+
+**Queue invariant:** This package is OWNER-APPROVED but not READY_FOR_PARENT_EKSEKUSI while `BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001` remains the one active READY Parent package.
 
 ## READY Parent package — BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001
 
