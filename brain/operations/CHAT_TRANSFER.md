@@ -46,18 +46,18 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | PARENT-DISKUSI-SESSION-001 |
+| Discussion ID | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | LOGOS COMPLAINT INTAKE — live Child snapshot inspected; exact complaint detail is pending owner clarification. |
-| Parent live base | `main` commit `3f5475f8dbae03cb5bbc560ea8ec9db2034f56f1`; tree `868525054a23cd5ab521f781f9bdf65537acbdd6`; 156 entries, `truncated=false`. |
+| Session status | READY PACKAGE PREPARED — separate Parent administrative closeout for the LOGOS Code Full regression task and dependent Build App task. |
+| Parent live base | main commit 4de8fe303f245ddab0d112bcbb424aae4b171bd1; tree bdc7a95bda3ff3fb12dc3f95166a342d451c39cb; 156 entries; truncated=false. |
 | Canonical load | Required Parent policy, manifest, operations, memory index, architecture standard, transfer starters and relevant global registries inspected from this live base. |
-| Active Parent package | NONE — the latest active checkpoint and current status record the LOGOS Actions package and Parent two-subchat migration as closed; no Parent package remains in progress. |
-| Package status | NONE — no new DRAFT or READY execution package has been prepared in this conversation. |
+| Active Parent package | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 — READY_FOR_PARENT_EKSEKUSI; administrative closeout only, with exact Parent/LOGOS allowlists below. |
+| Package status | READY_FOR_PARENT_EKSEKUSI — owner requested resolution of the LOGOS authorization conflict; separate bounded administrative package selected instead of amending the original Code Full implementation packet. |
 | Affected Children | LOGOS S10 only for this intake. Live main, complete tree, local policy, active checkpoint, task slots, requirements and App regression scope inspected; no Child files were modified. |
-| Parent Diskusi counter | PROMPT 2/10 — NORMAL. |
+| Parent Diskusi counter | PROMPT 3/10 — NORMAL. |
 | Parent Eksekusi counter/state | UNCHANGED — separate conversation and independent state; this Diskusi message does not increment or overwrite it. Its current counter is not inferred here. |
 | Write boundary | Only this bounded state region and the matching `brain/operations/00_WORK_STATUS.md` interaction snapshot. No ordinary Parent file and no Child path is writable. |
-| Next action | Obtain the owner's exact LOGOS complaint text/evidence and intended outcome; then classify the issue before preparing or changing any package. |
+| Next action | Owner opens the separate Parent Eksekusi conversation with its complete starter and consumes only BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001. After verified closeout, owner starts LOGOS Eksekusi Build App! with its new READY task. |
 
 
 ### LOGOS complaint intake — live repository audit — 2026-12-03 — PROMPT 2/10
@@ -72,6 +72,91 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - No LOGOS repository file, source, test, policy, checkpoint, task slot or workflow was changed by Parent Diskusi. No Android build/APK, Firmware compile, ArduinoDroid, device, GPIO, signing, release or physical test was run or claimed.
 - Next action: request the exact complaint from the owner. If it concerns the stale execution state, reconcile in the appropriate LOGOS subchat/authority; Parent Diskusi must not repair Child files.
   
+
+### Independent verification — LOGOS-APP-REGRESSION-001 — 2026-12-03
+
+- Owner-reported blocker is an authorization conflict, not a source defect: the Code Full package excludes its checkpoint/status and governance files, but general closeout expects those records and a dependent Build App task.
+- Parent selects option B: issue a separate, exact-path Parent administrative package. The original LOGOS-APP-REGRESSION-001 allowlist/exclusions remain unchanged; no retroactive permission is inferred.
+- LOGOS live main: ab8001c671ded5eca19cdf696878d79b0cd891ca; root tree 9297f4b9fa82ad1d6c239c50c7a0406f791c10f3; 279 entries; truncated=false.
+- Source Validation: SUCCESS — run 47058826393, job 144088908336, exact source SHA ab8001c671ded5eca19cdf696878d79b0cd891ca. Flutter 3.50.1 / Dart 3.14.0; locked Pub, formatter, analyzer, Flutter tests, inventory, summary and final enforcement all succeeded; logs show 15/15 tests.
+- Code Full implementation delta from pre-execution checkpoint 644364e618efcb8f80bf3c823f09a310c6f38aca to final SHA ab8001c671ded5eca19cdf696878d79b0cd891ca is one path only: app/test/widget_test.dart (382 additions, 42 deletions), final blob efb1f1ad7cb7921adc31eaf263a5ffe791898bf0. No App implementation source, dependency, Firmware, workflow or configuration path changed in the executor delta.
+- Code Full dispatch-gate Documentation Validation was SUCCESS: run 46935177990, job 143654777118, exact dispatch commit 57f6d0841ca7e312ea215c1330e38d11629f7a42. The Parent package separately requires final exact-SHA Documentation Validation after administrative records are updated.
+- No Build App issue/workflow has been triggered. No Android build/APK/artifact exists. No open LOGOS GitHub issue or pull request was found during intake.
+
+## READY Parent package — BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — administrative closeout and dependent Build App task issuance. |
+| Owner direction | OWNER-REQUESTED — 2026-12-03: resolve the reported conflict with an explicitly bounded Parent decision, preserving original Code Full permissions and avoiding repeated implementation. |
+| Parent base | TenzoNkz/Brain-Memory main HEAD 4de8fe303f245ddab0d112bcbb424aae4b171bd1; tree bdc7a95bda3ff3fb12dc3f95166a342d451c39cb; 156 entries; truncated=false. |
+| LOGOS base | TenzoNkz/Logos-S10-App main HEAD ab8001c671ded5eca19cdf696878d79b0cd891ca; tree 9297f4b9fa82ad1d6c239c50c7a0406f791c10f3; 279 entries; truncated=false. |
+| Objective | Verify exact-SHA Code Full evidence, mark LOGOS-APP-REGRESSION-001 COMPLETED, publish one dependent read-only BUILD_APP_TASK, and reconcile current state/handover/evidence records. |
+
+### Parent metadata allowlist — mandatory persistence
+
+- MODIFY brain/operations/CHAT_TRANSFER.md — active Parent Eksekusi checkpoint region only. Do not edit the bounded Parent Diskusi save-state markers.
+- MODIFY brain/operations/00_WORK_STATUS.md — matching Parent interaction snapshot. Preserve both Parent conversation counters as independent; do not infer or overwrite the other conversation's counter/state.
+
+### LOGOS S10 exact Child allowlist — MODIFY only
+
+| Path | Base blob SHA | Authorized operation |
+|---|---|---|
+| brain/operations/CHAT_TRANSFER.md | 767f4621ea3d4e4964389f036c5848e4a1489b3d | Active checkpoint only: close LOGOS-APP-REGRESSION-001 with evidence; publish complete LOGOS-APP-DEBUG-BUILD-002 READY packet; synchronize active rows/counts/next action. Preserve historical records outside active markers. |
+| brain/operations/00_WORK_STATUS.md | 34db5492e4b7e3fbc18aaf7b9e85bb4705b99a12 | Reconcile current task/source status. Preserve recorded Child Diskusi counter; do not infer Code Full/Build App conversation counts. |
+| AGENTS.md | cf32185026dec241b0fae592f6f7afcb9627fcbc | Reconcile current slot table and current exact-SHA Source Validation/task summary. |
+| README.md | b81c76b0265b5760dd84c7c34047e30ebb51794a | Reconcile current execution summary and App build state. |
+| docs/product/APP_SPECIFICATION.md | d1ed8078e32ea25b7076d939e4c4365df3d90b1c | Reconcile current source SHA/tree, Source Validation and active task slots; preserve all product requirements. |
+| docs/validation/APP_BUILD_PROCEDURE.md | d34bb199aa1ff4d0c4c6e24edf16bb4b59a11478 | Reconcile current sequence and owner issue-trigger SHA/task identifier; retain exact build procedure and read-only rule. |
+| brain/memory/PROJECT_STATE.md | e2ba623ef2122c2db84b18fd5a5e158cc8388ce3 | Reconcile top current phase/summary rows and latest current-state entry; preserve historical snapshots. |
+| brain/memory/HANDOVER.md | fcdedc2cd76f90407fa70764b34b2aa38dc9a1d6 | Update immediate next action to the new Build App READY task with exact provenance. |
+| brain/memory/CHANGELOG.md | b0032590ff99324259c94d977363278d60952f0e | Append one dated administrative closeout/evidence entry; do not rewrite prior entries. |
+| evidence/app/APP_BUILD_REPORT.md | a31c4478a02bc7961fc0d3f949dac3583e8c2cb2 | Reconcile current task/evidence table and append exact Code Full/source-validation closeout; keep APK NOT BUILT. |
+
+### Required task and evidence operations
+
+1. Re-fetch both live main branches, complete recursive trees and each target blob immediately before writing. Require truncated=false; stop on unapproved drift. Serialize Child commits and Parent commits; never force-push.
+2. Re-verify run 47058826393 / job 144088908336 on exact SHA ab8001c671ded5eca19cdf696878d79b0cd891ca. Confirm every required step SUCCESS, exact Flutter/Dart versions and 15/15 tests. Verify Code Full's executor delta from 644364e618efcb8f80bf3c823f09a310c6f38aca changes only app/test/widget_test.dart and reads back blob efb1f1ad7cb7921adc31eaf263a5ffe791898bf0.
+3. Mark the existing active Code Full packet COMPLETED without changing its original base, allowlist, exclusions, requirements or implementation scope. Record the exact resulting commit/tree, one-path test-only diff and workflow evidence.
+4. Publish exactly one BUILD_APP_TASK — LOGOS-APP-DEBUG-BUILD-002 — READY_FOR_BUILD_COMMAND. Use DEPENDENT_CODE_FULL_BUILD / CODE_FULL_COMPLETED. Link Code Full task LOGOS-APP-REGRESSION-001 with closeout status COMPLETED, implementation SHA ab8001c671ded5eca19cdf696878d79b0cd891ca and recursive source tree SHA 9297f4b9fa82ad1d6c239c50c7a0406f791c10f3. Record Source Validation run/job 47058826393 / 144088908336 / SUCCESS and matching SHA. All Parent-source provenance fields must be NOT APPLICABLE for this dependent mode.
+5. The Build App packet must identify owner authorization by the 2026-12-03 Code Full-first owner direction and the instruction to issue a dependent Build App task after verified closeout. Hosted environment: Ubuntu 24.04, Java 17, Flutter 3.50.1, Dart 3.14.0, committed Pub lock and material_ui 1.11.1.
+6. Build App exact task scope: reverify source SHA ancestry; run flutter pub get --enforce-lockfile; dart format --output=none --set-exit-if-changed lib test; flutter analyze --fatal-infos; flutter test --reporter expanded; flutter build apk --debug; inventory; upload/download the artifact; verify exactly one app-debug.apk, nonzero size, SHA-256, 14-day retention and byte-for-byte equality. Use .github/workflows/app-validation.yml.
+7. Build App trigger is owner-only: issue title LOGOS S10 — EKSEKUSI BUILD APP TRIGGER; body marker LOGOS_BUILD_APP_TRIGGER_V1 and EXPECTED_SOURCE_SHA=ab8001c671ded5eca19cdf696878d79b0cd891ca. Parent does not create the issue or run the workflow.
+8. Keep Build App strictly repository read-only. No create/edit/delete/move/format-in-place/repair/commit; file defects return to Code Full. No repair allowlist exists.
+9. Reconcile exactly the ten listed Child admin/state/evidence files, then fetch every changed file and verify blob SHA. Review full diff; exactly ten Child paths may change. No inventory row change is expected because no tracked path is added/deleted/moved.
+10. Run LOGOS Documentation Validation on the exact final Child commit. Task-slot checker, repository checker tests, Markdown links/fragments and tracked-file inventory must all pass. If it fails, do not dispatch Build App; repair only within this allowlist and rerun.
+11. Persist Parent execution progress/closeout in the two Parent metadata paths; fetch both exact read-backs. Parent package closeout requires final Child tree truncated=false and successful exact-SHA Documentation Validation.
+
+### Build App task required fields
+
+- Task ID: LOGOS-APP-DEBUG-BUILD-002; status READY_FOR_BUILD_COMMAND.
+- Build authorization mode: DEPENDENT_CODE_FULL_BUILD.
+- Source closeout type: CODE_FULL_COMPLETED.
+- Exact source commit SHA: ab8001c671ded5eca19cdf696878d79b0cd891ca.
+- Exact recursive source tree SHA: 9297f4b9fa82ad1d6c239c50c7a0406f791c10f3.
+- Source Validation run/job/result: 47058826393 / 144088908336 / SUCCESS.
+- Source Validation exact SHA: ab8001c671ded5eca19cdf696878d79b0cd891ca.
+- Code Full task ID/status: LOGOS-APP-REGRESSION-001 / COMPLETED.
+- Code Full implementation SHA/tree SHA: same exact source SHA/tree SHA above.
+- Parent package ID/status/READY evidence/Parent App-path allowlist: NOT APPLICABLE (dependent Code Full mode).
+- Expected artifact: logos-s10-ultra-debug-apk containing only app-debug.apk; 14-day artifact retention.
+
+### Invariants, exclusions and stop conditions
+
+- No App implementation or test path may be changed by this administrative package; app/test/widget_test.dart is read-only evidence.
+- No dependencies, Pub lock, Android runner, asset, task template, starter, policy, script, checker, tests, workflow or inventory file change.
+- No Firmware .ino, GPIO, hardware, power, thermal, hydraulic, coolant, condensation or safety change.
+- No Build App issue/trigger, Android build, APK, artifact, signing, release, emulator/device, ArduinoDroid, flash, serial, GPIO actuation, load energization or physical test is performed in this Parent package.
+- Keep standalone LOGOS-APP-DEBUG-BUILD-001 SUPERSEDED; do not revive it.
+- Stop if a target SHA differs unexpectedly, Source Validation does not pass on exact SHA, the executor delta includes any unlisted path, the task-slot checker fails, or final Documentation Validation fails.
+- Recovery is forward-only. If exact evidence is missing, leave Code Full unclosed and BUILD_APP_TASK NONE. If docs validation fails, repair only listed administrative paths; never revert or alter the Code Full source commit.
+
+### Owner handoff after closeout
+
+- After Parent Eksekusi verifies this package, the owner starts the separate LOGOS Eksekusi Build App! conversation with the complete existing starter; it begins at its own 1/10.
+- That Child conversation consumes only LOGOS-APP-DEBUG-BUILD-002 and creates the owner-authored issue trigger exactly as recorded above. The Build App task is READY but NOT RUN until that happens.
+- No APK, checksum, Actions artifact, device or physical outcome is claimed.
+
 **Historical record notice:** The proposal and package material retained below belongs to earlier discussions. Any old READY label in that material is historical, not an active execution authorization; the current status above and the latest active checkpoint/status govern.
 
 ### 1. Design rules — strict repository hygiene
