@@ -217,3 +217,9 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 - Current task facts: JE recovery and HOME-STATUS-ANIMATION are COMPLETED, JE Build App slot NONE; 17 legacy JE Build App trigger issues remain open pending per-issue run/state correlation. LOGOS Code Full regression is COMPLETED; LOGOS-APP-DEBUG-BUILD-002 is READY but held pending migration; Documentation Validation already SUCCESS on exact SHA 7268d6cdb1658d599996066acc3718edb47655b1 (run 47080385701 / job 144162471238), despite the stale local PENDING row. No Actions are queued/in-progress across the three repositories at inspection.
 - Next: finish issue/task audit; keep COMPLETED tasks and CI evidence immutable; then apply DEC-BRAIN-017, retire/reissue only invalid active task IDs, replace LOGOS Build App 002 with 003, update all scoped governance/task/checker/starter/workflow/memory files, validate and record proof. No additional Child approvals; retain all release/signing/secret/Firmware/physical-action gates.
 - Parent Eksekusi prompt counter: PROMPT 3/10 — NORMAL. Parent Diskusi remains PROMPT 5/10 — NORMAL; counters are independent.
+
+
+### Parent recovery checkpoint CI — verified 2026-12-03
+
+- Recovery commit `60a9a438d692cc666d304452a5e435eb956d9723` changes only `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`; Parent Diskusi region unchanged; tree 156 entries, `truncated=false`; both blobs read back exactly.
+- Parent Documentation/Layout Validation SUCCESS — run `47135363310`, job `144355870418`, exact commit `60a9a438d692cc666d304452a5e435eb956d9723`; every job step passed. This is Parent metadata validation only, not Child migration evidence.
