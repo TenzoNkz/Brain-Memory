@@ -123,8 +123,14 @@ The protocol is mandatory and continuously applicable during active work, but se
 
 ## DEC-BRAIN-017 — Parent-led execution and verified propagation
 
-A single READY Parent package may authorize exact operations across all named registered repositories. Do not request duplicate Child-local approval or require a duplicate READY slot for those same paths. All Child roles read the complete repository; Diskusi writes canonical decisions/checkpoints/status/memory/task packets only; Code Full implements its CODE_WORK_PACKAGE; Build App performs authorized Flutter/Android checks and may repair only paths/operations in its BUILD_APP_TASK REPAIR_ALLOWLIST, with a default cap of three cycles.
+A single READY Parent package may authorize exact operations across all named registered repositories. Do not request duplicate Child-local approval or require a duplicate READY slot for those same paths. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full equivalent and never performs App build/QC/artifact operations. Child-local Diskusi writes its discussion records; Code Full implements CODE_WORK_PACKAGE; Child Build App executes BUILD_APP_TASK and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE paths/operations, with WRITE_SCOPE=NONE run-only and a task-declared 0–3 retry cap (default 3 when writes are scoped).
 
 For each repository, fetch live main/tree and exact target blobs, serialize a direct-main commit, compare the entire changed-path set to the package allowlist, fetch every changed file back, and verify terminal exact-SHA validation. The Parent adoption matrix records each repository's independent commit and evidence. This is explicit commit-based propagation, not hidden auto-sync.
 
 Shared bugs and discoveries flow upward with source SHA, reproducible evidence, root cause, fix and applicability. Parent deduplicates and records each affected repository's remediation or evidence-backed NOT_APPLICABLE/UNVERIFIED disposition. High-impact operations remain separately authorized.
+
+## DEC-BRAIN-017 — Parent-led execution and verified propagation
+
+A single READY Parent package may authorize exact operations across all named registered repositories. Do not request duplicate Child-local approval or require a duplicate READY slot for those same paths. All Child roles read the complete repository; Diskusi writes canonical decisions/checkpoints/status/memory/task packets only; Code Full implements its CODE_WORK_PACKAGE; Build App performs authorized Flutter/Android checks and may repair only paths/operations in its BUILD_APP_TASK REPAIR_ALLOWLIST, with a default cap of three cycles.
+
+For each repository independently:
