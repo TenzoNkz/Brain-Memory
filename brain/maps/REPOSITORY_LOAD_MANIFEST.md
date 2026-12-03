@@ -9,9 +9,8 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 ## Parent Diskusi! — dedicated planning conversation
 
 - Read Parent policy/operations, global registries, relevant standards, architecture and each affected Child's live manifest, policy, status, checkpoint, task slots, requirements and evidence.
-- Recursively inspect the exact affected Parent/Child scopes needed to design the complete package. Treat historical prompts and stale memory as navigation, not current facts.
-- Write only concise durable state inside the bounded `PARENT_DISKUSI_STATE_START/END` region in `brain/operations/CHAT_TRANSFER.md` and the matching current snapshot in `brain/operations/00_WORK_STATUS.md`.
-- Before every response, commit and fetch back both state files; preserve the other Parent conversation counter. Do not modify any other Parent or Child path.
+- Recursively inspect exact affected Parent/Child scopes. Parent Diskusi is global Child-Diskusi equivalent: full repository READ/WRITE for discussion-owned requirements, research, decisions, specifications, governance, documentation, task packets, scripts/tooling and memory; no folder deny-list. It does not implement Code Full features or run App builds.
+- Before every response, commit and fetch back concise discussion state in the bounded Parent Diskusi region and matching status; preserve the Parent Eksekusi counter/state. Do not save private reasoning or transcripts.
 
 ## Parent Eksekusi! — dedicated implementation conversation
 
@@ -40,3 +39,6 @@ Children inherit common governance from live Parent `main`, but keep product sou
 ## DEC-BRAIN-017 shared-team load contract
 
 Every Child role loads the full recursive repository tree and may read all paths. Diskusi loads policy, requirements, memory, task records and relevant source for planning, but its writes are limited to canonical decision/checkpoint/status/memory/task-packet records. Code Full recursively loads its complete task scope and implementation dependencies. Build App recursively loads App, tests, Android configuration, designated workflow, task packet and exact repair allowlist. It may write only task-declared repair paths and operations; default repair cap is three cycles. The manifest is a load map, not extra authorization.
+
+## DEC-BRAIN-019 role loading
+Parent Eksekusi loads each named repository exactly as a Child Code Full executor and writes only the READY Parent package's exact allowlist. It may run source-level checks/tests, but MUST NOT dispatch/run Child Build App workflows or run Flutter/Gradle/Android App builds. Child Build App loads its own BUILD_APP_TASK and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE entries; WRITE_SCOPE=NONE is run-only. Product, Firmware, security, release and physical safety records remain binding.

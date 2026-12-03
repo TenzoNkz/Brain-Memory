@@ -348,3 +348,11 @@ Role adoption is consistent: Parent Diskusi/Eksekusi; Child Diskusi excludes `ap
 | LOGOS S10 | OWNER-DECIDED / ADOPTED | Recorded in the LOGOS governance commit | Same shared Child contract; LOGOS safety and product boundaries preserved | Exact-SHA Documentation Validation after commit; Source Validation baseline remains separately pinned |
 
 Adoption means local policy, manifest, starters, task contract/checker and memory records have been committed and read back. It does not mean an App build, APK, release, signing, firmware, device or physical operation occurred. Each repository retains separate Git history; no automatic synchronization is claimed.
+
+## Parent execution reset adoption — BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001
+
+- Status: IN_PROGRESS — Parent governance is being reconciled to DEC-BRAIN-019. Live Parent baseline before this governance commit: `be9118e05b23c3ad66c72b254dbe2015cd2352d4`; exact final commit and validation evidence are added at verified closeout.
+- Current role contract: Parent Diskusi = global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE; Parent Eksekusi = global Child Code Full equivalent and never App-builds; Child Build App remains Child-local and task-scoped through WRITE_OBJECTIVE/WRITE_SCOPE.
+- JE X FYZ and LOGOS S10 adoption remains IN_PROGRESS until their separate commits, both empty task-slot checker results, exact-SHA tests and Documentation Validation pass. Do not mark either Child fully adopted from the Parent policy commit alone.
+- JE current Child slots before reset: Code recovery COMPLETED; Build App NONE; hardware PAUSED. LOGOS before reset: Code regression COMPLETED; Build App task 003 DRAFT. The active package requires both slots NONE in both Children and preserves all completed evidence.
+- Parent Eksekusi counter: PROMPT 3/10. Parent Diskusi counter: PROMPT 7/10. These counters are independent.

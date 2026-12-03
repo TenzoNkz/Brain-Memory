@@ -19,9 +19,9 @@ Brain-Memory is the canonical Parent knowledge system for JE X FYZ and LOGOS S10
 
 ## Parent conversation model
 
-Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`. They are not mode switches within one chat. Each has its own complete starter, independent 10-message counter and transfer lifecycle. Diskusi researches and designs and writes only the bounded Parent save-state region in `brain/operations/CHAT_TRANSFER.md` plus the matching current snapshot in `brain/operations/00_WORK_STATUS.md`. Eksekusi implements exactly one READY package at a time across its exact repository/path allowlist, with per-answer execution state saved to the authorized active checkpoint and current status snapshot.
+Brain-Memory has two separate Parent conversations: `Diskusi!` and `Eksekusi!`, with independent counters. Parent Diskusi is the global Child-Diskusi equivalent across assigned repositories for discussion-owned READ/WRITE; Parent Eksekusi is the global Child Code Full equivalent for one exact READY cross-repository package. Eksekusi performs source-level checks but never runs/triggers App builds or creates/verifies APK/AAB artifacts. Both persist concise per-answer state in their authorized Parent checkpoint/status paths.
 
-Children use three independent conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. All Child roles have full-repository read access. Diskusi maintains decisions, task packets and memory; Code Full implements CODE_WORK_PACKAGE; Build App runs BUILD_APP_TASK and may repair only exact App/build paths and operations in its REPAIR_ALLOWLIST (default maximum three cycles). A Parent READY package is the single authorization for its exact named cross-repository scope.
+JE X FYZ and LOGOS S10 retain three independent conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. All roles read the full repository. Code Full consumes CODE_WORK_PACKAGE. Build App remains Child-local, consumes BUILD_APP_TASK, and may make minimum evidence-led repairs only under exact task WRITE_OBJECTIVE/WRITE_SCOPE and its declared retry cap. A Parent READY package authorizes its exact named cross-repository paths without duplicate Child approval.
 
 ## Required load order
 

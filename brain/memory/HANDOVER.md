@@ -1,5 +1,9 @@
 # Parent Handover
 
-Continue the active READY package BRAIN-GLOBAL-EXECUTION-LANES-001 from the Parent Eksekusi checkpoint in brain/operations/CHAT_TRANSFER.md. Parent Diskusi is a separate conversation and its bounded save-state region must remain unchanged. Parent Eksekusi owns the one cross-repository work order across JE X FYZ and LOGOS S10.
+Active work: `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — IN_PROGRESS in the dedicated Parent Eksekusi conversation.
 
-Current role authority: DEC-BRAIN-017. Reload each live main/tree, verify exact allowlists, task slots, workflow runs and issue states, then validate each repository independently. Preserve completed work and all historical evidence. Do not trigger Build App or perform release/signing/secret/permission/device/Firmware/physical operations as part of governance adoption.
+Parent authority: DEC-BRAIN-019. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE. Parent Eksekusi is global Child Code Full equivalent for the exact Parent READY package and source-level validation only; it MUST NOT run/trigger Child Build App, invoke Flutter/Gradle/Android App builds, or create/verify APK/AAB artifacts. Child Build App remains Child-local and may make only minimum repairs under exact BUILD_APP_TASK WRITE_OBJECTIVE/WRITE_SCOPE and its declared retry cap.
+
+Package order: Parent governance → JE Child reset → LOGOS Child reset → conditional closure of 17 stale JE Build App trigger issues → exact-SHA checker/tests/Documentation Validation/read-back. Child slots must end NONE/NONE; completed task evidence is retained. LOGOS task 003 is SUPERSEDED by this reset. JE hardware/product remains PAUSED — WAITING_FOR_HARDWARE.
+
+Preflight: Parent package snapshot `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`; live pre-execution Parent `be9118e05b23c3ad66c72b254dbe2015cd2352d4` differed only by two authorized metadata persistence commits. All 20 Parent, 25 JE and 25 LOGOS ordinary target blob SHAs matched. Live trees complete: Parent 156, JE 342, LOGOS 279; all `truncated=false`. Parent Eksekusi counter PROMPT 3/10; Parent Diskusi PROMPT 7/10. Exact Child commits/evidence and remaining blockers are maintained in the active checkpoint/status.

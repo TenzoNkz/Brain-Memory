@@ -229,3 +229,10 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Standardized Child roles to full-repository read, Diskusi decision/memory/task-packet writes, Code Full task-scoped implementation and Build App task-scoped Flutter/Android repairs with a default maximum of three cycles.
 - Made one READY Parent package the single authorization for exact named cross-repository paths; retained independent repository commits, exact-SHA checks and read-back.
 - Preserved product, security, Firmware, hardware, release, signing, device and physical-operation gates. No automatic synchronization, APK, release or physical result is claimed.
+
+## 2026-12-04 — DEC-BRAIN-019 and cross-repository Child execution reset started
+
+- Recorded DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi equivalent; Parent Eksekusi is global Child Code Full equivalent and never runs App builds; Child Build App remains Child-local with exact task WRITE_OBJECTIVE/WRITE_SCOPE repairs.
+- Activated `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` after verifying Parent metadata-only drift, complete recursive trees and all 70 ordinary Parent/Child target blobs. Dynamic persistence files are re-fetched/merged per write.
+- Parent governance commit and final exact-SHA validation are to be recorded after read-back. JE and LOGOS resets remain pending; do not claim ecosystem adoption yet.
+- Parent live pre-execution HEAD: `be9118e05b23c3ad66c72b254dbe2015cd2352d4`; Parent Diskusi PROMPT 7/10; Parent Eksekusi PROMPT 3/10.

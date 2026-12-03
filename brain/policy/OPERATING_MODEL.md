@@ -6,7 +6,7 @@ Brain-Memory is the Parent Repository and canonical Shared Brain. It uses exactl
 
 | Dedicated conversation | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | Research, inspect, reason, design and agree what should change across Parent and Child repositories. | Save-state only: text inside PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END in brain/operations/CHAT_TRANSFER.md plus the matching current snapshot in brain/operations/00_WORK_STATUS.md. No other Parent or Child path may be changed. |
+| Diskusi! | Global Child-Diskusi equivalent: research, requirements, design, decisions and discussion-owned repository stewardship across assigned Child repositories. | Full repository READ/WRITE for role-relevant discussion artifacts without a folder deny-list; also persists its concise note in the bounded Parent Diskusi save-state and current status. |
 | Eksekusi! | Implement exactly one complete READY package at a time across its named repositories. | Only exact repository/path/operation entries in that package. Every package also includes the active execution checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md for per-answer persistence. |
 
 The owner moves between Parent conversations by pasting the complete matching starter into the other dedicated chat. A command never switches the active conversation in-place. Parent Diskusi and Parent Eksekusi have independent counters and handoff state.
@@ -23,11 +23,11 @@ It must:
 - Mark the package READY_FOR_EXECUTION only when all material decisions, scope, authorization and evidence are complete; otherwise retain DRAFT and name the concrete blocker.
 
 It must not:
-- Change code, documentation, configuration, prompts, tests, workflows, scripts, source or any other ordinary file in Parent or Child repositories.
-- Commit staged implementation changes to any Child.
-- Start implementation, builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
+- Take over the Code Full feature/source implementation objective or Child Build App build/QC/artifact execution.
+- Execute builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
+- Change product App/Firmware implementation source except where a separate exact Parent code task explicitly assigns it to Parent Eksekusi.
 
-The only permitted writes in Parent Diskusi are concise durable notes inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers in brain/operations/CHAT_TRANSFER.md and the related interaction snapshot in brain/operations/00_WORK_STATUS.md. Before every user-facing reply, commit and read back the note. Record decisions, package state, evidence pointers, blockers, counter and next action; never record private reasoning or verbatim transcripts. Do not edit checkpoint metadata outside the bounded markers, execution evidence, other Parent files or any Child file.
+Parent Diskusi may write discussion-owned artifacts in any role-relevant repository path, without a folder deny-list. Before every user-facing reply, it must additionally commit and read back a concise note inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers and matching current status snapshot. Record decisions, package state, evidence pointers, blockers, counter and next action; never record private reasoning or verbatim transcripts. Preserve Parent Eksekusi state and Child task ownership.
 
 ## 2. Eksekusi! — implement the agreed cross-repository package
 
@@ -55,11 +55,11 @@ Implementation rules:
 Each registered Child retains three independent conversations:
 - **Diskusi!** — full-repository read; decision, research and memory lane. It writes canonical discussion checkpoints, status/memory records, approved task packets and decision records only. It does not implement App/Firmware code, edit App build workflows, run builds or trigger external effects.
 - **Eksekusi Code Full!** — consumes CODE_WORK_PACKAGE and may implement the complete task-scoped repository objective, including App/Firmware source, tests, documentation, configuration, scripts and workflows explicitly listed in the package.
-- **Eksekusi Build App!** — consumes BUILD_APP_TASK, executes Flutter/Android dependency, formatter, analyzer, tests, build, QC and artifact checks; minimum build-blocking repairs are allowed only for exact paths and operations in the packet's REPAIR_ALLOWLIST. Default MAX_REPAIR_CYCLES is 3. It is not a feature lane or publishing lane.
+- **Eksekusi Build App!** — remains Child-local, consumes BUILD_APP_TASK, executes Flutter/Android dependency, formatter, analyzer, tests, build, QC and artifact checks; minimum build-blocking repairs are allowed only for exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE. WRITE_SCOPE=NONE is run-only; otherwise use a task-declared 1–3 MAX_REPAIR_CYCLES (default 3). It is not a feature lane or publishing lane.
 
 All three roles read the full repository. A Parent READY work package is the single authorization for its exact named cross-repository paths; no duplicate Child approval or local READY slot is needed for that package. Other Child work continues under its own local task packet.
 
-The package must record the exact source SHA/tree, workflow and trigger, expected artifact, QC gates, REPAIR_ALLOWLIST, maximum repair cycles, exclusions, evidence and stop conditions. Build App must not weaken tests, hide failures, add features, change requirements, change dependencies/lockfiles or touch Firmware. Signing, secrets, token permission changes, release/publication, production, destructive operations, hardware, serial/device/GPIO, flashing and physical work require separate explicit authorization.
+The package must record exact source SHA/tree, workflow/trigger, expected artifact, QC gates, WRITE_OBJECTIVE, exact WRITE_SCOPE, retry marker/cap, exclusions, evidence and stop conditions. Build App must not weaken tests, hide failures, add features, change requirements, change dependencies/lockfiles or touch Firmware. Signing, secrets, token permission changes, release/publication, production, destructive operations, hardware, serial/device/GPIO, flashing and physical work require separate explicit authorization.
 
 Firmware is manually compiled by the owner in ArduinoDroid. Report that as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. The first non-empty starter line is the exact bare command token; each Child chat and counter remains separate. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not aliases.
 
@@ -103,3 +103,6 @@ This rule supersedes older wording where it conflicts with the common Parent/Chi
 - Child Build App is strictly repository read-only. It executes checks/build/QC only and never changes or commits files. Any defect requiring a file change returns to Code Full.
 - No Build App repair allowlist or exception applies. `CODE_WORK_PACKAGE` precedes `BUILD_APP_TASK`.
 - Structural cleanliness is mechanically checked. New/modified text uses UTF-8 without BOM, LF and exactly one final newline; Markdown has consistent hierarchy/indentation and no trailing whitespace.
+
+## DEC-BRAIN-019 current role clarification
+Parent Diskusi is global Child-Diskusi equivalent with full role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full equivalent and never runs an App build or artifact operation. Child Build App remains Child-local and task-scoped, with WRITE_OBJECTIVE/WRITE_SCOPE, exact changed-path accountability and a declared retry cap. Older read-only sentences in historical context are superseded.
