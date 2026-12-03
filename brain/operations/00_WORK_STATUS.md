@@ -4,15 +4,15 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Eksekusi preflight BLOCKED — BRAIN-GLOBAL-EXECUTION-LANES-001 is READY in the Parent Diskusi save-state, but the published exact allowlists omit paths/operations required by its migration objectives. No Child repo was changed. |
-| Parent Diskusi prompt counter | PROMPT 4/10 — NORMAL (new dedicated conversation; prior PROMPT 8/10 is historical). |
+| Session status | Parent Diskusi amended BRAIN-GLOBAL-EXECUTION-LANES-001 with explicit Parent/JE/LOGOS paths and goal-preserving task-reset rules; Parent Eksekusi must rerun preflight against this amendment before execution. No Child repo was changed. |
+| Parent Diskusi prompt counter | PROMPT 5/10 — NORMAL (new dedicated conversation; prior PROMPT 8/10 is historical). |
 | Parent Eksekusi counter/state | PROMPT 2/10 — NORMAL; BRAIN-GLOBAL-EXECUTION-LANES-001 preflight BLOCKED by incomplete exact allowlists; independent of Parent Diskusi. |
-| Parent live load reviewed | `main` HEAD `9fc4303007745e7c2514cc360818f4272708d12e` after checkpoint save; recursive tree 156 entries, `truncated=false`. |
+| Parent live load reviewed | `main` pre-write HEAD `bca3e982ebec6d1cd46bc3ec9c1de3f5eb163e68`; recursive tree 156 entries, `truncated=false`. |
 | Parent Documentation/Layout Validation | SUCCESS — run `47081102714`, job `144164958385`, exact commit `4b3ff5c21be9c14f25662d3006e4852c472a8df9`; all job steps passed; repository layout passed for 97 tracked paths. |
 | Work status | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 = COMPLETED; JE-SOURCE-VALIDATION-LOG-APPEND-RECOVERY-001 = COMPLETED; BRAIN-GLOBAL-EXECUTION-LANES-001 = READY in Diskusi save-state, execution BLOCKED pending exact path/operation allowlist amendment. |
-| Workspace | PARENT EKSEKUSI! — dedicated cross-repository implementation conversation; separate from Parent Diskusi!. |
+| Workspace | PARENT DISKUSI! — dedicated cross-repository planning conversation; separate from Parent Eksekusi!. |
 | Legacy Parent prompt counter (historical; unrelated to this subchat) | PROMPT 6/10 — NORMAL |
-| Current task | Preflight BRAIN-GLOBAL-EXECUTION-LANES-001 across Parent, JE and LOGOS; no implementation writes until exact allowlist covers required paths and ADD operations. |
+| Current task | Amend the single Parent cross-repo mandate with exact missing paths and task reset/recreation; then Parent Eksekusi reruns preflight across Parent, JE and LOGOS. |
 | Prior Parent execution checkpoint commit (historical) | `8d8c3d2d26979cc4df27e8dc767b58f0be313f` — final execution closeout with exact post-validation and inventory evidence. |
 | Parent migration frozen base | `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`; 156 entries; `truncated=false`. |
 | Parent policy content pin | `47e81101bd4cf36f2fea623f709749d60a3d09f1`; Parent now uses two dedicated conversations and Child Build App remains strictly repository read-only. |
@@ -28,7 +28,7 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 | Latest discussion memory | DEC-BRAIN-015 Parent topology remains adopted. DEC-BRAIN-017 is OWNER-DECIDED in the Parent Diskusi save-state; implementation/adoption is BLOCKED pending exact package allowlist amendment. |
 | Latest Parent topology decision | Owner approved common Child model: full read for all roles; Diskusi memory/task packet only; Code Full task-scoped repo implementation; Build App Flutter Actions plus task-scoped App repair. Parent remains Diskusi/Eksekusi. |
 | Physical/production operation | NONE — no Build App trigger/build/APK, production signing/release, Firmware compile/flash, serial/device/GPIO, load energization or physical test. |
-| Next action | Parent Diskusi amends the SAME BRAIN-GLOBAL-EXECUTION-LANES-001 package with exact Parent/JE/LOGOS MODIFY and ADD paths/operations for policy, templates, checkers, workflows, shared registries and adoption records; then Parent Eksekusi reloads SHAs and executes it as one mandate. |
+| Next action | Continue in the existing Parent Eksekusi! chat: reload the amended package from the Parent Diskusi bounded markers, replace the stale copied allowlist, refresh target SHAs and rerun preflight. Do not execute until all exact paths/operations pass. |
 
 
 
@@ -199,3 +199,12 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 - Blocker: package prose requires changes to Parent shared bug/finding registries, standards, architecture, adoption matrix and sync protocol, plus Child role/operating policies, task templates/checkers/tests and designated App workflows. Those exact paths and necessary ADD operations are absent from the published per-repository allowlists. The older Child role restrictions are expressly superseded and are not the blocker; missing exact path/operation authorization is.
 - Execution disposition: BLOCKED; no Child files, workflows, task slots, builds or external triggers changed. The sole writes are the two required Parent execution checkpoint/status records. No production release/signing, secrets, permission escalation, Firmware flash, serial/device/GPIO or physical operation occurred.
 - Next: amend this single Parent package's exact allowlists; do not create separate Child approval packages. Parent Eksekusi is PROMPT 2/10 — NORMAL; Parent Diskusi remains PROMPT 4/10 — NORMAL.
+
+### Owner request — goal-preserving task reset and allowlist amendment — 2026-12-03 — PROMPT 5/10
+
+- Owner requested that broken/non-executable tasks be removed from active dispatch and recreated with the same original purpose. Removal means SUPERSEDED/CANCELLED plus REPLACED_BY lineage; never erase Git history, completed records or CI evidence.
+- Audit: Parent LOGOS closeout COMPLETED; the global-lanes package remains the sole Parent work order. JE source-recovery and HOME-STATUS-ANIMATION tasks COMPLETED; JE Code/Build slots NONE. LOGOS regression Code Full COMPLETED; LOGOS Build App 002 READY but held under legacy read-only rules and stale Documentation Validation=PENDING; LOGOS Build App 001 and app-absent rebuild tasks already SUPERSEDED.
+- Proposed exact replacement: LOGOS-APP-DEBUG-BUILD-002 → SUPERSEDED; create LOGOS-APP-DEBUG-BUILD-003 for the same non-publishing Android Debug APK + QC + checksum/artifact round-trip objective, now with bounded repair fields (maximum 3 cycles). Do not set READY or trigger until workflow/checker and exact source provenance pass.
+- No JE Build App task is created because its slot is NONE and the owner-deferred project has no current build objective. Completed tasks are preserved.
+- Parent Eksekusi had a preflight BLOCKED record because its copied package listed incomplete allowlists. Diskusi package now explicitly adds Parent SHARED_BUG_REGISTER/FINDINGS_LOG; JE brain/memory/PROJECT_STATE.md; LOGOS brain/memory/PROJECT_STATE.md, evidence/app/APP_BUILD_REPORT.md and .github/workflows/app-validation.yml. JE debug-build workflow is explicitly ADD. Execution copy must be replaced from this amended single package and preflight rerun.
+- Parent Eksekusi counter/state remains independently PROMPT 2/10 — NORMAL / preflight BLOCKED. Parent Diskusi counter advances to 5/10. No Child file/task/workflow/issue/Actions/build was changed by this Diskusi update.
