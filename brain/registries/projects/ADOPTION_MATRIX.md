@@ -338,3 +338,13 @@ Parent architecture decision: **DEC-BRAIN-013** (one canonical Parent–Child re
 Common architecture standard, layout profile, layout checker/test, inventory checker/test and repository-hygiene skill source/mirror have identical blob SHA across the three repositories. Every local skill has a same-content mirror. Product-specific content remains local.
 
 Role adoption is consistent: Parent Diskusi/Eksekusi; Child Diskusi excludes `app/**` and `firmware/**`; Child Code Full has task-scoped full repository writes; Child Build App is strictly read-only with no repair exception. The stale LOGOS app-absent bootstrap packet is superseded. No Android release, signed APK publication, Firmware compile/flash, device interaction, energized load or physical test is claimed.
+
+## DEC-BRAIN-017 shared-team adoption — 2026-12-03
+
+| Repository | Decision | Adoption commit | Role contract | Evidence |
+|---|---|---|---|---|
+| Brain-Memory | OWNER-DECIDED / ADOPTED | Recorded in this migration commit | Parent Diskusi!/Eksekusi! only; Parent Eksekusi is cross-repository executor | Parent exact-SHA Documentation/Layout Validation and read-back |
+| JE X FYZ | OWNER-DECIDED / ADOPTED | Recorded in the JE governance commit | Diskusi memory/task packets; Code Full task-scoped implementation; Build App task-scoped Flutter/Android repair | Exact-SHA Source Validation and Documentation Validation after commit |
+| LOGOS S10 | OWNER-DECIDED / ADOPTED | Recorded in the LOGOS governance commit | Same shared Child contract; LOGOS safety and product boundaries preserved | Exact-SHA Documentation Validation after commit; Source Validation baseline remains separately pinned |
+
+Adoption means local policy, manifest, starters, task contract/checker and memory records have been committed and read back. It does not mean an App build, APK, release, signing, firmware, device or physical operation occurred. Each repository retains separate Git history; no automatic synchronization is claimed.

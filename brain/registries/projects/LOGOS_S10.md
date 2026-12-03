@@ -91,3 +91,9 @@ The live LOGOS S10 repository has owner-approved Flutter as its Android companio
 The earlier Kotlin/Jetpack Compose statements in this profile are historical pre-decision snapshots and are superseded by the owner-approved Flutter specification/task. They are retained as chronology, not current architecture. The legacy Kotlin/Compose source is a migration input only and is not the target stack. No Flutter implementation, dependencies, lockfile, Android runner, build or APK has been verified by this Brain policy change.
 
 LOGOS retains its local ESP32-S3, Peltier, electrical/power/thermal/hydraulic, coolant, condensation, GPIO, ArduinoDroid and physical-safety authority. The global Flutter default changes no Firmware or hardware requirement.
+
+## DEC-BRAIN-017 shared-team adoption — 2026-12-03
+
+LOGOS adopts the Parent-led shared-team contract. All Child roles read the complete repository. Diskusi writes decision/checkpoint/status/memory and approved task-packet records only; Code Full implements exact CODE_WORK_PACKAGE scope; Build App executes BUILD_APP_TASK and repairs minimum build blockers only within exact task REPAIR_ALLOWLIST paths/operations, default maximum three cycles. A Parent READY package is the single authorization for its exact named LOGOS paths; no duplicate Child approval is required.
+
+The LOGOS ESP32-S3, Peltier, power, thermal, hydraulic, coolant, condensation, GPIO, ArduinoDroid, firmware and physical-safety controls remain local and binding. No high-impact or physical action is implied.

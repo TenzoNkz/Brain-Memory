@@ -144,3 +144,12 @@ This log records verified repository observations and reusable lessons. Dated sn
 - Reusable lesson: improve existing review skills and add a small, explicit security-toolchain workflow before adding a large new skill catalogue. Use actionlint for workflow correctness, zizmor for workflow security, OSV-Scanner for manifest/lockfile CVEs, Dependabot for reviewed update PRs, and CodeQL only for supported languages. Do not apply Flutter-only tools to LOGOS.
 - Safety/privacy note: Codex Security has Read/Write capabilities; begin with local read-only scans, check package/plugin versions and configured provider data policy, and do not auto-apply fixes. Do not introduce API-key-backed scheduled GitHub scans without owner approval.
 - Status: OPEN — recommendations and bounded adoption proposals recorded; no project body, App/Firmware source, dependency, CI workflow, GitHub setting or plugin installation was changed by this review.
+
+## FIND-BRAIN-017 — One Parent work order, role-scoped Child execution
+
+- Date: 2026-12-03.
+- Provenance: Owner-approved DEC-BRAIN-017 and live Parent/JE/LOGOS policy, checkpoint, task-template and workflow audit.
+- Finding: Repeated approvals caused by overlapping Child path walls can be removed by treating the Parent READY package as the single authorization for its exact enumerated paths across all named repositories, while preserving task-scoped Child roles.
+- Reusable rule: All Child roles read the full repository; Diskusi writes decisions and memory/task packets only; Code Full implements CODE_WORK_PACKAGE; Build App runs the App build and repairs only exact paths/operations in REPAIR_ALLOWLIST, with a default three-cycle maximum.
+- Applicability: All currently registered Children; future Children after compatibility review.
+- Limits: Repositories remain separate and require verified commits. Do not claim automatic synchronization. High-impact production, security, release, signing, Firmware and physical actions remain separately gated.

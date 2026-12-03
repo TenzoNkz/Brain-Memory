@@ -89,3 +89,7 @@ Never treat this starter as permission to create a package, modify an unlisted p
 4. On verified closeout, the owner returns to the separate Parent Diskusi conversation for future research/planning. The two counters remain independent.
 
 Child JE X FYZ and LOGOS S10 prompts remain in each Child repository's own `brain/operations/CHAT_TRANSFER_PROMPTS.md` and are not copied into this Parent file.
+
+## DEC-BRAIN-017 Parent execution note
+
+Parent Eksekusi! is the central implementation conversation for one READY cross-repository work package. It may write only the exact Parent/Child paths and operations listed by that package, with per-repository commits and exact-SHA read-back. A READY Parent package is the single approval for its named Child scope; do not require duplicate Child approvals. Child role and safety rules are recorded in the live Child policies and manifests. Parent Diskusi! and Parent Eksekusi! remain two separate conversations with independent counters.

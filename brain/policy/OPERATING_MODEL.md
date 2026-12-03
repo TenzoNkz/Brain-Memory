@@ -50,18 +50,18 @@ Implementation rules:
 - Physical hardware, firmware flashing/upload, serial/device control, power/load energization, production services, signing, release publication and irreversible external actions require separate explicit owner authorization and their own safety gates. A repository task alone does not imply them.
 - Review the full diff, prove every changed path is allowlisted, verify read-back and exact final SHAs, and record actual checks and NOT-RUN/BLOCKED evidence.
 
-## 3. Child-local workflows remain distinct
+## 3. Child-local workflows remain distinct — DEC-BRAIN-017
 
-Each registered Child Repository retains three independent conversations with three separate complete starters:
-- **Diskusi!** — research, design and direct maintenance of ordinary in-scope files and non-App/non-Firmware implementation code. App/Firmware implementation source and App-owned implementation/verification tests remain protected.
-- **Eksekusi Code Full!** — owns approved Flutter App implementation and Firmware source as a single `.ino` sketch through **CODE_WORK_PACKAGE**. It performs source-level verification and closes at an exact SHA before issuing the dependent App build task.
-- **Eksekusi Build App!** — after successful Code Full closeout, consumes **BUILD_APP_TASK** for read-only dependency, formatter-check, analyzer, tests, Android build/QC and artifact verification. It must not create, edit, delete, move, format-in-place or commit any file. Every file defect returns to Code Full; no repair exception applies.
+Each registered Child retains three independent conversations:
+- **Diskusi!** — full-repository read; decision, research and memory lane. It writes canonical discussion checkpoints, status/memory records, approved task packets and decision records only. It does not implement App/Firmware code, edit App build workflows, run builds or trigger external effects.
+- **Eksekusi Code Full!** — consumes CODE_WORK_PACKAGE and may implement the complete task-scoped repository objective, including App/Firmware source, tests, documentation, configuration, scripts and workflows explicitly listed in the package.
+- **Eksekusi Build App!** — consumes BUILD_APP_TASK, executes Flutter/Android dependency, formatter, analyzer, tests, build, QC and artifact checks; minimum build-blocking repairs are allowed only for exact paths and operations in the packet's REPAIR_ALLOWLIST. Default MAX_REPAIR_CYCLES is 3. It is not a feature lane or publishing lane.
 
-Firmware is manually compiled by the owner in ArduinoDroid. ChatGPT must report that operation as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. Existing IN_PROGRESS work remains in its original conversation and allowlist.
+All three roles read the full repository. A Parent READY work package is the single authorization for its exact named cross-repository paths; no duplicate Child approval or local READY slot is needed for that package. Other Child work continues under its own local task packet.
 
-The first non-empty line of each Child starter is exactly its bare command token: `Diskusi!`, `Eksekusi Code Full!` or `Eksekusi Build App!`. No `@Thinking` prefix, duplicate command, task title or appended words belong in a starter. Code Full and Build App starters are each sent once as the complete message; only Diskusi accepts additional owner context.
+The package must record the exact source SHA/tree, workflow and trigger, expected artifact, QC gates, REPAIR_ALLOWLIST, maximum repair cycles, exclusions, evidence and stop conditions. Build App must not weaken tests, hide failures, add features, change requirements, change dependencies/lockfiles or touch Firmware. Signing, secrets, token permission changes, release/publication, production, destructive operations, hardware, serial/device/GPIO, flashing and physical work require separate explicit authorization.
 
-These are three separate conversations, not mode switches in one Child chat. For new implementation work, CODE_WORK_PACKAGE is completed first and Code Full issues the dependent BUILD_APP_TASK only after successful exact-SHA closeout. A standalone build rerun may use a previously verified source SHA. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not active aliases. A Parent package may authorize exact cross-repository paths without duplicating a Child task slot, but does not change the Child's local topology or override local safety requirements.
+Firmware is manually compiled by the owner in ArduinoDroid. Report that as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. The first non-empty starter line is the exact bare command token; each Child chat and counter remains separate. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not aliases.
 
 ## 4. Flutter default for Android/mobile companion Apps
 

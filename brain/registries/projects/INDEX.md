@@ -18,3 +18,7 @@ The global Brain currently registers two project bodies.
 ## Adoption status
 
 See [ADOPTION_MATRIX.md](ADOPTION_MATRIX.md) for the exact Brain revision each body has consumed and its remaining adoption gaps.
+
+## Shared-team operating model
+
+All registered Children follow DEC-BRAIN-017: full-repository read for each role; Diskusi decision/memory/task-packet writes only; Code Full task-scoped implementation; Build App Flutter/Android validation and minimum repairs within the exact task repair allowlist. Parent Eksekusi may coordinate one approved package across the named repositories without duplicate Child approvals. See DECISION_LOG.md and ADOPTION_MATRIX.md.

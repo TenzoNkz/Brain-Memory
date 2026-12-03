@@ -222,3 +222,10 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - README.md and AGENTS.md remain the only root Markdown files. Parent starter is now brain/operations/CHAT_TRANSFER_PROMPTS.md.
 - JE pointer commit c139c51b609466a9cc2cff4cb1da8162c623094d: Documentation Validation SUCCESS run 46578179563 / job 142405821239. LOGOS pointer commit e39fe7655743f699782c6d55d93549fce02e25eb: SUCCESS run 46578203138 / job 142405902681.
 - Parent CI is NOT RUN because no Parent Documentation Validation workflow exists. LOGOS-FLUTTER-001 remains protected in its original Build App conversation; app/** and its Flutter workflow were untouched.
+
+## 2026-12-03 — DEC-BRAIN-017 shared-team execution adoption
+
+- Adopted the owner-approved Parent-led shared-team model across Brain-Memory, JE X FYZ and LOGOS S10.
+- Standardized Child roles to full-repository read, Diskusi decision/memory/task-packet writes, Code Full task-scoped implementation and Build App task-scoped Flutter/Android repairs with a default maximum of three cycles.
+- Made one READY Parent package the single authorization for exact named cross-repository paths; retained independent repository commits, exact-SHA checks and read-back.
+- Preserved product, security, Firmware, hardware, release, signing, device and physical-operation gates. No automatic synchronization, APK, release or physical result is claimed.

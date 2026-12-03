@@ -191,14 +191,13 @@ A Parent READY package may authorize exact Child paths without a duplicate local
 
 See brain/policy/OPERATING_MODEL.md, brain/operations/CHAT_TRANSFER_PROMPTS.md and brain/maps/REPOSITORY_LOAD_MANIFEST.md for operational details.
 
-## 14. Child executor and mobile-App framework standard — owner decision 2026-11-30
+## 14. Child executor and mobile-App framework standard — owner decision 2026-11-30; role details superseded by DEC-BRAIN-017
 
-All currently registered Child repositories use three separate conversations and complete starters: Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each Child Code Full lane consumes only CODE_WORK_PACKAGE; each Build App lane consumes only BUILD_APP_TASK. The first non-empty line of each starter is the exact bare command token, with no @Thinking prefix, duplicate command, task title or appended text. These Child-local conversations never become Parent modes.
+All registered Children retain three separate conversations and complete starters: Diskusi!, Eksekusi Code Full!, and Eksekusi Build App!. Each Child Code Full lane consumes CODE_WORK_PACKAGE; each Build App lane consumes BUILD_APP_TASK. The first non-empty line of each starter is its exact bare command token.
 
-Flutter is the default and required framework for Android/mobile companion Apps in every registered Child and future registered Child unless the owner explicitly approves an exception recorded in a project-local decision with rationale and compatibility evidence. SDK, Dart and package versions are pinned and verified locally; this policy does not impose one unverified global version. It does not apply to Firmware, embedded display drivers, non-mobile applications or required platform-native interop. Code Full owns approved Flutter App implementation and Firmware `.ino` source. After successful exact-SHA Code Full closeout, Build App owns only repository-read-only checks, Android build/QC and artifact verification through BUILD_APP_TASK. Build App cannot create, edit, delete, move, format-in-place or commit any file; every file defect returns to Code Full. The owner manually compiles the single `.ino` sketch in ArduinoDroid; do not claim manual compilation, flashing or physical validation without owner evidence. Existing tasks already IN_PROGRESS before adoption remain in their original conversations and allowlists.
+Flutter remains the required default for Android/mobile companion Apps unless an owner-approved project-local exception is recorded. SDK, Dart and package versions are pinned and validated per project. Firmware remains a separate source and safety domain; the owner compiles the single .ino sketch manually in ArduinoDroid. Never claim compilation, flashing or physical validation without owner evidence.
 
-The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names are retired, not compatibility aliases. A READY task in one lane never authorizes the other. Local product, technical, stricter safety, release and physical-operation constraints remain binding. A framework exception or changed lane boundary requires explicit owner approval and an updated local record.
-
+Under DEC-BRAIN-017, all Child roles have full-repository read access. Diskusi is the decision/memory/task-packet lane, Code Full implements its task-scoped package, and Build App performs Flutter/Android build/QC and minimum repairs only within exact REPAIR_ALLOWLIST paths and operations in BUILD_APP_TASK. The default repair cap is three cycles. The legacy CODE_EXECUTION_TASK and APP_EXECUTION_TASK names remain retired. Existing completed tasks and historical evidence are immutable; active tasks are migrated by explicit goal-preserving replacement, never by reusing IDs.
 
 ## Conversation prompt budget and counter — owner decision 2026-12-02
 
@@ -215,14 +214,12 @@ A maximum of **10 separately submitted owner/user messages per actual conversati
 
 This counter rule does not merge Parent and Child workspaces or change local authorization, task-slot ownership or safety requirements.
 
-## Owner-mandated repository alignment and Child role model — 2026-12-02
+## DEC-BRAIN-017 — Parent-led shared-team execution across registered repositories
 
-This rule supersedes older wording where it conflicts with the common Parent/Child layout.
+Effective 2026-12-03. This owner decision supersedes every earlier active sentence that restricts a Child role by repository path or makes Build App universally read-only. Parent Brain-Memory retains exactly two separate conversations: Diskusi! (planning) and Eksekusi! (implementation). Each registered Child retains its own separate Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations.
 
-- Parent, JE X FYZ and LOGOS S10 use the exact shared root skeleton and canonical relative paths in `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`.
-- Parent has README-only `app/`, `firmware/` and `hardware/` indexes; no Child source, BOM or pin map is copied into Parent.
-- Child Diskusi may edit every repository path except `app/**` and `firmware/**`.
-- Child Code Full has full repository read/write access for the approved task. Product, safety and evidence limits remain binding.
-- Child Build App is strictly repository read-only. It executes checks/build/QC only and never changes or commits files. Any defect requiring a file change returns to Code Full.
-- No Build App repair allowlist or exception applies. `CODE_WORK_PACKAGE` precedes `BUILD_APP_TASK`.
-- Structural cleanliness is mechanically checked. New/modified text uses UTF-8 without BOM, LF and exactly one final newline; Markdown has consistent hierarchy/indentation and no trailing whitespace.
+All Child roles have full-repository read access. Diskusi! is the decision and memory lane: it writes canonical discussion checkpoints, status/memory records, approved task packets and decision records; it does not implement App/Firmware code, edit App build workflows, run builds or trigger external effects. Code Full consumes CODE_WORK_PACKAGE and may implement the complete task-scoped repository objective, including App/Firmware source, tests, docs, configuration, scripts and workflows when explicitly allowlisted. Build App consumes BUILD_APP_TASK, runs the authorized Flutter/Android validation, build, QC and artifact checks, and may make minimum build-blocking repairs only to exact paths and operations in REPAIR_ALLOWLIST. Every BUILD_APP_TASK records BUILD_MODE, exact source SHA/tree, workflow/trigger, acceptance, exclusions, REPAIR_ALLOWLIST, MAX_REPAIR_CYCLES and evidence. Default MAX_REPAIR_CYCLES is 3; a higher cap requires separate explicit task authorization. A task never grants implicit write access to an unlisted path.
+
+A READY Parent package is the single global authorization for its exact enumerated operations across every named registered repository. It does not require duplicate Child approvals or duplicate local READY slots. Child-local tasks and changes not named by the Parent package remain governed by their own current records. Execute one group work order through separate per-repository commits, exact-SHA validation and full read-back. Git repositories remain separate; never claim automatic/background synchronization.
+
+Build App repairs must be minimal, evidence-led and unable to weaken tests, security, product requirements or safety gates. New dependencies, lockfiles, signing/secrets, token permissions, release/publication, production services, destructive migrations, Firmware, device/serial/GPIO, flashing, energized loads and physical work remain excluded unless separately and explicitly authorized. Build App is not a publishing lane by default.
