@@ -78,6 +78,249 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - LOGOS `evidence/app/APP_BUILD_REPORT.md` still lists the earlier task 002 as READY/read-only in its current-state table, while the active checkpoint and status identify task 003 as DRAFT with repair fields. The latest Android workflow result `47152785471` was skip-only; no APK, checksum or artifact is recorded.
 - No source folder was changed and no Build App, Code Full, workflow, issue or external operation was started from this Parent Diskusi.
 
+### Owner correction — full repository Read/Write by role — 2026-12-04 — PROMPT 2/10
+
+- Owner clarified that all three Child commands have both READ and WRITE capability, each under its own responsibility. Universal Build App READ ONLY and blanket folder-level write denials are rejected. The earlier read-only interpretation is superseded.
+- This is a Parent-wide instruction for all current registered repositories: Brain-Memory, JE X FYZ and LOGOS S10. All three repositories are included in one Parent-led migration.
+- The role boundaries are functional, not repository permission walls: Diskusi maintains decisions/specs/docs/memory/task packets; Code Full implements; Build App runs build/QC and may write role-relevant build repairs across the repository. No lane is a read-only checker.
+- Build App access is not confined to a static APP-only `REPAIR_ALLOWLIST`; task purpose, changed-path accounting, evidence, validation and role responsibility govern edits. A default retry budget is workflow control, not repository access restriction.
+- Parent remains two distinct chats; Parent Diskusi stays in its planning/save-state role, Parent Eksekusi is the cross-repository executor. Each Child retains its three distinct role conversations.
+- The revised package below supersedes the previous BLOCKED interpretation and is READY_FOR_PARENT_EKSEKUSI. It uses current live blob SHAs for 22 Parent, 27 JE and 27 LOGOS MODIFY paths. Five JE paths previously marked ADD now exist on main and are correctly recorded MODIFY.
+- Current Child task states remain unchanged: JE Build App NONE and hardware PAUSED; LOGOS task 003 DRAFT until updated checker/workflow/provenance gates pass. No Child files have been changed by this Diskusi.
+
+## BRAIN-GLOBAL-EXECUTION-LANES-001 — OWNER-APPROVED ROLE-BASED READ/WRITE MODEL — READY_FOR_PARENT_EKSEKUSI
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — owner confirmed on 2026-12-04 that all three Child commands may READ and WRITE according to their distinct roles; no lane is universally repository-read-only. |
+| Decision | Proposed DEC-BRAIN-019 — role-based repository access without blanket read-only or folder-level write denials. Parent Eksekusi records and adopts this instruction across all currently registered repositories. |
+| Repositories | Parent `TenzoNkz/Brain-Memory`; JE X FYZ `TenzoNkz/JEXFYZ-App`; LOGOS S10 `TenzoNkz/Logos-S10-App`. |
+| Live bases | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries. All recursive trees returned `truncated=false`. |
+| Exact migration scope | Parent 22 MODIFY paths; JE 27 MODIFY paths; LOGOS 27 MODIFY paths. Total 76 MODIFY operations; no ADD, MOVE or DELETE. All listed live target blobs were fetched. |
+| Previous safe-stop | The 2026-12-04 Parent Eksekusi safe-stop is superseded by this explicit owner resolution. Parent Eksekusi retains its independent conversation counter and must reload before resuming. |
+
+### 1. Owner-approved access and role contract
+
+All three Child commands — `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!` — have full-repository READ and WRITE capability in their registered Child repository. No command is globally READ ONLY. No role is denied write access merely because a file is under `app/**`, `firmware/**`, `docs/**`, `tests/**`, `.github/**` or another repository directory. Every role may read the complete repository, including source, tests, configuration, dependencies, workflows, evidence and docs.
+
+Permissions are role-based, not a blanket invitation to perform unrelated work. The role objective, active task, acceptance and safety contract decide what change is appropriate. There is no universal folder deny-list. The exact path tables below authorize this one Parent migration; they do not narrow the standing repository access of the three Child roles.
+
+**Diskusi! — planning, design and repository stewardship**
+
+- May read the entire repository and write requirements, specs, architecture/design docs, decisions, policies, memory, status, handover, task packets, repository documentation, review notes and supporting non-product implementation assets needed to define work.
+- Owns requirement clarification, alternatives, design decisions, acceptance criteria, task preparation and durable evidence/knowledge capture.
+- Does not take over the Code Full implementation objective or Build App validation/build objective. When implementation or build defects are discovered, it records evidence and routes the task to the matching executor rather than merging unrelated functional work into planning.
+- Diskusi is not a read-only checker; it can perform its role's approved documentation and repository-maintenance writes.
+
+**Eksekusi Code Full! — implementation and code repair**
+
+- May read and write any repository area needed by the active `CODE_WORK_PACKAGE`: App/Firmware source, App-owned tests, Firmware tests/contracts, configuration, dependencies/lockfiles when authorized by task purpose, workflows, scripts, docs and evidence.
+- Implements features and corrects source/test/config/tooling/workflow defects within its objective until source acceptance passes or a genuine blocker remains.
+- Owns approved Firmware source and Firmware-specific implementation. ArduinoDroid compile/flash remains owner-operated and is not implied by repository write access.
+
+**Eksekusi Build App! — build, QC, artifact and build-blocker repair**
+
+- May read and write any repository area needed by the active `BUILD_APP_TASK`. It is a build/QC executor with file-repair capability, not a read-only validator.
+- Runs locked dependency resolution, formatter, analyzer, tests, Android Debug APK build, inventory/QC, artifact upload/download, SHA-256 and byte-for-byte round-trip checks as required by the task.
+- May fix build-blocking App source, App-owned tests, Android/Gradle configuration, dependencies/lockfiles, build/validation workflow, scripts and supporting task/evidence docs when exact failure evidence establishes that the change is necessary to satisfy the active build objective. There is no universal App-folder-only or static `REPAIR_ALLOWLIST` permission wall.
+- Changes remain causally connected to build/QC failure or task acceptance. Build App must not turn a build task into feature development, change owner-approved product requirements to conceal failure, weaken tests/gates or perform unrelated cleanup.
+- Record each repair commit, changed paths, rationale linked to the failing log/step, source/result SHA, checks rerun and artifact outcome. A task may define a finite retry budget (default 3 cycles); this is an execution-loop control, not a repository permission denial. A higher cap may be declared where evidence warrants it.
+- If a defect is actually a new product requirement, Firmware design decision or separate safety decision, record the blocker and route it to Diskusi/Code Full/owner as appropriate.
+
+**Parent topology**
+
+- Parent continues to have two separate conversations: `Diskusi!` and `Eksekusi!`. Parent Diskusi remains planning/save-state only; Parent Eksekusi is the cross-repository implementation executor.
+- Parent Eksekusi is authorized by this package to coordinate and write the exact paths listed for all three repositories. It updates each repository separately and verifies each commit/read-back.
+- Each Child retains its own three distinct conversations and local task slots. A Parent READY package is the single cross-repository authorization for its exact migration paths; no duplicate Child approval is required.
+- Future registered Children inherit the role model after registration/compatibility review; this package directly applies to the three live repositories above.
+
+### 2. Command dispatch and sequential task flow
+
+- Exact commands: `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`. New conversations receive their full matching starter first. An already initialized matching lane accepts its standalone command for one unique READY task. Optional `@Thinking` is only a UI wrapper. Compatibility aliases remain `Eksekusi Code!` → `Eksekusi Code Full!` and `Eksekusi App!` → `Eksekusi Build App!`.
+- A matching command with no unique READY task returns `WAITING_FOR_TASK`, `CONTINUE_EXISTING_TASK` or precise `BLOCKED_STALE_OR_AMBIGUOUS_SLOT`; wrong lane returns `WRONG_LANE`. Never return `UNKNOWN COMMAND` for a recognized command.
+- Diskusi defines one complete `CODE_WORK_PACKAGE`; Code Full implements and fixes role-relevant source/test failures and obtains terminal Source Validation SUCCESS on the exact resulting source SHA/tree.
+- Code Full then closes its slot and issues linked `BUILD_APP_TASK` READY with exact source SHA/tree, Source Validation run/job, build mode, workflow, artifact/QC objective and role-relevant write scope. The task-state push automatically starts the non-publishing Build App workflow after it verifies the unique linked COMPLETED Code task and exact-SHA evidence. No extra owner-authored issue is required for a dependent task.
+- Build App follows the automatic run, performs build/QC/artifact acceptance, and may commit necessary build repairs. A repair commit triggers a guarded retry while the task is IN_PROGRESS and retry is enabled. The workflow must validate task state/evidence; it must not require a fixed path allowlist as a permission gate.
+- Build App is COMPLETED only after every required check and artifact proof passes. A failed run is repair input, not an automatic command rejection. Standalone reruns still require an owner-authorized task and exact source provenance.
+
+### 3. Task write scope and evidence fields
+
+Replace static repository-wide write-denial fields with task intent and evidence fields:
+
+- `WRITE_OBJECTIVE`: outcome owned by that lane.
+- `WRITE_SCOPE`: role-relevant work areas that may need to change, described by task purpose rather than hard-coded global folder denials.
+- `CHANGED_PATHS`: actual files changed in each commit, captured after the change.
+- `CHANGE_RATIONALE`: link every material repair to an observed failure, requirement or acceptance item.
+- `VALIDATION_AFTER_CHANGE`: exact checks rerun on resulting SHA.
+- `MAX_REPAIR_CYCLES`: optional task retry budget; default 3 for Build App unless a different evidence-based budget is specified.
+- Keep secrets, release, production, permission escalation and physical operations as separate high-impact authorization gates. These are action-safety gates, not blanket repository read/write restrictions.
+
+Update each Child checker/workflow to validate role, unique task, source/task provenance, objective, changed-file accounting, commit ancestry and acceptance. Remove validators that reject a necessary repair solely because it falls outside a hard-coded Build App folder allowlist. Task purpose and role decide relevance; tests ensure unrelated feature changes, Firmware work or safety-sensitive actions are not silently bundled.
+
+### 4. Exact repository operations
+
+All operations below are MODIFY. No ADD/MOVE/DELETE is included because every target exists on the live baseline. Re-fetch current main and every target blob immediately before writing; listed SHAs are inspected planning references, not stale write leases.
+
+#### Parent — TenzoNkz/Brain-Memory
+
+- Base main: `6c3c318951b050f94cacc9ebfd0f66423ca32377`; tree: `c0a9390178db12030143ffe6d7486cf2cf0c9cc1`.
+- Update global authority/decision log, project registry, architecture standard, shared engineering rules, sync/memory and Parent transfer contracts. Remove active blanket Child read-only/folder-denial text; document role-based full-repository Read/Write and responsibilities. Record the owner instruction as DEC-BRAIN-019.
+- Parent `CHAT_TRANSFER.md`: MODIFY only active Parent Eksekusi checkpoint and execution handoff; preserve the entire bounded Parent Diskusi region byte-for-byte.
+- Parent `00_WORK_STATUS.md`: update execution/current snapshot; preserve independent Diskusi/Eksekusi counters.
+- Exact allowlist (22 MODIFY):
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `b7ded660441409c66a568cc4c103aba7c42ebc45` | MODIFY |
+| `README.md` | `1e41d71cb0fa58d93af8becc344e4f78dee5a67e` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `bc4d238c30304429c118c7b7cec9b4ede6063bc1` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `911c06d2af5277422121fe589508ad52600af321` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `91f515976f3d758e732958502b16a27f8eb71f87` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `640da76ce39dd46ec83a7e2b4801bacfd228cb3c` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `0277a226d40f53c3082df11e286a80be687f5624` | MODIFY |
+| `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` | `65b03e714261d653e334594b8500e8c8c36c5ae7` | MODIFY |
+| `brain/registries/decisions/DECISION_LOG.md` | `4b9108b54678cca070d5f5542417db4aac4eb57b` | MODIFY |
+| `brain/registries/standards/SHARED_ENGINEERING_STANDARDS.md` | `f9c1a7c8c6be2d065b9fa9b77698794268cf720d` | MODIFY |
+| `brain/registries/projects/ADOPTION_MATRIX.md` | `4def604a1e6c765b4a8f54d5c9de43a92b5a1bb0` | MODIFY |
+| `brain/registries/projects/INDEX.md` | `5f27b0314c55660ffde71c5bb8794b947addbc61` | MODIFY |
+| `brain/registries/projects/JE_X_FYZ.md` | `b429fb1437ea838120e5ebe565a6803a518db19e` | MODIFY |
+| `brain/registries/projects/LOGOS_S10.md` | `f30f098729870c1e60334ebd377b27e9237230a6` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `3472d98f0cf3d970663adf81841c6bc07627716c` | MODIFY |
+| `brain/memory/HANDOVER.md` | `5c154db0f9a63d7d589de78b12cf01c8d2ee7bad` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `f1704a0652dd514c31676d3a4b40cf457d1b4d0a` | MODIFY |
+| `brain/operations/SYNC_PROTOCOL.md` | `4a4bb8e5a7efd5462e623fb22126ec9595d6af3a` | MODIFY |
+| `brain/registries/bugs/SHARED_BUG_REGISTER.md` | `67aa1ec552d0f504118027af10b2706189301e50` | MODIFY |
+| `brain/registries/discoveries/FINDINGS_LOG.md` | `d146a159c869bee734bfd3278c4993453ce67039` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `fb2b0f41663c5318f9c931e6aa5c2b6b9f3b683f` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `08a688a0ed1e5c43a8d252f8e35471bd3edca17f` | MODIFY |
+
+#### JE X FYZ — TenzoNkz/JEXFYZ-App
+
+- Base main: `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree: `446726c331de2031b0388c14716e1d26900bd14a`.
+- Align Master Prompt, role policy, operating model, Chat Rules, starters and manifest with full-repository role-based Read/Write. Remove active Build App read-only and static repair-folder permission-denial text; keep JE-specific BLE/P1, OTA, Firmware, release and hardware invariants.
+- Update task templates, slot checker, repository/Dart workflow-contract tests, workflow README, memory and status to use task purpose/write scope and exact change accounting rather than universal read-only checks.
+- Existing `.github/workflows/jexfyz-app-debug-build.yml` is MODIFY (not ADD); keep non-publishing Debug APK validation and add guarded dependent task-state trigger. Do not alter the signed production release workflow.
+- JE has no current App build objective: keep `BUILD_APP_TASK = NONE`; do not invent or trigger a JE build.
+- Exact allowlist (27 MODIFY):
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `1579b8fdc9b4d6b87dad0b9d0fa1bc8e94368a28` | MODIFY |
+| `README.md` | `9de4b8988ca745b280677611de252e119a6bf22f` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `b5bae22e5bb65e94d97ac79056c54477d25e36cb` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `e5f3ff48ab90de330fefc0fa70a6632d8360aee6` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `7448eec685c3a89791fde9e3f11775620535a10a` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `005a894550290683b6facc3fff22ef2c8ea3106d` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `61d43947ca5024c5b5fc6e8e96d05f07fc0bbc71` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `d782d7fe170de8274852a18b28cd435f6a1f960b` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `dff685775ea77bc7ed3f4582632da0a3668cb5ca` | MODIFY |
+| `brain/memory/HANDOVER.md` | `1d4d87e41c1291f5f3c6b3c3f887d0c9b8dfb0b2` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `b9cb47784afb58f0642ee57a0e041574d229a312` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `5e03742cbac57aea956b625dd47f32069ce31c14` | MODIFY |
+| `docs/validation/APP_BUILD_NOTES.md` | `1570ff2bd974f69a2f1a818ea7664a87a3d219ef` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `29ec14718cc5721fda8344c80ba3741a8f084fc9` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `29ec14718cc5721fda8344c80ba3741a8f084fc9` | MODIFY |
+| `tests/repository/test_je_app_workflow_contract.py` | `b98908a803228edc14b2a3f8640b8708f0eaca8e` | MODIFY |
+| `app/test/github_actions_workflow_contract_test.dart` | `1411c3afb537cabef8f14c93687a304771bca179` | MODIFY |
+| `docs/templates/README.md` | `2fa2b9cddba67eae118179a8a95e15d72b7ea39f` | MODIFY |
+| `scripts/README.md` | `12ecaadc267461bedff275cfe1af0aee2e069ea4` | MODIFY |
+| `tests/repository/README.md` | `cd3f4b4ebb581ec759ce623a95c405adb6263405` | MODIFY |
+| `.github/workflows/README.md` | `9c245d84dc51412f83ce4847718442ad3c9708a1` | MODIFY |
+| `brain/memory/PROJECT_STATE.md` | `6f17e07e0757dbb2cccc77d42885322d2f591b3e` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | `5e23101d39272296aff60d8fb349735276bc313a` | MODIFY |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | `eaa387994ba9066f7ad8118c87fcaa7ca454a985` | MODIFY |
+| `scripts/check_task_slots.py` | `017657fd491804809e4ed0273bbd973da4208830` | MODIFY |
+| `tests/repository/test_check_task_slots.py` | `e868197f5ab25eef3c2f7c1f2dd90c8673f1af93` | MODIFY |
+| `.github/workflows/jexfyz-app-debug-build.yml` | `5d4d970de117ce3ee722cfa27365ec9211fa252f` | MODIFY |
+
+#### LOGOS S10 — TenzoNkz/Logos-S10-App
+
+- Base main: `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`; tree: `77c520f19b53b5c329ae46b5d497ad2fcc636528`.
+- Align Master Policy, Chat Rules, Operating Model, starter, manifest, memory, task templates/checker/tests and APP_BUILD_REPORT so Build App is a full repository Read/Write executor for role-relevant build repair, not read-only and not confined by a fixed repair-folder allowlist.
+- Modify `.github/workflows/app-validation.yml` to accept a dependent BUILD_APP_TASK READY state push, verify exact linked Code Full completion and successful Source Validation run/job/source SHA/tree, then execute non-publishing Debug APK/QC/artifact flow. Guard retry by task state and budget, not a hard-coded path-denial list. Keep least-privilege workflow token permissions and no secret/write token.
+- Reconcile task 003 and report provenance. `LOGOS-APP-DEBUG-BUILD-003` remains DRAFT until checker/workflow/provenance gates pass; then it may become READY and auto-trigger. Previous candidate source `ab8001c671ded5eca19cdf696878d79b0cd891ca` remains ancestor of live main; the 10-commit compare showed 28 changed paths and zero `app/**` changes. Recheck ancestry/tree and Source Validation run/job before reuse. Run `47152785471` was skip-only, not a build.
+- Preserve App as local-only simulator; do not change product behavior merely to force build acceptance.
+- Exact allowlist (27 MODIFY):
+| Path | Live base blob SHA | Operation |
+|---|---|---|
+| `AGENTS.md` | `e51904cadc820722f466ba4eacef40c65e623d90` | MODIFY |
+| `README.md` | `3aa433f357e8e7bb6c0120fa1efb530fb71af2b2` | MODIFY |
+| `brain/policy/MASTER_POLICY.md` | `bad4ef1b86c7e975bb1166024ea83738b3bf0732` | MODIFY |
+| `brain/policy/CHAT_RULES.md` | `5fa6a3a2ec7e3f1fd023ca30da32aed01bc917bb` | MODIFY |
+| `brain/policy/OPERATING_MODEL.md` | `5f800b93e4e985f24d18ef95371fc9c56ef01244` | MODIFY |
+| `brain/operations/CHAT_TRANSFER_PROMPTS.md` | `04c0e43239c2f0c40cbb0bbe338aedb296f091b5` | MODIFY |
+| `brain/maps/REPOSITORY_LOAD_MANIFEST.md` | `526953ec44a700bcec4dd9d82bd75179f6448696` | MODIFY |
+| `brain/operations/CHAT_TRANSFER.md` | `c542908284e1bff511814fe82a85a1cecd813997` | MODIFY |
+| `brain/operations/00_WORK_STATUS.md` | `56bc29ad3d0aafa6f7501dfec61e8619f83f3ccb` | MODIFY |
+| `brain/memory/HANDOVER.md` | `63f8f10aef40874e99cad85182de5d697b46f62b` | MODIFY |
+| `brain/memory/MEMORY_INDEX.md` | `b2ab41b38c40732973e3da91d7922d925b01f59f` | MODIFY |
+| `brain/memory/CHANGELOG.md` | `b450601b4d50ae9124f23642ce861f0512467edd` | MODIFY |
+| `docs/validation/APP_BUILD_PROCEDURE.md` | `ad86074bf23fe8771556aad7e0c0ae82894c1467` | MODIFY |
+| `docs/templates/BUILD_APP_TASK_TEMPLATE.md` | `970ad4a0f3a012ca5b5e9fb14174440827f01a73` | MODIFY |
+| `docs/templates/CODE_WORK_PACKAGE_TEMPLATE.md` | `165af6e71505e1eb65790e2c0465fe6acede2941` | MODIFY |
+| `scripts/check_task_slots.py` | `85fe1e1772420bace5b8c9a4218d6f0ad3845d20` | MODIFY |
+| `tests/repository/test_check_task_slots.py` | `88e9ff016832ba4e544a4cb10ac8e5c9d72d0eab` | MODIFY |
+| `tests/repository/test_app_workflows.py` | `7602e37070611d8b4e7e9b96c7ee5ce8f39402c2` | MODIFY |
+| `.agents/skills/github-actions-triage/SKILL.md` | `aadf5e1cb68bb15c42c7317701d9142373751f61` | MODIFY |
+| `.github/skills/github-actions-triage/SKILL.md` | `aadf5e1cb68bb15c42c7317701d9142373751f61` | MODIFY |
+| `scripts/README.md` | `9aa5397f3aeb43a6a2611fa409d5b8ec6c91b489` | MODIFY |
+| `tests/repository/README.md` | `94913c352f2df22a2195d4ec4c45c1ea854eb321` | MODIFY |
+| `.github/workflows/README.md` | `1171eb23c8401700d1b8ab5468aa484a933d49f4` | MODIFY |
+| `docs/templates/README.md` | `644010306635c318e44d4cfc61ff3f139dd72281` | MODIFY |
+| `brain/memory/PROJECT_STATE.md` | `b8bb3112bbd099111c9e4ebdb6dd39d49b21940d` | MODIFY |
+| `evidence/app/APP_BUILD_REPORT.md` | `857a8b8431ddade9c894f6dc4b685ea80f1fb779` | MODIFY |
+| `.github/workflows/app-validation.yml` | `a5f1f89acb15ce98753367bb91319e34fd466704` | MODIFY |
+
+### 5. Dependencies, invariants and exclusions
+
+**Dependencies**
+1. Parent Eksekusi fetches every current branch/head/tree/blob again and confirms all recursive trees remain complete. Reconcile any SHA drift before the first write.
+2. Execute Parent governance/decision updates first, then JE and LOGOS adoption. Do not parallel-write a shared main.
+3. Tests/checkers/workflows must implement and validate the new task contract before task 003 becomes READY.
+4. Reuse LOGOS Source Validation only if exact source SHA remains an ancestor, App subtree is unchanged, task packet tree is accurate and referenced run/job is terminal SUCCESS. Otherwise rerun Source Validation on a current App source SHA.
+5. Parent execution persistence on Parent `CHAT_TRANSFER.md` active checkpoint and `00_WORK_STATUS.md` is mandatory; both are included above.
+
+**Invariants**
+- Append-only Git history; no force-push or rewritten commits.
+- The three roles remain distinct and do not consume another lane's task slot.
+- No role is globally READ ONLY and no blanket folder-level write denial exists.
+- Diskusi maintains decisions/specs/docs/memory/task packets; Code Full implements; Build App performs build/QC/artifact and evidence-backed build repairs.
+- Preserve existing product/UI, dependencies and Firmware contracts unless a justified task expressly requires change.
+- Preserve JE product, BLE/P1, OTA, Firmware, release and hardware hold.
+- Preserve LOGOS Flutter identity, simulator-only behavior, English UI, no physical integration and all electrical/thermal/hydraulic/condensation restrictions.
+- Signing/release/publication, secrets/key changes, GitHub permission escalation, production services and destructive migrations are not implied by repository write access.
+
+**Exclusions**
+- No product feature or redesign as part of this governance migration.
+- No Firmware sketch change, Firmware flashing, ArduinoDroid, serial/device/GPIO, actuator, energized load or physical work.
+- No signed release or publication pipeline execution; JE production release workflow remains untouched.
+- No secret material, token elevation or Actions write token.
+- Do not close or retrigger the 17 historical JE issues until individually audited; do not invent a JE Build App task.
+- No APK/artifact, firmware compile/flash, device or physical success claim without direct evidence.
+
+### 6. Acceptance and validation
+
+1. Every active Parent/JE/LOGOS policy, operating model, Chat Rules, AGENTS entry, manifest, starter, task template and checker states that the three Child commands have full repository Read/Write according to distinct responsibilities; no active universal Build App read-only or static folder-denial rule remains.
+2. Role model is consistent: Diskusi stewards planning/docs/task knowledge; Code Full implements; Build App runs build/QC and may write build repairs. All three remain distinct.
+3. Command routing accepts exact lane commands, optional `@Thinking`, and existing aliases only in matching chats. Empty/stale/duplicate/wrong-lane cases return explicit states, not UNKNOWN COMMAND.
+4. Checker/tests validate task purpose, unique slots, source SHA/tree and run/job provenance, changed-file accounting and exclusions; they do not reject a necessary build repair only because it is outside a hard-coded path list.
+5. JE task checker/tests and workflow-contract tests pass. JE Debug Build is guarded by a dependent task-state trigger; production release workflow unchanged. JE Build App remains NONE.
+6. LOGOS checker, tests and workflow contracts pass. Dependent Build App triggers from valid READY task-state commit after exact-SHA Source Validation SUCCESS. A skip-only run is never accepted as build completion.
+7. LOGOS task 003 provenance is refreshed and set READY only after checker/workflow gates pass. Its automatic Debug APK run reaches terminal SUCCESS; record formatter/analyzer/test/inventory results, toolchain, APK size/SHA-256 and one-artifact byte-for-byte round trip. Repair any evidenced build blocker inside Build App role scope.
+8. Parent Documentation/Layout Validation, JE Documentation Validation and Source Validation, LOGOS Documentation Validation and Source Validation, checker tests and workflow tests pass on exact resulting SHAs; inspect terminal conclusions and relevant steps.
+9. For every repo, compare complete diff with its table; fetch each changed path after commit; verify blob equality; final recursive tree is complete (`truncated=false`); update current memory/adoption records with exact commit/tree/evidence.
+10. No build/deployment/release/device/physical claim exceeds the actual evidence.
+
+### 7. Recovery and stop conditions
+
+- On stale base/blob or concurrent writer: stop that repository before writing, fetch live main and recompute; never force or overwrite.
+- On checker/workflow failure: inspect exact logs, correct the in-scope checker/workflow/test, rerun relevant tests and exact-SHA CI. Keep task open until gates pass.
+- On Build App failure: keep task IN_PROGRESS, diagnose exact failing stage, make a role-relevant build repair, record changed paths/rationale, rerun checks and Debug build; obey its declared retry budget.
+- If a new product, Firmware/hardware, safety, secret/token/permission escalation, production signing/release or physical decision is needed, stop that separate action and identify the owner gate.
+- Roll back only affected migration commits if governance change makes command routing or safety validation less reliable; preserve unrelated history and evidence.
+
+### 8. Handoff
+
+Parent Eksekusi continues its existing separate conversation, reloads this READY package and changes its own active checkpoint to IN_PROGRESS after verifying all three heads/blobs. Do not reset its independent counter. Execute the three repository allowlists in dependency order. Persist exact commits, tests, CI results, blockers and one next action in Parent status/checkpoint.
+
 ### Owner-directed restoration — sequential self-running Child lanes — 2026-12-04 — PROMPT 4/10
 
 **Owner instruction**
