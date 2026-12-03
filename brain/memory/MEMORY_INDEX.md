@@ -28,3 +28,10 @@ This index is navigation only. Each fact has one authoritative home.
 - [Changelog](CHANGELOG.md)
 - [Project adoption matrix](../registries/projects/ADOPTION_MATRIX.md)
 - [Shared registries](../registries/)
+
+## Current shared-team decision
+
+- [DEC-BRAIN-017 — Parent-led shared-team execution](../registries/decisions/DECISION_LOG.md)
+- [Registered Child adoption state](../registries/projects/ADOPTION_MATRIX.md)
+- [Shared bug register](../registries/bugs/SHARED_BUG_REGISTER.md)
+- [Findings log](../registries/discoveries/FINDINGS_LOG.md)

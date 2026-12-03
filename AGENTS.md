@@ -22,3 +22,7 @@ Each Parent conversation has its own independent 10-message counter. Its starter
 Use `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md` as structural authority. Preserve exact common root files/directories and equivalent relative paths. Keep Parent app/firmware/hardware indexes free of Child payload. Keep skill mirrors byte-identical, archives immutable, and every tracked file represented once in the inventory.
 
 New/modified text uses UTF-8 without BOM, LF, exactly one final newline and no trailing whitespace. Do not invent product facts, physical safety values, test outcomes, releases, flashes, device operations or evidence. A skipped or failed gate is not a pass.
+
+## DEC-BRAIN-017 — registered Child execution contract
+
+Parent remains Diskusi!/Eksekusi!. Registered Children retain three independent conversations. All Child roles read the full recursive repository. Diskusi writes decisions, checkpoints, task packets and memory only; Code Full implements its exact CODE_WORK_PACKAGE; Build App executes BUILD_APP_TASK and repairs only paths/operations in its REPAIR_ALLOWLIST, normally for no more than three cycles. A READY Parent package is the single authorization for its exact cross-repository paths; do not ask for duplicate Child approval. Preserve each project's product, technical, security and safety constraints.

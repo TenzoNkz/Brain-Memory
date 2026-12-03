@@ -120,3 +120,11 @@ Brain records the final child-by-child disposition, exact revisions, validation 
 ## 9. Automation boundary
 
 The protocol is mandatory and continuously applicable during active work, but separate Git repositories do not update themselves. Do not claim automatic background sync, webhooks, periodic monitoring or asynchronous work unless a real implementation exists and has been tested. Until then, Brain performs explicit parent-led reconciliation and coordinated commits whenever the owner engages the system.
+
+## DEC-BRAIN-017 — Parent-led execution and verified propagation
+
+A single READY Parent package may authorize exact operations across all named registered repositories. Do not request duplicate Child-local approval or require a duplicate READY slot for those same paths. All Child roles read the complete repository; Diskusi writes canonical decisions/checkpoints/status/memory/task packets only; Code Full implements its CODE_WORK_PACKAGE; Build App performs authorized Flutter/Android checks and may repair only paths/operations in its BUILD_APP_TASK REPAIR_ALLOWLIST, with a default cap of three cycles.
+
+For each repository, fetch live main/tree and exact target blobs, serialize a direct-main commit, compare the entire changed-path set to the package allowlist, fetch every changed file back, and verify terminal exact-SHA validation. The Parent adoption matrix records each repository's independent commit and evidence. This is explicit commit-based propagation, not hidden auto-sync.
+
+Shared bugs and discoveries flow upward with source SHA, reproducible evidence, root cause, fix and applicability. Parent deduplicates and records each affected repository's remediation or evidence-backed NOT_APPLICABLE/UNVERIFIED disposition. High-impact operations remain separately authorized.

@@ -32,3 +32,13 @@ No cross-project defect has been confirmed at the initial shared-brain adoption 
 ## Resolution rule
 
 A finding is not globally closed until every applicable body has a verified fix or a documented evidence-backed NOT_APPLICABLE disposition. Link exact local commits and verification evidence. A global registry update alone is not a fix.
+
+## BUG-BRAIN-017 — Contradictory active Child lane permissions
+
+- Status: RESOLVED BY DEC-BRAIN-017.
+- Class: Governance / task-dispatch consistency.
+- Symptom: Child policies, manifests, starters and task templates simultaneously described full task-scoped access and universal Build App read-only/path-lock rules, causing duplicate approvals and non-executable repair handoffs.
+- Root cause: Later role-specific clauses were not reconciled when the Parent authority model was updated.
+- Resolution: One Parent-owned decision now defines full-repository read, Diskusi decision/memory/task-packet writes, Code Full task-scoped implementation and Build App repair only through exact REPAIR_ALLOWLIST paths/operations with a default three-cycle cap.
+- Applicability: JE X FYZ and LOGOS S10; all future registered Children after compatibility assessment.
+- Safety: No path or high-impact action is implicitly granted. Production, signing/secrets, permission escalation, Firmware, device and physical actions remain separately gated.

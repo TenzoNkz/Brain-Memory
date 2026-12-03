@@ -56,3 +56,9 @@ The local Flutter, ESP32-C3, BLE/P1, OTA, product design and release contracts r
 - Exact-SHA Documentation Validation: run `46310241970`, job `141494757098`, SUCCESS; 19/19 checker tests and 65 tracked Markdown files checked.
 - Current governance: one conversation with Diskusi! and Eksekusi!; one unified execution task; global bug/tool intelligence is linked from local policy and memory.
 - No App/Firmware source, product behavior, release, OTA or physical-device operation was changed by this shared-brain adoption.
+
+## DEC-BRAIN-017 shared-team adoption — 2026-12-03
+
+JE adopts the Parent-led shared-team contract. All Child roles read the complete repository. Diskusi is limited to decision, discussion checkpoint, status/memory and approved task-packet writes; Code Full implements exact CODE_WORK_PACKAGE paths; Build App performs the authorized Flutter/Android build/QC and repairs only exact BUILD_APP_TASK REPAIR_ALLOWLIST paths/operations, default maximum three cycles. A Parent READY package is the single authorization for its exact named JE paths; no duplicate JE approval is required. JE BLE/P1, ESP32-C3, OTA, security, signing/release, firmware and physical-safety boundaries remain local and binding.
+
+Current execution facts are maintained in JE live status/checkpoint, not inferred from this profile. This Parent adoption does not create a JE Build App task; the current JE BUILD_APP_TASK remains NONE.

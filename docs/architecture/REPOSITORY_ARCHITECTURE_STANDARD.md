@@ -36,11 +36,13 @@ Exact governance files live in:
 
 Parent owns global registries. Child registry paths are local indexes/pointers, never duplicate global copies. Flutter tests stay in app/test; root tests are repository, firmware-host and integration tests.
 
-## Role boundaries
+## Role boundaries — DEC-BRAIN-017
 
-Parent has exactly two dedicated, separate conversations: Diskusi! and Eksekusi!, each with its own starter and independent 10-message counter. Parent Diskusi writes only concise state inside the bounded save-state markers and matching current status. Parent Eksekusi implements exactly one READY package at a time and persists each answer through its allowlisted active checkpoint and current status snapshot.
+Parent has exactly two dedicated, separate conversations: Diskusi! and Eksekusi!. Parent Diskusi writes only concise state inside the bounded save-state markers and matching current status; Parent Eksekusi implements one READY package and persists through its exact metadata allowlist.
 
-Child Diskusi may edit all paths except app/** and firmware/**. Child Code Full has full repository read/write for the approved task, subject to product/safety/evidence limits. Child Build App is strictly read-only: commands/build/QC only, no file changes, no repair exception. File defects return to Code Full. CODE_WORK_PACKAGE precedes BUILD_APP_TASK.
+Each Child has three distinct conversations. All roles read the complete repository. Diskusi writes decisions, discussion checkpoints, status/memory and approved task packets only. Code Full implements CODE_WORK_PACKAGE with task-scoped writes across the repository. Build App executes BUILD_APP_TASK and may repair minimum build-blocking App/test/Android configuration/designated workflow defects only within exact REPAIR_ALLOWLIST paths and operations; the default maximum is three repair cycles. A Parent READY package is the single authorization for its enumerated operations across every named repository; no duplicate Child-local approval is required. Child-local work outside the Parent package retains its local task authority.
+
+Preserve product and evidence ownership, protected firmware and hardware boundaries, least-privilege workflow permissions, pinned actions, immutable history and separate production/release/signing/device/physical-operation gates.
 
 ## Mechanical hygiene
 

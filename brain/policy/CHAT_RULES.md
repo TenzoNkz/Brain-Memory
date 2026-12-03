@@ -17,7 +17,8 @@ Implements exactly one complete READY Parent package at a time. It writes only t
 - Keep Parent Diskusi and Parent Eksekusi counters independent. The starter message in each genuinely new conversation is 1/10. Prompts 8, 9 and 10 trigger WARNING, TRANSFER REQUIRED and LIMIT REACHED.
 - If a write or read-back fails, state `NOT SAVED`; do not imply continuity.
 
-## Child repositories
+## Child repositories — DEC-BRAIN-017
 
-JE X FYZ and LOGOS S10 keep their three separate conversations: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`. Child Build App is strictly repository read-only; every file defect returns to Code Full. This Parent topology change does not alter Child starters, task slots or project-local policies.
+JE X FYZ and LOGOS S10 retain three separate conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. Every role reads the full repository. Diskusi writes decision/checkpoint/status/memory and approved task-packet records only; it does not implement App/Firmware or trigger workflows. Code Full consumes CODE_WORK_PACKAGE and has task-scoped repository write access. Build App consumes BUILD_APP_TASK, runs the authorized Flutter/Android checks and may make minimum build-blocking repairs only within exact REPAIR_ALLOWLIST paths/operations; default maximum is three cycles.
 
+A Parent READY package is the single authorization for its exact named cross-repository paths, without duplicate Child approvals. Keep product, release, security, Firmware, hardware, OTA, device and physical-safety exclusions binding. No task allows an unlisted path. Preserve immutable completed history and use new IDs for replacements.

@@ -37,3 +37,6 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 
 Children inherit common governance from live Parent `main`, but keep product source, hardware, safety and physical evidence local. Parent registries are linked, not copied. Child role boundaries are specified in the architecture standard.
 
+## DEC-BRAIN-017 shared-team load contract
+
+Every Child role loads the full recursive repository tree and may read all paths. Diskusi loads policy, requirements, memory, task records and relevant source for planning, but its writes are limited to canonical decision/checkpoint/status/memory/task-packet records. Code Full recursively loads its complete task scope and implementation dependencies. Build App recursively loads App, tests, Android configuration, designated workflow, task packet and exact repair allowlist. It may write only task-declared repair paths and operations; default repair cap is three cycles. The manifest is a load map, not extra authorization.

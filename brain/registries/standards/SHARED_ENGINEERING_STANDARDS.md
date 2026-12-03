@@ -71,3 +71,9 @@ Re-fetch target SHA before writing, serialize changes to shared main, review the
 - If a required persistence path is not in the READY package, Eksekusi stops for an explicit scope amendment. If write/read-back fails, report `NOT SAVED` and do not imply durable continuity.
 - Parent Diskusi and Eksekusi counters never increment one another. Their genuinely new starter messages each begin at 1/10. Every Child retains its own local three-conversation topology and counters.
 - Transfer is explicit: Diskusi prepares READY package; the owner starts the distinct Eksekusi conversation using its full starter; Eksekusi reloads live state and executes; closeout is saved before handoff.
+
+## 14. Shared-team execution contract — DEC-BRAIN-017
+
+All Child roles read the full repository. Diskusi writes canonical decisions, checkpoints, status/memory and approved task packets only. Code Full implements its task-scoped CODE_WORK_PACKAGE. Build App executes BUILD_APP_TASK and may make minimum build-blocking repairs only within explicit REPAIR_ALLOWLIST paths and operations; the default MAX_REPAIR_CYCLES is three. A Parent READY package is the single authorization for its exact enumerated operations across named repositories; no duplicate Child approval is required. Every repository still receives its own commit, exact-SHA validation and read-back.
+
+Build App may not add features, reinterpret requirements, weaken tests, change dependencies/lockfiles, Firmware, secrets, token permissions, production/release/signing, hardware or physical state without a separate explicit authorization. Preserve all completed task records and historical evidence.
