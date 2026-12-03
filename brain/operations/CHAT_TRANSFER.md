@@ -46,7 +46,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — re-scope required |
+| Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — role-access correction; READY package prepared |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
 | Session status | PROMPT 2/10 — owner confirmed all three Child commands have repository-wide READ/WRITE by distinct role; revised cross-repository package is READY_FOR_PARENT_EKSEKUSI. |
 | Parent live base | Before this metadata save, Parent `main` HEAD `76ad3dbbb1ef7ac6033349300b4bce9e04a9a830`; tree `7965d4fb1501dcda56692fa44adab6939dc483d8`, 156 entries, `truncated=false`. |
@@ -56,7 +56,7 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Affected repositories reviewed | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
 | Parent Diskusi counter | PROMPT 2/10 — NORMAL. |
 | Parent Eksekusi counter/state | PROMPT 1/10 — BLOCKED; separate conversation, independent counter; unchanged by this Diskusi. |
-| Write boundary | Only this bounded state region and the matching Parent `brain/operations/00_WORK_STATUS.md` interaction snapshot. No other Parent path and no Child path is writable. |
+| Write boundary | This Parent Diskusi conversation may write only this bounded state region and matching current status snapshot. This is a conversation-role boundary, not a repository-wide restriction on Child Diskusi, Code Full or Build App; the separate Parent Eksekusi package authorizes the listed cross-repository paths. |
 | Next action | Parent Eksekusi reloads all three live heads/blobs, updates its own active checkpoint to IN_PROGRESS, and consumes the READY 76-path package. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance gates pass, then allow its automatic Debug APK/QC/artifact run. |
 
 ### Parent Diskusi initial live load — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-04 — PROMPT 1/10
