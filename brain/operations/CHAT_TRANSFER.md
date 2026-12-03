@@ -1726,6 +1726,12 @@ Satisfied: all three live main branches and complete trees were re-fetched; ever
 - Parent recovery persistence commit `60a9a438d692cc666d304452a5e435eb956d9723` was read back: checkpoint blob `b37870902e6436e10a0e3915c1327e00fe808a42`; status blob `29e39a49aa31e71dde71d1c569603745e4a08a6a`. Baseline-to-commit diff contains exactly the two mandatory Parent metadata paths; Parent Diskusi bounded region is byte-for-byte unchanged; recursive tree has 156 entries and `truncated=false`.
 - Parent Documentation and Layout Validation SUCCESS — run `47135363310`, job `144355870418`, exact recovery commit `60a9a438d692cc666d304452a5e435eb956d9723`. All six job steps succeeded, including layout unit tests and repository layout enforcement.
 - This validates the Parent recovery checkpoint only. It does not validate or complete the three-repository DEC-BRAIN-017 migration, Child task checker/workflow changes or LOGOS debug build.
+
+
+### Final Parent Chat Stuck recovery persistence validation — 2026-12-03
+
+- Latest recovery note commit `e9f39b89deac207e9b4d249e25eb07b0d4a6ecbd` passed Parent Documentation and Layout Validation: run `47135592330`, job `144356688143`, exact HEAD SHA. All six job steps succeeded.
+- Final recovery metadata blobs: `CHAT_TRANSFER.md` `b3a33f5b49e3aba3166de187e3b7952d71f51e65`; `00_WORK_STATUS.md` `06bb52172bc2f057e7c06b10551719f97fe28a42`. Final recursive tree contains 156 entries, `truncated=false`; diff from the preceding checkpoint commit remains exactly these two Parent metadata paths. This does not close or validate the three-repository migration.
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
