@@ -153,3 +153,11 @@ This log records verified repository observations and reusable lessons. Dated sn
 - Reusable rule: All Child roles read the full repository; Diskusi writes decisions and memory/task packets only; Code Full implements CODE_WORK_PACKAGE; Build App runs the App build and repairs only exact paths/operations in REPAIR_ALLOWLIST, with a default three-cycle maximum.
 - Applicability: All currently registered Children; future Children after compatibility review.
 - Limits: Repositories remain separate and require verified commits. Do not claim automatic synchronization. High-impact production, security, release, signing, Firmware and physical actions remain separately gated.
+
+## FINDING-BRAIN-019 — task-scoped build repair needs one canonical schema — 2026-12-04
+
+- Evidence class: OWNER-DECIDED / SOURCE-INSPECTED.
+- Finding: Parent and Child starters/policies/checkers/workflows had drifted between a strict Build App read-only rule and task-scoped repair authority. The contradiction blocked valid executor handoffs; legacy REPAIR_ALLOWLIST also acted as a fixed-folder permission wall instead of task purpose.
+- Reusable rule: Parent Diskusi may write role-relevant discussion artifacts across assigned repositories; Parent Eksekusi is Code Full for the exact READY package but never runs App builds. Child Build App remains Child-local and may perform only evidence-led repairs through exact WRITE_OBJECTIVE/WRITE_SCOPE. WRITE_SCOPE=NONE is read-only for that task, not a permanent role limitation; non-empty scope requires exact paths/operations, marker, retry state/cap and full diff validation.
+- Safety: No feature authority, unlisted path, dependency/lockfile, Firmware, signing, secrets, release/publication, production or physical operation is implied.
+- Applicability: Brain-Memory, JE X FYZ and LOGOS S10. Record adoption independently with each repo commit and exact-SHA tests/CI.

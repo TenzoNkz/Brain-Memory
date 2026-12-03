@@ -42,3 +42,11 @@ A finding is not globally closed until every applicable body has a verified fix 
 - Resolution: One Parent-owned decision now defines full-repository read, Diskusi decision/memory/task-packet writes, Code Full task-scoped implementation and Build App repair only through exact REPAIR_ALLOWLIST paths/operations with a default three-cycle cap.
 - Applicability: JE X FYZ and LOGOS S10; all future registered Children after compatibility assessment.
 - Safety: No path or high-impact action is implicitly granted. Production, signing/secrets, permission escalation, Firmware, device and physical actions remain separately gated.
+
+## DEC-BRAIN-019 — stale Build App permission-model conflict — resolved by canonical role/task schema
+
+- Status: RESOLVED BY DEC-BRAIN-019 adoption; Child policy/checker/workflow alignment is in progress under `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001`.
+- Symptom: Parent starter/AGENTS and Child local policy documents retained universal Build App read-only clauses while the Parent owner decision and active task templates described task-scoped repair writes. Conflicting active authority caused execution preflight stops and unclear handoffs.
+- Resolution: Parent Diskusi is global Child-Diskusi equivalent with role-relevant READ/WRITE; Parent Eksekusi is global Child Code Full and must not perform App build operations; Child Build App remains Child-local and may commit only minimum evidence-led repairs defined by exact WRITE_OBJECTIVE/WRITE_SCOPE in its BUILD_APP_TASK. WRITE_SCOPE=NONE is run-only; non-empty scope requires an explicit path/operation list, retry cap and complete workflow diff checks.
+- Applicability: Brain-Memory, JE X FYZ and LOGOS S10; preserve project-specific App/Firmware, BLE/P1, OTA, electrical/thermal, release, security and physical safety constraints.
+- Evidence: OWNER-DECIDED / SOURCE-INSPECTED — DEC-BRAIN-019 in `DECISION_LOG.md` and package v2; exact adoption commits and CI are added after each repository validates.

@@ -35,3 +35,5 @@ This index is navigation only. Each fact has one authoritative home.
 - [Registered Child adoption state](../registries/projects/ADOPTION_MATRIX.md)
 - [Shared bug register](../registries/bugs/SHARED_BUG_REGISTER.md)
 - [Findings log](../registries/discoveries/FINDINGS_LOG.md)
+
+- [DEC-BRAIN-019 — Parent global Diskusi/Code Full roles and Child task-scoped Build App write scope](../registries/decisions/DECISION_LOG.md): Parent Diskusi has role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Code Full and never App-builds; Child Build App remains Child-local with exact WRITE_OBJECTIVE/WRITE_SCOPE.
