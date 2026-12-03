@@ -9,13 +9,13 @@ Last updated: 2026-12-04 (Asia/Jakarta)
 | Parent Eksekusi prompt counter | PROMPT 1/10 — BLOCKED historical preflight state; independent counter unchanged. Latest owner directive resolves the access-model conflict; Parent Eksekusi can resume after live reload. |
 | Current workspace | PARENT DISKUSI! — cross-repository research/planning; separate from PARENT EKSEKUSI!. |
 | Active package | BRAIN-GLOBAL-EXECUTION-LANES-001 — READY_FOR_PARENT_EKSEKUSI; includes full Read/Write by role and pointer-only refresh of all three transfer-prompt files. |
-| Parent live baseline before this metadata update | `main` `313fc2639db42cbb40db53502e9c74dede1e17af`; tree `7ac56fc7b6047a2af9d70d6b8cb26dae381ef007`; 156 entries; `truncated=false`. |
+| Parent live baseline before this metadata update | `main` `b98972f5a9187d9aae3154511b356222e44798ff`; tree `f19e12b115c708cf87cb7e0667ab28c3fc105f89`; 156 entries; `truncated=false`. |
 | JE live baseline | `main` `e25ef170015df2d9e6986fa21df2d9ffcec2537c`; tree `446726c331de2031b0388c14716e1d26900bd14a`; 342 entries; `truncated=false`. Code Full task COMPLETED; Build App NONE; hardware PAUSED. |
 | LOGOS live baseline | `main` `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d`; tree `77c520f19b53b5c329ae46b5d497ad2fcc636528`; 279 entries; `truncated=false`. Code Full regression COMPLETED; task 003 DRAFT; no verified APK/artifact. |
 | Migration scope | 76 MODIFY paths: 22 Parent, 27 JE and 27 LOGOS. Five JE paths once marked ADD already exist on current main; all target blobs refreshed. No ADD/MOVE/DELETE. |
 | Access model | All three roles have full READ/WRITE capability across any of the three registered repos when assigned by the Parent task. Build App may write role-relevant build repairs; no universal Read Only, repository exclusion or fixed folder-denial policy. Role/task/objective and high-impact safety gates remain. |
 | Parent write boundary | Parent Diskusi persists only within its bounded Save-State and current status snapshot. Parent Eksekusi consumes the READY package and performs cross-repository implementation. |
-| Next action | Parent Eksekusi reloads all three current heads/blobs, changes its own active checkpoint to IN_PROGRESS, executes the exact 76-path migration and replaces all three transfer-prompt files. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance pass, then allow automatic Debug APK/QC/artifact validation. |
+| Next action | Parent Eksekusi reloads all three current heads/blobs, changes its own active checkpoint to IN_PROGRESS, executes the 76-path migration, replaces all three transfer-prompt files and runs the matching Child checkers/tests and Documentation Validation. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance pass, then allow automatic Debug APK/QC/artifact validation. |
 
 ## Parent Diskusi — pointer-only transfer prompt refresh and maximization roadmap — PROMPT 4/10
 
