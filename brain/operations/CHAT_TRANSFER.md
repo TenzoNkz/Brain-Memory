@@ -321,6 +321,15 @@ All operations below are MODIFY. No ADD/MOVE/DELETE is included because every ta
 
 Parent Eksekusi continues its existing separate conversation, reloads this READY package and changes its own active checkpoint to IN_PROGRESS after verifying all three heads/blobs. Do not reset its independent counter. Execute the three repository allowlists in dependency order. Persist exact commits, tests, CI results, blockers and one next action in Parent status/checkpoint.
 
+### Parent Diskusi — maximization review — 2026-12-04 — PROMPT 4/10
+
+- Repository audit reviewed Parent governance/load/transfer files, all three live manifests, JE/LOGOS task-slot checkers/tests and relevant workflows. Findings are recommendations, not claims that implementations or CI tests have been run.
+- Critical integration note: JE and LOGOS task-slot checkers expect numbered starter headings. The pointer-only replacement draft now preserves `## 1.`, `## 2.`, `## 3.` while removing explanatory prose; Parent uses numbered headings for consistency. Parent Eksekusi must run the existing checker/tests and Documentation Validation after the three prompt files are changed.
+- The ten-item follow-on roadmap is stored in the active package. Priority order: (1) cross-repository governance validator; (2) single startup preflight; (3) schema-backed task packets; (4) generated prompts from canonical manifests; (5) cold-start recovery tests; (6) standardized build evidence manifests; (7) repair/failure traceability; (8) verified cross-repository finding closure; (9) one canonical home per active policy with contradictory-text detection; (10) explicit least-privilege gates for external actions.
+- Highest-value immediate recommendation: do not allow a transfer prompt or task packet to pass solely on its wording. Require an automated check that every referenced path exists, each command maps to exactly one lane/task slot, starter headings match checker parsers, the slot has a unique current state, and all mandatory evidence pointers resolve.
+- Further roadmap items should be separate bounded Parent packages after the current 76-path access/prompt migration, with their own fresh baselines, path allowlists, acceptance and CI evidence.
+- No Child repository has been modified by Parent Diskusi. No tests/builds/workflows were run.
+
 ### Owner request — pointer-only transfer prompts — 2026-12-04 — PROMPT 3/10
 
 - Owner requests that all transfer prompts be navigation-only: exact canonical file/folder paths to read, then continue from those live contents. Do not duplicate policy explanations, role definitions, project facts, architecture, task descriptions or examples in a starter.
