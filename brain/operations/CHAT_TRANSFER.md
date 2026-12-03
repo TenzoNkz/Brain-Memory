@@ -1511,6 +1511,17 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 
 The original LOGOS Code Full base, implementation allowlist, exclusions and acceptance scope were not broadened. The ten-file administrative closeout is separate from the Code Full implementation diff. The Parent package is closed; the previously owner-approved global lane package may now be reloaded and assessed as a separate next package.
 
+
+### BRAIN-GLOBAL-EXECUTION-LANES-001 — preflight blocked; not activated — 2026-12-03
+
+- The preceding LOGOS closeout is COMPLETED, so its sequencing prerequisite is satisfied. The global package remains OWNER-APPROVED / QUEUED in the protected Parent Diskusi save-state; it has not been changed to READY or IN_PROGRESS.
+- Fresh complete live trees: Parent `4b3ff5c21be9c14f25662d3006e4852c472a8df9` / `ed70041a6e6bb305364972ab39ec5a3652454ba6` (156 entries); JE `1f68b3ab610c38f81eb2dccce9099a900ad65c19` / `a0bb3dfcdbae8a39e48b0bb43ab8a8310af4a570` (337); LOGOS `7268d6cdb1658d599996066acc3718edb47655b1` / `2a187a0f4721e79827f1a296efa16a0dd6682fb9` (279). All trees report `truncated=false`.
+- Global allowlist preflight: Parent has no unexpected drift; only the two Parent metadata blobs changed, both in the package persistence allowlist. JE existing MODIFY targets match their recorded blobs and its five declared ADD paths remain absent. LOGOS has seven target-blob changes (AGENTS, README, CHAT_TRANSFER, 00_WORK_STATUS, HANDOVER, CHANGELOG and APP_BUILD_PROCEDURE); all seven came from the preceding completed LOGOS closeout and are within the global package allowlist. Reissue the package with those live baselines before execution.
+- HARD STOP in JE: Source Validation run `46823609144`, job `143263122836`, on exact live HEAD `1f68b3ab610c38f81eb2dccce9099a900ad65c19` is FAILURE. Logs show trailing formatter diagnostic text after the Dart closing brace in `app/test/firmware_qc_contract_test.dart` (line 931), `app/test/firmware_touch_adaptive_sync_test.dart` (line 75), and `app/test/github_actions_workflow_contract_test.dart` (line 358). The runner reports 324 tests passed / 3 failed and the final validation summary failed.
+- Only `app/test/github_actions_workflow_contract_test.dart` is included among global JE source/test paths; the other two failing test files are outside that allowlist. The package explicitly stops on an unrelated Source Validation failure. No JE file was changed, no result was waived and no path permission was expanded.
+- Required predecessor: a separate exact-path JE Code Full recovery task must remove only the three appended console-output lines, preserve all Dart test behavior, and pass Source Validation on its exact resulting SHA. Then refresh all three repositories and reissue the global package with current Parent/JE/LOGOS bases.
+- LOGOS `LOGOS-APP-DEBUG-BUILD-002` stays READY but must not be triggered until the global migration updates its repair-capable contract. No issue, Build App workflow, APK, artifact or physical action was started.
+
 ### Final workflow contract
 
 - Parent: one chat, two commands. Diskusi plans for every named repository and saves only Parent discussion state/checkpoint plus current status. Eksekusi implements one complete READY Parent package across exact named repository/path allowlists.
