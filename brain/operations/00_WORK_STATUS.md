@@ -4,15 +4,15 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | Parent Diskusi completed the shared-team operating-model reset design; BRAIN-GLOBAL-EXECUTION-LANES-001 is READY_FOR_PARENT_EKSEKUSI across Parent, JE and LOGOS. No Child repo was changed in Diskusi. |
+| Session status | Parent Eksekusi preflight BLOCKED — BRAIN-GLOBAL-EXECUTION-LANES-001 is READY in the Parent Diskusi save-state, but the published exact allowlists omit paths/operations required by its migration objectives. No Child repo was changed. |
 | Parent Diskusi prompt counter | PROMPT 4/10 — NORMAL (new dedicated conversation; prior PROMPT 8/10 is historical). |
-| Parent Eksekusi counter/state | PROMPT 4/10 — NORMAL; BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 COMPLETED; own counter independent of Parent Diskusi. |
-| Parent live load reviewed | `main` pre-write HEAD `7e6508e5d0186f217443964746d0f16f8dd5e92e`; tree `2bc506e771cd069e766082181e8cdcda49eff6de`; 156 entries, `truncated=false`. |
+| Parent Eksekusi counter/state | PROMPT 2/10 — NORMAL; BRAIN-GLOBAL-EXECUTION-LANES-001 preflight BLOCKED by incomplete exact allowlists; independent of Parent Diskusi. |
+| Parent live load reviewed | `main` HEAD `9fc4303007745e7c2514cc360818f4272708d12e` after checkpoint save; recursive tree 156 entries, `truncated=false`. |
 | Parent Documentation/Layout Validation | SUCCESS — run `47081102714`, job `144164958385`, exact commit `4b3ff5c21be9c14f25662d3006e4852c472a8df9`; all job steps passed; repository layout passed for 97 tracked paths. |
-| Work status | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 = COMPLETED; JE-SOURCE-VALIDATION-LOG-APPEND-RECOVERY-001 = COMPLETED; BRAIN-GLOBAL-EXECUTION-LANES-001 = READY_FOR_PARENT_EKSEKUSI under revised DEC-BRAIN-017 shared-team model. |
-| Workspace | PARENT DISKUSI! — dedicated planning/research conversation; separate from Parent Eksekusi!. |
+| Work status | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 = COMPLETED; JE-SOURCE-VALIDATION-LOG-APPEND-RECOVERY-001 = COMPLETED; BRAIN-GLOBAL-EXECUTION-LANES-001 = READY in Diskusi save-state, execution BLOCKED pending exact path/operation allowlist amendment. |
+| Workspace | PARENT EKSEKUSI! — dedicated cross-repository implementation conversation; separate from Parent Diskusi!. |
 | Legacy Parent prompt counter (historical; unrelated to this subchat) | PROMPT 6/10 — NORMAL |
-| Current task | Deliver one Parent-led cross-repository operating-model reset across Parent, JE and LOGOS; remove duplicate Child approvals/path-locks and implement shared bug intake plus Build App repair authority. |
+| Current task | Preflight BRAIN-GLOBAL-EXECUTION-LANES-001 across Parent, JE and LOGOS; no implementation writes until exact allowlist covers required paths and ADD operations. |
 | Prior Parent execution checkpoint commit (historical) | `8d8c3d2d26979cc4df27e8dc767b58f0be313f` — final execution closeout with exact post-validation and inventory evidence. |
 | Parent migration frozen base | `3505b7180cb6b5987afc1c73c0abdecaddd44ae6`; tree `95d08eaad5390cb278eedcba1eb3ddc7c236b660`; 156 entries; `truncated=false`. |
 | Parent policy content pin | `47e81101bd4cf36f2fea623f709749d60a3d09f1`; Parent now uses two dedicated conversations and Child Build App remains strictly repository read-only. |
@@ -24,11 +24,11 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 | LOGOS Source Validation | SUCCESS — run `47058826393`, job `144088908336`, exact source SHA `ab8001c671ded5eca19cdf696878d79b0cd891ca`; Flutter 3.50.1 / Dart 3.14.0; all gates passed; tests 15/15. |
 | LOGOS Build App | `LOGOS-APP-DEBUG-BUILD-002` is READY but HOLD — do not start/trigger before global-lanes migration updates the Build App repair contract. Workflow NOT RUN; APK, checksum and artifact NOT BUILT. |
 | LOGOS task slots | `CODE_WORK_PACKAGE = COMPLETED — LOGOS-APP-REGRESSION-001`; `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND — LOGOS-APP-DEBUG-BUILD-002`; exact source SHA `ab8001c671ded5eca19cdf696878d79b0cd891ca`; strict read-only contract is held until global-lanes adoption and task refresh. |
-| Parent write boundary | This closeout changed only `brain/operations/CHAT_TRANSFER.md` active Parent Eksekusi area and `brain/operations/00_WORK_STATUS.md`; Parent Diskusi markers/content were preserved. LOGOS changed only its ten package-allowlisted administrative paths. JE remained read-only. |
-| Latest discussion memory | DEC-BRAIN-015 Parent topology remains adopted. DEC-BRAIN-016 is prepared for the approved three-lane Child model; not yet adopted until Parent Eksekusi migration closes. |
+| Parent write boundary | This preflight changed only Parent `brain/operations/CHAT_TRANSFER.md` active execution checkpoint and `brain/operations/00_WORK_STATUS.md`; the Parent Diskusi save-state and all Child paths remain unchanged. |
+| Latest discussion memory | DEC-BRAIN-015 Parent topology remains adopted. DEC-BRAIN-017 is OWNER-DECIDED in the Parent Diskusi save-state; implementation/adoption is BLOCKED pending exact package allowlist amendment. |
 | Latest Parent topology decision | Owner approved common Child model: full read for all roles; Diskusi memory/task packet only; Code Full task-scoped repo implementation; Build App Flutter Actions plus task-scoped App repair. Parent remains Diskusi/Eksekusi. |
 | Physical/production operation | NONE — no Build App trigger/build/APK, production signing/release, Firmware compile/flash, serial/device/GPIO, load energization or physical test. |
-| Next action | Start the separate Parent Eksekusi! conversation and consume the single READY BRAIN-GLOBAL-EXECUTION-LANES-001 package. Execute Parent + JE + LOGOS together under one mandate; no per-Child approval round. |
+| Next action | Parent Diskusi amends the SAME BRAIN-GLOBAL-EXECUTION-LANES-001 package with exact Parent/JE/LOGOS MODIFY and ADD paths/operations for policy, templates, checkers, workflows, shared registries and adoption records; then Parent Eksekusi reloads SHAs and executes it as one mandate. |
 
 
 
@@ -190,3 +190,12 @@ Last updated: 2026-12-03 (Asia/Jakarta)
 - Global migration `BRAIN-GLOBAL-EXECUTION-LANES-001` remains OWNER-APPROVED / QUEUED until the first package is completed or explicitly blocked.
 - No cross-chat message was sent automatically; owner must paste the directive in Parent Eksekusi. No Child repository or Actions workflow was modified or run in Parent Diskusi.
 - Parent Diskusi counter is PROMPT 8/10 — WARNING. Parent Eksekusi counter/state remains independent.
+
+
+## Parent Eksekusi preflight — BRAIN-GLOBAL-EXECUTION-LANES-001 — PROMPT 2/10
+
+- Package decision: `DEC-BRAIN-017` is present in the bounded Parent Diskusi save-state and the package is marked `READY_FOR_PARENT_EKSEKUSI`. JE recovery prerequisite is complete: Source Validation SUCCESS run `47096590590` / job `144219080147` on `100fef0960061d4e312e4684b9c81aa41866b29a` (365/365); Documentation Validation SUCCESS run `47103293196` / job `144242357932` on `31487fbc0ad79cbbdca0fe1964bf25be7d7ef816`.
+- Fresh complete repository trees: Parent `9fc4303007745e7c2514cc360818f4272708d12e` (156); JE `ebd29756f33fd5a6a2a5a4d9cb8957914c07b352` (337); LOGOS `7268d6cdb1658d599996066acc3718edb47655b1` (279); all `truncated=false`.
+- Blocker: package prose requires changes to Parent shared bug/finding registries, standards, architecture, adoption matrix and sync protocol, plus Child role/operating policies, task templates/checkers/tests and designated App workflows. Those exact paths and necessary ADD operations are absent from the published per-repository allowlists. The older Child role restrictions are expressly superseded and are not the blocker; missing exact path/operation authorization is.
+- Execution disposition: BLOCKED; no Child files, workflows, task slots, builds or external triggers changed. The sole writes are the two required Parent execution checkpoint/status records. No production release/signing, secrets, permission escalation, Firmware flash, serial/device/GPIO or physical operation occurred.
+- Next: amend this single Parent package's exact allowlists; do not create separate Child approval packages. Parent Eksekusi is PROMPT 2/10 — NORMAL; Parent Diskusi remains PROMPT 4/10 — NORMAL.
