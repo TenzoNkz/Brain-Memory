@@ -1493,6 +1493,24 @@ The only current in-progress source-quality gate is JE Flutter Validation Only `
 
 
 
+## BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 — COMPLETED — 2026-12-03
+
+| Field | Verified result |
+|---|---|
+| Task ID | BRAIN-LOGOS-APP-REGRESSION-CLOSEOUT-001 |
+| Status | COMPLETED — all Parent and LOGOS administrative acceptance criteria satisfied; exact-SHA Documentation Validation succeeded. |
+| Parent base/rebase | Rebased safely on Parent main `4cd4ac2f6452eec9dd5fb334f1e9ee50400974e5`, tree `ea7185622b180a4ffe6059dbe258874bd2b5e9e6` (156 entries; `truncated=false`). Original package base `4de8fe303f245ddab0d112bcbb424aae4b171bd1` was 13 commits behind; comparison showed only the two Parent metadata files in this package's own persistence allowlist changed. The bounded `PARENT_DISKUSI_STATE_START/END` region was preserved byte-for-byte. No Parent policy, code or unrelated path was modified. |
+| LOGOS Code Full closeout | `LOGOS-APP-REGRESSION-001` COMPLETED at source SHA `ab8001c671ded5eca19cdf696878d79b0cd891ca`; complete recursive tree `9297f4b9fa82ad1d6c239c50c7a0406f791c10f3` (279 entries; untruncated). |
+| Code Full diff | Base `644364e618efcb8f80bf3c823f09a310c6f38aca` to source SHA above changes exactly `app/test/widget_test.dart` (+382 / -42), blob `efb1f1ad7cb7921adc31eaf263a5ffe791898bf0`. No App implementation source, dependencies, workflow, Firmware or configuration path changed. |
+| Source Validation | SUCCESS — run `47058826393`, job `144088908336`, exact source SHA `ab8001c671ded5eca19cdf696878d79b0cd891ca`; Flutter 3.50.1, Dart 3.14.0, locked Pub, formatter, analyzer, inventory and final enforcement succeeded; Flutter tests 15/15. |
+| LOGOS administrative commit | `7268d6cdb1658d599996066acc3718edb47655b1`; tree `2a187a0f4721e79827f1a296efa16a0dd6682fb9`; 279 entries; `truncated=false`. |
+| LOGOS Documentation Validation | SUCCESS — run `47080385701`, job `144162471238`, exact final commit `7268d6cdb1658d599996066acc3718edb47655b1`. All job steps succeeded; 46 repository checker tests, task-slot validation, Markdown links for 126 files and tracked inventory for 174 files passed. |
+| LOGOS changed-path audit | Exactly the ten Child paths in the package allowlist changed: `brain/operations/CHAT_TRANSFER.md`, `brain/operations/00_WORK_STATUS.md`, `AGENTS.md`, `README.md`, `docs/product/APP_SPECIFICATION.md`, `docs/validation/APP_BUILD_PROCEDURE.md`, `brain/memory/PROJECT_STATE.md`, `brain/memory/HANDOVER.md`, `brain/memory/CHANGELOG.md`, `evidence/app/APP_BUILD_REPORT.md`. No additions/deletions or paths outside this list. Every changed file was fetched at final commit and blob-verified. |
+| Child Build App task | One linked task is READY: `LOGOS-APP-DEBUG-BUILD-002`, `DEPENDENT_CODE_FULL_BUILD` / `CODE_FULL_COMPLETED`, exact source SHA/tree and run/job above. Build App remains repository read-only and awaits the owner-authored issue trigger. |
+| External / physical actions | NOT RUN: no issue created, no Build App workflow dispatched, no APK/artifact/checksum produced, no Firmware/build/signing/release/device/serial/GPIO or physical operation. |
+
+The original LOGOS Code Full base, implementation allowlist, exclusions and acceptance scope were not broadened. The ten-file administrative closeout is separate from the Code Full implementation diff. The Parent package is closed; the previously owner-approved global lane package may now be reloaded and assessed as a separate next package.
+
 ### Final workflow contract
 
 - Parent: one chat, two commands. Diskusi plans for every named repository and saves only Parent discussion state/checkpoint plus current status. Eksekusi implements one complete READY Parent package across exact named repository/path allowlists.
