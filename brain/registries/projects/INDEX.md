@@ -21,6 +21,6 @@ See [ADOPTION_MATRIX.md](ADOPTION_MATRIX.md) for the exact Brain revision each b
 
 ## Shared-team operating model
 
-All registered Children follow DEC-BRAIN-017: full-repository read for each role; Diskusi decision/memory/task-packet writes only; Code Full task-scoped implementation; Build App Flutter/Android validation and minimum repairs within the exact task repair allowlist. Parent Eksekusi may coordinate one approved package across the named repositories without duplicate Child approvals. See DECISION_LOG.md and ADOPTION_MATRIX.md.
+Current role authority is DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full for exact READY Parent paths and never runs Child App builds. Child Build App remains Child-local and may repair only task-declared WRITE_OBJECTIVE/WRITE_SCOPE paths/operations. See DECISION_LOG.md and ADOPTION_MATRIX.md.
 
 Current authority: DEC-BRAIN-019 in DECISION_LOG.md. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repo READ/WRITE; Parent Eksekusi is global Code Full and never runs App builds; Child Build App remains Child-local with exact task WRITE_OBJECTIVE/WRITE_SCOPE.
