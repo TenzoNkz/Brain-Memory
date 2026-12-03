@@ -48,16 +48,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 |---|---|
 | Discussion ID | BRAIN-GLOBAL-EXECUTION-LANES-001 — role-access correction; READY package prepared |
 | Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 2/10 — owner confirmed all three Child commands have repository-wide READ/WRITE by distinct role; revised cross-repository package is READY_FOR_PARENT_EKSEKUSI. |
+| Session status | PROMPT 3/10 — owner requests pointer-only transfer prompts; exact replacement text for eight starters is attached to the READY cross-repository package. |
 | Parent live base | Before this metadata save, Parent `main` HEAD `76ad3dbbb1ef7ac6033349300b4bce9e04a9a830`; tree `7965d4fb1501dcda56692fa44adab6939dc483d8`, 156 entries, `truncated=false`. |
 | Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
-| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — READY_FOR_PARENT_EKSEKUSI — owner-approved role-based full Read/Write across all three registered repositories. |
+| Active Parent package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — READY_FOR_PARENT_EKSEKUSI; includes role-access correction and pointer-only replacement of all three transfer-prompt files. |
 | Package status | Owner clarified that all three Child lanes may read/write according to role; blanket read-only and folder-level permission denials are superseded. DEC-BRAIN-019 adoption is included in the READY package. Task and action-safety gates remain. |
 | Affected repositories reviewed | Parent `6c3c318951b050f94cacc9ebfd0f66423ca32377` / tree `c0a9390178db12030143ffe6d7486cf2cf0c9cc1` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / 279 entries; all recursive trees `truncated=false`. |
-| Parent Diskusi counter | PROMPT 2/10 — NORMAL. |
+| Parent Diskusi counter | PROMPT 3/10 — NORMAL. |
 | Parent Eksekusi counter/state | PROMPT 1/10 — BLOCKED; separate conversation, independent counter; unchanged by this Diskusi. |
 | Write boundary | This Parent Diskusi conversation may write only this bounded state region and matching current status snapshot. This is a conversation-role boundary, not a repository-wide restriction on Child Diskusi, Code Full or Build App; the separate Parent Eksekusi package authorizes the listed cross-repository paths. |
-| Next action | Parent Eksekusi reloads all three live heads/blobs, updates its own active checkpoint to IN_PROGRESS, and consumes the READY 76-path package. Preserve JE Build App NONE; keep LOGOS task 003 DRAFT until checker/workflow/provenance gates pass, then allow its automatic Debug APK/QC/artifact run. |
+| Next action | Parent Eksekusi reloads all three live heads/blobs, updates its active checkpoint, executes the 76-path package and replaces all three transfer-prompt files with the exact contents below. |
 
 ### Parent Diskusi initial live load — BRAIN-GLOBAL-EXECUTION-LANES-001 — 2026-12-04 — PROMPT 1/10
 
@@ -321,6 +321,261 @@ All operations below are MODIFY. No ADD/MOVE/DELETE is included because every ta
 
 Parent Eksekusi continues its existing separate conversation, reloads this READY package and changes its own active checkpoint to IN_PROGRESS after verifying all three heads/blobs. Do not reset its independent counter. Execute the three repository allowlists in dependency order. Persist exact commits, tests, CI results, blockers and one next action in Parent status/checkpoint.
 
+### Owner request — pointer-only transfer prompts — 2026-12-04 — PROMPT 3/10
+
+- Owner requests that all transfer prompts be navigation-only: exact canonical file/folder paths to read, then continue from those live contents. Do not duplicate policy explanations, role definitions, project facts, architecture, task descriptions or examples in a starter.
+- All three target prompt files are already in the active 76-path allowlist. Their live base blobs are Parent `640da76ce39dd46ec83a7e2b4801bacfd228cb3c`, JE `005a894550290683b6facc3fff22ef2c8ea3106d`, LOGOS `04c0e43239c2f0c40cbb0bbe338aedb296f091b5`. Modify only these existing paths.
+- Replace their complete contents with the exact text below: eight starters total, all command-first.
+
+#### Parent `brain/operations/CHAT_TRANSFER_PROMPTS.md`
+
+~~~markdown
+# Parent Transfer Prompts
+
+## Parent Diskusi!
+
+~~~text
+Diskusi!
+
+REPOSITORY: TenzoNkz/Brain-Memory
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — bounded Parent Diskusi state
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/registries/projects/INDEX.md`
+- `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`
+- Relevant Parent registries and each affected Child's live manifest, policy, status, checkpoint, task and evidence files.
+
+CONTINUE:
+- Read the active request and relevant canonical files/folders named by each manifest.
+- Follow the loaded Parent Diskusi role, write-boundary, persistence and safety rules.
+~~~
+
+## Parent Eksekusi!
+
+~~~text
+Eksekusi!
+
+REPOSITORY: TenzoNkz/Brain-Memory
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — active Parent Eksekusi package and checkpoint
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/registries/projects/INDEX.md`
+- For every named repository: live `AGENTS.md`, manifest, policy, status, checkpoint, task slots, evidence and package target paths with relevant callers/tests/configuration.
+
+CONTINUE:
+- Consume one live READY Parent package only.
+- Follow its exact repository/path/operation list and the loaded Parent/Child canonical rules.
+- Persist execution state to the two Parent metadata paths listed in the package.
+~~~
+~~~
+
+#### JE `brain/operations/CHAT_TRANSFER_PROMPTS.md`
+
+~~~markdown
+# JE X FYZ — Transfer Prompts
+
+## Diskusi!
+
+~~~text
+Diskusi!
+
+REPOSITORY: TenzoNkz/JEXFYZ-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint and task slots
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/memory/HANDOVER.md`
+- `brain/memory/PROJECT_STATE.md`
+- Relevant requirements, design, Firmware, hardware and safety files named by the manifest.
+
+CONTINUE:
+- Read the active request and relevant files/folders named by the manifest.
+- Follow the loaded Diskusi role and repository rules.
+~~~
+
+## Eksekusi Code Full!
+
+~~~text
+Eksekusi Code Full!
+
+REPOSITORY: TenzoNkz/JEXFYZ-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — complete active CODE_WORK_PACKAGE
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/memory/PROJECT_STATE.md`
+- All task paths, source folders, callers, tests, configs, scripts, workflows, skills, requirements and safety files named by the manifest/task.
+
+CONTINUE:
+- Consume the live Code Full task and follow its acceptance/evidence fields.
+- Follow the loaded Code Full role, write and validation rules.
+~~~
+
+## Eksekusi Build App!
+
+~~~text
+Eksekusi Build App!
+
+REPOSITORY: TenzoNkz/JEXFYZ-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — complete active BUILD_APP_TASK
+- `brain/memory/MEMORY_INDEX.md`
+- `docs/validation/APP_BUILD_NOTES.md`
+- `app/**`, App-owned tests, Android/Gradle config, build workflows, scripts and skills named by the manifest/task.
+
+CONTINUE:
+- Consume the live Build App task and follow its build/QC/artifact acceptance fields.
+- Follow the loaded Build App role, write and validation rules.
+~~~
+~~~
+
+#### LOGOS `brain/operations/CHAT_TRANSFER_PROMPTS.md`
+
+~~~markdown
+# LOGOS S10 — Transfer Prompts
+
+## Diskusi!
+
+~~~text
+Diskusi!
+
+REPOSITORY: TenzoNkz/Logos-S10-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+RESPONSE LANGUAGE: Bahasa Indonesia.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint and task slots
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/memory/HANDOVER.md`
+- `brain/memory/PROJECT_STATE.md`
+- `docs/product/APP_SPECIFICATION.md`
+- Relevant requirements, architecture and safety files named by the manifest.
+
+CONTINUE:
+- Read the active request and relevant files/folders named by the manifest.
+- Follow the loaded Diskusi role and repository rules.
+~~~
+
+## Eksekusi Code Full!
+
+~~~text
+Eksekusi Code Full!
+
+REPOSITORY: TenzoNkz/Logos-S10-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+RESPONSE LANGUAGE: Bahasa Indonesia.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — complete active CODE_WORK_PACKAGE
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/memory/PROJECT_STATE.md`
+- `docs/product/APP_SPECIFICATION.md`
+- `docs/requirements/**`, `docs/safety/**` and all task paths, callers, tests, configs, scripts, workflows and skills named by the manifest/task.
+
+CONTINUE:
+- Consume the live Code Full task and follow its acceptance/evidence fields.
+- Follow the loaded Code Full role, write and validation rules.
+~~~
+
+## Eksekusi Build App!
+
+~~~text
+Eksekusi Build App!
+
+REPOSITORY: TenzoNkz/Logos-S10-App
+BRANCH: main
+COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+RESPONSE LANGUAGE: Bahasa Indonesia.
+
+READ:
+- `AGENTS.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/operations/00_WORK_STATUS.md`
+- `brain/operations/CHAT_TRANSFER.md` — complete active BUILD_APP_TASK
+- `brain/memory/MEMORY_INDEX.md`
+- `brain/memory/PROJECT_STATE.md`
+- `docs/product/APP_SPECIFICATION.md`
+- `docs/requirements/SYSTEM_REQUIREMENTS.md`
+- `docs/requirements/REQUIREMENTS_TRACEABILITY.md`
+- `docs/safety/SAFETY_AND_RISK_REGISTER.md`
+- `docs/validation/APP_BUILD_PROCEDURE.md`
+- `app/**`, App-owned tests, Android/Gradle config, workflows, scripts and skills named by the manifest/task.
+
+CONTINUE:
+- Consume the live Build App task and follow its build/QC/artifact acceptance fields.
+- Follow the loaded Build App role, write and validation rules.
+~~~
+~~~
+
+#### Acceptance
+
+1. All eight starters begin with the exact command token.
+2. Each starter lists canonical files/folders to read; definitions remain in the canonical policy, manifest, task, requirements and evidence files.
+3. The Parent prompts point to Parent policy/state and affected Child manifests/tasks. Each Child prompt points to local AGENTS, manifest, policies, status, checkpoint/task slot, memory and relevant source folders.
+4. Keep starters short, imperative and navigational. Remove repeated rules, long explanations, historical overrides and examples.
+5. Preserve two Parent conversations and three distinct conversations per Child.
+6. Do not change manifests, policies, task packets, source, workflows or any other repository paths in this prompt-only amendment.
+7. Read back the three prompt files after commit and verify referenced paths exist on each live tree.
 ### Owner-directed restoration — sequential self-running Child lanes — 2026-12-04 — PROMPT 4/10
 
 **Owner instruction**
