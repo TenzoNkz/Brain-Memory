@@ -332,7 +332,7 @@ Parent Eksekusi continues its existing separate conversation, reloads this READY
 ~~~~markdown
 # Parent Transfer Prompts
 
-## Parent Diskusi!
+## 1. Parent Diskusi!
 
 ~~~text
 Diskusi!
@@ -359,7 +359,7 @@ CONTINUE:
 - Follow the loaded Parent Diskusi role, write-boundary, persistence and safety rules.
 ~~~
 
-## Parent Eksekusi!
+## 2. Parent Eksekusi!
 
 ~~~text
 Eksekusi!
@@ -392,7 +392,7 @@ CONTINUE:
 ~~~~markdown
 # JE X FYZ — Transfer Prompts
 
-## Diskusi!
+## 1. Diskusi!
 
 ~~~text
 Diskusi!
@@ -419,7 +419,7 @@ CONTINUE:
 - Follow the loaded Diskusi role and repository rules.
 ~~~
 
-## Eksekusi Code Full!
+## 2. Eksekusi Code Full!
 
 ~~~text
 Eksekusi Code Full!
@@ -445,7 +445,7 @@ CONTINUE:
 - Follow the loaded Code Full role, write and validation rules.
 ~~~
 
-## Eksekusi Build App!
+## 3. Eksekusi Build App!
 
 ~~~text
 Eksekusi Build App!
@@ -477,7 +477,7 @@ CONTINUE:
 ~~~~markdown
 # LOGOS S10 — Transfer Prompts
 
-## Diskusi!
+## 1. Diskusi!
 
 ~~~text
 Diskusi!
@@ -485,7 +485,6 @@ Diskusi!
 REPOSITORY: TenzoNkz/Logos-S10-App
 BRANCH: main
 COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
-RESPONSE LANGUAGE: Bahasa Indonesia.
 
 READ:
 - `AGENTS.md`
@@ -506,7 +505,7 @@ CONTINUE:
 - Follow the loaded Diskusi role and repository rules.
 ~~~
 
-## Eksekusi Code Full!
+## 2. Eksekusi Code Full!
 
 ~~~text
 Eksekusi Code Full!
@@ -514,7 +513,6 @@ Eksekusi Code Full!
 REPOSITORY: TenzoNkz/Logos-S10-App
 BRANCH: main
 COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
-RESPONSE LANGUAGE: Bahasa Indonesia.
 
 READ:
 - `AGENTS.md`
@@ -534,7 +532,7 @@ CONTINUE:
 - Follow the loaded Code Full role, write and validation rules.
 ~~~
 
-## Eksekusi Build App!
+## 3. Eksekusi Build App!
 
 ~~~text
 Eksekusi Build App!
@@ -542,7 +540,6 @@ Eksekusi Build App!
 REPOSITORY: TenzoNkz/Logos-S10-App
 BRANCH: main
 COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
-RESPONSE LANGUAGE: Bahasa Indonesia.
 
 READ:
 - `AGENTS.md`
@@ -576,6 +573,30 @@ CONTINUE:
 5. Preserve two Parent conversations and three distinct conversations per Child.
 6. Do not change manifests, policies, task packets, source, workflows or any other repository paths in this prompt-only amendment.
 7. Read back the three prompt files after commit and verify referenced paths exist on each live tree.
+### Additional recommendation — transfer starter/checker compatibility
+
+- Keep the numbered section headings `## 1.`, `## 2.`, `## 3.` for each Child starter. JE `scripts/check_task_slots.py` identifies the Build App section by `## 3.`; LOGOS `scripts/check_task_slots.py` maps all three starters using their numbered headings. The new prompts retain these parser contracts while removing the explanatory prose.
+- Before accepting the three prompt commits, run each existing task-slot checker and its test suite, plus Documentation Validation. A prompt file is not complete just because the Markdown is concise; command token, starter-section detection, referenced paths and the active task slot must all resolve.
+- Keep the prompt's first line as the bare command inside each starter fence. Put the counter policy in the canonical Master Policy and do not duplicate it beyond a pointer to that policy.
+- Keep the LOGOS response language requirement in the canonical Master Policy, not copied into each of its three starter blocks.
+
+### Independent maximization recommendations — proposed next roadmap
+
+The items below are recommendations for a follow-on Parent package, not extra authorization within this 76-path migration.
+
+1. **Canonical governance validator (highest priority).** Add one automated check per repository that validates all active references, role names, task-slot names, prompt section/command alignment, required checkpoint markers, and policy consistency. Fail CI for a broken path, duplicated active authority, obsolete role restriction or ambiguous task slot.
+2. **Generated transfer starters (high value).** In a later phase, define a small role-to-file map from each repository manifest and generate the three Child starters plus two Parent starters from that source. The committed prompt remains concise, but no one has to hand-maintain eight parallel path lists.
+3. **Machine-readable task contract.** Gradually give task slots a strict schema (task ID, state, owner lane, source SHA/tree, validation run/job, write objective/scope, acceptance, exclusions, retry budget, artifact result). Keep Markdown as the human view, but validate fields against one schema rather than fragile regex fragments spread across scripts.
+4. **One startup preflight.** Add a single command that reports branch/HEAD, recursive tree completeness, canonical file existence, unique task slots, stale task/source SHAs, expected role starter and last terminal workflow/artifact state. It should diagnose and stop with the exact missing path/field, never silently guess.
+5. **Cold-start recovery tests.** Test each of the eight starters as if the assistant has no prior chat context: every required decision, task, evidence pointer and next action must be recoverable by reading only the referenced live files. No required state should exist only in a conversation or unlinked historical note.
+6. **Evidence manifest for every build.** Store source commit/tree, workflow run/job, SDK/toolchain, test/formatter/analyzer summaries, artifact filename/size/SHA-256, artifact download/round-trip result and explicit NOT RUN entries in one canonical report. Do not treat a skipped workflow or an old source pass as a current build.
+7. **Failure-to-fix traceability.** For each Build App repair, retain the failing step/log reference, root cause, changed paths, commit, checks rerun and outcome. Use the task's write objective rather than a static directory deny-list; keep feature changes and safety-sensitive work in their correct lane.
+8. **Cross-repo learning closure.** Every reusable bug/finding gets an applicability row for each registered repository: FIXED with commit/evidence, NOT_APPLICABLE with reason, or UNVERIFIED with blocker. Parent closes the finding only when all applicable children are reconciled.
+9. **Policy lifecycle hygiene.** Give every active global rule one canonical home. In other documents, link to it instead of copying it. Clearly label old decisions/prompts as historical/superseded, and have CI detect contradictory active text.
+10. **Least-privilege external actions.** Keep repository read/write permission separate from permission to publish, sign, change secrets, trigger external services, flash firmware or operate hardware. Require explicit gates and separate evidence for those actions.
+
+**Recommended order:** apply the three concise transfer documents with checker/test compatibility first; then create the governance validator and startup preflight; next introduce generated prompts and schema-backed task packets; finally automate evidence and cross-repository learning closure.
+
 ### Owner-directed restoration — sequential self-running Child lanes — 2026-12-04 — PROMPT 4/10
 
 **Owner instruction**
