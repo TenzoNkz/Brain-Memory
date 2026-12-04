@@ -70,6 +70,14 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 - **Parent boundary:** Parent Eksekusi remains Code Full and must not create a Child trigger issue, dispatch Build App, build an APK/AAB or verify artifacts. Child Build App remains local.
 - Parent Diskusi counter remains PROMPT 7/10; this is a recorded owner follow-up from a Child discussion and does not consume a Parent conversation message. No LOGOS task/issue/build is opened by this note.
 
+### LOGOS local adoption closeout — DEC-BRAIN-020 — 2026-12-04
+
+- LOGOS adopted Parent DEC-BRAIN-020 locally in `TenzoNkz/Logos-S10-App` commit `21881fe9c490da3fa7f51e7234098f5b89ed85cb`; eight files changed: AGENTS, Master Policy, Operating Model, Build App starter, status, active checkpoint, Project State and Handover. No workflow, App/Firmware source, dependencies, task slot, issue or artifact changed.
+- LOGOS exact-SHA Documentation Validation: SUCCESS — run `47286087919`, job `144882985264`, exact content SHA `21881fe9c490da3fa7f51e7234098f5b89ed85cb`; 57/57 repository tests; task-slot/starter validation; Markdown link/fragment checks; 174-file inventory all passed.
+- LOGOS status-only follow-up commit `24fc535df5781d237593a811a46e2c37a78cda9c`; root tree `8cd24f7ab0717c4716d17a82c8b014df521ff86e`; full recursive tree remains 279 entries, `truncated=false`.
+- LOGOS source-inspected workflows were already compliant: `app-code-validation.yml` runs Code Full source-quality validation on App pushes; `app-validation.yml` skips ordinary pushes and starts initial Build App from exact owner issue or owner-only dispatch; task-marked repair pushes require the task's IN_PROGRESS/retry/failure/marker/WRITE_SCOPE/cycle checks. The adoption codifies this behavior in local policy/starter; it does not open a task.
+- LOGOS Child slots remain CODE_WORK_PACKAGE=NONE and BUILD_APP_TASK=NONE. Superseded tasks 002/003 remain superseded; no trigger issue, workflow dispatch, APK, artifact, Firmware or physical action occurred.
+
 ### Parent Diskusi — Child execution-package reset audit — 2026-12-04 — PROMPT 5/10
 
 - JE X FYZ current CODE_WORK_PACKAGE is COMPLETED (recovery), BUILD_APP_TASK is NONE; preserve completed recovery as history but clear the current Code slot to NONE. Hardware remains PAUSED — WAITING_FOR_HARDWARE.
