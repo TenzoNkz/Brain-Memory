@@ -60,6 +60,16 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Next action | Parent Eksekusi reloads all three live heads/trees and exact allowlist; auto-reconciles metadata-only drift; adopts the amended Parent/Child role contract; resets Child task slots, updates task checkers/workflows and closes verified stale JE triggers. It must not run or trigger an App build. |
 
 
+### Owner correction — Code Full CI vs Child Build App trigger separation — 2026-12-04
+
+- **Owner decision received from JE Diskusi:** Code Full must validate source and trigger source-quality CI only; a successful Code Full closeout must never automatically start APK creation. The Child Build App lane owns initial Build App initiation and artifact creation.
+- **Canonical decision:** DEC-BRAIN-020 has been appended to `brain/registries/decisions/DECISION_LOG.md`. Reusable finding FIND-BRAIN-020 has been appended to `brain/registries/discoveries/FINDINGS_LOG.md`.
+- **JE source inspection:** its Debug Build workflow already supports owner-authored issue events and owner-only workflow_dispatch. The failure was that `JE-DEBUG-APK-LATEST-001` did not carry the exact issue title/body; Diskusi has corrected the packet, template and Build App starter. The mistaken `JE-DEBUG-AUTO-BUILD-TRIGGER-001` workflow_run proposal is SUPERSEDED. Current JE task state: Code slot NONE; Build App `JE-DEBUG-APK-LATEST-001` remains READY_FOR_BUILD_COMMAND, run-only, with exact source SHA and Source Validation evidence preserved. No issue/build was initiated.
+- **LOGOS source inspection:** `app-code-validation.yml` runs source validation on App pushes; `app-validation.yml` owns initial build via issue/dispatch, skips ordinary pushes, and allows only marker/task-gated Build App repair pushes. Its task template already carries issue title/marker/payload. LOGOS is already aligned; its Child slots remain NONE/NONE and superseded tasks 002/003 must not be revived.
+- **Global sequence:** Code Full push → Source Validation/quality CI only. Build App READY → Build App lane creates the exact owner issue or uses owner-only dispatch → GitHub Actions builds/QCs/artifact. A subsequent repair push may re-run Build App only when a local workflow implements the full IN_PROGRESS/retry/failure/marker/WRITE_SCOPE/cycle guard.
+- **Parent boundary:** Parent Eksekusi remains Code Full and must not create a Child trigger issue, dispatch Build App, build an APK/AAB or verify artifacts. Child Build App remains local.
+- Parent Diskusi counter remains PROMPT 7/10; this is a recorded owner follow-up from a Child discussion and does not consume a Parent conversation message. No LOGOS task/issue/build is opened by this note.
+
 ### Parent Diskusi — Child execution-package reset audit — 2026-12-04 — PROMPT 5/10
 
 - JE X FYZ current CODE_WORK_PACKAGE is COMPLETED (recovery), BUILD_APP_TASK is NONE; preserve completed recovery as history but clear the current Code slot to NONE. Hardware remains PAUSED — WAITING_FOR_HARDWARE.
