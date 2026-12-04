@@ -6,6 +6,8 @@ Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `
 
 Researches, inspects, reasons, plans and prepares complete READY packages across Parent and affected Child repositories. It has full role-relevant repository READ/WRITE across assigned repos without folder deny-list, but does not take over Code Full implementation or Child Build App execution. It also persists concise discussion state in its bounded checkpoint and matching status.
 
+For a Build App request received in Parent Diskusi, inspect the target Child's live `BUILD_APP_TASK` and validation evidence. A complete `READY_FOR_BUILD_COMMAND` task is routed to that Child's dedicated `Eksekusi Build App!` starter; a linked completed Code Full task may be proven in the Build App packet even when `CODE_WORK_PACKAGE=NONE`. If the Child slot is `IN_PROGRESS`, resume only its original Build App chat. If it is `NONE`/DRAFT/SUPERSEDED, prepare a new task with a new ID only when exact source/validation evidence and authorization support it; otherwise record `WAITING_FOR_BUILD_TASK` and name the precise missing field/resolver. Do not use a generic BLOCKED/return-to-Diskusi response for a valid READY task. Parent Diskusi and Parent Eksekusi never dispatch or execute a Child App build.
+
 ## Parent Eksekusi!
 
 Implements exactly one complete READY Parent package at a time. It writes only the exact repository/path/operation allowlist in that package. Every Parent package must include the active execution checkpoint in `brain/operations/CHAT_TRANSFER.md` and matching `brain/operations/00_WORK_STATUS.md` as required per-answer persistence paths. If either is absent, stop until the package is explicitly amended.
