@@ -61,6 +61,17 @@ All three roles read the full repository. A Parent READY work package is the sin
 
 The package must record exact source SHA/tree, workflow/trigger, expected artifact, QC gates, WRITE_OBJECTIVE, exact WRITE_SCOPE, retry marker/cap, exclusions, evidence and stop conditions. Build App must not weaken tests, hide failures, add features, change requirements, change dependencies/lockfiles or touch Firmware. Signing, secrets, token permission changes, release/publication, production, destructive operations, hardware, serial/device/GPIO, flashing and physical work require separate explicit authorization.
 
+### Build App request routing from Parent Diskusi
+
+Brain-Memory has no Parent-local Build App conversation or App-build executor. When an owner requests "Build App" from Parent Diskusi, do not classify the request as generically BLOCKED or send it back to Diskusi without inspecting the named Child:
+
+- Identify the target Child repository from the explicit repository/project context and load its live manifest, status, active checkpoint, Build App task, Build App starter, workflow and source-validation evidence.
+- If exactly one complete `BUILD_APP_TASK` is `READY_FOR_BUILD_COMMAND`, preserve it and route to that Child's dedicated `Eksekusi Build App!` conversation using its current starter and exact trigger payload/dispatch fallback. A completed linked Code Full task with `CODE_WORK_PACKAGE=NONE` is valid dependent-build provenance; do not require another READY Code slot.
+- If the task is `IN_PROGRESS`, continue only in its original Child Build App conversation; do not create a parallel executor or repeat an external side effect.
+- If the task is `NONE`, `DRAFT` or `SUPERSEDED`, inspect whether a completed Code Full closeout and exact-SHA Source Validation exist. Prepare a new Child task with a new ID only when the objective, source provenance, workflow trigger, acceptance, exclusions and WRITE_OBJECTIVE/WRITE_SCOPE are fully supported. Never revive a superseded ID.
+- Use `WAITING_FOR_BUILD_TASK` for a missing task packet and name the exact missing authorization/evidence and resolver. Use `BLOCKED` only for a real technical, permission, runner or external dependency. Do not report a valid READY task as blocked because of historical issue consumption, unrelated metadata drift, an empty Code Full slot or a stale superseded packet.
+- Parent Diskusi may research, prepare and persist the Child task, but never dispatches or runs its workflow. Parent Eksekusi is global Code Full and also never starts Child Build App. Only the matching Child `Eksekusi Build App!` lane initiates the initial build.
+
 Firmware is manually compiled by the owner in ArduinoDroid. Report that as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. The first non-empty starter line is the exact bare command token; each Child chat and counter remains separate. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not aliases.
 
 ## 4. Flutter default for Android/mobile companion Apps
