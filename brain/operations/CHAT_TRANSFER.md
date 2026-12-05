@@ -46,19 +46,19 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001 — retire Child-local execution packages; Parent-only update queue |
-| Conversation | Dedicated Parent Diskusi! planning subchat; separate from Parent Eksekusi! |
-| Session status | PROMPT 7/10 — owner reports recurring READY-to-SAFE-STOP failures across Parent and Child; diagnose and repair package preflight, authority conflicts, task schema and workflow contracts. |
-| Parent live base | READY snapshot Parent `main` HEAD `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f`; root tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8`; 156 entries; `truncated=false`. The next Diskusi persistence commit touches only the two dynamic metadata paths and is expected drift. |
-| Canonical load | Parent required governance, operating, status/checkpoint, starter, memory, architecture and project/decision/shared registries loaded. JE and LOGOS live `main` branches and complete recursive trees loaded; role policies, manifests, task/status/checkpoint, requirements and relevant workflow/evidence records inspected. |
-| Active Parent package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — READY_FOR_PARENT_EKSEKUSI; v2 preflight/base reconciliation + global Parent Diskusi/Code Full + Child-owned Build App task-scoped write contract. |
-| Package status | Previous `BRAIN-GLOBAL-EXECUTION-LANES-001` is SUPERSEDED. New package is the sole Parent execution authority; all three Child roles retain full Read/Write by role across registered repositories. |
-| Affected repositories reviewed | Parent `28f51e0ca1aecc8299397b35a48d9818ac0c9b8f` / tree `1cdf3900c05a9e43e1dc7832d071ad1da278e8f8` / 156 entries; JE `e25ef170015df2d9e6986fa21df2d9ffcec2537c` / tree `446726c331de2031b0388c14716e1d26900bd14a` / 342 entries; LOGOS `7378f5b91797d0da6ea5fd9478d50b2e2f7b5b8d` / tree `77c520f19b53b5c329ae46b5d497ad2fcc636528` / 279 entries; all recursive trees `truncated=false`. |
-| Parent Diskusi counter | PROMPT 7/10 — NORMAL. |
-| Parent Eksekusi counter/state | PROMPT 2/10 — SAFE STOP in its separate conversation; previous blockers are addressed by this amendment. Preserve its counter and reload the amended READY package. |
-| Current-chat persistence | Until the amended Parent policy/starter is adopted by Parent Eksekusi, this conversation still persists only its bounded save-state and matching status snapshot. The target operating model grants Parent Diskusi full cross-repository READ/WRITE capability for discussion-owned work, without a folder deny-list; role purpose remains discussion/planning. |
-| Next action | Parent Eksekusi reloads all three live heads/trees and exact allowlist; auto-reconciles metadata-only drift; adopts the amended Parent/Child role contract; resets Child task slots, updates task checkers/workflows and closes verified stale JE triggers. It must not run or trigger an App build. |
-
+| Discussion ID | BRAIN-UNIFIED-CHILD-APP-DELIVERY-001 — standardize successful Child Build App delivery, self-repair and later Release stage across registered projects |
+| Conversation | Dedicated Parent Diskusi! planning conversation; separate from Parent Eksekusi! |
+| Session status | PROMPT 2/10 — DEC-BRAIN-021 published; one exact Parent package is READY_FOR_PARENT_EKSEKUSI. No Child workflow/build/release was triggered. |
+| Parent live base | Parent `main` HEAD `d37a41b8dfe6614823746b534139ca655c642e4e`; root tree `698b7ef1f2575778001c5c8d39222255a2717ef5`; 156 recursive entries; `truncated=false`. |
+| Canonical load | Parent global policies/decision/shared finding/standard/memory records loaded. Both Child full recursive trees, role policies, manifests, status/checkpoints, task packets, workflows, templates, checkers, contract tests, release boundaries and artifact evidence inspected. |
+| Active Parent package | `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001` — READY_FOR_PARENT_EKSEKUSI; exact Parent/JE/LOGOS path allowlists and acceptance gates are recorded below this state table in the bounded region. |
+| Package status | DEC-BRAIN-021 governance is published. Child workflow/task/checker adoption is pending Parent Eksekusi; no Child write has occurred under this package yet. |
+| JE live baseline | `main` `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; tree `70cccf32e243467a2bca13b0eb1432ecda978967`; 348 entries; complete. Code Full parser task COMPLETED; Build App `JE-DEBUG-APK-LATEST-001` remains READY/run-only; issue #52 is open and its event consumed. The post-fix Build App task still belongs to the dedicated Child Build App chat. |
+| LOGOS live baseline | `main` `0f56cc51f8524f54b24a47ad0430768a004018eb`; tree `f9c071dcc7a1d88bc3e49a3b4397196239c7083c`; 279 entries; complete. Build App task `LOGOS-APP-DEBUG-BUILD-004` is COMPLETED with APK/artifact run `47372455755` / job `145178660420`; preserve task history. |
+| Parent Diskusi counter | PROMPT 2/10 — NORMAL. |
+| Parent Eksekusi counter/state | PROMPT 1/10 — NORMAL; separate conversation and counter unchanged. |
+| Current-chat persistence | This bounded Parent Diskusi state and the matching status snapshot are the only Parent Diskusi persistence paths. Preserve the separate Parent Eksekusi checkpoint/counter. |
+| Next action | Parent Eksekusi consumes the single READY package, reconciles current heads/target blobs and implements only the exact allowlist. It runs repository/Source Validation and documentation checks, but does not dispatch Child Build App or Release. After adoption, the Child Build App chats separately perform owner-authorized end-to-end APK runs. |
 
 ### Owner correction — Code Full CI vs Child Build App trigger separation — 2026-12-04
 
