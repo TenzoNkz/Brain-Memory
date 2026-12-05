@@ -234,3 +234,37 @@ Build App repairs must be minimal, evidence-led and unable to weaken tests, secu
 - Canonical Child Build App task schema: WRITE_OBJECTIVE gives the exact evidence-backed repair outcome (or NONE); WRITE_SCOPE is NONE or exact semicolon-separated path/operation entries (no wildcard); MAX_REPAIR_CYCLES=0 when WRITE_SCOPE=NONE, otherwise 1–3 (default 3); REPAIR_RETRY_ENABLED=NO while READY and may become YES only when IN_PROGRESS with real failing-step evidence; REPAIR_COMMIT_MARKER is task-specific and required for repair commits. The workflow validates the complete diff against WRITE_SCOPE, retry state and cap.
 - Preserve product, App/Firmware ownership, test integrity, security, dependencies/lockfiles, signing/secrets, release/publication, production, destructive operations, firmware flashing, device/serial/GPIO, energized-load and physical-safety gates. No Parent package authorizes these actions by implication.
 - This owner-approved decision supersedes older active role clauses and starter wording that makes Parent Diskusi save-state-only or Child Build App universally repository-read-only. Historical entries remain historical; product and safety facts remain Child-owned.
+
+
+## DEC-BRAIN-021 — Unified Child App delivery lifecycle and conversation topology — 2026-12-05
+
+This owner decision standardizes the operating lifecycle across every currently registered Child repository and future registered Child repositories. It does not merge their products, release channels, hardware assumptions or safety contracts.
+
+### Child conversation topology and prompt budget
+
+- Every registered Child retains exactly three separate dedicated conversations: `Diskusi!`, `Eksekusi Code Full!`, and `Eksekusi Build App!`. Do not add a fourth Release conversation; a separately authorized Release phase remains in the existing Child Build App conversation.
+- Each of the three Child conversations has its own independent maximum of 10 separately submitted owner/user messages. New conversation starter = 1/10; 8/10 WARNING; 9/10 TRANSFER REQUIRED; 10/10 LIMIT REACHED and handoff. The counter is never shared between Child chats or inferred from repository status.
+- Brain-Memory itself retains its two Parent conversations, Diskusi! and Eksekusi!, each with its own independent 10-prompt budget.
+
+### Canonical App delivery sequence
+
+1. Child Diskusi owns requirements, investigation, decisions and a complete CODE_WORK_PACKAGE. It does not implement App/Firmware source or dispatch builds.
+2. Child Eksekusi Code Full implements the approved source objective and App-owned tests inside its exact task scope. App changes may trigger Source Validation / quality CI only. Code Full must close with exact source/tree provenance and terminal Source Validation SUCCESS. Its completion never initiates Build App or Release.
+3. Child Eksekusi Build App consumes exactly one complete READY BUILD_APP_TASK. Its initial execution is owner-authorized by the exact task issue payload or owner-only workflow_dispatch. It independently verifies task identity, source/tree and Source Validation provenance, then runs locked dependencies, formatter, analyzer, App tests, platform build, app identity, artifact count, size, SHA-256 and byte-for-byte artifact round-trip gates.
+4. Build App is an end-to-end repair-and-build lane, not merely a compiler. For a real failure that is directly relevant to the active task and is inside its exact task-declared WRITE_OBJECTIVE / WRITE_SCOPE, it diagnoses the log, makes the minimum source/test/app-build-configuration repair, adds or updates regression coverage, commits with the unique task marker, and re-runs source validation/build/QC. A repair retry is valid only while the same task is IN_PROGRESS, retry is explicitly enabled after a recorded failing run/job/step, every operation/path is in the exact scope, the marker matches, and the declared cycle cap is not exceeded.
+5. Default Build App repair cap is three complete repair/revalidation cycles; a task may declare 1–3, while WRITE_SCOPE=NONE requires zero cycles and means run-only. One cycle may fix multiple related in-scope defects found in the same evidence review; it must not stop after the first small defect while other clearly related in-scope failures remain. No infinite retries.
+6. Exact path/operation entries are mandatory. No directory wildcard, inferred file, unmarked commit or workflow self-write is authorized. The task is prepared against the expected App source paths so a normal Build App defect can be fixed without opening a second feature task. Dependencies/lockfiles, new packages, toolchain/Gradle-wrapper upgrades, secrets/signing, token permission escalation, release workflows, Firmware, hardware, BLE/network, device/serial/GPIO, flashing and physical operations remain excluded unless separately authorized.
+7. A genuine out-of-scope defect, product requirement ambiguity, dependency/security/credential issue, external runner failure or safety concern is reported as a structured blocker with exact evidence and resolver. Build App must not reinterpret product requirements, add features, weaken tests or continue after its retry cap.
+
+### Build App and Release are separate stages inside the same Child Build App conversation
+
+- A successful Build App creates a non-publishing APK artifact and closes its build/QC acceptance. It does not publish a GitHub Release, production APK/AAB, store build or production signing operation.
+- A later Release requires a separate explicit owner request and project-specific release authorization, exact completed Build App provenance, artifact/source parity, version/tag, release notes/channel, signing identity where required, least-privilege permissions and its own final validation. This later phase is executed in the same Child `Eksekusi Build App!` conversation; it is not a fourth subchat and does not reset that conversation's prompt counter.
+- Existing project release implementations remain project-local. JE's signed production Release workflow is not a substitute for its non-publishing Debug APK task. LOGOS has no approved production-release workflow in this adoption; do not invent signing credentials, distribution channel or production behavior. Leave LOGOS Release NOT AUTHORIZED / NOT IMPLEMENTED until a separate owner decision specifies it.
+- Neither Source Validation success nor Build App artifact success silently authorizes Release. No automatic Code Full-to-Build-App, Code Full-to-Release or Build-App-to-Release transition is permitted.
+
+### Cross-repository adoption
+
+- JE X FYZ and LOGOS S10 must adopt this common lifecycle, the exact repair/task semantics, owner-gated triggers, quality gates, artifact evidence and prompt lifecycle using their existing project-local workflow names and product constraints.
+- A future Child joins the same lifecycle after registration and bounded adoption. The Parent two-chat model is never imposed on a Child.
+- Existing completed/superseded task IDs and their evidence remain immutable. Preserve current READY or IN_PROGRESS work only when its existing task scope and source provenance remain valid; never repurpose a run-only task as a repair task without a new task authorization.
