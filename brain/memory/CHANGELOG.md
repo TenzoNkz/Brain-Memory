@@ -236,3 +236,10 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Activated `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` after verifying Parent metadata-only drift, complete recursive trees and all 70 ordinary Parent/Child target blobs. Dynamic persistence files are re-fetched/merged per write.
 - Parent governance commit and final exact-SHA validation are to be recorded after read-back. JE and LOGOS resets remain pending; do not claim ecosystem adoption yet.
 - Parent live pre-execution HEAD: `be9118e05b23c3ad66c72b254dbe2015cd2352d4`; Parent Diskusi PROMPT 7/10; Parent Eksekusi PROMPT 3/10.
+
+
+## 2026-12-05 — DEC-BRAIN-021 unified Child App delivery lifecycle
+
+- Owner-approved common Child topology remains exactly three separate conversations with independent 10-prompt counters.
+- Standardized the intended lifecycle: Code Full source implementation → Source Validation only → owner-triggered Build App with task-scoped self-repair → verified non-publishing APK/artifact → later separately owner-authorized Release.
+- Added explicit repair/retry/marker/full-diff/cycle controls and preserved project-local Release/security/product boundaries. Child workflow adoption and exact-SHA validations remain pending.
