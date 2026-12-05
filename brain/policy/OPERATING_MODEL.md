@@ -117,3 +117,20 @@ This rule supersedes older wording where it conflicts with the common Parent/Chi
 
 ## DEC-BRAIN-019 current role clarification
 Parent Diskusi is global Child-Diskusi equivalent with full role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full equivalent and never runs an App build or artifact operation. Child Build App remains Child-local and task-scoped, with WRITE_OBJECTIVE/WRITE_SCOPE, exact changed-path accountability and a declared retry cap. Older read-only sentences in historical context are superseded.
+
+
+## DEC-BRAIN-021 — Unified Child App build and release lifecycle
+
+All registered Child repositories use the same three dedicated conversations—Diskusi!, Eksekusi Code Full!, Eksekusi Build App!—with separate 10-prompt counters. Do not create a Release subchat. Release, when separately authorized, stays in the existing Child Build App conversation and its counter.
+
+The required sequence is:
+
+`Diskusi → CODE_WORK_PACKAGE → Code Full source implementation → exact-SHA Source Validation SUCCESS → BUILD_APP_TASK → Build App QC / repair / APK artifact verification → (later, separately owner-authorized Release)`
+
+Code Full push events may run source-quality CI only. They must not dispatch Build App or Release. The Child Build App lane owns its initial issue/owner-only workflow_dispatch trigger. An ordinary App push is a no-op for Build App; only a task-marked repair commit may re-enter Build App, and only when the same task is IN_PROGRESS, retries are enabled after a recorded failure, its exact commit marker matches, the complete diff is inside the task WRITE_SCOPE and the cycle cap remains.
+
+Build App may autonomously diagnose and repair only observed task-relevant build blockers covered by the exact task WRITE_OBJECTIVE and WRITE_SCOPE. Exact path/operation entries are mandatory. The normal cap is 3 repair/revalidation cycles; 1–3 is task-declared, and WRITE_SCOPE=NONE is run-only with cap 0. One repair cycle may address multiple related in-scope failures before re-running all required checks. Workflow YAML and task checker must fail closed on ambiguous slots, unmarked changes, extra paths, expired retries and exceeded caps.
+
+A completed Build App task proves only the named App build/QC/artifact gates. It is not a production Release. A later Release requires a separate owner authorization and exact artifact/source/version/tag/signing/channel acceptance in the same Child Build App chat. Existing project-local Release workflows may be retained; LOGOS Release remains unimplemented until its own release requirements and signing/distribution authorization exist. No Release is triggered from Source Validation or automatically after an APK build.
+
+Project-local constraints remain binding. In particular, LOGOS remains a local simulator and no hardware, Firmware, BLE/network, device, serial, GPIO or physical action is implied.
