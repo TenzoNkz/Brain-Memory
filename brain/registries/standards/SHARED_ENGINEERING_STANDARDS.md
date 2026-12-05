@@ -81,3 +81,16 @@ Build App may not add features, reinterpret requirements, weaken tests, change d
 ## DEC-BRAIN-019 execution-contract standard
 
 Use three distinct authority layers: (1) Parent Diskusi is global discussion/research with role-relevant cross-repository READ/WRITE and no folder deny-list; (2) Parent Eksekusi is global Code Full for exact READY Parent paths and source-level checks, never App build/QC/artifact operations; (3) Child Build App owns App build/QC/artifacts and may make only task-declared minimum repairs through WRITE_OBJECTIVE/WRITE_SCOPE. WRITE_SCOPE must be NONE or exact path/operation entries, never a wildcard. NONE requires MAX_REPAIR_CYCLES=0; non-empty scope requires a declared 1–3 cap, default 3, with retries only when IN_PROGRESS and justified by exact failing-step evidence. Workflows verify full changed-path diffs and repair markers. These role capabilities never authorize unlisted paths, feature changes, dependencies/lockfiles, Firmware, signing/secrets, release, production or physical operations.
+
+
+## Standard Child App delivery and repair lifecycle — DEC-BRAIN-021
+
+Every registered Child follows the same delivery sequence while preserving its own product, toolchain and release requirements:
+
+`Diskusi → CODE_WORK_PACKAGE → Code Full → exact-SHA Source Validation → Child Build App → non-publishing APK/artifact QC → separately authorized Release`.
+
+The three Child conversations remain separate and independently limited to 10 owner/user messages each: `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`. There is no fourth Release chat.
+
+Code Full source commits may trigger source-quality CI only. Build App's initial run requires its exact READY task plus owner-authored issue or owner-only workflow_dispatch. Build App may repair an observed task-relevant App source/test/build-configuration failure only within exact task WRITE_OBJECTIVE and WRITE_SCOPE. A valid repair requires same task IN_PROGRESS, recorded failing run/job/step, retry YES, unique task marker, full diff validation and a maximum of three task-declared repair/revalidation cycles (1–3). WRITE_SCOPE=NONE is run-only and has zero cycles. One cycle may repair multiple related in-scope failures before full revalidation.
+
+No ordinary push may start a Build App run or publish a release. Release is a later explicit owner-authorized stage in the existing Child Build App chat, bound to the completed APK's exact source/artifact identity, version/tag, channel, notes and signing/permission gates. Project-specific release workflows remain local. Never invent release credentials or product/hardware assumptions.
