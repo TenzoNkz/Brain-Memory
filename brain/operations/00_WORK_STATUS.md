@@ -1,27 +1,27 @@
 # Brain-Memory — Current Work Status
 
-Last updated: 2026-12-05 (Asia/Jakarta)
+Last updated: 2026-12-06 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | DEC-BRAIN-021 published; unified Child App build/repair/release-lifecycle package `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001` is READY_FOR_PARENT_EKSEKUSI. No Child file, workflow, issue, task slot, build, artifact or Release has been modified/triggered under this package. |
+| Session status | COMPLETED — Parent package `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001` adopted in JE X FYZ and LOGOS S10; exact path allowlists, Child blob read-back, Source Validation and Documentation Validation evidence are recorded. Child task/issue states were preserved. No Build App, APK, Release or physical operation was initiated by Parent Eksekusi. |
 | Parent Diskusi prompt counter | PROMPT 2/10 — NORMAL. |
-| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; separate Parent Eksekusi conversation/counter preserved. |
-| Current workspace | PARENT DISKUSI! — unify Child App delivery lifecycle across JE X FYZ and LOGOS S10. |
-| Active Parent package | READY_FOR_PARENT_EKSEKUSI — `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001`; exact repo/path/operation allowlists and acceptance gates are in the bounded Parent Diskusi region of `brain/operations/CHAT_TRANSFER.md`. |
+| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; current dedicated Parent Eksekusi conversation. |
+| Current workspace | PARENT EKSEKUSI! — execute and close BRAIN-UNIFIED-CHILD-APP-DELIVERY-001. |
+| Active Parent package | COMPLETED — `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001`; no Parent package remains READY in this execution. Exact changed paths/evidence are in the active Parent Eksekusi checkpoint and adoption matrix. |
 | Previous package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — COMPLETED; do not reopen. |
-| Parent live baseline | `main` HEAD `74123ce6a06bd00231c1e72179a53cf2452202ac`; 156 recursive entries; `truncated=false`. Parent DEC-BRAIN-021 policy/decision/findings/standard/memory updates and the bounded package/state were committed and read back. |
+| Parent live baseline | Pre-registry baseline `021cc456747cf8e80afc5b6412d6a3a208edca62`; registry adoption commit `78daa78cbe7d5ef95e4c6b15c24625c95ad1a993`; recursive tree 156 entries, `truncated=false`. The two Parent metadata files are being merged in this closeout. |
 | Owner decision | DEC-BRAIN-021: every Child keeps exactly three independent chats and separate 10-prompt counters; Code Full → Source Validation only → owner-triggered Build App with task-scoped self-repair → non-publishing APK/artifact → later separately owner-authorized Release in the same Build App chat. |
-| JE live baseline | `main` `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; tree `70cccf32e243467a2bca13b0eb1432ecda978967`; 348 entries; `truncated=false`. `JE-DEBUG-STATUS-ROW-PARSER-001` COMPLETED. `JE-DEBUG-APK-LATEST-001` remains READY/run-only; issue #52 is OPEN and its initial event consumed. No duplicate issue or workflow dispatch. |
+| JE live baseline | `main` `414f681253183fe34b1815b37564ebaaaed05a4e`; 348 recursive entries, `truncated=false`. Source Validation run 47576130601 / job 145849746177 and Documentation Validation run 47576130633 / job 145849746196 both SUCCESS on exact SHA. `JE-DEBUG-APK-LATEST-001` remains READY/run-only; issue #52 remains OPEN and unchanged. |
 | JE Release boundary | The existing signed production Release workflow remains distinct from the non-publishing Debug APK workflow. It is excluded from the Parent package and is not triggered by Code Full or Debug Build. |
-| LOGOS live baseline | `main` `0f56cc51f8524f54b24a47ad0430768a004018eb`; tree `f9c071dcc7a1d88bc3e49a3b4397196239c7083c`; 279 entries; `truncated=false`. `LOGOS-APP-DEBUG-BUILD-004` COMPLETED; run `47372455755` / job `145178660420`; APK SHA-256 `8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb`; artifact round trip passed. Preserve tasks 001/002/003 as SUPERSEDED. |
+| LOGOS live baseline | `main` `fe108cd35003c4ce2c38977884bdbca43a57ad20`; 279 recursive entries, `truncated=false`. Parent adoption Source Validation run 47576846232 / job 145852010789 SUCCESS; final Documentation Validation run 47577107679 / job 145852855537 SUCCESS (64 tests, links, 174-file inventory). Task `LOGOS-APP-DEBUG-BUILD-004` remains COMPLETED; tasks 001/002/003 remain SUPERSEDED. No new APK artifact was created. |
 | LOGOS Release boundary | No approved LOGOS Release workflow exists. Do not invent signing/distribution details or publish. A later Release requires separate owner authorization and project-local design. |
 | Child topology/counters | JE and LOGOS each retain `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`; each conversation independently maxes at 10 prompts. No fourth Release chat. |
-| Package scope | Parent project registry/adoption records and dynamic Parent Eksekusi persistence; 16 exact JE files; 16 exact LOGOS files. No App/Firmware source, dependencies/lockfiles, production Release workflow, credentials/signing or physical paths. |
-| Execution acceptance | Full path-diff/read-back; tests/task checkers; Documentation Validation; exact-SHA Source Validation in each Child; trigger/retry/scope/cycle and release-separation regression tests; adoption matrix update after verified commits. |
-| External operations | NONE. Parent Diskusi did not create/close issues, dispatch Actions, build APK/AAB, upload artifacts, sign, release, flash firmware or access hardware. |
-| Parent persistence | Bounded Parent Diskusi package/state saved and read back in `brain/operations/CHAT_TRANSFER.md`; this status snapshot updated. Preserve Parent Eksekusi active checkpoint/counter. |
-| Next action | Parent Eksekusi loads the READY package and implements only the enumerated paths. After code and exact-SHA validation closeout, JE and LOGOS Build App lanes separately validate their owner-triggered APK workflows. |
+| Package scope | COMPLETED — 4 ordinary Parent registry files + 2 dynamic Parent metadata merges; JE 15 of 16 allowlisted Child paths; LOGOS 16 of 16 allowlisted Child paths. No paths outside the package allowlists. |
+| Execution acceptance | PASS — all Child changed-path blobs read back (JE 15/15; LOGOS 16/16); exact-SHA Source and final Documentation Validation succeeded; task/trigger/scope/cycle/release contract tests passed; matrix and profiles updated. Parent Documentation Validation NOT RUN (no applicable workflow). |
+| External operations | No prohibited external action. Git push-triggered Source Validation/Documentation Validation ran automatically; no issue mutation/manual dispatch, Build App, APK/AAB/artifact, signing, Release, Firmware flash or physical/device operation occurred. |
+| Parent persistence | Parent Eksekusi closeout committed to the active checkpoint and this current snapshot; bounded Parent Diskusi state/counter preserved byte-for-byte (PROMPT 2/10). |
+| Next action | Await a fresh explicit READY Parent package. JE's existing run-only task stays Child-local for its owner-only dispatch; LOGOS has no READY Build App task. No Build App or Release operation is authorized from Parent Eksekusi. |
 
 ## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
 
