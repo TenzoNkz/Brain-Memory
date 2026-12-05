@@ -4,23 +4,24 @@ Last updated: 2026-12-05 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | RELOADED — Parent and both registered Child repositories reconciled against live `main`; JE's active checkpoint summary was corrected to reflect its completed Code Full parser fix and pending post-fix Build App acceptance; LOGOS Build App task 004 is COMPLETED. No Child workflow or build was initiated by Parent Diskusi. |
-| Parent Diskusi prompt counter | PROMPT 1/10 — NORMAL. This is a new dedicated Parent Diskusi conversation; earlier counters remain historical. |
-| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` execution scope COMPLETED. Independent checkpoint preserved. |
-| Current workspace | PARENT DISKUSI! — live repository reload and cross-repository task reconciliation. |
-| Active package | NONE — no active Parent Eksekusi implementation package. |
-| Previous package | `BRAIN-GLOBAL-EXECUTION-LANES-001` — SUPERSEDED; `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — COMPLETED. |
-| Parent live baseline | Reloaded `main` content baseline HEAD `26490a35c6e1f1832e6a34a7c06df2ba05587441`; 156 recursive entries; `truncated=false`. Parent bounded Diskusi-state commits `a8e11ae5e96ee2a237e48b5ffbb4b17612d20a3b` and `b261520f66059c672dd7ce6b243a7d8c437a46b9` were read back. |
-| JE live baseline | `main` HEAD `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; 348 entries; `truncated=false`. Parent Diskusi changed only JE's discussion-owned active checkpoint summary to show `CODE_WORK_PACKAGE=COMPLETED` and the parser problem's current status; exact read-back passed. |
-| JE outstanding problem | `JE-PROBLEM-DEBUG-BUILD-STATUS-ROW-001` remains `FIX_APPLIED_NOT_VERIFIED` until post-fix Child Build App acceptance completes. Issue #52 is OPEN and its original opened event was consumed; the Child Build App lane must use owner-only `workflow_dispatch` with source SHA `d738bab10174a80a12c3fe0468d930b1c2cb7850`. Do not create a duplicate issue or dispatch from Parent. |
-| JE task state | `JE-DEBUG-STATUS-ROW-PARSER-001` is COMPLETED with exact-SHA Source Validation and Documentation Validation. `JE-DEBUG-APK-LATEST-001` remains `READY_FOR_BUILD_COMMAND`, run-only, `WRITE_SCOPE=NONE`, `MAX_REPAIR_CYCLES=0`. |
-| LOGOS live baseline | `main` HEAD `0f56cc51f8524f54b24a47ad0430768a004018eb`; 279 entries; `truncated=false`. `CODE_WORK_PACKAGE=NONE`; `BUILD_APP_TASK=COMPLETED — LOGOS-APP-DEBUG-BUILD-004`. |
-| LOGOS Build App evidence | Run `47372455755` / job `145178660420` SUCCESS. Debug APK: 157,838,350 bytes; SHA-256 `8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb`. Artifact `logos-s10-ultra-debug-apk` passed size, hash and byte-for-byte round-trip verification. Tasks 001/002/003 are SUPERSEDED; do not revive task 004. |
-| LOGOS self-repair design | OWNER-DIRECTED DESIGN INTENT — NOT IMPLEMENTED and no implementation task authorized. Future specification must settle exact App source/test/build-configuration repair scope, retry/cycle limit and stop conditions while preserving exact-path diff checks, regression evidence, source validation, artifact integrity and DEC-BRAIN-020. |
-| Shared authority | DEC-BRAIN-020 remains active: Code Full source CI does not initiate the initial Build App; each matching Child Build App lane owns its trigger. Parent Eksekusi never dispatches or runs App builds. |
-| External operations | No Child issue, workflow, App build, release, signing, firmware/device or physical operation was initiated. The only Child write was the discussion-owned JE checkpoint summary correction noted above. |
-| Parent persistence | Bounded note saved and read back in `brain/operations/CHAT_TRANSFER.md`; matching status snapshot updated here. Parent Eksekusi checkpoint/counter remains separate and preserved. |
-| Next action | JE's owner-controlled Build App lane completes post-fix acceptance using the existing READY task and owner-only dispatch fallback. LOGOS self-repair policy remains a design discussion until the repair envelope, retry budget and stop conditions are decided and separately authorized for implementation. |
+| Session status | DEC-BRAIN-021 published; unified Child App build/repair/release-lifecycle package `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001` is READY_FOR_PARENT_EKSEKUSI. No Child file, workflow, issue, task slot, build, artifact or Release has been modified/triggered under this package. |
+| Parent Diskusi prompt counter | PROMPT 2/10 — NORMAL. |
+| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; separate Parent Eksekusi conversation/counter preserved. |
+| Current workspace | PARENT DISKUSI! — unify Child App delivery lifecycle across JE X FYZ and LOGOS S10. |
+| Active Parent package | READY_FOR_PARENT_EKSEKUSI — `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001`; exact repo/path/operation allowlists and acceptance gates are in the bounded Parent Diskusi region of `brain/operations/CHAT_TRANSFER.md`. |
+| Previous package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — COMPLETED; do not reopen. |
+| Parent live baseline | `main` HEAD `74123ce6a06bd00231c1e72179a53cf2452202ac`; 156 recursive entries; `truncated=false`. Parent DEC-BRAIN-021 policy/decision/findings/standard/memory updates and the bounded package/state were committed and read back. |
+| Owner decision | DEC-BRAIN-021: every Child keeps exactly three independent chats and separate 10-prompt counters; Code Full → Source Validation only → owner-triggered Build App with task-scoped self-repair → non-publishing APK/artifact → later separately owner-authorized Release in the same Build App chat. |
+| JE live baseline | `main` `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; tree `70cccf32e243467a2bca13b0eb1432ecda978967`; 348 entries; `truncated=false`. `JE-DEBUG-STATUS-ROW-PARSER-001` COMPLETED. `JE-DEBUG-APK-LATEST-001` remains READY/run-only; issue #52 is OPEN and its initial event consumed. No duplicate issue or workflow dispatch. |
+| JE Release boundary | The existing signed production Release workflow remains distinct from the non-publishing Debug APK workflow. It is excluded from the Parent package and is not triggered by Code Full or Debug Build. |
+| LOGOS live baseline | `main` `0f56cc51f8524f54b24a47ad0430768a004018eb`; tree `f9c071dcc7a1d88bc3e49a3b4397196239c7083c`; 279 entries; `truncated=false`. `LOGOS-APP-DEBUG-BUILD-004` COMPLETED; run `47372455755` / job `145178660420`; APK SHA-256 `8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb`; artifact round trip passed. Preserve tasks 001/002/003 as SUPERSEDED. |
+| LOGOS Release boundary | No approved LOGOS Release workflow exists. Do not invent signing/distribution details or publish. A later Release requires separate owner authorization and project-local design. |
+| Child topology/counters | JE and LOGOS each retain `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`; each conversation independently maxes at 10 prompts. No fourth Release chat. |
+| Package scope | Parent project registry/adoption records and dynamic Parent Eksekusi persistence; 16 exact JE files; 16 exact LOGOS files. No App/Firmware source, dependencies/lockfiles, production Release workflow, credentials/signing or physical paths. |
+| Execution acceptance | Full path-diff/read-back; tests/task checkers; Documentation Validation; exact-SHA Source Validation in each Child; trigger/retry/scope/cycle and release-separation regression tests; adoption matrix update after verified commits. |
+| External operations | NONE. Parent Diskusi did not create/close issues, dispatch Actions, build APK/AAB, upload artifacts, sign, release, flash firmware or access hardware. |
+| Parent persistence | Bounded Parent Diskusi package/state saved and read back in `brain/operations/CHAT_TRANSFER.md`; this status snapshot updated. Preserve Parent Eksekusi active checkpoint/counter. |
+| Next action | Parent Eksekusi loads the READY package and implements only the enumerated paths. After code and exact-SHA validation closeout, JE and LOGOS Build App lanes separately validate their owner-triggered APK workflows. |
 
 ## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
 
