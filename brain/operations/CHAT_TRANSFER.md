@@ -2597,6 +2597,128 @@ For JE, update `.github/workflows/jexfyz-app-debug-build.yml` to support task-ma
 - Parent DEC-BRAIN-020 remains applicable: Code Full source CI does not initiate an initial Build App; the matching Child Build App lane owns the trigger. Parent Eksekusi never dispatches or executes Child App builds. Parent Diskusi may research and prepare discussion-owned artifacts, but no Parent execution package is currently active.
 - One discussion-owned JE checkpoint file was updated only to reconcile two stale active-summary lines with newer task/problem evidence (commit `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; exact read-back passed). No Child App/Firmware source, task authorization, issue, workflow, build, release, device or physical operation was changed or initiated.
 - Next actions: JE's pending post-fix Build App remains Child-local and owner-controlled. LOGOS self-repair policy remains a discussion/design item until its exact repair envelope, cycle limit and stop conditions are settled and separately authorized for implementation.
+
+
+## BRAIN-UNIFIED-CHILD-APP-DELIVERY-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-05
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — one bounded cross-repository governance/workflow/contract-test package |
+| Owner decision | DEC-BRAIN-021 — standardize the successful LOGOS-style APK delivery behavior across all registered Child repositories while retaining three Child chats and 10 prompts per chat |
+| Repositories | Parent `TenzoNkz/Brain-Memory`; JE X FYZ `TenzoNkz/JEXFYZ-App`; LOGOS S10 `TenzoNkz/Logos-S10-App` |
+| Parent baseline | `main` `4991b95288561733b812fb1052db0f42450ec71d`; tree `2394ad0adc27e5b7e9a0cd7c6101be7e8700333d`; 156 entries; complete |
+| JE baseline | `main` `f8e49beab0fc74461e06249fbb0b2fc39dbabdca`; tree `70cccf32e243467a2bca13b0eb1432ecda978967`; 348 entries; complete |
+| LOGOS baseline | `main` `0f56cc51f8524f54b24a47ad0430768a004018eb`; tree `f9c071dcc7a1d88bc3e49a3b4397196239c7083c`; 279 entries; complete |
+| Objective | Standardize: Code Full source-only CI → owner-triggered Child Build App → task-scoped autonomous repair → complete QC + verified non-publishing APK artifact → later separately owner-authorized Release. Preserve project-local product/build/release/safety differences. |
+| Build authorization | NONE in this package. No issue creation/closure, dispatch, Build App run, APK/AAB build, signing, Release, device or physical operation. |
+| Existing task barriers | JE `JE-DEBUG-APK-LATEST-001` remains READY and run-only; issue #52 remains untouched. LOGOS `LOGOS-APP-DEBUG-BUILD-004` remains COMPLETED; tasks 001/002/003 remain SUPERSEDED. No Child task is created or reused. |
+
+### Canonical behavior
+
+1. Every registered Child retains exactly three separate chats: `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`. Each has an independent 10-owner-prompt maximum: 8 WARNING, 9 TRANSFER REQUIRED, 10 LIMIT REACHED. No fourth Release chat. Parent Brain retains its two Parent conversations.
+2. Sequence: Diskusi → CODE_WORK_PACKAGE → Code Full implementation → exact-SHA Source Validation SUCCESS → BUILD_APP_TASK → Child Build App → QC + non-publishing APK/artifact → later separate owner-authorized Release.
+3. Code Full pushes trigger Source Validation only. Code Full closeout/Source Validation SUCCESS must never initiate Build App, create an APK/AAB or publish a Release.
+4. Initial Build App starts only from its exact READY task and owner-authored issue or owner-only `workflow_dispatch`. Ordinary/unmarked App pushes must not start the build.
+5. Build App must repair observed, task-relevant App source/test/non-secret build-configuration blockers itself when covered by exact task `WRITE_OBJECTIVE` and `WRITE_SCOPE`. It records the failing run/job/step, sets the same task IN_PROGRESS + retry YES, applies minimum repair and regression coverage, commits with a unique marker, proves the complete diff and reruns source/QC/build.
+6. Repair continuation requires the same active task, IN_PROGRESS, retry YES, a real failing-step record, exact marker, exact relative path/operation entries and a remaining cycle budget. Default cap 3; each task declares 1–3; WRITE_SCOPE=NONE means WRITE_OBJECTIVE=NONE and cap 0. One cycle may fix multiple related in-scope defects before full revalidation. No infinite retries.
+7. Exact path/operation scopes only; no directory wildcard or workflow self-write. The task creator must inspect the App tree and pre-authorize the relevant exact App source/test/non-secret build-configuration paths likely needed for that task. Build App tasks must not be run-only when self-repair is an intended requirement.
+8. Exclude dependencies/lockfiles, new packages, Gradle wrapper/toolchain upgrades, secrets/signing, permission escalation, Release workflow changes, Firmware, hardware, BLE/network, device/serial/GPIO, flashing and physical operations unless separately owner-authorized. No features, requirement reinterpretation or weakened tests.
+9. Release is a separate later owner-authorized phase in the same Child Build App chat, bound to exact completed Build App/source/artifact identity, version/tag, notes/channel and signing/permission gates. Keep JE's signed Release workflow separate and unchanged in this package. LOGOS has no approved Release workflow; do not invent credentials, channel or publication.
+
+### Exact Parent scope — Brain-Memory
+
+MODIFY only:
+- `brain/registries/projects/ADOPTION_MATRIX.md`
+- `brain/registries/projects/INDEX.md`
+- `brain/registries/projects/JE_X_FYZ.md`
+- `brain/registries/projects/LOGOS_S10.md`
+
+PERSISTENCE_MERGE only:
+- `brain/operations/CHAT_TRANSFER.md` — Parent Eksekusi active checkpoint only; preserve bytes inside Parent Diskusi markers.
+- `brain/operations/00_WORK_STATUS.md` — Parent Eksekusi current snapshot only; preserve Parent Diskusi state/counter.
+
+Parent DEC-BRAIN-021, FIND-BRAIN-021, global policy, shared standard, memory index and changelog are already published. Do not rewrite or revert them.
+
+### Exact JE scope — TenzoNkz/JEXFYZ-App
+
+MODIFY only:
+- `AGENTS.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md`
+- `brain/operations/CHAT_TRANSFER.md` — current active summary only; preserve historical packets/evidence
+- `brain/operations/00_WORK_STATUS.md` — current snapshot only
+- `brain/memory/HANDOVER.md`
+- `brain/memory/PROJECT_STATE.md`
+- `docs/templates/BUILD_APP_TASK_TEMPLATE.md`
+- `scripts/check_task_slots.py`
+- `tests/repository/test_check_task_slots.py`
+- `tests/repository/test_je_app_workflow_contract.py`
+- `.github/workflows/jexfyz-app-validation.yml`
+- `.github/workflows/jexfyz-app-debug-build.yml`
+
+JE-specific requirements:
+- Keep `jexfyz-app-validation.yml` source-quality CI only.
+- Keep `jexfyz-app-debug-build.yml` owner-gated for initial execution; add only task-marked push continuation for valid repair commits. Require same active task, retry/failing-step/marker/scope/cycle checks and exact full-diff verification.
+- Require terminal Source Validation SUCCESS for the exact repair commit SHA before APK packaging proceeds. Use read-only Actions API access only.
+- Preserve JE task `JE-DEBUG-APK-LATEST-001` as READY/run-only and issue #52 as-is. Its already-consumed issue event means its future initial run uses the existing owner-only `workflow_dispatch` fallback with unchanged task/source SHA. Do not create a duplicate issue.
+- Keep `.github/workflows/jexfyz-app-build-trigger.yml` entirely unchanged and outside this package. Add negative contract tests proving Debug Build / Code Full CI cannot trigger Release.
+
+### Exact LOGOS scope — TenzoNkz/Logos-S10-App
+
+MODIFY only:
+- `AGENTS.md`
+- `brain/policy/MASTER_POLICY.md`
+- `brain/policy/OPERATING_MODEL.md`
+- `brain/policy/CHAT_RULES.md`
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md`
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint only; preserve task 004 closeout and historical packets
+- `brain/operations/00_WORK_STATUS.md` — current snapshot only
+- `brain/memory/HANDOVER.md`
+- `brain/memory/PROJECT_STATE.md`
+- `docs/templates/BUILD_APP_TASK_TEMPLATE.md`
+- `scripts/check_task_slots.py`
+- `tests/repository/test_check_task_slots.py`
+- `tests/repository/test_app_workflows.py`
+- `.github/workflows/app-code-validation.yml`
+- `.github/workflows/app-validation.yml`
+
+LOGOS-specific requirements:
+- Keep `app-code-validation.yml` source-quality CI only.
+- Keep `app-validation.yml` owner issue / owner-only dispatch for initial Build App. Ordinary pushes remain a no-op. Strengthen task-marked repair continuation to validate exact active task, marker, retry/failure/scope/cycle/full diff and terminal Source Validation run/job SUCCESS on the exact repair commit before Android packaging.
+- Preserve exact task `WRITE_OBJECTIVE`/`WRITE_SCOPE`; future Build App task creation must enumerate relevant exact App source/test/non-secret build configuration paths rather than silently defaulting to run-only when self-repair is intended.
+- Preserve LOGOS offline/local simulator. Do not add a Release workflow, signing credentials, network/hardware behavior or new task. Task 004 remains COMPLETED; 001/002/003 remain SUPERSEDED.
+
+### Acceptance and verification
+
+- Both Children document the same lifecycle, three exact chat starters, separate 10-prompt counters, Code Full source-only trigger, owner-gated initial Build App, task-scoped self-repair and separate later Release stage.
+- Task checkers validate exact WRITE_OBJECTIVE/WRITE_SCOPE, safe relative paths, operations, no wildcards, run-only NONE, retry/failing-step/marker/cycle semantics and active-slot uniqueness.
+- Workflow tests verify owner identity, exact task/source/tree, Source Validation API run/job on exact SHA, issue/dispatch initial gate, marked repair-only push, exact full diff and cycle count. Negative tests prove ordinary push/Code Full cannot initiate APK and no workflow automatically publishes Release.
+- Build App workflow must remain read-only (no commit/push permissions) and build exactly the requested APK; verify app identity as applicable, exactly-one artifact, size, SHA-256, fresh download and byte-for-byte equality.
+- Run complete repository Python/contract tests, task-slot checks, Markdown links/fragments, inventory, Documentation Validation and exact-SHA Source Validation for all relevant final App/workflow commits. Record actual terminal results, run/job IDs and toolchain.
+- Re-fetch complete recursive trees (`truncated=false`), inspect full diffs, prove only these allowlisted paths changed, re-fetch/read back all changed blobs and record per-repository commits/tree SHAs.
+- Update Parent adoption matrix/project profiles only after exact Child commits and exact-SHA validations are confirmed.
+- Preserve JE's current task/issue and LOGOS task 004 history. No new task or external build operation is part of this Parent package.
+
+### Exclusions / stop conditions
+
+No App/Firmware product source, App-owned test source under `app/**`, dependencies/lockfiles, new packages, Gradle wrapper/toolchain, secrets/signing, token permission escalation, JE production Release workflow, new LOGOS Release workflow, issue mutation, workflow dispatch, APK/AAB build, artifact upload/download, Release/tag/publish, hardware/device/serial/GPIO/flashing or physical operation.
+
+Stop on real scope/requirement/security/safety conflict, missing target, ambiguous task slot or failed required validation. Compatible documentation/persistence drift is reconciled by re-fetching current main and target blobs, not treated as a generic SAFE STOP. Before each write, re-fetch live main and exact target blob; serialize writes per repository; never force-push. Read back exact content after commit.
+
+### Execution order
+
+1. Parent adoption matrix/project records and Parent execution persistence.
+2. JE policy/task schema/checker/workflow/test adoption.
+3. LOGOS policy/task schema/checker/workflow/test adoption.
+4. Run all repository tests, Documentation Validation and Source Validation on exact relevant final commits.
+5. Re-fetch full trees/diffs, confirm all changed paths and exact read-back, then update Parent adoption matrix.
+6. Close only when all criteria pass. Child Build App runs remain NOT RUN during Parent execution. JE's pending run-only task is later consumed in its own Child Build App chat via owner-only workflow_dispatch; a future repair-capable replacement, if needed, requires a new task ID. LOGOS task 004 stays historical COMPLETED.
+
+**No Child files, issues, workflows, tasks, builds, Releases or external operations have been changed by this READY package. Parent policy/decision publication is complete. This package is the sole authorization for the exact paths above; no unlisted path or external action is authorized by implication.**
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
