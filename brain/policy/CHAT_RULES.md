@@ -26,3 +26,14 @@ JE X FYZ and LOGOS S10 retain three separate conversations: Diskusi!, Eksekusi C
 A Parent READY package is the single authorization for its exact named cross-repository paths, without duplicate Child approvals. Keep product, release, security, Firmware, hardware, OTA, device and physical-safety exclusions binding. No task allows an unlisted path. Preserve immutable completed history and use new IDs for replacements.
 
 DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi; Parent Eksekusi is global Child Code Full and never runs App builds; Child Build App retains Child-local, task-scoped WRITE_OBJECTIVE/WRITE_SCOPE repairs.
+
+
+## DEC-BRAIN-021 — Child chat topology and App delivery
+
+Every registered Child keeps exactly three separate conversations: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`. Each has its own 10-prompt counter and transfer lifecycle. Do not add a Release-only chat. A separately authorized Release phase is handled in the same Child Build App conversation without resetting its counter.
+
+The common delivery order is Diskusi → Code Full → Source Validation → Build App → verified non-publishing APK/artifact → separate owner-authorized Release, when the project has an approved release path. Code Full success never starts Build App; Build App success never starts Release.
+
+Build App must repair ordinary, fixable build blockers itself when they are task-relevant and inside exact task WRITE_OBJECTIVE/WRITE_SCOPE. It must preserve regression coverage, commit with the task marker and re-run source/QC gates. Require IN_PROGRESS + retry YES + a recorded failing run/job/step + exact full-diff scope + cycle cap. Default cap is three cycles (task-declared 1–3); WRITE_SCOPE=NONE is run-only with zero repairs. Multiple related in-scope defects may be corrected in one cycle. No wildcards, out-of-scope edits, dependency/lockfile changes, new features, Firmware or physical operations are implied.
+
+Release is a distinct later authorization in the same Build App conversation. Keep it owner-triggered, exact-artifact-bound and project-specific. JE's production signing/release remains separate from Debug APK validation. LOGOS has no approved Release workflow yet; do not publish or invent signing/distribution details.
