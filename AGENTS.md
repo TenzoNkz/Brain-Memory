@@ -29,3 +29,9 @@ Parent remains Diskusi!/Eksekusi!. Registered Children retain three independent 
 
 ## DEC-BRAIN-019 — Parent global roles and Child Build App write contract
 Parent Diskusi is global Child-Diskusi equivalent; Parent Eksekusi is global Child Code Full equivalent and never executes App builds. Child Build App is Child-local and uses task-declared WRITE_OBJECTIVE/WRITE_SCOPE. Product, Firmware, security, release and physical safety gates remain binding.
+
+## DEC-BRAIN-022 — Active owner-delegated Parent takeover
+
+The latest explicit owner instruction may designate one Parent conversation as the single end-to-end executor for a bounded repository-family incident/takeover. When DEC-BRAIN-022 is active, the designated Parent conversation may coordinate and execute scoped work across Parent and registered Child repositories, including source/code implementation, source-quality CI, owner-gated App build/QC/artifact verification, and a separately owner-authorized Release. This supersedes ordinary role routing only for the named takeover and does not authorize unlisted paths or unrelated operations.
+
+For the current takeover, Parent Diskusi is the designated single writer. Parent Eksekusi and Child conversations must not concurrently modify or trigger the same named tasks. Record exact repository/path/operation scopes, evidence, task states, and handoffs in canonical checkpoints. A failed run is diagnosed from its actual log; do not repeat it unchanged. Create a new scoped task and exact-SHA validation after a source correction. Preserve separate Debug/Release, signing, firmware, device, hardware and physical safety gates. Hardware and physical work may remain blocked where no device, datasheet, measurement or bench evidence is available.
