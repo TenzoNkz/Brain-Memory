@@ -1,6 +1,6 @@
 # Cross-Repository Brain Adoption Matrix
 
-Last reconciled: 2026-12-01 (Asia/Jakarta).
+Last reconciled: 2026-12-07 (Asia/Jakarta).
 
 ## Historical baseline — original Shared Brain adoption
 
