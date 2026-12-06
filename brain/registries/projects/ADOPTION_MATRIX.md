@@ -393,7 +393,7 @@ The Parent package BRAIN-UNIFIED-CHILD-APP-DELIVERY-001 is COMPLETED. Both Child
 
 | Repository | Current main / complete tree | Task and verified outcome | Remaining disposition |
 |---|---|---|---|
-| JE X FYZ | 1b1773549d924ab55dca0a7c698dcf6867b09766, 348 entries | JE-DEBUG-APK-LATEST-002; exact-SHA Docs 47683021774 / 146188190907 SUCCESS and Source 47683021831 / 146188191136 SUCCESS on ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Debug run 47683021824 / 146188191395 FAILED at step 4; Android wrapper files absent. | BLOCKED; repair cap 3/3 exhausted; no APK/artifact; Release not started. |
+| JE X FYZ | a7d71b4c8457bc09bccc50d8a19483363cc38bde, 348 entries | JE-DEBUG-APK-LATEST-002; exact-SHA Docs 47683021774 / 146188190907 SUCCESS and Source 47683021831 / 146188191136 SUCCESS on ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Debug run 47683021824 / 146188191395 FAILED at step 4; Android wrapper files absent. | BLOCKED; repair cap 3/3 exhausted; no APK/artifact; Release not started. |
 | LOGOS S10 | c3467d61c9719cb3b705deb2aea82ff208e0e2e8, 279 entries | LOGOS-APP-DEBUG-BUILD-004 COMPLETED; run 47372455755 / job 145178660420 SUCCESS; APK and artifact 15860161922 round-trip verified. No app/build-input drift. | COMPLETED; no rebuild. Artifact expires 2026-12-18. Firmware/hardware/physical remains WAITING_OWNER/BLOCKED. |
 
 - Parent Eksekusi consumed DEC-BRAIN-023 as sole executor; Parent Diskusi state unchanged. Do not report both Apps fully clear: JE remains blocked and signed Release not run.
