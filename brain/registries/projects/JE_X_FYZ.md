@@ -70,3 +70,22 @@ Parent Diskusi/Parent Eksekusi can perform their respective discussion and Code 
 ## DEC-BRAIN-021 — verified Child App delivery adoption — 2026-12-06
 
 Parent-authorized lifecycle adoption is complete at JE main 414f681253183fe34b1815b37564ebaaaed05a4e (348-entry complete tree). Exact-SHA Source Validation succeeded on run 47576130601 / job 145849746177; Documentation Validation succeeded on run 47576130633 / job 145849746196. The active Child task JE-DEBUG-APK-LATEST-001 remains READY and run-only with WRITE_SCOPE=NONE, WRITE_OBJECTIVE=NONE, and zero repair cycles; issue #52 remains OPEN and unchanged. The owner-triggered initial Build App path remains separate, and the repair-push continuation requires task identity, retry/failure/marker/scope/cycle checks and a successful Source Validation run/job for the exact pushed SHA before packaging. The ordinary push did not build an APK (Build App job SKIPPED; zero artifacts). The JE production signed Release workflow was left unchanged and remains separate. No issue, Build App dispatch, APK, signing, Release, Firmware, BLE/P1, OTA or physical operation was initiated by Parent Eksekusi.
+
+## DEC-BRAIN-023 — latest JE software/build outcome — 2026-12-07
+
+- Current repository: TenzoNkz/JEXFYZ-App, main 1b1773549d924ab55dca0a7c698dcf6867b09766, 348-entry recursive tree, truncated=false.
+- Current task JE-DEBUG-APK-LATEST-002: canonical status IN_PROGRESS, disposition BLOCKED, retry NO, repair cycles 3/3 exhausted. Owner issue #53 remains OPEN; issue #52 remains consumed task-001 history.
+- Final workflow/test repair SHA ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2: Documentation Validation run 47683021774 / job 146188190907 SUCCESS; Flutter Source Validation run 47683021831 / job 146188191136 SUCCESS.
+- Debug Build run 47683021824 / job 146188191395 failed step 4 Verify complete Flutter project. Present: app/pubspec.yaml, app/pubspec.lock. Absent in exact source tree: app/android/gradlew, app/android/gradlew.bat, app/android/gradle/wrapper/gradle-wrapper.jar. All later Java/Flutter/APK/artifact steps were skipped; zero artifacts.
+- Task WRITE_SCOPE remains exactly workflow + contract test. Adding the missing Android wrapper files is outside that scope, and the 3/3 repair cycles are exhausted. Do not attempt a fourth repair. A new owner-approved scoped task/package is required to restore the Android build wrapper baseline.
+- Existing signed Release ID 403010611 / tag jexfyz-latest was not changed; no Release trigger or signing-secret access occurred. Release eligibility remains conditional on a fully accepted fresh Debug APK/QC/artifact.
+- Problem record remains BLOCKED pending owner-authorized wrapper restoration. The optional package path brain/registries/problems/INDEX.md is absent in live tree; no index or substitute file was created.
+## DEC-BRAIN-023 — latest JE software/build outcome — 2026-12-07
+
+- Current repository: TenzoNkz/JEXFYZ-App, main 1b1773549d924ab55dca0a7c698dcf6867b09766, 348-entry recursive tree, truncated=false.
+- Current task JE-DEBUG-APK-LATEST-002: canonical status IN_PROGRESS, disposition BLOCKED, retry NO, repair cycles 3/3 exhausted. Owner issue #53 remains OPEN; issue #52 remains consumed task-001 history.
+- Final workflow/test repair SHA ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2: Documentation Validation run 47683021774 / job 146188190907 SUCCESS; Flutter Source Validation run 47683021831 / job 146188191136 SUCCESS.
+- Debug Build run 47683021824 / job 146188191395 failed step 4 Verify complete Flutter project. Present: app/pubspec.yaml, app/pubspec.lock. Absent in exact source tree: app/android/gradlew, app/android/gradlew.bat, app/android/gradle/wrapper/gradle-wrapper.jar. All later Java/Flutter/APK/artifact steps were skipped; zero artifacts.
+- Task WRITE_SCOPE remains exactly workflow + contract test. Adding the missing Android wrapper files is outside that scope, and the 3/3 repair cycles are exhausted. Do not attempt a fourth repair. A new owner-approved scoped task/package is required to restore the Android build wrapper baseline.
+- Existing signed Release ID 403010611 / tag jexfyz-latest was not changed; no Release trigger or signing-secret access occurred. Release eligibility remains conditional on a fully accepted fresh Debug APK/QC/artifact.
+- Problem record remains BLOCKED pending owner-authorized wrapper restoration. The optional package path brain/registries/problems/INDEX.md is absent in live tree; no index or substitute file was created.
