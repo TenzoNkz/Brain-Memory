@@ -24,7 +24,7 @@ READ:
 
 CONTINUE:
 - Read the active request and relevant canonical files/folders named by each manifest.
-- Follow the loaded Parent Diskusi role, write-boundary, persistence and safety rules. When the live checkpoint identifies an owner-designated DEC-BRAIN-022 takeover, Parent Diskusi is the single scoped executor for that takeover, including authorized source and Build App work; do not route it to Child chats or Parent Eksekusi.
+- Follow the loaded Parent Diskusi role and persist a complete READY Parent package. Under DEC-BRAIN-023, Parent Diskusi prepares and hands the named JE/LOGOS takeover to the existing Parent Eksekusi conversation; it does not execute code, Build App, workflow or Release operations in that package.
 ~~~
 
 ## 2. Parent Eksekusi!
@@ -44,12 +44,14 @@ READ:
 - `brain/policy/CHAT_RULES.md`
 - `brain/operations/00_WORK_STATUS.md`
 - `brain/operations/CHAT_TRANSFER.md` — active Parent Eksekusi package and checkpoint
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — exact READY package whenever the active status/checkpoint identifies one
 - `brain/memory/MEMORY_INDEX.md`
 - `brain/registries/projects/INDEX.md`
 - For every named repository: live `AGENTS.md`, manifest, policy, status, checkpoint, task slots, evidence and package target paths with relevant callers/tests/configuration.
 
 CONTINUE:
 - Consume one live READY Parent package only.
+- For BRAIN-JE-LOGOS-CLEAR-001 under DEC-BRAIN-023, this existing Parent Eksekusi conversation is the sole executor and may perform the explicitly listed source/code, owner-gated Build App/QC/artifact and previously authorized JE Release operations. Do not route these tasks to Parent Diskusi or Child chats.
 - Follow its exact repository/path/operation list and the loaded Parent/Child canonical rules.
 - Persist execution state to the two Parent metadata paths listed in the package.
 ~~~
