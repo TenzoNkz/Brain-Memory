@@ -21,9 +21,9 @@ See [ADOPTION_MATRIX.md](ADOPTION_MATRIX.md) for the exact Brain revision each b
 
 ## Shared-team operating model
 
-Current role authority is DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Child Code Full for exact READY Parent paths and never runs Child App builds. Child Build App remains Child-local and may repair only task-declared WRITE_OBJECTIVE/WRITE_SCOPE paths/operations. See DECISION_LOG.md and ADOPTION_MATRIX.md.
+General role authority remains DEC-BRAIN-019 / DEC-BRAIN-021: Parent Diskusi is the global Child-Diskusi equivalent for planning, decisions and role-relevant memory; Parent Eksekusi is global Code Full for exact READY Parent paths; Child Build App ordinarily owns Child-local App builds/QC and task-scoped repairs.
 
-Current authority: DEC-BRAIN-019 in DECISION_LOG.md. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repo READ/WRITE; Parent Eksekusi is global Code Full and never runs App builds; Child Build App remains Child-local with exact task WRITE_OBJECTIVE/WRITE_SCOPE.
+Bounded override: DEC-BRAIN-023 designates the existing Parent Eksekusi! conversation as the sole executor for the named BRAIN-JE-LOGOS-CLEAR-001 takeover, including Amendment 1. Parent Diskusi prepares and hands off the exact package only; it does not execute Child code, build, workflow or Release operations in that package. This exception does not create general future build authority. See DECISION_LOG.md, PARENT_EXECUTION_PACKAGE.md and ADOPTION_MATRIX.md.
 
 ## DEC-BRAIN-021 — current Child App delivery lifecycle adoption — 2026-12-06
 
@@ -37,3 +37,12 @@ The shared lifecycle is adopted and validated in both registered Child bodies. J
 - Parent Eksekusi and Child chats retain their independent histories/counters but must not concurrently act on the same takeover work.
 - Scope includes scoped source/code repairs, tests, source/documentation CI and owner-gated Debug Build/QC/artifact runs. JE Release remains separately authorized and conditional on Debug/QC success; LOGOS Release remains unauthorized.
 - Hardware/device/firmware flash/OTA/BLE/P1/physical validation and secrets/signing administration remain protected and require separate approvals/evidence.
+
+
+## DEC-BRAIN-023 — current JE/LOGOS takeover — Amendment 1 — 2026-12-07
+
+- Existing Parent Eksekusi! remains the sole executor. Parent Diskusi has prepared BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 as READY_FOR_PARENT_EKSEKUSI; its previous phase remains PARTIAL / BLOCKED and immutable.
+- JE main at preparation: a7d71b4c8457bc09bccc50d8a19483363cc38bde (348-entry complete tree). Task JE-DEBUG-APK-LATEST-002 remains BLOCKED after 3/3 repair cycles; the fresh scoped follow-up aligns the Debug workflow to the Release workflow's intentionally untracked Gradle-wrapper pattern. It does not add wrapper binaries.
+- New JE Code Work Package: JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001, exact implementation scope is only the Debug workflow and its repository contract test. A fresh run-only Debug task JE-DEBUG-APK-LATEST-003 is created only after exact-SHA Documentation and Source Validation succeed.
+- JE Release remains conditional on successful new Debug APK/QC/artifact acceptance and the separately recorded 2026-12-06 owner authorization. LOGOS main c3467d61c9719cb3b705deb2aea82ff208e0e2e8 retains task 004 COMPLETED and its existing artifact; no rebuild or Release is authorized.
+- Firmware, hardware and physical validation remain separate and WAITING_OWNER / BLOCKED. No Child source, workflow, issue, build, artifact or Release was changed by Parent Diskusi.
