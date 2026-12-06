@@ -4,24 +4,24 @@ Last updated: 2026-12-07 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | READY_FOR_PARENT_EKSEKUSI — DEC-BRAIN-023 and BRAIN-JE-LOGOS-CLEAR-001 are prepared. Parent Diskusi PROMPT 8/10 WARNING; no Child task, issue, workflow, App build or Release triggered by this preparation. |
+| Session status | PARTIAL / BLOCKED — DEC-BRAIN-023: LOGOS task 004 verified COMPLETED with active APK artifact; JE task 002 parser/source gates SUCCESS but Debug run failed on three missing Android wrapper files after 3/3 repair cycles. No JE APK or signed Release. Hardware/Firmware remains WAITING_OWNER. |
 | Parent Diskusi prompt counter | PROMPT 8/10 — WARNING. |
-| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; existing dedicated conversation. Its next owner message is PROMPT 2/10. |
-| Current workspace | PARENT DISKUSI — takeover package and handoff prepared; implementation/build/release execution belongs to the existing Parent Eksekusi conversation. |
-| Active Parent package | READY_FOR_PARENT_EKSEKUSI — BRAIN-JE-LOGOS-CLEAR-001 under DEC-BRAIN-023; exact scopes and acceptance in brain/operations/PARENT_EXECUTION_PACKAGE.md. |
+| Parent Eksekusi prompt counter | PROMPT 2/10 — NORMAL; current owner message consumed; next owner message is PROMPT 3/10. |
+| Current workspace | PARENT EKSEKUSI — sole executor for DEC-BRAIN-023 package; no Parent Diskusi or Child-chat parallel work. |
+| Active Parent package | PARTIAL / BLOCKED — BRAIN-JE-LOGOS-CLEAR-001 consumed; LOGOS parity/build evidence closed, JE task 002 blocked by missing Android wrapper files and repair cap 3/3. A separate owner-approved scope is required for the blocker. |
 | Previous package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — COMPLETED; do not reopen. |
 | Parent live baseline | Brain-Memory governance preparation base before package/status pin updates was main b4dc737ef404f7c80f61e16ab69eba4d4ae6875f; tree 2139c7e69a9fa57f2705ac5c51c4ede5cba86f1b (157 entries; truncated=false). This is historical preparation baseline, not final live HEAD; Parent Eksekusi must re-fetch exact live HEAD/tree. |
 | Owner decision | DEC-BRAIN-023 designates existing Parent Eksekusi for the named JE/LOGOS end-to-end package only; DEC-BRAIN-021 ordinary lifecycle remains in force outside this bounded exception. |
-| JE live baseline | main 0697991672d0fad8aa86fc3f3bab486c5c70858f; parser fix committed; Docs 47677941977 / 146171998140 SUCCESS and Flutter Source 47677942097 / 146171998396 SUCCESS on exact SHA. Debug push 47677941966 SKIPPED by design; no APK. Task 001 / issue #52 consumed; new task 002 and fresh trigger remain. |
+| JE live baseline | main 1b1773549d924ab55dca0a7c698dcf6867b09766; final workflow/test SHA ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Docs 47683021774 / 146188190907 and Source 47683021831 / 146188191136 SUCCESS exact SHA. Debug 47683021824 / 146188191395 FAILED step 4: app/android/gradlew, app/android/gradlew.bat, app/android/gradle/wrapper/gradle-wrapper.jar missing; cycles 3/3, retry NO, no artifact. |
 | JE Release boundary | Separately owner-authorized 2026-12-06 only after Debug/QC success and existing signed workflow gates; existing Release only. No Play Store/Firebase upload, signing secret disclosure or secret changes. |
-| LOGOS live baseline | main fe108cd35003c4ce2c38977884bdbca43a57ad20; 279-entry tree previously complete. Task 004 COMPLETED; run 47372455755 / job 145178660420 SUCCESS; artifact 15860161922 unexpired. Verify App-source parity; do not rebuild if unchanged. |
+| LOGOS live baseline | main c3467d61c9719cb3b705deb2aea82ff208e0e2e8; task LOGOS-APP-DEBUG-BUILD-004 COMPLETED, run 47372455755 / job 145178660420 SUCCESS. APK SHA-256 8a4ab4…461feb; artifact 15860161922 active until 2026-12-18. App/build-input parity confirmed; no rebuild. |
 | LOGOS Release boundary | No approved workflow or owner authorization. Do not create or publish a Release. |
 | Child topology/counters | JE and LOGOS each retain `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`; each conversation independently maxes at 10 prompts. No fourth Release chat. |
-| Package scope | READY — exact Parent/JE/LOGOS file and permitted external-action scopes are enumerated in brain/operations/PARENT_EXECUTION_PACKAGE.md; no wildcard writes. |
-| Execution acceptance | NOT YET EXECUTED — Parent governance/handoff prepared. JE Debug APK/Release and LOGOS parity closeout remain for Parent Eksekusi. |
-| External operations | NONE — Parent Diskusi changed only Brain-Memory governance and handoff files; no Child issue/workflow/build/artifact/signing/Release/physical operation was triggered. |
-| Parent persistence | Parent Diskusi bounded note and status set to PROMPT 8/10 WARNING. Parent Eksekusi remains separate at PROMPT 1/10; no counter changed. |
-| Next action | Continue in existing Parent Eksekusi! with PROMPT 2/10; consume READY BRAIN-JE-LOGOS-CLEAR-001 from brain/operations/PARENT_EXECUTION_PACKAGE.md. Do not use Child chats. |
+| Package scope | Consumed under DEC-BRAIN-023; exact allowlists enforced. JE implementation scope unchanged; 3/3 repair cycles exhausted; no unlisted wrapper additions. |
+| Execution acceptance | PARTIAL — LOGOS Debug APK/artifact and source parity verified; JE parser/source validation passed but Debug APK/artifact BLOCKED by missing Gradle wrapper; JE Release NOT STARTED. |
+| External operations | JE owner issue #53 created; Debug run 47683021824 / job 146188191395 failed before Java/Flutter, zero artifacts. Issue #52 untouched. LOGOS artifact 15860161922 verified. No JE Release, signing, firmware or physical operation. |
+| Parent persistence | Parent Diskusi bounded state preserved byte-for-byte at PROMPT 8/10 WARNING. Parent Eksekusi PROMPT 2/10 NORMAL. Current active checkpoint/status and project registries updated under exact Parent allowlist. |
+| Next action | A separate owner-approved scoped task/package is required to restore the missing JE Android Gradle wrapper files; after exact-SHA Source/Docs validation, issue a fresh Debug Build authorization. No retry under task 002 and no signed Release before Debug QC/artifact passes. |
 
 ## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
 
