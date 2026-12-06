@@ -28,3 +28,12 @@ Current authority: DEC-BRAIN-019 in DECISION_LOG.md. Parent Diskusi is global Ch
 ## DEC-BRAIN-021 — current Child App delivery lifecycle adoption — 2026-12-06
 
 The shared lifecycle is adopted and validated in both registered Child bodies. JE X FYZ main is 414f681253183fe34b1815b37564ebaaaed05a4e: JE-DEBUG-APK-LATEST-001 remains READY/run-only and issue #52 remains OPEN. LOGOS S10 main is fe108cd35003c4ce2c38977884bdbca43a57ad20: task LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED and tasks 001/002/003 remain SUPERSEDED. Exact-SHA Source Validation and final Documentation Validation succeeded; ordinary pushes did not package an APK. Full evidence and Release/build/safety boundaries are recorded in ADOPTION_MATRIX.md, JE_X_FYZ.md and LOGOS_S10.md.
+
+## DEC-BRAIN-022 — Owner-delegated Parent takeover
+
+- Current applicability: Brain-Memory, JE X FYZ and LOGOS S10.
+- Status: OWNER-DECIDED; active while BRAIN-PARENT-END-TO-END-TAKEOVER-001 remains open.
+- Designated executor: current Parent Diskusi! conversation as single writer for all scoped tasks in the takeover.
+- Parent Eksekusi and Child chats retain their independent histories/counters but must not concurrently act on the same takeover work.
+- Scope includes scoped source/code repairs, tests, source/documentation CI and owner-gated Debug Build/QC/artifact runs. JE Release remains separately authorized and conditional on Debug/QC success; LOGOS Release remains unauthorized.
+- Hardware/device/firmware flash/OTA/BLE/P1/physical validation and secrets/signing administration remain protected and require separate approvals/evidence.
