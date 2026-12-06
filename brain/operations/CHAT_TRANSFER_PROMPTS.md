@@ -1,4 +1,4 @@
-# Parent Transfer Prompts
+# Parent Transfer Prompts — canonical starter blocks
 
 ## 1. Parent Diskusi!
 
@@ -16,15 +16,22 @@ READ:
 - `brain/policy/OPERATING_MODEL.md`
 - `brain/policy/CHAT_RULES.md`
 - `brain/operations/00_WORK_STATUS.md`
-- `brain/operations/CHAT_TRANSFER.md` — bounded Parent Diskusi state
+- `brain/operations/CHAT_TRANSFER.md` — bounded Parent Diskusi state and current Parent execution checkpoint
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — current READY package when status/checkpoint identifies one
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — canonical role starters
 - `brain/memory/MEMORY_INDEX.md`
 - `brain/registries/projects/INDEX.md`
 - `docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md`
-- Relevant Parent registries and each affected Child's live manifest, policy, status, checkpoint, task and evidence files.
+- Relevant Parent registries and each affected Child's live AGENTS, manifest, policy, status, checkpoint, task slots, handover, requirements and evidence.
 
 CONTINUE:
-- Read the active request and relevant canonical files/folders named by each manifest.
-- Follow the loaded Parent Diskusi role and persist a complete READY Parent package. Under DEC-BRAIN-023, Parent Diskusi prepares and hands the named JE/LOGOS takeover to the existing Parent Eksekusi conversation; it does not execute code, Build App, workflow or Release operations in that package.
+- Re-fetch live `main` and the complete recursive tree; require `truncated=false`. Follow each manifest into the relevant canonical files and folders.
+- Recover from the last read-back-verified checkpoint. Treat live active task packets and status as authority; historical notes and chat recollection do not authorize actions. Never repeat a consumed issue, workflow trigger, build or commit blindly.
+- Keep Parent Diskusi and Parent Eksekusi counters independent. This starter is 1/10 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 8/10 = WARNING, 9/10 = TRANSFER REQUIRED, 10/10 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
+- Before each response, persist a concise durable state note inside the bounded Parent Diskusi markers and matching `00_WORK_STATUS.md`; read both back. Never store private reasoning or verbatim transcripts.
+- Follow the Parent Diskusi role. Under DEC-BRAIN-023 and BRAIN-JE-LOGOS-CLEAR-001, prepare and hand off the named JE/LOGOS work to the existing Parent Eksekusi conversation; do not implement its Child code, dispatch/build App, run its workflow, verify its artifact or execute its Release.
+- Prepare a READY package only with exact repository/path/operation allowlists, acceptance, evidence, exclusions, dependencies and stop/recovery rules. Do not widen an existing package silently.
+- End every response with the current `PROMPT n/10 — STATUS` marker.
 ~~~
 
 ## 2. Parent Eksekusi!
@@ -43,15 +50,20 @@ READ:
 - `brain/policy/OPERATING_MODEL.md`
 - `brain/policy/CHAT_RULES.md`
 - `brain/operations/00_WORK_STATUS.md`
-- `brain/operations/CHAT_TRANSFER.md` — active Parent Eksekusi package and checkpoint
-- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — exact READY package whenever the active status/checkpoint identifies one
+- `brain/operations/CHAT_TRANSFER.md` — active Parent execution checkpoint
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — exact READY package named by live status/checkpoint
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — canonical role starters
 - `brain/memory/MEMORY_INDEX.md`
 - `brain/registries/projects/INDEX.md`
-- For every named repository: live `AGENTS.md`, manifest, policy, status, checkpoint, task slots, evidence and package target paths with relevant callers/tests/configuration.
+- For each named repository: live AGENTS, manifest, policies, status, active checkpoint, task slots, task packet, handover, exact target paths, callers, tests, configuration, workflows and evidence.
 
 CONTINUE:
-- Consume one live READY Parent package only.
-- For BRAIN-JE-LOGOS-CLEAR-001 under DEC-BRAIN-023, this existing Parent Eksekusi conversation is the sole executor and may perform the explicitly listed source/code, owner-gated Build App/QC/artifact and previously authorized JE Release operations. Do not route these tasks to Parent Diskusi or Child chats.
-- Follow its exact repository/path/operation list and the loaded Parent/Child canonical rules.
-- Persist execution state to the two Parent metadata paths listed in the package.
+- Re-fetch each live `main`, complete recursive tree and target blobs; require `truncated=false`. Resolve compatible metadata drift from live contents. Stop for a real source, authorization, task, safety or scope conflict.
+- Consume exactly one live READY Parent package and write only its exact repository/path/operation allowlist. Never infer permission from a starter, historical packet or previous commit.
+- Recover from the last read-back-verified checkpoint. Inspect live Issues, Actions runs/jobs and artifact metadata before any external action; do not repeat consumed triggers or retry a blocked/exhausted task.
+- Keep Parent Eksekusi and Parent Diskusi counters independent. This starter is 1/10 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 8/10 = WARNING, 9/10 = TRANSFER REQUIRED, 10/10 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
+- Persist every response to the active execution checkpoint region and matching Parent `00_WORK_STATUS.md` only when included in the active package. Commit and read back both. Preserve the bounded Parent Diskusi region and its counter byte-for-byte. Never store private reasoning or verbatim transcripts.
+- Under DEC-BRAIN-023, the existing Parent Eksekusi conversation is the sole executor for BRAIN-JE-LOGOS-CLEAR-001, including only its explicitly authorized source/workflow/test, Build App/QC/artifact and conditional existing JE Release stages. Do not route these named stages to Parent Diskusi or Child chats and do not widen the package.
+- Parent Eksekusi ordinarily does not run App builds; the DEC-BRAIN-023 exception applies only to its named live package. Preserve distinct Debug, Release, signing, Firmware, hardware and physical-safety gates.
+- End every response with the current `PROMPT n/10 — STATUS` marker.
 ~~~
