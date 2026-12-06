@@ -42,3 +42,9 @@ Every Child role loads the full recursive repository tree and may read all paths
 
 ## DEC-BRAIN-019 role loading
 Parent Eksekusi loads each named repository exactly as a Child Code Full executor and writes only the READY Parent package's exact allowlist. It may run source-level checks/tests, but MUST NOT dispatch/run Child Build App workflows or run Flutter/Gradle/Android App builds. Child Build App loads its own BUILD_APP_TASK and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE entries; WRITE_SCOPE=NONE is run-only. Product, Firmware, security, release and physical safety records remain binding.
+
+## DEC-BRAIN-022 — Active owner-delegated Parent takeover
+
+The latest explicit owner instruction may designate one Parent conversation as the single end-to-end executor for a bounded repository-family incident/takeover. When DEC-BRAIN-022 is active, the designated Parent conversation may coordinate and execute scoped work across Parent and registered Child repositories, including source/code implementation, source-quality CI, owner-gated App build/QC/artifact verification, and a separately owner-authorized Release. This supersedes ordinary role routing only for the named takeover and does not authorize unlisted paths or unrelated operations.
+
+For the current takeover, Parent Diskusi is the designated single writer. Parent Eksekusi and Child conversations must not concurrently modify or trigger the same named tasks. Record exact repository/path/operation scopes, evidence, task states, and handoffs in canonical checkpoints. A failed run is diagnosed from its actual log; do not repeat it unchanged. Create a new scoped task and exact-SHA validation after a source correction. Preserve separate Debug/Release, signing, firmware, device, hardware and physical safety gates. Hardware and physical work may remain blocked where no device, datasheet, measurement or bench evidence is available.
