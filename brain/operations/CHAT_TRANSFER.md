@@ -46,19 +46,20 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | JE-APP-BUILD-RECOVERY-RELEASE-001 — diagnose JE Build App preflight recovery and owner-authorized signed Release |
-| Conversation | Dedicated Parent Diskusi! planning conversation; separate from Parent Eksekusi! |
-| Session status | PROMPT 5/10 — canonical task state and Actions failure chronology reconciled. `CODE_WORK_PACKAGE` is COMPLETED; `BUILD_APP_TASK` is READY/run-only. Current source/docs CI passed; no post-fix Debug Build has run. Older status summaries and historical NONE records caused cross-chat confusion. No workflow was triggered here. |
-| Parent live base | Parent `main` HEAD `728cfc5054085f55949ae472bd1cdb75f19030c6`; root tree `tree not returned`; 156 entries, `truncated=false`. |
-| Canonical load | Parent global policies/decision/shared finding/standard/memory records loaded. Both Child full recursive trees, role policies, manifests, status/checkpoints, task packets, workflows, templates, checkers, contract tests, release boundaries and artifact evidence inspected. |
-| Active Parent package | NONE — `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001` is COMPLETED. This JE audit is a Child-local Build App continuation; Parent Eksekusi must not dispatch App build or Release. |
-| Package status | JE source parser repair task `JE-DEBUG-STATUS-ROW-PARSER-001` is COMPLETED and its Source/Documentation CI passed. The corresponding problem remains `FIX_APPLIED_NOT_VERIFIED` pending a successful post-fix Build App run. |
-| JE live baseline | `main` `414f681253183fe34b1815b37564ebaaaed05a4e`. Current slot truth: `CODE_WORK_PACKAGE = COMPLETED` (`JE-DEBUG-STATUS-ROW-PARSER-001`); `BUILD_APP_TASK = READY_FOR_BUILD_COMMAND` (`JE-DEBUG-APK-LATEST-001`, run-only). Current Source Validation `47576130601` / `145849746177` and Documentation Validation `47576130633` / `145849746196` are SUCCESS. Exact Build App source remains `d738bab10174a80a12c3fe0468d930b1c2cb7850`; issue #52 is OPEN and its event was consumed. Latest ordinary-push Debug run `47576130662` is SKIPPED by design, not failed. |
-| LOGOS live baseline | `main` `fe108cd35003c4ce2c38977884bdbca43a57ad20`; 279 recursive entries, `truncated=false`. Source Validation run `47576846232` / job `145852010789` and Documentation Validation run `47577107679` / job `145852855537` passed. `LOGOS-APP-DEBUG-BUILD-004` remains COMPLETED; APK/artifact run `47372455755` / job `145178660420` evidence is preserved. |
-| Parent Diskusi counter | PROMPT 5/10 — NORMAL. |
-| Parent Eksekusi counter/state | PROMPT 1/10 — NORMAL; separate conversation and counter unchanged. |
-| Current-chat persistence | This bounded Parent Diskusi state and the matching status snapshot are the only Parent Diskusi persistence paths. Preserve the separate Parent Eksekusi checkpoint/counter. |
-| Next action | JE `Eksekusi Build App!` consumes the exact live READY packet via owner-only workflow_dispatch. Any other chat saying there is no READY Code task is referring to the completed Code lane, not the Build App lane; any claim that BUILD_APP_TASK is NONE is stale and must be checked against live main. After Debug Build succeeds, perform the owner-authorized existing Release flow. |
+| Discussion ID | BRAIN-JE-LOGOS-CLEAR-001 — Amendment 1: align JE Debug Gradle provisioning, then fresh Debug QC and conditional existing Release; retain verified LOGOS completion. |
+| Conversation | Existing dedicated Parent Diskusi! planning conversation; this request starts at PROMPT 1/10. Parent Eksekusi! is a separate existing conversation and sole executor for this named package. |
+| Session status | READY_FOR_PARENT_EKSEKUSI — Amendment 1 package and Parent registry pointers persisted. Phase 1 remains PARTIAL / BLOCKED; no Child code, workflow, Build App, artifact or Release operation was run by Diskusi. |
+| Parent preparation baseline | Parent main 7e10b9e18b6c73e9766090e4dc715324a4b7e152, tree 48f4d515eebe0a3d312b9e02feb99a034f4e58e5 (157 entries, complete) before this handoff's package/register commits. Parent Eksekusi must re-fetch latest main/tree before execution. |
+| Canonical load | Parent AGENTS, manifest, policy, operating model, chat rules, status, bounded transfer, memory index, project registry, architecture standard, adoption matrix and decision log loaded. JE and LOGOS full recursive trees, manifests, policies, status/checkpoints, task records, relevant source/workflows/tests and evidence inspected. |
+| Active Parent package | READY_FOR_PARENT_EKSEKUSI — BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 / Phase 2 in brain/operations/PARENT_EXECUTION_PACKAGE.md. |
+| Package status | Phase 1 was consumed PARTIAL / BLOCKED: LOGOS build is verified COMPLETED; JE task 002 is BLOCKED at 3/3 repairs. Amendment 1 carries a new two-path JE workflow-contract scope, followed by fresh run-only Build App task 003 only after exact-SHA Docs and Source validation; existing JE Release remains conditional. |
+| JE live baseline | main a7d71b4c8457bc09bccc50d8a19483363cc38bde; complete 348-entry tree. JE-DEBUG-APK-LATEST-002 remains BLOCKED / retry NO / 3-of-3 cycles. Debug run 47683021824 / job 146188191395 failed step 4 before Java/Flutter; Docs and Source validations passed on ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Root cause is Debug workflow requiring generated wrapper binaries contrary to repository convention and its existing Release workflow. |
+| LOGOS live baseline | main c3467d61c9719cb3b705deb2aea82ff208e0e2e8; complete 279-entry tree. LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED; build 47372455755 / job 145178660420 passed. Artifact 15860161922 recorded active until 2026-12-18; preserve, no rebuild. |
+| Parent Diskusi counter | PROMPT 1/10 — NORMAL. |
+| Parent Eksekusi counter/state | PROMPT 3/10 — NORMAL; separate existing conversation. Next owner message in that conversation is PROMPT 4/10. |
+| Current-chat persistence | This bounded Parent Diskusi save-state and matching Parent status snapshot are its only persistence paths. Preserve the separate Parent Eksekusi active checkpoint and counter. |
+| Next action | Existing Parent Eksekusi! loads the complete Amendment 1 package and current Parent checkpoint/status, then re-fetches all live heads, trees, target files, task slots, issue and Actions/artifact evidence before any scoped execution. No Child action is authorized from this Diskusi chat. |
+
 
 ### Parent Diskusi — reconcile cross-chat state and repeated JE Actions failures — PROMPT 5/10 — 2026-12-06
 
@@ -2777,6 +2778,20 @@ Stop on real scope/requirement/security/safety conflict, missing target, ambiguo
 - Firmware/hardware/physical work is excluded; list precise missing device, datasheet, measurement and bench evidence as BLOCKED/WAITING_OWNER. Do not claim physical clearance.
 - Parent Diskusi is PROMPT 8/10 — WARNING. Parent Eksekusi remains its existing separate conversation at PROMPT 1/10; its next user message there is PROMPT 2/10. Child counters remain independent.
 - No Child repository, issue, workflow, App build, artifact, signing, Release or physical action was triggered by this Parent Diskusi preparation.
+### Parent Diskusi — DEC-BRAIN-023 Amendment 1 package ready — PROMPT 1/10 — 2026-12-07
+
+- Owner instruction: continue the named JE/LOGOS takeover by preparing a complete READY package for the existing Parent Eksekusi conversation. DEC-BRAIN-023 makes that conversation the sole executor; this Diskusi turn only prepared and synchronized the Parent handoff.
+- Amendment 1 preserves Phase 1 as PARTIAL / BLOCKED. JE task JE-DEBUG-APK-LATEST-002 stays BLOCKED, retry NO, cycles 3/3; issue #53 is consumed trigger history and #52 remains task-001 history. Do not retry task 002 or revive its repair allowance.
+- JE evidence at main a7d71b4c8457bc09bccc50d8a19483363cc38bde (348-entry complete tree): Docs run 47683021774 / job 146188190907 and Flutter Source run 47683021831 / job 146188191136 both SUCCESS on ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Debug run 47683021824 / job 146188191395 failed step 4 Verify complete Flutter project before Java/Flutter; no APK or artifact was produced.
+- Corrected root cause: the repository intentionally does not track generated Gradle wrapper binaries. The existing Release workflow installs Gradle 9.3.1 with its pinned setup action and generates a temporary executable gradlew shim. The Debug workflow incorrectly required gradlew.bat and gradle-wrapper.jar. Do not add wrapper binaries or wrapper properties. AGP 9.1.1 compatibility aligns with Gradle 9.3.1 and JDK 17.
+- New READY Code Work Package JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001 has only two implementation paths: MODIFY .github/workflows/jexfyz-app-debug-build.yml and MODIFY tests/repository/test_je_app_workflow_contract.py. It aligns the Debug setup with the already established runtime Gradle pattern and adds contract coverage while preserving owner/task/source/repair/permissions/APK/artifact gates.
+- Fresh JE Build App task JE-DEBUG-APK-LATEST-003 must be created only after the Code package is closed and Documentation Validation plus Flutter Source Validation are terminal SUCCESS on the exact same final SHA. It is run-only with zero repair cycles and uses one new owner-authored trigger; never reuse #52/#53.
+- The separately owner-authorized JE Release remains conditional on all new Debug APK/QC/artifact gates. It must use only existing Release ID 403010611/tag jexfyz-latest and the unchanged signed Release workflow/certificate/secret checks. No Play Store/Firebase publishing.
+- LOGOS S10 main c3467d61c9719cb3b705deb2aea82ff208e0e2e8 (279 entries): task LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED, run 47372455755 / job 145178660420 SUCCESS; APK SHA-256 8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb; artifact 15860161922 remains recorded until 2026-12-18. Preserve with no rebuild or Release.
+- Parent package file brain/operations/PARENT_EXECUTION_PACKAGE.md now holds exact Parent/JE allowlists, stage sequencing, verification, conditional Release gates, LOGOS preservation and stop conditions. Parent INDEX, Adoption Matrix and JE project profile are being aligned as navigation/current evidence; the Parent Diskusi bounded state and status are updated separately.
+- Firmware/hardware/physical work remains WAITING_OWNER / BLOCKED. No JE/LOGOS Child file, task slot, issue, workflow, APK/artifact, Release, Firmware, device or physical operation was changed or triggered by this Parent Diskusi preparation.
+- Counter: Parent Diskusi PROMPT 1/10 — NORMAL. Parent Eksekusi remains PROMPT 3/10 — NORMAL in its separate conversation; next owner message there is PROMPT 4/10.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
