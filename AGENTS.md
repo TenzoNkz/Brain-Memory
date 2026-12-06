@@ -15,7 +15,7 @@ Each Parent conversation has its own independent 10-message counter. Its starter
 
 - Child `Diskusi!` may modify all Child repository files except `app/**` and `firmware/**`.
 - Child `Eksekusi Code Full!` has full task-scoped repository read/write.
-- Child `Eksekusi Build App!` remains Child-local. It runs its own READY BUILD_APP_TASK and App build/QC/artifact work. A task may authorize minimum evidence-led repairs only through exact `WRITE_OBJECTIVE` and `WRITE_SCOPE`; `WRITE_SCOPE=NONE` is run-only. Parent Eksekusi ordinarily does not run or trigger App builds, except when the live active package explicitly invokes DEC-BRAIN-023 for its exact named repositories and operations.
+- Child `Eksekusi Build App!` remains the ordinary Child-local Build App lane for its own READY BUILD_APP_TASK and App build/QC/artifact work. A task may authorize minimum evidence-led repairs only through exact `WRITE_OBJECTIVE` and `WRITE_SCOPE`; `WRITE_SCOPE=NONE` is run-only. Parent Eksekusi ordinarily does not run or trigger App builds, except when the live active package explicitly invokes DEC-BRAIN-023 for its exact named repositories and operations.
 
 ## Non-negotiable repository hygiene
 
