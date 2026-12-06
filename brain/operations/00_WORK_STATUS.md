@@ -1,27 +1,27 @@
 # Brain-Memory — Current Work Status
 
-Last updated: 2026-12-06 (Asia/Jakarta)
+Last updated: 2026-12-07 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | ACTIVE — Parent Diskusi PROMPT 5/10; cross-chat JE state and workflow chronology reconciled. Code task is COMPLETED, Build App task is READY/run-only; current Source and Documentation CI pass. Historical failures are separated from current skipped push. No workflow, issue or release was triggered by Parent Diskusi. |
-| Parent Diskusi prompt counter | PROMPT 5/10 — NORMAL. |
-| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; current dedicated Parent Eksekusi conversation. |
-| Current workspace | PARENT DISKUSI! — resolve status authority and workflow failure chronology; no Child build dispatched. |
-| Active Parent package | COMPLETED — `BRAIN-UNIFIED-CHILD-APP-DELIVERY-001`; no Parent package remains READY in this execution. Exact changed paths/evidence are in the active Parent Eksekusi checkpoint and adoption matrix. |
+| Session status | READY_FOR_PARENT_EKSEKUSI — DEC-BRAIN-023 and BRAIN-JE-LOGOS-CLEAR-001 are prepared. Parent Diskusi PROMPT 8/10 WARNING; no Child task, issue, workflow, App build or Release triggered by this preparation. |
+| Parent Diskusi prompt counter | PROMPT 8/10 — WARNING. |
+| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL; existing dedicated conversation. Its next owner message is PROMPT 2/10. |
+| Current workspace | PARENT DISKUSI — takeover package and handoff prepared; implementation/build/release execution belongs to the existing Parent Eksekusi conversation. |
+| Active Parent package | READY_FOR_PARENT_EKSEKUSI — BRAIN-JE-LOGOS-CLEAR-001 under DEC-BRAIN-023; exact scopes and acceptance in brain/operations/PARENT_EXECUTION_PACKAGE.md. |
 | Previous package | `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — COMPLETED; do not reopen. |
-| Parent live baseline | Pre-registry baseline `021cc456747cf8e80afc5b6412d6a3a208edca62`; registry adoption commit `78daa78cbe7d5ef95e4c6b15c24625c95ad1a993`; final Parent recursive tree 156 entries, `truncated=false`. Both required Parent metadata paths are committed and read back in this closeout. |
-| Owner decision | DEC-BRAIN-021: every Child keeps exactly three independent chats and separate 10-prompt counters; Code Full → Source Validation only → owner-triggered Build App with task-scoped self-repair → non-publishing APK/artifact → later separately owner-authorized Release in the same Build App chat. |
-| JE live baseline | `main` `414f681253183fe34b1815b37564ebaaaed05a4e`; slot authority: CODE_WORK_PACKAGE COMPLETED (`JE-DEBUG-STATUS-ROW-PARSER-001`), BUILD_APP_TASK READY/run-only (`JE-DEBUG-APK-LATEST-001`, exact source `d738bab10174a80a12c3fe0468d930b1c2cb7850`, WRITE_SCOPE=NONE). Current Source `47576130601` / `145849746177` and Docs `47576130633` / `145849746196` SUCCESS. Debug run `47576130662` is SKIPPED by design; no post-fix dispatch yet. Issue #52 open/event consumed. JE status projection has stale Parent-adoption wording; active checkpoint task packet is current authority. |
-| JE Release boundary | The existing signed production Release workflow remains distinct from the non-publishing Debug APK workflow. It is excluded from the Parent package and is not triggered by Code Full or Debug Build. |
-| LOGOS live baseline | `main` `fe108cd35003c4ce2c38977884bdbca43a57ad20`; 279 recursive entries, `truncated=false`. Parent adoption Source Validation run 47576846232 / job 145852010789 SUCCESS; final Documentation Validation run 47577107679 / job 145852855537 SUCCESS (64 tests, links, 174-file inventory). Task `LOGOS-APP-DEBUG-BUILD-004` remains COMPLETED; tasks 001/002/003 remain SUPERSEDED. No new APK artifact was created. |
-| LOGOS Release boundary | No approved LOGOS Release workflow exists. Do not invent signing/distribution details or publish. A later Release requires separate owner authorization and project-local design. |
+| Parent live baseline | Brain-Memory main contains the DEC-BRAIN-023 governance/policy amendment commits; Parent Eksekusi must re-fetch exact live HEAD/tree and merge dynamic metadata paths. |
+| Owner decision | DEC-BRAIN-023 designates existing Parent Eksekusi for the named JE/LOGOS end-to-end package only; DEC-BRAIN-021 ordinary lifecycle remains in force outside this bounded exception. |
+| JE live baseline | main 0697991672d0fad8aa86fc3f3bab486c5c70858f; parser fix committed; Docs 47677941977 / 146171998140 SUCCESS and Flutter Source 47677942097 / 146171998396 SUCCESS on exact SHA. Debug push 47677941966 SKIPPED by design; no APK. Task 001 / issue #52 consumed; new task 002 and fresh trigger remain. |
+| JE Release boundary | Separately owner-authorized 2026-12-06 only after Debug/QC success and existing signed workflow gates; existing Release only. No Play Store/Firebase upload, signing secret disclosure or secret changes. |
+| LOGOS live baseline | main fe108cd35003c4ce2c38977884bdbca43a57ad20; 279-entry tree previously complete. Task 004 COMPLETED; run 47372455755 / job 145178660420 SUCCESS; artifact 15860161922 unexpired. Verify App-source parity; do not rebuild if unchanged. |
+| LOGOS Release boundary | No approved workflow or owner authorization. Do not create or publish a Release. |
 | Child topology/counters | JE and LOGOS each retain `Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`; each conversation independently maxes at 10 prompts. No fourth Release chat. |
-| Package scope | COMPLETED — 4 ordinary Parent registry files + 2 dynamic Parent metadata merges; JE 15 of 16 allowlisted Child paths; LOGOS 16 of 16 allowlisted Child paths. No paths outside the package allowlists. |
-| Execution acceptance | PASS — all Child changed-path blobs read back (JE 15/15; LOGOS 16/16); exact-SHA Source and final Documentation Validation succeeded; task/trigger/scope/cycle/release contract tests passed; matrix and profiles updated. Parent Documentation Validation NOT RUN (no applicable workflow). |
-| External operations | NONE in this Diskusi turn. No Child file, issue, workflow, Build App, APK/artifact, signing, Release, secret, Firmware, device or physical action was changed or triggered. Parent persistence only. |
-| Parent persistence | Current-status reconciliation and failure chronology saved in bounded Parent Diskusi state and this status snapshot; Parent Eksekusi counter/state remains independent and unchanged (PROMPT 1/10). |
-| Next action | Continue in JE `Eksekusi Build App!`: owner-only dispatch the existing exact READY Debug task; verify APK/artifact; then create one fresh owner-authored Release trigger issue with the required Release title/marker and verify signed APK plus source archive. Parent Eksekusi must not build or release. |
+| Package scope | READY — exact Parent/JE/LOGOS file and permitted external-action scopes are enumerated in brain/operations/PARENT_EXECUTION_PACKAGE.md; no wildcard writes. |
+| Execution acceptance | NOT YET EXECUTED — Parent governance/handoff prepared. JE Debug APK/Release and LOGOS parity closeout remain for Parent Eksekusi. |
+| External operations | NONE — Parent Diskusi changed only Brain-Memory governance and handoff files; no Child issue/workflow/build/artifact/signing/Release/physical operation was triggered. |
+| Parent persistence | Parent Diskusi bounded note and status set to PROMPT 8/10 WARNING. Parent Eksekusi remains separate at PROMPT 1/10; no counter changed. |
+| Next action | Continue in existing Parent Eksekusi! with PROMPT 2/10; consume READY BRAIN-JE-LOGOS-CLEAR-001 from brain/operations/PARENT_EXECUTION_PACKAGE.md. Do not use Child chats. |
 
 ## Parent Diskusi — READY-to-SAFE-STOP root-cause and package recovery — PROMPT 7/10
 
