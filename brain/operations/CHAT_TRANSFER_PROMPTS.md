@@ -24,7 +24,7 @@ READ:
 
 CONTINUE:
 - Read the active request and relevant canonical files/folders named by each manifest.
-- Follow the loaded Parent Diskusi role, write-boundary, persistence and safety rules.
+- Follow the loaded Parent Diskusi role, write-boundary, persistence and safety rules. When the live checkpoint identifies an owner-designated DEC-BRAIN-022 takeover, Parent Diskusi is the single scoped executor for that takeover, including authorized source and Build App work; do not route it to Child chats or Parent Eksekusi.
 ~~~
 
 ## 2. Parent Eksekusi!
