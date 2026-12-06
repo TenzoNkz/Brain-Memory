@@ -3164,6 +3164,24 @@ tion, GPIO, Firmware and physical-safety records remain binding. No Release work
 - Counters: Parent Eksekusi `PROMPT 3/10 — NORMAL`; next owner message is PROMPT 4/10. Parent Diskusi remains `PROMPT 8/10 — WARNING` and is not advanced by this work.
 - Resume point: start from this checkpoint and current Parent status. Do not repeat completed LOGOS audit or re-trigger exhausted JE task 002. First future action is a new, exact-scope owner-approved wrapper-restoration package; no clarification is needed to preserve this blocked state.
 
+
+## Parent Eksekusi — BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 / Phase 2 — PROMPT 4/10 — 2026-12-07
+
+- Executor: the existing Parent Eksekusi conversation remains the sole Parent executor. Parent Diskusi state/counter is separate and is not advanced or modified by this checkpoint.
+- Re-fetched main before writes: Parent fbf42fb39dd1d6fd8cf70fbadfae5e25bca53274, recursive tree 157 entries / complete; JE Stage A source 7e465596a302efa6aec4720732558ed425cbd1b5 and current metadata main 53c6efb3313460d0e0b6e716c444153eab8c1150, tree 349 entries / complete; LOGOS 6a5b3ccfb859beae54aa236e69b3435ffcc8285, recursive tree 279 entries / complete.
+- Stage A Code Work Package JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001 is COMPLETED. Implementation base b6c3452e320ce4b8fb911a8205a162a8d6c9e25e to source SHA 7e465596a302efa6aec4720732558ed425cbd1b5 changed exactly .github/workflows/jexfyz-app-debug-build.yml and tests/repository/test_je_app_workflow_contract.py. No other implementation path changed.
+- Runtime contract uses the pinned Gradle 9.3.1 setup action and temporary executable gradlew shim; Java 17 and Flutter 3.47.2 remain pinned. No Gradle wrapper binary or properties were committed. Owner/task/source/repair/cycle, permissions, APK and artifact-round-trip gates remain.
+- Exact-SHA Documentation Validation run 47700300551 / job 146242574406 SUCCESS and Flutter Source Validation run 47700300623 / job 146242611317 SUCCESS on the same final SHA 7e465596a302efa6aec4720732558ed425cbd1b5.
+- Ordinary-push Debug run 47700300741 / job 146242576538 SKIPPED, zero artifacts. No Stage A APK was built.
+- Child task 003 is now persisted as READY_FOR_BUILD_COMMAND / run-only, pinned to source 7e465596a302efa6aec4720732558ed425cbd1b5 and tree 3ca00bc4fb382c478dbc3d0faf681ea52a75b391, with the exact successful Docs/Source run/job provenance. WRITE_OBJECTIVE=NONE, WRITE_SCOPE=NONE, zero repair cycles, retry NO. Child metadata commit 53c6efb3313460d0e0b6e716c444153eab8c1150 changed only the Child checkpoint, Child status, problem index/record and build notes.
+- A fresh issue search found no open task-003 trigger. The new owner-authored issue has not yet been created. Issues #52 and #53 remain open and untouched; task 002 remains BLOCKED at 3/3 with retry NO.
+- LOGOS remains READ ONLY. LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED; run 47372455755 / job 145178660420 SUCCESS; artifact 15860161922 remains active until 2026-12-18T16:12:02Z. No rebuild or Release.
+- Existing JE signed Release 403010611 / tag jexfyz-latest remains conditional on every task-003 Debug/QC/artifact gate and all existing signing/certificate checks. It has not been triggered.
+- Firmware, BLE/P1, Wi-Fi/OTA, hardware, device, serial/GPIO, flashing and physical operations remain excluded and NOT PERFORMED.
+- Next action: after verifying Child task-003 packet/status read-back and persisting this Parent checkpoint/status, create exactly one fresh task-003 owner issue; then inspect its single guarded Debug run and every QC/artifact gate. No Release unless Debug acceptance is complete.
+- Parent Eksekusi counter: PROMPT 4/10. Parent Diskusi counter and bounded save-state remain unchanged.
+
+
 <!-- ACTIVE_CHECKPOINT_END -->
 
 
