@@ -53,8 +53,8 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 | Canonical load | Parent AGENTS, manifest, policy, operating model, chat rules, status, bounded transfer, memory index, project registry, architecture standard, adoption matrix and decision log loaded. JE and LOGOS full recursive trees, manifests, policies, status/checkpoints, task records, relevant source/workflows/tests and evidence inspected. |
 | Active Parent package | READY_FOR_PARENT_EKSEKUSI — BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 / Phase 2 in brain/operations/PARENT_EXECUTION_PACKAGE.md. |
 | Package status | Phase 1 was consumed PARTIAL / BLOCKED: LOGOS build is verified COMPLETED; JE task 002 is BLOCKED at 3/3 repairs. Amendment 1 carries a new two-path JE workflow-contract scope, followed by fresh run-only Build App task 003 only after exact-SHA Docs and Source validation; existing JE Release remains conditional. |
-| JE live baseline | main a7d71b4c8457bc09bccc50d8a19483363cc38bde; complete 348-entry tree. JE-DEBUG-APK-LATEST-002 remains BLOCKED / retry NO / 3-of-3 cycles. Debug run 47683021824 / job 146188191395 failed step 4 before Java/Flutter; Docs and Source validations passed on ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2. Root cause is Debug workflow requiring generated wrapper binaries contrary to repository convention and its existing Release workflow. |
-| LOGOS live baseline | main c3467d61c9719cb3b705deb2aea82ff208e0e2e8; complete 279-entry tree. LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED; build 47372455755 / job 145178660420 passed. Artifact 15860161922 recorded active until 2026-12-18; preserve, no rebuild. |
+| JE live baseline | main `b6c3452e320ce4b8fb911a8205a162a8d6c9e25e`; complete 348-entry tree. JE-DEBUG-APK-LATEST-002 remains BLOCKED / retry NO / 3-of-3 cycles. Parent Stage A `JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001` remains READY for Parent Eksekusi only; task 003 is conditional. Latest starter Documentation Validation `47694040877` / job `146222816030` SUCCESS. Debug ordinary-push run `47694040886` SKIPPED by design; no App build. |
+| LOGOS live baseline | main `6a5b3ccfb859beae54aa236e69b3435ffcc8285c`; complete 279-entry tree. LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED; build 47372455755 / job 145178660420 passed. Artifact 15860161922 remains recorded through 2026-12-18; preserve, no rebuild. Latest starter Documentation Validation `47694046483` / job `146222833532` SUCCESS. |
 | Parent Diskusi counter | PROMPT 5/10 — NORMAL. |
 | Parent Eksekusi counter/state | PROMPT 3/10 — NORMAL; separate existing conversation. Next owner message in that conversation is PROMPT 4/10. |
 | Current-chat persistence | This bounded Parent Diskusi save-state and matching Parent status snapshot are its only persistence paths. Preserve the separate Parent Eksekusi active checkpoint and counter. |
@@ -2825,6 +2825,13 @@ Stop on real scope/requirement/security/safety conflict, missing target, ambiguo
 - JE checkpoint now clearly supersedes the stale DEC-BRAIN-022 sentence that named Parent Diskusi as executor. Under DEC-BRAIN-023, the existing Parent Eksekusi is sole executor for BRAIN-JE-LOGOS-CLEAR-001 Amendment 1. JE task 002 remains BLOCKED at 3/3 with retry NO; Stage A `JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001` remains Parent-only READY; task 003 remains conditional. No task slot, issue, workflow, build, artifact, signing or Release was mutated/triggered.
 - LOGOS checkpoint records transfer alignment and preserves task 004 COMPLETED; tasks 001/002/003 remain SUPERSEDED. No rebuild, release or physical operation was started. The broader A-to-Z repository audit remains incomplete; this request changed only transfer/starter/checkpoint documentation.
 - Parent Diskusi counter: PROMPT 5/10 — NORMAL. Parent Eksekusi remains PROMPT 3/10 — NORMAL in the separate existing conversation. Its active checkpoint was not modified; next owner message there remains PROMPT 4/10.
+
+### Final live Child pointer read-back — 2026-12-07
+
+- Final reusable JE starter commit: `b6c3452e320ce4b8fb911a8205a162a8d6c9e25e`; exact-head Documentation Validation `47694040877` / job `146222816030` SUCCESS. Ordinary-push Debug run `47694040886` SKIPPED by the no-build guard.
+- Final reusable LOGOS starter commit: `6a5b3ccfb859beae54aa236e69b3435ffcc8285c`; exact-head Documentation Validation `47694046483` / job `146222833532` SUCCESS. No Build App operation or Release.
+- Final active Child refs are the ones shown in the current discussion table above; both recursive trees remain complete. Historical intermediate LOGOS task-slot failures were corrected by adding the literal required `WRITE_OBJECTIVE/WRITE_SCOPE` token; no App, workflow definition, task slot, issue or artifact was modified by that correction.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
