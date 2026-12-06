@@ -1,100 +1,146 @@
 # Parent Execution Package — BRAIN-JE-LOGOS-CLEAR-001
 
-Status: READY_FOR_PARENT_EKSEKUSI
-Owner decision: DEC-BRAIN-023 — 2026-12-07 (Asia/Jakarta)
-Designated executor: the existing Parent Eksekusi! conversation. Continue that conversation; this is not a new chat and does not reset its counter.
-Owner target: clear all actionable JE and LOGOS software/App/build items on 2026-12-07 (Asia/Jakarta). This is a target, not a promise; report hard blockers immediately and never bypass a gate to meet the date.
+- Status: READY_FOR_PARENT_EKSEKUSI — AMENDMENT 1 / PHASE 2.
+- Owner decision: DEC-BRAIN-023 — 2026-12-07. This amendment remains inside the same named, owner-designated Parent takeover. The existing Parent Eksekusi! conversation is the sole executor; do not open a new Parent chat or reset its counter.
+- Parent Diskusi role: prepare this exact handoff and persist its own bounded save-state/status only. Parent Diskusi does not implement Child code, run Source/Documentation Validation, trigger a workflow, build/QC an APK, download/verify an artifact, sign or publish a Release.
+- Phase 1 disposition: PARTIAL / BLOCKED, consumed. LOGOS task 004 was verified COMPLETED. JE task 002 remains BLOCKED with 3/3 repairs exhausted. Amendment 1 does not reopen task 002, create a fourth repair, reuse issue #52/#53, or erase Phase 1 evidence.
+- Objective: resolve the JE Debug Build workflow's incorrect assumption that generated Gradle wrapper binaries are committed; align it with the repository's established Release workflow bootstrap, validate the exact new source, run a fresh JE Debug task and its complete QC/artifact round trip, then update the existing JE signed Release only after Debug acceptance. Preserve LOGOS as completed with no rebuild. Report all hardware/Firmware/physical boundaries as WAITING_OWNER / BLOCKED.
+- Sole executor and sequence: the existing Parent Eksekusi! conversation, next owner message PROMPT 4/10. Child chats must not concurrently edit or trigger this work. The Child task slots are updated only by Parent Eksekusi as part of this package.
 
-Prepared Brain-Memory governance base before package/status pin updates: main b4dc737ef404f7c80f61e16ab69eba4d4ae6875f; recursive tree 2139c7e69a9fa57f2705ac5c51c4ede5cba86f1b; 157 entries; truncated=false. This is a baseline reference, not the latest final handoff commit. Parent Eksekusi must still re-fetch main/tree before consuming this package.
+## 1. Live evidence and baselines at Parent Diskusi preparation
 
-## Objective
+| Repository | Live main | Recursive tree | Inventory | Verified disposition |
+|---|---|---|---:|---|
+| Brain-Memory | 7e10b9e18b6c73e9766090e4dc715324a4b7e152 | 48f4d515eebe0a3d312b9e02feb99a034f4e58e5 | 157, complete | Parent package prepared; re-fetch current main before execution. |
+| JE X FYZ | a7d71b4c8457bc09bccc50d8a19483363cc38bde | a61ca23a7d0474cf84a1ffa90004c092bc523f81 | 348, complete | Task 002 BLOCKED; exact source/docs validation passed; Debug failed before Java/Flutter. |
+| LOGOS S10 | c3467d61c9719cb3b705deb2aea82ff208e0e2e8 | 4c71bb17f6501b7371837e0e0a88eb4592361e2b | 279, complete | Task 004 COMPLETED; prior APK/artifact verified; no rebuild. |
 
-Close the outstanding software/App/build issues for JE X FYZ and LOGOS S10 from Parent Eksekusi. JE requires a fresh Debug APK task/build/QC/artifact verification, then the existing separately authorized signed GitHub Release if every prerequisite passes. LOGOS already has a completed, verified Debug APK; confirm exact App-source parity and preserve that completion rather than rebuilding unnecessarily. Reconcile authoritative status and record all unresolved Firmware/hardware/physical items as blocked with exact evidence needed.
+These are preparation snapshots, not execution-side pins. Parent Eksekusi must fetch all three live main heads, complete recursive trees (truncated=false), task slots, files, issue events, runs/jobs and artifacts again at the start. Reconcile only compatible metadata drift. Do not proceed on a conflicting implementation/source SHA, duplicate active task, changed Release state or incomplete tree.
 
-## Baselines and verified evidence
+### JE — exact failure and root cause reconciliation
 
-### JE X FYZ — TenzoNkz/JEXFYZ-App, branch main
+- Current main: a7d71b4c8457bc09bccc50d8a19483363cc38bde; final task-002 workflow/test repair SHA: ae2f6490c3d40ad01c5818a75c04c3f2839d9ed2.
+- Documentation Validation run 47683021774 / job 146188190907: SUCCESS on that exact SHA.
+- Flutter Source Validation run 47683021831 / job 146188191136: SUCCESS on that exact SHA.
+- Debug run 47683021824 / job 146188191395, attempt 1: preflight passed through owner/task/source/repair/Source Validation checks; step 4 Verify complete Flutter project failed before Java/Flutter setup. The step required android/gradlew, android/gradlew.bat and android/gradle/wrapper/gradle-wrapper.jar, which are absent from the exact source tree. No Flutter/Gradle/APK/QC/upload/download step ran; artifact count was zero.
+- Task JE-DEBUG-APK-LATEST-002 remains BLOCKED, REPAIR_CYCLES_USED=3/3, REPAIR_RETRY_ENABLED=NO. Issue #53 is consumed trigger history; issue #52 is immutable task-001 history. Do not rerun either issue, reopen them, create a fourth repair commit or relabel task 002 READY.
+- Important source finding: the absence of committed wrapper binaries is intentional repository design, not a missing App source file. The existing Release workflow .github/workflows/jexfyz-app-build-trigger.yml explicitly says generated wrapper binaries are intentionally not tracked. It installs Gradle 9.3.1 through the already pinned gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c, then creates a temporary executable gradlew shim containing exec gradle "$@" when needed. The shim is generated inside the workflow workspace; it is not committed. The Debug workflow's three-file requirement is inconsistent with this canonical build pattern.
+- Current app/android/settings.gradle declares Android Gradle Plugin 9.1.1. Official Android compatibility guidance specifies Gradle 9.3.1 and JDK 17 for AGP 9.1.1. Preserve Java 17, Flutter 3.47.2 and Gradle 9.3.1; do not upgrade or downgrade dependencies/toolchains as part of this fix.
+- The correct recovery is a new workflow-contract Code Work Package: align the Debug workflow with the existing runtime Gradle provisioning pattern, and test the contract. Do NOT add gradlew, gradlew.bat, gradle-wrapper.jar or gradle-wrapper.properties to Git.
 
-- Current main: 0697991672d0fad8aa86fc3f3bab486c5c70858f; recursive tree 406a78846898b252ef5d5f2b41824190b38b20a6; 348 entries; truncated=false.
-- Parser fix commit title: fix(ci): extract descriptive Debug task packet headings. The Debug Build parser now accepts the canonical descriptive suffix by exact task-ID delimiter matching, emits a clear missing-packet error, and has executable Bash extractor regression coverage.
-- Documentation Validation: run 47677941977 / job 146171998140 — SUCCESS on exact main SHA above.
-- Flutter Source Validation: run 47677942097 / job 146171998396 — SUCCESS on exact main SHA above.
-- Push-triggered Debug Build run 47677941966 — SKIPPED by design on ordinary push; this is not a failure and produced no APK.
-- Historical Build App task JE-DEBUG-APK-LATEST-001 and issue #52 are consumed/blocked history. Issue #52 remains OPEN but its event is consumed. Do not reopen/retry it or reuse its task ID.
-- No APK/artifact exists for JE's current parser-fix commit. Create JE-DEBUG-APK-LATEST-002 with exact source SHA above and recomputed exact recursive source tree SHA. Re-fetch the workflow and active checkpoint to establish current packet schema, trigger title/marker, owner guard and dispatch support.
+## 2. Stage A — READY Code Work Package
 
-### LOGOS S10 — TenzoNkz/Logos-S10-App, branch main
+### JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001
 
-- Current main: fe108cd35003c4ce2c38977884bdbca43a57ad20; recursive tree 5baa3a95ca36409149e26c01940f1d0dbe17c833; 279 entries; truncated=false.
-- Build App task LOGOS-APP-DEBUG-BUILD-004 is COMPLETED. Build run 47372455755 / job 145178660420 — SUCCESS.
-- Artifact ID 15860161922, name logos-s10-ultra-debug-apk, unexpired at handoff preparation. GitHub reports artifact ZIP size 79,119,420 bytes. The inner APK evidence is 157,838,350 bytes and SHA-256 8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb. Do not confuse ZIP archive bytes with APK payload bytes.
-- Flutter Source Validation: run 47576846232 / job 145852010789 — SUCCESS on implementation SHA 585e38054d376a041055c3c308b493e260e2d6e3. Final Documentation Validation: run 47577107679 / job 145852855537 — SUCCESS on current main fe108cd35003c4ce2c38977884bdbca43a57ad20.
-- Verify no app/** or Android build-input changes occurred after the APK's validated source. If parity holds, retain task 004 as COMPLETED; do not create another LOGOS task or dispatch a duplicate build.
-- No approved LOGOS Release workflow or owner Release authorization exists. Do not create a workflow, trigger or publish a LOGOS Release.
+- Status: READY_FOR_EXECUTION_COMMAND under this Parent package.
+- Owner / Parent authorization: DEC-BRAIN-023, BRAIN-JE-LOGOS-CLEAR-001 Amendment 1.
+- Objective: align the non-publishing Debug Build workflow with the repository's established runtime-only Gradle setup so that a clean checkout builds without committed Gradle wrapper binaries. Resolve the failure at Verify complete Flutter project without changing App source, Android build configuration, dependencies, Release workflow or security gates.
+- Execution baseline: use the latest main and current file contents automatically. Do not require the owner or Parent Diskusi to provide a Base SHA, tree SHA or target-blob SHA. Reconcile only compatible metadata drift; stop for a real conflict in either implementation file or the authorization.
+- Exact implementation WRITE_SCOPE — MODIFY only:
+  1. .github/workflows/jexfyz-app-debug-build.yml
+  2. tests/repository/test_je_app_workflow_contract.py
+- No other implementation path is authorized. Task/checkpoint/status/problem/documentation records listed in the Child metadata scope below are separate record-only writes, not additions to this two-path implementation diff.
+- Required implementation:
+  1. Provision Java 17 and Flutter 3.47.2 as currently pinned.
+  2. Add the same immutable Gradle setup action pin already used by the Release workflow: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c with gradle-version: "9.3.1".
+  3. Before any Android Gradle task, create a temporary app/android/gradlew shell shim only when an executable launcher is absent. Its behavior must delegate arguments to the provisioned Gradle executable (exec gradle "$@") and it must be made executable. Do not generate or commit a wrapper JAR, Windows launcher, wrapper properties or other wrapper binaries.
+  4. Move or revise Verify complete Flutter project so it runs after Gradle setup and launcher preparation. Verify the tracked Flutter/Android project inputs (pubspec.yaml, pubspec.lock, Android settings, app Gradle configuration), the temporary executable launcher and the expected Gradle 9.3.1 toolchain. It must not require gradlew.bat, gradle-wrapper.jar or gradle-wrapper.properties.
+  5. Keep the workflow's ordinary-push no-op behavior. Only its existing owner-authored issue trigger or owner-only workflow_dispatch may initiate an initial Debug APK run. Source Validation and Code Full pushes must not trigger APK packaging.
+  6. Add regression coverage in the existing repository contract test for the exact Gradle action pin/version, setup ordering, runtime shim behavior/executable bit, and absence of committed-wrapper prerequisites. Exercise the actual workflow fragment or helper where practical; reject weakening or deleting unrelated owner/task/source/repair/artifact tests.
+- Preserve unchanged: permissions contents: read, actions: read; pinned action SHAs; ubuntu-24.04; exact owner identity/title/body marker and main-branch checks; task-slot uniqueness/state parser and exact packet extraction; source SHA/tree provenance; successful exact-SHA Source Validation run/job API verification; repair ancestry/scope/cycle gates; locked Pub resolution; formatter, analyzer and all Flutter tests; APK app identity/version/debug flag/debug-certificate checks; one-artifact, SHA-256 and byte-for-byte download round trip; concurrency and no-self-write rules; separate production Release workflow.
+- Required exact-source verification: Documentation Validation and Flutter Source Validation must both reach terminal SUCCESS for the same final implementation commit SHA. Record their exact run IDs, successful job IDs and SHA. Inspect the complete implementation diff from the executor's start SHA: exactly the two WRITE_SCOPE paths above. Read back both final blobs and compare them with the final tree.
+- Stop if the existing Release workflow pattern cannot be mirrored without changing a protected gate; the setup action pin or Gradle 9.3.1 cannot be used; a required implementation path is outside the two-file scope; source/docs validation fails and cannot be corrected within that exact scope; or an unrelated App/Firmware/security defect is encountered.
+- Exclusions: all app/** Dart/Kotlin/Android source and Android Gradle configuration; pubspec.yaml/pubspec.lock; wrapper binary or property files; dependencies; assets; Firebase; production Release workflow; signing configuration/secrets; token permissions; new workflow triggers; publishing; Firmware/BLE/P1/Wi-Fi/OTA; hardware/device/serial/GPIO and physical operations.
 
-## Exact repository write allowlist
+## 3. Stage B — fresh JE Debug Build task, only after Stage A closes
 
-Read-only inspection may cover full recursive repositories and relevant callers/configuration. All writes must be within these exact repository/path/operation entries:
+Create a new task; do not reuse task 002, issue #53 or issue #52.
 
-### Parent — TenzoNkz/Brain-Memory
+### JE-DEBUG-APK-LATEST-003
 
-- MODIFY brain/operations/CHAT_TRANSFER.md — active Parent Eksekusi checkpoint region and bounded Parent Diskusi save-state region only; preserve historical records and markers.
-- MODIFY brain/operations/00_WORK_STATUS.md — current status projection only; preserve historical records below the current snapshot.
-- MODIFY brain/registries/projects/ADOPTION_MATRIX.md — current evidence-backed JE/LOGOS adoption status.
-- MODIFY brain/registries/projects/JE_X_FYZ.md — current JE software/build/release status and unresolved blockers only.
-- MODIFY brain/registries/projects/LOGOS_S10.md — current LOGOS App/build status and Hardware/Firmware/physical blockers only.
+- Create and persist the complete Child BUILD_APP_TASK only after Stage A implementation is committed, both required validations are terminal SUCCESS on the exact same final source SHA, the complete tree is fetched and the exact task packet/status row are read-back verified.
+- Exact source SHA and recursive tree SHA: set from the actual Stage A final commit; never copy the historical task-002 SHA.
+- Source Validation run/job/result and exact SHA: use the new terminal SUCCESS evidence for that exact source SHA. Documentation Validation must also be terminal SUCCESS on the same SHA.
+- Build authorization mode: DEPENDENT_CODE_FULL_BUILD; source closeout type: CODE_FULL_COMPLETED.
+- Expected environment: GitHub-hosted ubuntu-24.04; Java 17; Flutter 3.47.2 stable; Gradle 9.3.1 installed by the pinned Gradle setup action; locked Pub dependencies.
+- Expected Android identity: application ID com.horizontalzzz.jexfyz; Flutter package version 1.0.0+3; Android version name remains Telegram @horizontalzzz; Debug manifest remains debuggable and uses Android debug certificate identity CN=Android Debug, O=Android, C=US.
+- Expected output: app/build/app/outputs/flutter-apk/app-debug.apk.
+- Initial trigger: one owner-authored event for the exact new task only. Preferred route is owner-only workflow_dispatch on main with task_id=JE-DEBUG-APK-LATEST-003 and expected_source_sha=<exact Stage A SHA>. If the active connected executor cannot dispatch, create one fresh issue authored by the repository owner, after verifying no identical unconsumed issue exists:
+  - Title: JE X FYZ — EKSEKUSI BUILD APP DEBUG TRIGGER
+  - Body:
+    ~~~text
+    JEXFYZ_APP_DEBUG_BUILD_V1
+    TASK_ID=JE-DEBUG-APK-LATEST-003
+    EXPECTED_SOURCE_SHA=<exact Stage A SHA>
+    ~~~
+  - Do not reuse/reopen #52 or #53. Verify the new issue author/title/body and the resulting workflow run/job.
+- This is a run-only Build App task: WRITE_OBJECTIVE=NONE; WRITE_SCOPE=NONE; REPAIR_BASE_SHA=<exact Stage A SHA>; MAX_REPAIR_CYCLES=0; REPAIR_RETRY_ENABLED=NO; REPAIR_CYCLES_USED=0/0; REPAIR_COMMIT_MARKER=NONE. A failure is a stop condition and requires a separately scoped successor; no implicit repair allowance.
+- Required Build App gates: exact task and owner trigger; exact source/tree and validation provenance; Gradle 9.3.1 runtime provisioning and launcher shim; locked dependencies; formatter; analyzer; all Flutter tests; non-publishing Debug APK build; APK non-empty; package/application ID and version identity; debuggable=true; Android debug-certificate identity; APK size and SHA-256; exactly one artifact named jexfyz-debug-apk; download the same artifact and verify file count, size, SHA-256 and byte-for-byte equality. Record each actual run/job/step and toolchain; never infer a skipped step succeeded.
+- Preserve read-only Actions token permissions and the no-workflow-self-write rule. Do not create an APK/AAB or artifact from a normal push or Source Validation run.
 
-### JE — TenzoNkz/JEXFYZ-App
+## 4. Stage C — conditional, already owner-authorized JE signed Release
 
-- MODIFY brain/operations/CHAT_TRANSFER.md — active task slot and current BUILD_APP_TASK packet; preserve task 001 and consumed trigger history verbatim.
-- MODIFY brain/operations/00_WORK_STATUS.md — current status projection.
-- MODIFY brain/registries/problems/records/JE-PROBLEM-DEBUG-BUILD-STATUS-ROW-001.md — mark resolved only after task 002 build/QC and artifact acceptance pass; otherwise keep exact blocker.
-- MODIFY brain/registries/problems/INDEX.md — reconcile to the canonical problem record.
-- CONDITIONAL MODIFY .github/workflows/jexfyz-app-debug-build.yml — only if a real task-002 failing run/job/step proves a task-relevant preflight/build blocker.
-- CONDITIONAL MODIFY tests/repository/test_je_app_workflow_contract.py — add regression test for any such in-scope repair.
-- Conditional workflow repair scope is limited to those two paths, with task-specific WRITE_OBJECTIVE, exact WRITE_SCOPE and max 3 repair cycles. No Dart/App feature changes, dependency/lockfile changes, Android signing, production Release workflow, permissions or secret changes.
+- Owner authorization is the separately recorded 2026-12-06 request to make the JE App a Release. DEC-BRAIN-023 preserves that authorization only after successful Debug Build/QC; it does not authorize bypassing any Release guard.
+- Do not start until JE-DEBUG-APK-LATEST-003 satisfies every Debug APK, identity, artifact and byte-round-trip gate above.
+- Use only the existing .github/workflows/jexfyz-app-build-trigger.yml; do not modify it, create another workflow, alter signing, or change secrets/permissions.
+- Target only the existing GitHub Release ID 403010611 and stable tag jexfyz-latest. This updates the existing GitHub Release; it is not a Play Store, Firebase production or other store upload.
+- Existing owner issue trigger must match title JE X FYZ — EKSEKUSI BUILD APP TRIGGER and body marker JEXFYZ_EKSEKUSI_BUILD_TRIGGER_V1. Create one fresh owner-authored issue only after Debug acceptance and after checking that no identical unconsumed Release trigger is already open. Do not reuse historical/closed issues.
+- Preserve the expected production certificate from the existing workflow: DN CN=JE X FYZ, OU=JE X FYZ, O=JE X FYZ, L=Indonesia, ST=Central Java, C=ID; SHA-256 dd6ca6bec4e8f4d594214730426048c06081c2e977dfd8f260606849c2c2e0e0. Never disclose or read secret values into logs/chat.
+- Verify mandatory signing secrets are consumed only by the existing workflow, V1/V2/V3 APK signatures, official certificate identity, one APK plus one corresponding source ZIP, exact source/tag target, Release ID, names, sizes, digests and fresh download byte/hash identity. If a secret or required gate is unavailable or fails, stop as BLOCKED / WAITING_OWNER. Do not edit secrets, substitute a key or bypass a gate.
+- Do not create a new Release, change the stable tag outside the existing workflow, upload to Play Store/Firebase, publish Firmware/BIN, or perform device/physical operations.
 
-### LOGOS — TenzoNkz/Logos-S10-App
+## 5. LOGOS S10 — preservation and no-rebuild disposition
 
-- MODIFY brain/operations/CHAT_TRANSFER.md — current task/evidence closeout note and explicit remaining blockers only; preserve task 004 and old history.
-- MODIFY brain/operations/00_WORK_STATUS.md — current status projection.
-- No App/Firmware source, tests, dependency, lockfile, Android runner or workflow writes are authorized.
+- Current main at preparation: c3467d61c9719cb3b705deb2aea82ff208e0e2e8, complete 279-entry tree.
+- LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED. Build run 47372455755 / job 145178660420 passed the substantive Flutter/Android, APK, one-artifact upload/download and byte-for-byte round-trip gates.
+- APK payload: 157,838,350 bytes; SHA-256 8a4ab4a7dd243310a5be863150494e61f9e12571e6ee66d7ae2e67d57a461feb. Artifact logos-s10-ultra-debug-apk, ID 15860161922; archive 79,119,420 bytes; archive digest f091f24d979f160ee30bd69540b5dd3cbb936ecb776dae1bc1d1196bc491bb49; recorded expiry 2026-12-18 16:12:02 UTC.
+- Re-fetch current main, task state and artifact metadata. Compare all current App/build inputs against the verified build source. If unchanged and artifact is still available, preserve task 004 as COMPLETED and do not rebuild. If artifact has expired, report retention loss; do not infer a build is needed or trigger another one without a new scoped owner decision.
+- No LOGOS Release workflow or authorization exists. Do not create or publish a Release. LOGOS App remains a local simulator; it does not prove ESP32-S3 control, Firmware or hardware acceptance.
 
-## Execution order
+## 6. Exact persistence and changed-path allowlists
 
-1. Preflight the latest live main HEADs, full recursive trees (must be truncated=false), task slots, target file blobs, issues, workflow runs/jobs and artifacts for all three repositories. Reconcile only metadata-only drift in the two mandatory Parent persistence paths; stop for material source/task drift.
-2. Verify JE main SHA 0697991672d0fad8aa86fc3f3bab486c5c70858f and API-backed terminal SUCCESS for both Docs run 47677941977/job 146171998140 and Source run 47677942097/job 146171998396. Confirm they both validate that exact SHA. Recompute the exact recursive Git tree SHA; never copy an unverified/stale tree id.
-3. Create JE Build App task JE-DEBUG-APK-LATEST-002 with exact source SHA/tree, Docs+Source validation provenance, expected Debug APK path/package identity, owner trigger title/body/marker copied from the current workflow, full formatter/analyzer/test/build/APK/QC/artifact acceptance, exclusions and stop conditions. Set the canonical task slot to this one task; old task 001 remains immutable and consumed.
-4. Task 002 repair contract: WRITE_OBJECTIVE = minimum evidence-led repair for a demonstrated task-relevant Debug Build preflight/build-contract defect only; WRITE_SCOPE = MODIFY .github/workflows/jexfyz-app-debug-build.yml; MODIFY tests/repository/test_je_app_workflow_contract.py; MAX_REPAIR_CYCLES=3; REPAIR_RETRY_ENABLED=NO while READY and may become YES only after a real failing run/job/step while IN_PROGRESS; unique task-002 repair marker. Do not widen these scopes or touch App product code/dependencies.
-5. The live Debug workflow supports owner-only workflow_dispatch with exact inputs task_id and expected_source_sha; its guard requires github.actor == github.repository_owner. Prefer this route to avoid another duplicate issue because #52 remains OPEN with its original event consumed. Dispatch on main using task_id=JE-DEBUG-APK-LATEST-002 and expected_source_sha=the exact validated SHA. Do not trigger or reopen #52. Do not create a second Debug issue unless workflow_dispatch is unavailable at execution and the owner issue route is confirmed to be the only valid route; any such issue must use title JE X FYZ — EKSEKUSI BUILD APP DEBUG TRIGGER, marker JEXFYZ_APP_DEBUG_BUILD_V1, exact task ID and exact source SHA.
-6. Execute Debug Build/QC. Diagnose any failing run from its actual logs. Repair only under the task-002 exact scope and retry cap; run exact-SHA Source Validation as required before packaging. Verify APK application ID/package/version, debug signature/flags, exactly one non-empty APK artifact, payload size, SHA-256 and complete byte-for-byte download round-trip. A missing artifact is not completion.
-7. Only after JE Debug artifact/QC fully passes, use the pre-existing owner authorization recorded 2026-12-06 to update the existing jexfyz-latest GitHub Release (Release ID 403010611) through the current signed Release workflow. Re-fetch .github/workflows/jexfyz-app-build-trigger.yml; verify exact owner issue title/marker/payload and required secret-presence gates. Search for duplicate OPEN Release triggers first; create one fresh owner-authored Release issue only when all Debug prerequisites are complete. Verify signed APK + matching source archive, certificate fingerprint, V1/V2/V3 signature checks, tag/source SHA and downloaded asset hashes. This authorizes updating that GitHub Release only, not Play Store/Firebase upload. Never read or expose secret values. If signing secrets are missing or a gate fails, stop and record WAITING_OWNER/BLOCKED.
-8. Audit LOGOS task 004: verify current artifact 15860161922 is still unexpired, check the recorded run/job and prior APK size/SHA/round-trip evidence, compare App source/build-input changes from validated source commit to current main. If App inputs are unchanged, preserve COMPLETED and do not rebuild. If drift is discovered, stop and report the exact diff; do not invent a replacement task in this package.
-9. Reconcile the JE/LOGOS work status, problem memory and Parent project/adoption registries within the exact allowlist. Read back every changed blob, confirm exact changed-path diff, validate links/inventory/contracts and check all refs. Preserve historical task/issues/runs/releases.
-10. Close only validated software/build work. List Firmware, hardware identity, display/touch interfaces, electrical, thermal, hydraulic, condensation, device communication and physical acceptance separately as BLOCKED/WAITING_OWNER with the exact datasheet/board/module identity/measurement/bench evidence required. No firmware compilation/flashing, OTA/BLE/P1, device/serial/GPIO or load energization is authorized.
+### Brain-Memory Parent paths
 
-## Acceptance report
+- MODIFY brain/operations/PARENT_EXECUTION_PACKAGE.md — this package; Parent Eksekusi may append exact execution closeout without erasing this amendment.
+- MODIFY brain/operations/CHAT_TRANSFER.md — Parent Diskusi may write only inside PARENT_DISKUSI_STATE_START/END; Parent Eksekusi may update only its own ACTIVE_CHECKPOINT_START/END during execution. Preserve both roles' independent counter/history.
+- MODIFY brain/operations/00_WORK_STATUS.md — current snapshot and later exact execution projection; preserve prior dated history.
+- MODIFY brain/registries/projects/INDEX.md, ADOPTION_MATRIX.md, JE_X_FYZ.md, LOGOS_S10.md — role exception, current adoption/result summaries and exact source pointers.
+- Do not modify DECISION_LOG.md, policies or global standards; DEC-BRAIN-023 already supplies authority. Do not mark Parent Documentation Validation as run: no applicable Parent workflow exists.
 
-- JE parser/code: exact source SHA and tree, changed paths, regression tests, exact-SHA Docs and Source terminal SUCCESS with run/job IDs.
-- JE Debug Build: task 002, trigger issue or dispatch inputs, terminal build run/job, expected APK identity/version, artifact ID/name, exactly one file, payload size/SHA-256 and downloaded bytes equal original.
-- JE Release: only if passed; existing Release ID, tag/source SHA, signed asset names/sizes/hashes, certificate/signature gate results and downloaded hash equality. Otherwise precise WAITING_OWNER/BLOCKED reason, no claim of release.
-- LOGOS: task 004 COMPLETED, current App-source parity, artifact ID/expiry state, successful build run/job and APK size/SHA/round-trip proof. No duplicate build.
-- Parent: exact changed-path list, all blob read-back SHAs, refs/trees, updated project status and checkpoint.
-- Use distinct states: RESOLVED_VERIFIED, BLOCKED, WAITING_OWNER, NOT_RUN, SKIPPED and FAILED. An ordinary-push SKIPPED Build workflow is expected no-op, not an APK. Never state both repositories are wholly clear while any required build/release/software gate remains unresolved or physical work is unverified.
+### JE X FYZ paths
 
-## Stop conditions
+Code Work Package implementation diff — MODIFY exactly:
+- .github/workflows/jexfyz-app-debug-build.yml
+- tests/repository/test_je_app_workflow_contract.py
 
-- Any non-reconcilable change to a live repository head, task slot, exact blob or workflow contract.
-- Docs/Source Validation is not terminal SUCCESS on the exact JE task source SHA.
-- Trigger issue author/title/marker/task/source does not match live workflow exactly or workflow dispatch inputs are unsupported.
-- Any required path is outside the allowlist; repair requires more than 3 cycles; missing exact failing run/job/step; source validation/build SHA mismatch; artifact count/identity/hash/round-trip failure.
-- JE signing secrets are absent, certificate/tag/asset validation fails, or a permission/security/secret modification would be required.
-- Any task would require unverified physical, electrical, thermal, hydraulic, Firmware, BLE/P1, OTA, serial/GPIO, device or energized-load operations.
+Package-authorized task/evidence records — operations are exact and file-specific:
+- MODIFY brain/operations/CHAT_TRANSFER.md — preserve task 002 as BLOCKED history; add the new Code Work Package; after its closeout create the fresh task-003 Build App packet with exact SHA/tree/run/job; maintain one active slot and matching status row.
+- MODIFY brain/operations/00_WORK_STATUS.md — current status projection must match the active checkpoint/task slots; preserve prior history.
+- ADD brain/registries/problems/records/JE-PROBLEM-DEBUG-GRADLE-BOOTSTRAP-MISMATCH-001.md — separate record for the Debug/Release Gradle bootstrap contract mismatch.
+- MODIFY brain/registries/problems/README.md — index the new record and retain the task-002 incident record/history.
+- MODIFY docs/validation/APP_BUILD_NOTES.md — document the runtime Gradle 9.3.1 setup and non-committed shim as the current Debug/Release pattern; do not rewrite the historic release evidence.
+- MODIFY brain/memory/PROJECT_STATE.md and brain/memory/HANDOVER.md — current verified state and next action only.
+- MODIFY brain/memory/CHANGELOG.md — append-only dated entry.
+- MODIFY evidence/app/APP_BUILD_REPORT.md — append-only Build App/Release attempts and exact results after they actually occur.
+- Do not add or modify any other JE path. Record-only paths do not widen the two-path implementation diff.
 
-## Mandatory persistence
+### LOGOS S10 paths
 
-- Every Parent Eksekusi response updates and reads back brain/operations/CHAT_TRANSFER.md active execution checkpoint and brain/operations/00_WORK_STATUS.md current status.
-- Preserve Parent Diskusi PROMPT 8/10 WARNING. Parent Eksekusi is its own continuing conversation, currently PROMPT 1/10; next user message there is PROMPT 2/10.
-- Close the package only after exact HEAD/tree, exact changed-path diff, blob read-back, exact-SHA CI, build/artifact/release evidence and explicit remaining blockers are durably recorded.
+- READ ONLY. No LOGOS file, task slot, issue, workflow, build, artifact, Release, Firmware or physical operation is authorized by Amendment 1. Preserve completed task 004 and its evidence.
 
-This package is a narrow owner-approved Parent Eksekusi exception under DEC-BRAIN-023. It overrides ordinary role routing only for this package, not for future Build App or Release work.
+## 7. Global invariants and stop conditions
+
+- Parent Eksekusi is the only executor for this amendment. Parent Diskusi performs no Child implementation, workflow, build, QC, artifact download, signing or Release operation.
+- Re-fetch all live heads, full recursive trees, relevant file blobs, task rows/packets, Issues, Actions runs/jobs and artifact metadata before execution. Require exact SHA/tree/provenance. No stale assumptions or inferred success.
+- Preserve every owner, repository-owner trigger, main-branch, task-ID, SHA/tree, Source Validation API, read-only token, repair ancestry/scope/cycle, artifact integrity, debug certificate and Release signing/certificate gate.
+- Task 002 remains BLOCKED with 3/3 cycles exhausted; no fourth repair and no retry. Issue #53 and #52 are consumed historical trigger records. The only fresh Build task is 003 and it is created only after Stage A exact-SHA validations pass.
+- No wrapper binaries are to be committed. Do not add wrapper files, change AGP/Kotlin/Google Services versions, edit Gradle project configuration or change dependencies/lockfiles.
+- No App feature/UI/source changes; no Firebase behavior, Release workflow or permissions changes; no new secret, credentials, signing key or key rotation.
+- If any implementation change needs an unlisted path, a weakened gate, different Gradle/JDK/Flutter toolchain, or a Release workflow/secret change, stop and prepare a new exact-scope decision. Do not improvise.
+- If Stage A source/docs checks fail outside a safe exact two-file correction, stop. If task-003 Build App fails, it has zero repair cycles and stops. If Release is not fully eligible, do not trigger it.
+- No Firmware compilation/flashing, BLE/P1, Wi-Fi/OTA, USB/serial/GPIO/device, power/load energization, Peltier/pump/fan control, hydraulic or thermal testing, firmware publishing, store upload or physical/bench acceptance. All hardware/Firmware/physical work remains WAITING_OWNER / BLOCKED with owner-supplied prerequisites.
+- Final acceptance is truthful and componentized: Stage A code/CI; JE Debug APK/QC/artifact; JE existing signed Release (only if fully passed); LOGOS existing Debug artifact; and each hardware/Firmware/physical blocker separately. Do not claim the entire JE/LOGOS portfolio is clear while any required stage is blocked, skipped, expired or unverified.
+
+## 8. Handoff
+
+The existing Parent Eksekusi! conversation is the only intended consumer. Its last saved counter is PROMPT 3/10 — NORMAL; the next owner message in that separate conversation is PROMPT 4/10. It must load this entire package and the latest Parent status/checkpoint, then re-fetch all three current repository heads and exact target files before acting. This package is READY for that conversation; no Child workflow, Debug build, artifact operation or Release has been triggered by Parent Diskusi.
