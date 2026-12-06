@@ -4,7 +4,7 @@ This file describes the recursive loading scope for Brain-Memory. It is a path m
 
 ## Mandatory load — both Parent conversations
 
-Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
+Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
 
 ## Parent Diskusi! — dedicated planning conversation
 
@@ -14,7 +14,7 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 
 ## Parent Eksekusi! — dedicated implementation conversation
 
-- Load exactly one READY package. Re-fetch every named repository's live branch, full recursive tree, package base SHA, local policy, task slot, exact target blob SHAs, relevant source/tests/configuration and all dependencies before writing.
+- Load exactly one READY package from `brain/operations/PARENT_EXECUTION_PACKAGE.md` when named by the active checkpoint/status. Re-fetch every named repository's live branch, full recursive tree, package base SHA, local policy, task slot, exact target blob SHAs, relevant source/tests/configuration and all dependencies before writing.
 - Execute only exact repository/path/operation entries in the active package. Honor local Child policies and stricter safety controls; no unlisted path, inferred authorization, force-push or parallel package.
 - Every READY Parent execution package must include `brain/operations/CHAT_TRANSFER.md` (active execution checkpoint region only) and `brain/operations/00_WORK_STATUS.md` for mandatory per-answer persistence. If either path is absent, stop and request an explicit package amendment before execution.
 - Before every response, save a concise durable execution update to those authorized locations, commit and verify exact read-back. Preserve the other Parent conversation counter. Never save private reasoning or verbatim transcripts.
