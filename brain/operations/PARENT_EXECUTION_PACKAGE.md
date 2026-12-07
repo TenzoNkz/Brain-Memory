@@ -162,9 +162,9 @@ The existing Parent Eksekusi! conversation is the only intended consumer. Its la
 
 ---
 
-## BRAIN-JE-DEBUG-RECOVERY-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-07
+## BRAIN-JE-DEBUG-RECOVERY-001 — SUPERSEDED_BY BRAIN-JE-FULL-APP-REBUILD-001 — 2026-12-07
 
-- **Status:** READY_FOR_PARENT_EKSEKUSI — new successor recovery package, separate from consumed BRAIN-JE-LOGOS-CLEAR-001 Amendment 1. Do not reopen or amend Amendment 1.
+- **Status:** SUPERSEDED — this narrow workflow-only recovery package is replaced by BRAIN-JE-FULL-APP-REBUILD-001 at the owner's 2026-12-07 instruction to fully focus and rebuild JE X FYZ App. Preserve this package and all execution history; do not execute it, create task 004 under it, or dispatch its old Stage A/Stage B. All unconsumed work is consolidated into the successor package.
 - **Owner instruction / authorization:** Owner request in Parent Diskusi on 2026-12-07: “Tolong perbaiki blocked itu bisa?” This package narrowly authorizes recovery of the blocked JE repository-test Source Validation route and, only after exact-SHA source/documentation validation succeeds, one fresh non-publishing JE Debug APK task/run. It does **not** authorize Release, signing, store publication, Firmware, device or physical actions.
 - **Sole executor:** the existing Parent Eksekusi! conversation. Parent Diskusi prepares this package and persists its own bounded state only. Parent Eksekusi remains at PROMPT 5/10; its next owner message is PROMPT 6/10. Do not open/reset another Parent chat. Child chats must not concurrently modify or trigger these named paths/tasks.
 - **Objective:** close the currently blocked JE status-row contract-test successor by making repository contract-test changes trigger the existing read-only Flutter Source Validation workflow. Then issue a new task ID and fresh owner-authored trigger for one Debug build/QC/artifact attempt. Preserve all consumed task/issue history, leave LOGOS unchanged, and do not run Release.
@@ -262,3 +262,174 @@ These are preflight references only. Re-fetch all live main heads and full recur
 - Never run Stage B until both Stage A validations succeed on the same SHA and the active task packet/status row are exactly consistent.
 - Do not start a Release. The former conditional 2026-12-06 Release authorization did not mature because task 003 failed; it is not carried into this fresh successor task. A later Release requires a separate explicit owner instruction bound to a successful new APK/artifact.
 - Package closeout is componentized: Stage A code/CI; Stage B Debug build/QC/artifact; LOGOS preserved as previously verified; each Firmware/hardware/physical item remains blocked or waiting on concrete owner evidence. Do not claim blanket JE/LOGOS completion if any gate fails, is skipped, expires or remains unverified.
+
+
+---
+
+## BRAIN-JE-FULL-APP-REBUILD-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-07
+
+### Authority, objective and routing
+
+- **Status:** READY_FOR_PARENT_EKSEKUSI. This is the sole active Parent execution package for JE X FYZ App recovery. It supersedes, but does not erase, the narrower unconsumed BRAIN-JE-DEBUG-RECOVERY-001. The consumed BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 remains immutable history.
+- **Owner instruction / objective:** The owner explicitly directed: “Bangun ulang semua JE X FYZ App Perbaiki sampai bersih! ... FULL FOKUS JE X FYZ dulu!” Interpret this as a comprehensive forensic audit, evidence-led full App engineering cleanup/refactor, complete source/test/workflow validation and one non-publishing Debug APK build/QC. Do not interpret it as permission to wipe the repository, delete history, replace the product, or rewrite healthy code without evidence.
+- **Sole executor:** the existing Parent Eksekusi! conversation. The next owner message there is PROMPT 6/10 (last independently persisted counter PROMPT 5/10). Do not create another Parent or Child executor conversation and do not execute in parallel. Parent Diskusi only prepared this package and persists its own discussion state.
+- **Project focus:** JE X FYZ App only. LOGOS S10 remains untouched/read-only. JE Firmware/hardware/physical tasks are explicitly outside this App rebuild.
+- **Delivery order:** (0) preflight + forensic baseline; (1) restore reliable validation triggering; (2) audit the complete App and test surface; (3) evidence-led refactor/fixes, including native Android App code only where in scope; (4) exact-SHA docs + Flutter Source Validation; (5) one fresh non-publishing Debug APK task/run and full QC/artifact verification; (6) append audit, handover and blockers. Do not start a later phase until its predecessor's exit criteria are met.
+- **No-release instruction:** this package authorizes no production signing, signed Release workflow, tag movement, Release asset upload/update, Play Store/Firebase distribution or public publication. Existing Release ID 403010611 / tag jexfyz-latest is read-only.
+- **No physical / security expansion:** no Firmware edit/compile/BIN, BLE/P1 protocol change, Wi-Fi/OTA operation, backend/Firebase production deployment, secret/certificate change, device/serial/GPIO, flashing, energized load, or physical/bench test. Keep known BLE App authorization and OTA security gaps explicitly visible as separate blockers; do not claim they are fixed by an App-only rebuild.
+
+### Live evidence at package preparation
+
+- Parent Brain-Memory main before this package: 1315384beb42fbf8d37594150736194d50ff007a; tree eb301b5394e9922a7fc483df623358149da753ee; 157 entries / 98 blobs; truncated=false.
+- JE X FYZ main: 580959f4fea464b9ad98db80ce3e7f1dfb9d2191; recursive root tree b490565b5f4f3bf024e5dcba772ef3fd198f5858; 349 entries / 238 blobs; truncated=false; main branch is currently not protected.
+- Exact comparison 7e465596a302efa6aec4720732558ed425cbd1b5...580959f4fea464b9ad98db80ce3e7f1dfb9d2191 is 32 commits ahead; only 10 metadata/repository-test paths differ. No app/lib, app/test, app/android, app assets, pubspec/lockfile, or App workflow file changed in that range. Thus current App implementation/test content is identical to the 7e465 baseline; the current repository is not evidenced as a wholesale broken Flutter source tree.
+- Last fully validated implementation baseline: Source Validation run/job 47700300623 / 146242611317 and Documentation Validation 47700300551 / 146242574406, both terminal SUCCESS on exact SHA 7e465596a302efa6aec4720732558ed425cbd1b5. Source logs show Flutter 3.47.2, locked Pub PASS, formatter 63 files / 0 changed, analyzer 158 informational diagnostics with no warnings/errors, Flutter tests 366/366 PASS.
+- Latest main push validation evidence: Documentation Validation run 47777161397 / job 146487074748 SUCCESS on 580959f4fea464b9ad98db80ce3e7f1dfb9d2191; ordinary-push Debug run 47777161442 / job 146487077707 SKIPPED as designed. Flutter Source Validation did NOT trigger because .github/workflows/jexfyz-app-validation.yml excludes tests/repository/** from its push path filter.
+- Repository regression-test commit 6be9fe91740f928c31bcfbe2e5fbe38e990222f2 passed Documentation Validation run/job 47776747807 / 146485721618 (75/75 repository tests; 142 Markdown files), but Flutter Source Validation was NOT TRIGGERED. Incorporate and validate that test in the new workflow correction; do not dispatch the old narrow recovery package.
+- Current Build App history: task JE-DEBUG-APK-LATEST-003 terminal BLOCKED. Debug run/job 47701429020 / 146246137307 failed preflight step 3 because the status row lacked Markdown backticks around the task ID; steps 4–17 skipped; zero APK/artifacts. WRITE_SCOPE=NONE, zero repair cycles, retry NO. Issues #52/#53/#54 remain OPEN but all are consumed historical trigger events. Do not reopen, edit, reuse or rerun them.
+- Previous Gradle bootstrap mismatch is RESOLVED_VERIFIED: Debug now provisions pinned Gradle 9.3.1 and uses a temporary launcher; do not reintroduce committed wrapper binaries or the old absent-wrapper preflight.
+- App audit starting points: app/lib/main.dart is 4,584 lines (large central Dashboard/BLE/P1/session owner); App modules and a substantial test suite already exist. Size and structural complexity justify inspection, not an assumption of defects.
+- Existing product design status: Home is a visual reference and one owner-attributed Home screenshot is reviewed; whole-App screenshot/Android-OEM/native Floating Monitor visual acceptance remains VISUAL NOT VERIFIED. The old WP0–WP10 report does not establish current whole-App visual completeness.
+- Known independent security blockers: docs/interfaces/BLE_APP_AUTH.md says bonded Just Works BLE plus SYNC_READY does not authenticate the official App; trusted backend enrollment, per-install Keystore signatures, Firmware-pinned trust, challenge/replay/device-binding enforcement are not implemented. docs/safety/OTA_PROTECTION.md records online OTA uses cloudClient.setInsecure(), with device Secure Boot/eFuse and anti-rollback state unverified. These are cross-layer/backend/Firmware safety issues and are NOT authorized for modification here.
+- Current identity/configuration: app ID com.horizontalzzz.jexfyz; Flutter package version 1.0.0+3; Android version name Telegram @horizontalzzz; Java 17 / Flutter 3.47.2 / Gradle 9.3.1. Keep all unchanged unless the owner explicitly approves a separate version/identity decision.
+
+### Phase 0 — forensic inventory and baseline gate
+
+Before any source write, the executor must re-fetch the live JE main HEAD, complete recursive tree (truncated=false), all current work-status/task/checkpoint sections, issue list, workflow definitions, latest relevant CI runs/jobs/logs, current Release/tag metadata, exact files/target blob SHAs and App identity/configuration.
+
+Produce an evidence table in the appended evidence/app/audits/APP_PREBUILD_AUDIT.md section:
+- Screen/feature/module and owner.
+- Data/state authority and caller/dependency edges.
+- Current tests and their type (unit, widget, structural/source-contract, Android-native, emulator/device).
+- Last exact-SHA evidence; current gap and severity.
+- Confirmed defect vs hypothesis vs unverified external condition.
+- Planned action, exact path and acceptance evidence.
+
+Review the whole App surface, not only main.dart: startup/security gate; Home and all Dashboard/control tabs; BLE scan/connect/reconnect/manual Connection; P1 framing/commands/ACK/telemetry/session synchronization; notification and permission handling; Settings/local preference persistence/localization/theme; Usage Statistics and SQLite migration/retention; Floating Monitor Flutter bridge/settings/native WindowManager/Canvas/service lifecycle; Android manifest/foreground services/permissions; build/validation workflows; accessibility, empty/error/disconnected states, diagnostics and cleanup.
+
+Phase 0 acceptance:
+1. Current exact live main/tree, all relevant current paths and task/run/issue state recorded.
+2. No consumed task/issue is used.
+3. The test inventory and dependency/data ownership map is complete for every current App module and test file.
+4. All confirmed defects are distinguished from design preferences and missing device/backend evidence.
+5. Executor records any concrete path that needs modification in the active checkpoint before touching it; no broad cleanup/delete/reformat-all action by assumption.
+
+### Phase 1 — repair source-validation event coverage
+
+**Allowed implementation files:**
+1. MODIFY .github/workflows/jexfyz-app-validation.yml — add tests/repository/** under the existing push.branches: [main] paths filter. Preserve current App paths and workflow self-path. Keep main-only push, existing immutable action pins, toolchain and validation steps, and permissions contents: read. No workflow_dispatch, PR, schedule or additional event.
+2. MODIFY tests/repository/test_je_app_workflow_contract.py — add regression assertions that repository contract-test changes trigger Source Validation and that the workflow stays main-only, read-only, validation-only and cannot trigger Debug Build or Release.
+
+Required checks:
+- Focused repository tests and Documentation Validation terminal SUCCESS.
+- Flutter Source Validation actually triggers and reaches terminal SUCCESS on the exact same final commit SHA.
+- Locked Pub, formatter, analyzer and full Flutter tests all pass on that same SHA.
+- Ordinary push remains a Debug Build SKIP; no artifact is produced in this phase.
+- Exact complete diff/read-back contains only these two implementation paths for Phase 1.
+- If the event is absent or either validation is not terminal SUCCESS on the same SHA, stop before App refactor or build; diagnose real run/job/log evidence. Do not add an alternative writable trigger or weaken gates.
+
+### Phase 2 — comprehensive Flutter App audit and evidence-led cleanup/refactor
+
+The executor owns a complete review of all current App code and tests. The objective is a coherent, maintainable, testable App implementation—not an arbitrary rewrite. Preserve good behavior; only change an area when its defect, architectural ownership violation, failure mode, or measurable maintainability problem is stated with current-source evidence.
+
+Review and improve as justified:
+- app/lib/ recursive subtree — all App modules and their import/caller/dataflow edges.
+- app/test/ recursive subtree — complete regression coverage. Existing tests are retained; additions/refactors must not weaken or delete a failing assertion to force green. Replace brittle source-string checks with behavior tests where feasible; keep structural checks only for real wire/API/security/task contracts.
+- app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/MainActivity.kt
+- app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/JeForegroundService.kt
+- app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/FloatingMonitorService.kt
+- app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/JexNotificationUtils.kt
+- app/android/app/src/main/AndroidManifest.xml
+- app/android/app/build.gradle
+- app/android/build.gradle
+- app/android/settings.gradle
+- app/android/gradle.properties
+- app/android/app/proguard-rules.pro
+- .github/workflows/jexfyz-app-debug-build.yml — only if a Phase 0/1/2 evidence-backed Debug validation/build blocker requires a change; regression-test every workflow change.
+- tests/repository/test_je_app_workflow_contract.py — repository workflow regression coverage for validation, task parser and Debug safety contracts.
+
+Phase 2 constraints:
+- app/lib/main.dart currently owns the single BLE/GATT/P1/session/telemetry/command/OTA coordination boundary. Refactor only with a caller-by-caller migration, no second session owner, no duplicate scan owner, no command-order change, and explicit regression tests. New service/module boundaries must have one authoritative owner.
+- Preserve P1 frame delimiters, tokens/casing, command serialization/FIFO, ACK correlation/timeouts/cancellation, SYNC_READY gating, telemetry freshness, command intent vs ACK vs telemetry-confirmed physical state, reconnect/scan generation fences, and all documented compatibility versions.
+- Preserve secure-storage IDs/keys, SharedPreferences identities, Floating Monitor config schema/migration and MethodChannel channel/method/payload contracts, Notification IDs/channels and localization, SQLite schema/migration/retention and existing user data. No destructive migration or reset of app data.
+- Preserve the existing official-install security gate and fail-closed Android behavior. Do not claim it authenticates BLE peers; report the separate BLE App Auth blocker.
+- OTA remains frozen. Do not change its protocol, state machine, handoff, TLS, URL allowlist, redirect, streaming, timeout/retry, safe-output order, recovery/restart, or App OTA disconnect/reconnect lifecycle.
+- Preserve JE Cooler identity/assets/approved artwork; no brand or palette invention; retain Quiet Luxury / Precision Instrument design direction, Home visual language, 360-dp master canvas/DPI formula, applicable 350/420-dp behavior, EN/ID, Light/Dark, insets, actual telemetry semantics and reduced-motion rules. Unknown values remain unknown; no simulated readings.
+- Keep new or materially changed controls accessible (aim 48×48 dp); do not shrink existing compact 40–42 dp Connection controls. Maintain screen-reader semantics, focus, contrast and locale-safe layout.
+- Do not modify dependencies or pubspec.yaml / pubspec.lock; no new package, SDK, Gradle or Kotlin toolchain upgrade. Preserve Flutter 3.47.2, Java 17 and Gradle 9.3.1. Analyzer informational findings should be reviewed and safely reduced where justified, but never suppress/disable lints merely to look clean. Acceptance requires zero formatter changes, zero analyzer warnings/errors, all tests passing; unresolved informational lints must be listed with a documented disposition, not hidden.
+- Do not modify app/android/app/google-services.json, approved image/logo/icon binaries, app/assets/**, app/android/app/src/main/res/drawable-nodpi/jexfyzicon.png, or binary resources. No Firebase project/config/deployment, backend production code, secrets, credentials or permission changes. Android manifest changes must not add/escalate permissions or exported components.
+- Production signed Release workflow .github/workflows/jexfyz-app-build-trigger.yml is READ ONLY. No release/tag/asset update or signing change.
+- No Firmware/hardware/physical or OTA activity. No app reset/clear-data in the real owner's installation.
+
+Phase 2 acceptance:
+1. Complete App module/caller/data ownership map and requirement-to-test traceability is appended to the audit report.
+2. Every confirmed HIGH/CRITICAL App defect in the authorized paths is corrected and has a meaningful regression test, or is clearly blocked by external dependency/owner decision.
+3. No unexplained TODO/HACK, swallowed errors, false telemetry or duplicate state owners remain. Every retained TODO/intentional catch/diagnostic log has a reason documented; do not mechanically delete diagnostics.
+4. All changed code files are formatter-clean; full Flutter analyzer completes with zero warnings/errors. Review all info diagnostics, resolve safe/owned ones; list any intentionally retained diagnostics and rationale.
+5. Focused tests, full App test suite and relevant workflow/repository contract tests pass. Record actual counts; no tests skipped or weakened to get green.
+6. Complete change diff is path-scoped, reviewed and read back. Keep distinct commits for validation infrastructure and App source/refactor so provenance is clear.
+
+### Phase 3 — visual and native verification
+
+- Build a traceable real-screen acceptance matrix for Home, five Dashboard/control tabs, Connection, Settings and every subpage, Usage Statistics, dialogs/sheets, Notification states and the Flutter Floating Monitor Settings surface.
+- Include actual native Floating Monitor overlay/WindowManager behavior separately.
+- Applicable combinations include supported narrow and portrait-constrained viewports, the documented 350/420-dp cases, EN/ID, Light/Dark, connected/disconnected/unknown/error/locked states, relevant text scale/accessibility and reduced-motion cases.
+- For every actual capture, record exact App source SHA and artifact identity, Android device/AVD/API, density/logical dp/pixel dimensions, locale/theme/state/text scale/time. Review actual pixels and accessibility tree. Flutter widget tests/goldens are regression aids, not Android rendering proof.
+- Use an authorized isolated emulator; never connect a real cooler or use real P1 commands. If emulator/native overlay tooling is unavailable, report that exact subset as BLOCKED / NOT RUN or VISUAL NOT VERIFIED. Do not install tools or change permissions outside scope. Device/OEM claims require separate owner-side evidence.
+- Do not delay source correctness or the Debug artifact solely by falsely claiming unavailable visual evidence is PASS; maintain separate source/build/visual/device acceptance results.
+
+### Phase 4 — exact-SHA source closeout and one Debug APK
+
+After Phase 1 and Phase 2 are complete:
+1. Run Documentation Validation and Flutter Source Validation on the identical final App SHA; both must be terminal SUCCESS. Capture complete recursive tree (truncated=false), exact diff, file read-backs, formatter/analyzer/full test counts, Flutter/Dart/toolchain and workflow run/job IDs.
+2. Update the current JE checkpoint/status with a single fresh Build App packet whose status row and packet agree exactly and whose source/tree/validation job provenance are copied from actual final results.
+3. New task ID: JE-APP-FULL-REBUILD-DEBUG-001. Do not reuse task 001/002/003 or issues #52/#53/#54. Inspect all OPEN issues and current workflow runs before creating anything. Create exactly one fresh owner-authored issue only if no unused exact task-001 trigger exists:
+   - Title: JE X FYZ — EKSEKUSI BUILD APP DEBUG TRIGGER
+   - Body:
+     ~~~text
+     JEXFYZ_APP_DEBUG_BUILD_V1
+     TASK_ID=JE-APP-FULL-REBUILD-DEBUG-001
+     EXPECTED_SOURCE_SHA=<exact final App SHA>
+     ~~~
+   - Verify issue owner TenzoNkz, title/body/task/SHA and exactly one Debug workflow run consumes the event.
+4. Build task is strictly one-shot/run-only: WRITE_OBJECTIVE=NONE, WRITE_SCOPE=NONE, MAX_REPAIR_CYCLES=0, REPAIR_RETRY_ENABLED=NO, cycles 0/0, marker NONE. A failure is terminal to this task; do not rerun, metadata-retry or widen scope. Any required build repair needs a new owner decision/package.
+5. Required Debug Build/QC terminal results: exact source/tree and Source Validation API provenance; Gradle 9.3.1 runtime; Java 17; Flutter 3.47.2; locked Pub; formatter; analyzer; all Flutter tests; non-empty Android Debug APK; app ID com.horizontalzzz.jexfyz; Flutter version 1.0.0+3; Android version name Telegram @horizontalzzz; debuggable manifest; Android Debug certificate identity; exactly one jexfyz-debug-apk artifact; verify download count, size, SHA-256 and byte-for-byte identical round trip. Record every actual job step and exact artifact hash.
+6. A successful source validation or skipped ordinary push is not an APK build. A successful APK build is not signing/release/visual/device/BLE/OTA acceptance.
+
+### Known blockers that must remain explicit after the App rebuild
+
+- BLE App-only identity authorization is NOT IMPLEMENTED: Just Works + bonded BLE + SYNC_READY does not authenticate the official App. The trusted enrollment/signing backend, device claim/recovery policy, Firmware-pinned trust root, nonce/signature/replay/device binding and gating of all command paths require a separately designed cross-layer App/backend/Firmware task and explicit authorization. Do not create a false security feature by accepting the first BLE peer's public key or embedding a static shared secret in the APK.
+- OTA remains protected/frozen; online certificate identity is not authenticated by current setInsecure() transport. Secure Boot/eFuse provisioning and anti-rollback status are unknown/unverified. A safe fix needs separate OTA architecture, signing/provisioning and device evidence.
+- Whole-App screenshots, native overlay, Android OEM behavior, actual BLE/cooler functionality, thermal/electrical performance and physical/bench validation are separate acceptance tracks. Never report these as fixed by CI or the Debug APK.
+- Main branch protection currently reads false. Record this as a repository governance risk; do not change branch/ruleset administration in this package because the connected integration lacks verified admin authority and it is not a source rebuild prerequisite.
+
+### Exact repository/path/operation allowlists
+
+**Parent Brain-Memory — MODIFY only:**
+- brain/operations/PARENT_EXECUTION_PACKAGE.md — supersede the narrow recovery package, append this package and later append-only execution closeout.
+- brain/operations/CHAT_TRANSFER.md — Parent Eksekusi may modify only ACTIVE_CHECKPOINT_START/END; Parent Diskusi may modify only PARENT_DISKUSI_STATE_START/END. Preserve the other role's region/history/counter.
+- brain/operations/00_WORK_STATUS.md — current Parent status projection and dated append-only status closeout.
+- brain/registries/projects/JE_X_FYZ.md — update JE current outcome only after verified evidence.
+- brain/registries/projects/ADOPTION_MATRIX.md — update JE outcome only after verified evidence. LOGOS row is immutable in this package.
+
+**JE X FYZ — MODIFY only:**
+- app/lib/ recursive subtree — MODIFY or ADD App Dart modules only for evidence-backed behavior/architecture corrections. No DELETE of tracked files without a separately recorded explicit rationale and approval. Record every concrete touched path in the active checkpoint before modifying it.
+- app/test/ recursive subtree — MODIFY or ADD App unit/widget/regression tests. Never delete, skip, suppress or weaken an existing test to obtain a passing result.
+- Android native source, only these paths: app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/MainActivity.kt; app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/JeForegroundService.kt; app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/FloatingMonitorService.kt; app/android/app/src/main/kotlin/com/horizontalzzz/jexfyz/JexNotificationUtils.kt; app/android/app/src/main/AndroidManifest.xml; app/android/app/build.gradle; app/android/build.gradle; app/android/settings.gradle; app/android/gradle.properties; app/android/app/proguard-rules.pro. Only evidence-backed App fixes; no new permission/export/signing/credential behavior.
+- .github/workflows/jexfyz-app-validation.yml — Phase 1 path-filter correction only, plus future App-only validation step correction if evidence and this same package's acceptance justify it; preserve read-only permission and immutable action pins.
+- .github/workflows/jexfyz-app-debug-build.yml — only a demonstrated non-publishing Debug build/QC blocker in current workflow; add contract tests and preserve owner/task/source/artifact gates. No Build workflow push trigger, permission escalation or publication.
+- tests/repository/test_je_app_workflow_contract.py — repository workflow regression coverage for validation, task parser and Debug safety contracts.
+- Docs/evidence only: docs/design/DESIGN_NOTES.md; docs/product/APP_NOTES.md; docs/validation/APP_BUILD_NOTES.md; evidence/app/audits/APP_PREBUILD_AUDIT.md (append a dated full-audit/rebuild section; preserve WP0–WP10 and older findings); evidence/app/APP_BUILD_REPORT.md (append actual Debug run/QC/artifact facts only after they occur).
+- Child operation/memory only: brain/operations/CHAT_TRANSFER.md (active current work packet/status only; preserve task/issue history); brain/operations/00_WORK_STATUS.md (current projection and dated note only); brain/registries/problems/README.md; brain/registries/problems/records/JE-PROBLEM-DEBUG-BUILD-STATUS-ROW-001.md; brain/registries/problems/records/JE-PROBLEM-DEBUG-GRADLE-BOOTSTRAP-MISMATCH-001.md (read-only resolved history); brain/memory/PROJECT_STATE.md; brain/memory/HANDOVER.md; brain/memory/CHANGELOG.md. New problem records may be added only beneath brain/registries/problems/records/ and only for a distinct confirmed problem.
+- **Explicit READ ONLY / excluded:** .github/workflows/jexfyz-app-build-trigger.yml; app/pubspec.yaml; app/pubspec.lock; app/android/app/google-services.json; app/assets/**; logo/cooler binary artwork and icon resources; other binary resources; all .agents/skills/** and .github/skills/** (no skill changes needed); docs/interfaces/BLE_APP_AUTH.md; docs/safety/OTA_PROTECTION.md; firmware/**; hardware/**; Firebase/backend/cloud production, Release ID/tag/assets, secrets/certificates and repository administration.
+- No other repository or path is authorized. A discovered necessary path outside this allowlist is a concrete blocker requiring a successor authorization, not permission to widen this package.
+
+### Stop, rollback and final closeout
+
+- Work strictly from latest live main; all trees complete. Re-fetch target blobs and current task/issue/run state immediately before each write or external trigger. Inspect full diff, read back changed files and rerun relevant checks after every source correction. Preserve every previous commit/task/issue/run/artifact as immutable history; no force push/history rewrite.
+- Do not run Phase 2 when Phase 1 exact-SHA validation is absent/failed. Do not run Phase 4 until all required App source tests are successful. Do not trigger Debug if task packet/status, exact Source Validation provenance or issue ownership is ambiguous.
+- Stop on a new high-severity BLE/P1/security/OTA safety issue outside allowed paths, missing backend/device data, unapproved destructive migration, identity/permission/signing conflict, out-of-scope diff or exhausted one-shot Build task. Record exact evidence and next resolver.
+- A failure is not fixed by removing a test, weakening a gate, changing no-fatal-warnings, altering app identity/version, using an unsafe fallback, moving a Release tag or silently ignoring skipped steps.
+- Final status is componentized: source audit/fixes, exact-SHA docs+Flutter validation, Debug APK/QC/artifact, visual/native Android, BLE/App authentication, OTA/backend/Firmware and physical cooler acceptance. Use PASS, BLOCKED, WAITING_OWNER, NOT RUN and NOT VERIFIED truthfully. Only close the App code rebuild when all authorized source-level criteria pass; do not claim full JE system security or physical acceptance.
+- Existing Parent Eksekusi conversation is the sole consumer. Its next owner message is PROMPT 6/10; it must re-fetch all live heads/trees/task/issues/workflows, mark the narrow recovery package superseded in actual execution state, then consume this package. Do not ask owner for Git SHAs, do not run any phase from Parent Diskusi.
+
