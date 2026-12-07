@@ -158,3 +158,107 @@ The existing Parent Eksekusi! conversation is the only intended consumer. Its la
 - Existing JE signed Release ID `403010611` / tag `jexfyz-latest` was not started and is ineligible because task 003 did not pass Debug/QC/artifact gates. Firmware, BLE/P1, OTA, device, serial/GPIO, hardware, flashing and physical operations were not performed.
 - Current disposition: **PARTIAL / BLOCKED**. Stage A is accepted; task 003 is stopped under its zero-repair/NO-retry gate; the existing Release remains conditional. Any future JE Debug run requires a separately owner-approved successor package and fresh task. Do not widen this amendment.
 - Current Parent main before this persistence: `0650ad4ac27f5951db2296787211b2b44dc2754c`; complete recursive Parent tree was re-fetched. Parent Eksekusi counter advances to PROMPT 5/10. Parent Diskusi remains PROMPT 1/10 and its bounded save-state is not modified.
+
+
+---
+
+## BRAIN-JE-DEBUG-RECOVERY-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-07
+
+- **Status:** READY_FOR_PARENT_EKSEKUSI — new successor recovery package, separate from consumed BRAIN-JE-LOGOS-CLEAR-001 Amendment 1. Do not reopen or amend Amendment 1.
+- **Owner instruction / authorization:** Owner request in Parent Diskusi on 2026-12-07: “Tolong perbaiki blocked itu bisa?” This package narrowly authorizes recovery of the blocked JE repository-test Source Validation route and, only after exact-SHA source/documentation validation succeeds, one fresh non-publishing JE Debug APK task/run. It does **not** authorize Release, signing, store publication, Firmware, device or physical actions.
+- **Sole executor:** the existing Parent Eksekusi! conversation. Parent Diskusi prepares this package and persists its own bounded state only. Parent Eksekusi remains at PROMPT 5/10; its next owner message is PROMPT 6/10. Do not open/reset another Parent chat. Child chats must not concurrently modify or trigger these named paths/tasks.
+- **Objective:** close the currently blocked JE status-row contract-test successor by making repository contract-test changes trigger the existing read-only Flutter Source Validation workflow. Then issue a new task ID and fresh owner-authored trigger for one Debug build/QC/artifact attempt. Preserve all consumed task/issue history, leave LOGOS unchanged, and do not run Release.
+- **Consumed history / no-repeat rules:**
+  - Parent package BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 / Phase 2 remains PARTIAL / BLOCKED. Stage A is completed; task JE-DEBUG-APK-LATEST-003 failed its sole zero-repair attempt at Debug preflight step 3 (run 47701429020 / job 146246137307), with zero artifacts. Issue #54 is open but consumed. Do not edit/reopen/reuse #54, rerun its event/job, or repair task 003.
+  - JE-DEBUG-APK-LATEST-002 remains BLOCKED at 3/3 repair cycles; issue #53 is consumed. Task 001 / issue #52 is consumed history. Do not reopen, edit or reuse issues #52/#53.
+  - Child successor JE-DEBUG-STATUS-ROW-CONTRACT-TEST-001 has a one-file test-only commit 6be9fe91740f928c31bcfbe2e5fbe38e990222f2. Documentation Validation run 47776747807 / job 146485721618 succeeded (75/75 repository tests; 142 Markdown files). Flutter Source Validation was NOT TRIGGERED because its push.paths excludes tests/repository/**. The Debug Build push workflow correctly SKIPPED by design (run 47776747763); no APK/artifact exists from that run.
+  - The live status row and matching task packet now carry the required Markdown backticks and matching identity/state; the regression test exercises the real Debug workflow parsers. Do not weaken the parser or rewrite the consumed task/issue.
+- **Live preparation baseline (re-fetch before any write):**
+
+| Repository | main at preparation | Recursive tree | Count / completeness |
+|---|---|---|---|
+| Brain-Memory | 6afaf1ac11294a34dbe3f09e0b881ed9a6ee192d | 9f76fe2e5972612c8d15f2e92c10864b97d9fddf | 157 entries / 98 blobs; truncated=false |
+| JE X FYZ | 580959f4fea464b9ad98db80ce3e7f1dfb9d2191 | b490565b5f4f3bf024e5dcba772ef3fd198f5858 | 349 entries / 238 blobs; truncated=false |
+| LOGOS S10 | 6a5b3ccfb859beae54aa236e69b3435ffcc8285c | 1df84f39706c1af216c67e42268343c38ffe1bdc | 279 entries / 174 blobs; truncated=false |
+
+These are preflight references only. Re-fetch all live main heads and full recursive trees and require truncated=false. Re-fetch every exact target blob immediately before writing. Stop for a material conflict or any changed task/issue/source state; do not silently widen the package.
+
+### Stage A — resolve exact-SHA Source Validation availability
+
+**New Code Work Package:** JE-DEBUG-TEST-SOURCE-VALIDATION-TRIGGER-001
+
+- **Status:** READY_FOR_EXECUTION_COMMAND under this Parent package.
+- **Objective:** add tests/repository/** to the existing push.paths filter of the read-only Flutter Source Validation workflow and add a repository contract test for that path-filter behavior. This lets the already committed status-row contract regression be validated on the exact commit, and ensures future repository contract-test-only changes receive the required Source Validation event.
+- **Exact implementation WRITE_SCOPE — MODIFY only:**
+  1. .github/workflows/jexfyz-app-validation.yml — add the single tests/repository/** path to the existing push.branches: [main] paths list. Preserve its existing workflow self-path, App source/test paths, event type, branch restriction, action pins, toolchain, contents: read permissions and all validation steps. Do not add workflow_dispatch, pull-request, schedule or any additional event.
+  2. tests/repository/test_je_app_workflow_contract.py — add regression coverage that asserts tests/repository/** is present under the existing main push-path filter and that the validation workflow remains read-only and is not an App Build or Release trigger. Preserve every existing Debug parser, task-packet, owner, provenance, Gradle and artifact contract test.
+- **Exact base target blob references:**
+  - JE main 580959f4fea464b9ad98db80ce3e7f1dfb9d2191; tree b490565b5f4f3bf024e5dcba772ef3fd198f5858.
+  - .github/workflows/jexfyz-app-validation.yml blob 65581d785331a7fde67c8d66a109f5178959615f.
+  - tests/repository/test_je_app_workflow_contract.py blob 6a4fd5e0166e307136b1c845d210a44905ead2df.
+- **Why this should trigger validation:** the existing workflow already includes its own path .github/workflows/jexfyz-app-validation.yml in push.paths; modifying that workflow therefore triggers the read-only Source Validation workflow on the final push. Adding tests/repository/** closes the repeatable path-filter omission. The separate Documentation Validation workflow runs repository tests and Markdown checks; neither workflow is permitted to create an APK.
+- **Required acceptance on one identical final implementation SHA:**
+  1. Focused repository contract tests pass, including the new tests/repository/** path-filter assertion and the existing live status-row / packet consistency tests.
+  2. Documentation Validation reaches terminal SUCCESS; record run ID, successful job ID, commit SHA, repository test count and Markdown result.
+  3. Flutter Source Validation (.github/workflows/jexfyz-app-validation.yml) is actually triggered by the push and reaches terminal SUCCESS on the exact same commit SHA; record run ID, successful job ID, locked Pub, formatter, analyzer and Flutter test results.
+  4. Re-fetch main, full recursive tree (truncated=false), compare from the executor-resolved start SHA, prove the implementation diff contains exactly the two listed MODIFY paths, and read back both blobs.
+  5. Verify ordinary-push Debug Build remains SKIPPED and produces no artifact. This is expected; do not interpret it as a failure or trigger a build from Stage A.
+- **No changes / exclusions:** no Debug Build workflow change; no App source, Dart/Kotlin, Android Gradle configuration, Gradle wrapper/toolchain, dependency or lockfile change; no Release workflow, signing, permission, secret, credential or trigger change; no Firmware/BLE/P1/Wi-Fi/OTA/device/serial/GPIO/physical action.
+- **Stage A stop/recovery:** if either validation is failed, absent, non-terminal or on a different SHA, keep this package PARTIAL / BLOCKED. Do not issue a Build App task/trigger. Diagnose only from the actual run/job log. Any correction outside the two files requires a separately authorized successor; do not weaken gates.
+
+### Stage B — one fresh, run-only JE Debug Build, only after Stage A passes
+
+**New Child Build App task:** JE-DEBUG-APK-LATEST-004
+
+- Create the complete task packet only after Stage A is committed, both validations are terminal SUCCESS on the same exact SHA, the complete tree is fetched, and the new task packet/status row are read back and verified as mutually consistent.
+- Preserve task 003 as terminal BLOCKED and all issue history. Do not amend task 003, reopen #54, or reuse #52/#53.
+- Pin all task provenance from the actual Stage A result: final source SHA, recursive tree SHA, Documentation Validation run/job, Flutter Source Validation run/job, exact toolchain and current App identity. Never copy task 003's failed run as successful validation.
+- Set BUILD_APP_TASK status READY_FOR_BUILD_COMMAND and the matching packet Status to the same exact state. The current status row must contain exactly one backticked JE-DEBUG-APK-LATEST-004 task ID and the allowed state; the active checkpoint must contain exactly one matching task packet.
+- This is strictly run-only: WRITE_OBJECTIVE=NONE; WRITE_SCOPE=NONE; REPAIR_BASE_SHA=<exact Stage A SHA>; MAX_REPAIR_CYCLES=0; REPAIR_RETRY_ENABLED=NO; REPAIR_CYCLES_USED=0/0; REPAIR_COMMIT_MARKER=NONE; failing-step record NONE. A failure is terminal for this task; no retry, metadata-only re-run or repair.
+- Initial trigger: inspect all OPEN JE issues and their exact body/task IDs immediately before action. Issues #52/#53/#54 are historical consumed events even though they remain OPEN. If and only if no unconsumed owner-authored issue exists for task 004, create one fresh owner-authored issue using the exact current Debug workflow schema:
+  - Title: JE X FYZ — EKSEKUSI BUILD APP DEBUG TRIGGER
+  - Body:
+    ~~~text
+    JEXFYZ_APP_DEBUG_BUILD_V1
+    TASK_ID=JE-DEBUG-APK-LATEST-004
+    EXPECTED_SOURCE_SHA=<exact final Stage A SHA>
+    ~~~
+  - Verify owner TenzoNkz, exact title/body/task/SHA, resulting issue number and that a single workflow run consumes this trigger. Do not create a second issue or repeat the issue event.
+- Build/QC acceptance requires terminal SUCCESS for every task preflight, exact source/tree and Source Validation API provenance, Gradle 9.3.1 runtime provisioning, Java 17, Flutter 3.47.2, locked Pub, formatter, analyzer, all Flutter tests, Android Debug APK, package ID com.horizontalzzz.jexfyz, Flutter package version 1.0.0+3, Android version name Telegram @horizontalzzz, debuggable manifest, Android Debug certificate identity, one non-empty APK artifact named jexfyz-debug-apk, and exact downloaded artifact count/size/SHA-256/byte-for-byte round trip. Record actual run/job/step logs and APK digest. Do not infer skipped gates as success.
+- Expected output path: app/build/app/outputs/flutter-apk/app-debug.apk.
+- Build App stop/recovery: any task preflight or build/QC/artifact gate failure leaves task BLOCKED with zero repair cycles. Do not rerun the issue, re-dispatch, edit the task row as a retry, or create another trigger under this package. A new attempt needs a new owner-approved successor package/task.
+- Stage B does not authorize Release, APK signing with production credentials, jexfyz-latest updates, Play Store/Firebase upload, AAB, or any publication.
+
+### LOGOS S10 — explicit preservation
+
+- LOGOS remains READ ONLY. Keep LOGOS-APP-DEBUG-BUILD-004 COMPLETED and artifact 15860161922 unchanged. Do not rebuild, create a LOGOS task/issue, modify its source/workflow, or create/publish a LOGOS Release.
+- Firmware, ESP32-S3, electrical, thermal, hydraulic, condensation and physical/bench validation remain WAITING_OWNER / BLOCKED. No firmware compile/flash, BLE/P1, Wi-Fi/OTA, USB/serial/GPIO/device access, energizing loads, or hardware operation is included.
+
+### Exact repository/path/operation allowlists
+
+**Brain-Memory Parent — MODIFY only:**
+- brain/operations/PARENT_EXECUTION_PACKAGE.md — append this successor package's actual execution closeout; preserve Amendment 1 as consumed historical evidence.
+- brain/operations/CHAT_TRANSFER.md — Parent Eksekusi may modify only ACTIVE_CHECKPOINT_START/END; Parent Diskusi may modify only PARENT_DISKUSI_STATE_START/END. Preserve the other role's region and independent counter.
+- brain/operations/00_WORK_STATUS.md — current interaction projection and append-only dated closeout; preserve prior history.
+- brain/registries/projects/JE_X_FYZ.md — update current exact JE result and handoff only after verified evidence.
+- brain/registries/projects/ADOPTION_MATRIX.md — update JE Parent package outcome only after verified evidence; preserve LOGOS row and immutable prior outcomes.
+
+**JE X FYZ — MODIFY only:**
+- .github/workflows/jexfyz-app-validation.yml — Stage A only.
+- tests/repository/test_je_app_workflow_contract.py — Stage A only.
+- brain/operations/CHAT_TRANSFER.md — Stage A Code Work Package and, only after Stage A acceptance, Stage B Build App packet/current task slot; preserve task 001/002/003 and all historical packets byte-for-byte.
+- brain/operations/00_WORK_STATUS.md — current slots/status projection only; preserve dated history and exact state/packet consistency.
+- docs/validation/APP_BUILD_NOTES.md — append/update the current repository-test Source Validation path-trigger note after Stage A passes.
+- brain/registries/problems/records/JE-PROBLEM-DEBUG-BUILD-STATUS-ROW-001.md — append a verified follow-up only after the parser/status-row regression is source-validated and the fresh Debug run reaches the relevant gate; do not delete earlier failure evidence.
+- evidence/app/APP_BUILD_REPORT.md — append-only actual task-004 trigger/run/job/step/QC/artifact results, including failures and skipped gates. No result may be written before it occurs.
+
+**No other repository/path/operation is authorized.** All unspecified files, folders, issues, workflow definitions, releases and external systems are excluded.
+
+### Dependencies, invariants and final exit
+
+- Re-fetch all live heads, complete recursive trees, target blob SHAs, task packets/status rows, active issues, workflow runs/jobs and artifact lists before acting. Serialize writes per repository. Read back every modified file and inspect the complete diff.
+- Preserve action pins, branch main, contents: read, Flutter 3.47.2, Java 17, Gradle 9.3.1, existing parser strictness, exact task packet extraction, Source Validation API verification, Android identity/debug certificate checks and artifact integrity. No privilege escalation or workflow self-write.
+- No new dependencies or lockfile edits. No App feature changes. No change to .github/workflows/jexfyz-app-debug-build.yml or .github/workflows/jexfyz-app-build-trigger.yml.
+- Never run Stage B until both Stage A validations succeed on the same SHA and the active task packet/status row are exactly consistent.
+- Do not start a Release. The former conditional 2026-12-06 Release authorization did not mature because task 003 failed; it is not carried into this fresh successor task. A later Release requires a separate explicit owner instruction bound to a successful new APK/artifact.
+- Package closeout is componentized: Stage A code/CI; Stage B Debug build/QC/artifact; LOGOS preserved as previously verified; each Firmware/hardware/physical item remains blocked or waiting on concrete owner evidence. Do not claim blanket JE/LOGOS completion if any gate fails, is skipped, expires or remains unverified.
