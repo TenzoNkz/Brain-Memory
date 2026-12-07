@@ -266,11 +266,11 @@ These are preflight references only. Re-fetch all live main heads and full recur
 
 ---
 
-## BRAIN-JE-FULL-APP-REBUILD-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-07
+## BRAIN-JE-FULL-APP-REBUILD-001 — SUPERSEDED_BY DEC-BRAIN-024 / JE CHILD THREE-LANE ROUTE — 2026-12-07
 
 ### Authority, objective and routing
 
-- **Status:** READY_FOR_PARENT_EKSEKUSI. This is the sole active Parent execution package for JE X FYZ App recovery. It supersedes, but does not erase, the narrower unconsumed BRAIN-JE-DEBUG-RECOVERY-001. The consumed BRAIN-JE-LOGOS-CLEAR-001 Amendment 1 remains immutable history.
+- **Status:** SUPERSEDED — owner decision DEC-BRAIN-024 restores JE X FYZ App work to the three Child conversations (Diskusi!, Eksekusi Code Full!, Eksekusi Build App!). Parent Eksekusi must not consume this package or implement/trigger the JE App rebuild. Preserve all preparation findings and the narrow predecessor history; no Parent source/build/Release operation is authorized by this superseded package.
 - **Owner instruction / objective:** The owner explicitly directed: “Bangun ulang semua JE X FYZ App Perbaiki sampai bersih! ... FULL FOKUS JE X FYZ dulu!” Interpret this as a comprehensive forensic audit, evidence-led full App engineering cleanup/refactor, complete source/test/workflow validation and one non-publishing Debug APK build/QC. Do not interpret it as permission to wipe the repository, delete history, replace the product, or rewrite healthy code without evidence.
 - **Sole executor:** the existing Parent Eksekusi! conversation. The next owner message there is PROMPT 6/10 (last independently persisted counter PROMPT 5/10). Do not create another Parent or Child executor conversation and do not execute in parallel. Parent Diskusi only prepared this package and persists its own discussion state.
 - **Project focus:** JE X FYZ App only. LOGOS S10 remains untouched/read-only. JE Firmware/hardware/physical tasks are explicitly outside this App rebuild.
@@ -433,3 +433,14 @@ After Phase 1 and Phase 2 are complete:
 - Final status is componentized: source audit/fixes, exact-SHA docs+Flutter validation, Debug APK/QC/artifact, visual/native Android, BLE/App authentication, OTA/backend/Firmware and physical cooler acceptance. Use PASS, BLOCKED, WAITING_OWNER, NOT RUN and NOT VERIFIED truthfully. Only close the App code rebuild when all authorized source-level criteria pass; do not claim full JE system security or physical acceptance.
 - Existing Parent Eksekusi conversation is the sole consumer. Its next owner message is PROMPT 6/10; it must re-fetch all live heads/trees/task/issues/workflows, mark the narrow recovery package superseded in actual execution state, then consume this package. Do not ask owner for Git SHAs, do not run any phase from Parent Diskusi.
 
+
+---
+
+## DEC-BRAIN-024 JE route update — 2026-12-07
+
+- The owner's latest instruction supersedes this Parent Eksekusi-routed full-App package for future JE X FYZ App work.
+- The canonical route is now JE Diskusi! → JE Eksekusi Code Full! → JE Eksekusi Build App!, each in its existing dedicated conversation.
+- The new active Child Code Full package is JE-APP-FULL-REBUILD-001 in TenzoNkz/JEXFYZ-App/brain/operations/CHAT_TRANSFER.md. It includes full App source/test audit, Source Validation path coverage and task/SHA/Source Validation guards for the existing signed Build App workflow.
+- The linked Child Build App task JE-APP-REPAIR-TO-RELEASE-001 will be created only after exact-SHA Code Full validation closes successfully. Build App then repairs observed App code/build errors inside its repair envelope and repeats with fresh exact-SHA validation and fresh owner issue events until the existing jexfyz-latest GitHub Release is verified or a genuine blocker remains.
+- This is JE-only. LOGOS remains unchanged/read-only. Parent Eksekusi's PROMPT 5/10 checkpoint and counter are not transferred or incremented; no work should be dispatched to that chat for JE.
+- Existing JE tasks 001/002/003, issues #52/#53/#54, failed runs and zero-artifact results remain immutable consumed history. No retry, duplicate issue, Debug build, signing or Release was run by Parent Diskusi.
