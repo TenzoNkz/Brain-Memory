@@ -108,3 +108,4 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 | [tests/repository/README.md](../../tests/repository/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [tests/repository/test_check_repository_inventory.py](../../tests/repository/test_check_repository_inventory.py) | Tracked repository file; authoritative content remains at this canonical path. | TRACKED |
 | [tests/repository/test_check_repository_layout.py](../../tests/repository/test_check_repository_layout.py) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
+| [tests/repository/test_master_prompt_contract.py](../../tests/repository/test_master_prompt_contract.py) | Deterministic regression coverage for the canonical Parent Master Prompt standard and role starters. | TRACKED |

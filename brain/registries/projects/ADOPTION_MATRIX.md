@@ -432,3 +432,15 @@ This is a project-local delivery status update, not a new global policy adoption
 | Logos FrostLink X | TenzoNkz/Logos-S10-App main ea1e7b45971700d70d0c72f88f446a793134c0ef; 282 entries; complete | TenzoNkz/Logos-FrostLink-X-NewRepo main | Public owner-administered repo; one README.md; recursive tree complete | REGISTERED SUCCESSOR TARGET — Brain policy adoption, scaffold, migration inventory and Kotlin/Compose implementation NOT STARTED |
 
 The legacy repositories remain authoritative for deployed product behavior, existing releases, firmware/hardware facts and historical evidence until migration acceptance. The new repositories are not yet cut over. DEC-BRAIN-025 is a project-specific Kotlin/Compose exception; it does not change the global Flutter default. Kotlin/Compose applies to Android Apps only; embedded ESP32 firmware remains a separately governed C/C++ workstream.
+
+## DEC-BRAIN-027 — Parent Master Prompt enforcement — 2026-12-11
+
+| Body | Repository / branch | Current adoption evidence | DEC-BRAIN-027 disposition |
+|---|---|---|---|
+| Brain-Memory Parent | TenzoNkz/Brain-Memory / main | Parent standard, entry-point references and both Parent role starters are source-inspected; contract tests, layout enforcement and tracked inventory are in this bounded execution package. Exact-SHA validation is pending execution closeout. | IN PROGRESS — adoption is not marked complete before exact-SHA tests, CI and read-back succeed. |
+| Legacy JE X FYZ | TenzoNkz/JEXFYZ-App / main | No local DEC-BRAIN-027 standard/starter adoption was inspected or committed in this task. | PENDING / NOT VERIFIED |
+| Legacy LOGOS S10 | TenzoNkz/Logos-S10-App / main | No local DEC-BRAIN-027 standard/starter adoption was inspected or committed in this task. | PENDING / NOT VERIFIED |
+| JE Cooler X successor | TenzoNkz/JE-Cooler-X-NewRepo / main | Successor repository has not adopted the local DEC-BRAIN-027 standard/starter contract in this task. | PENDING / NOT VERIFIED |
+| Logos FrostLink X successor | TenzoNkz/Logos-FrostLink-X-NewRepo / main | Successor repository has not adopted the local DEC-BRAIN-027 standard/starter contract in this task. | PENDING / NOT VERIFIED |
+
+The Parent result is limited to Brain-Memory. Parent policy adoption does not propagate a committed implementation into a Child repository; each Child requires its own live inspection, bounded authorization, local commit and read-back evidence. This task does not modify Child repositories or claim automatic synchronization.
