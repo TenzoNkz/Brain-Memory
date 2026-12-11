@@ -6,7 +6,7 @@
 - The new package automatically decouples legacy-history archival from Android source validation/Debug build. The app can be validated and a non-publishing Debug APK built without waiting for archive import. Build workflow is guarded by an exact-SHA successful Source Validation, docs/repository checks and READY BUILD_APP_TASK; it creates no Release.
 - Git history is the only remaining owner-decision dependency: GitHub documents that different SHA-1/SHA-256 repositories cannot fetch/push and their object formats cannot be changed in place. The package offers two non-equivalent choices: preserve exact original SHA-1 objects in an immutable bundle (not native subtree ancestry), or convert to a native SHA-256 subtree while preserving graph topology but regenerating IDs/signature validity and publishing an ID map. Neither import is authorized until the owner selects one.
 - No Child implementation, workflow, build, artifact, issue or history import has been executed by Diskusi. The consumed package BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 remains PARTIAL / BLOCKED and immutable.
-- New Parent package is READY_FOR_PARENT_EKSEKUSI; all five live recursive trees were re-fetched and complete. Exact final Parent package/status/checkpoint commits are recorded after read-back.
+- New Parent package is READY_FOR_PARENT_EKSEKUSI; all five live recursive trees were re-fetched and complete. Package commit `f4fff76771e8dbbf3ea3e2c77a492303d268ebfd`, Parent checkpoint commit `cb7485f455c4385f975349e383e72f0d4dc8cd29` before this status persistence; all Parent records were read back exactly.
 - Parent Diskusi counter is PROMPT 2/10 — NORMAL. Parent Eksekusi counter is independent; new execution chat starts at 1/10.
 
 ---
