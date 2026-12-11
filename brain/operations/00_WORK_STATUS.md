@@ -298,3 +298,14 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Status: IN_PROGRESS. Parent Eksekusi new-conversation counter PROMPT 1/10; Parent Diskusi remains PROMPT 5/10 independently.
 - Package exact-scope implementation is underway. Current source/test commit has not yet been validated; the baseline Actions success is not execution acceptance.
 - No Child repository or protected product, Firmware, build, Release or physical operation was touched.
+
+
+## Parent Eksekusi — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — validation diagnosis — 2026-12-11
+
+- Implementation SHA `35d4f9b5e0ef16b408870958a5cef11716956215`; run 48795137009 / job 150018178234 reached terminal FAILURE.
+- Repository tests: 12/12 PASS, including all five new Master Prompt contract tests and the layout path regression test.
+- Layout checker: PASS — 102 tracked paths.
+- Inventory checker: FAIL — three pre-existing tracked paths lacked inventory rows: `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/registries/projects/JE_COOLER_X.md`, `brain/registries/projects/LOGOS_FROSTLINK_X.md`.
+- Root cause is stale tracked-file inventory, not source/test regression. The test file's row was already included.
+- Repair remains inside the exact package allowlist: update only `brain/maps/REPOSITORY_UPGRADE_PLAN.md`, preserve the tests, then rerun all required checks on a fresh exact SHA.
+- Task status remains IN_PROGRESS; Parent Eksekusi PROMPT 1/10; Parent Diskusi PROMPT 5/10 unchanged.

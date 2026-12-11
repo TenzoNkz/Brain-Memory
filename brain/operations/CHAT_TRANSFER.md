@@ -18,7 +18,7 @@
 | Preflight | Target blob SHAs matched the live package; current Issues list empty; Actions artifacts list empty; Documentation Validation workflow active |
 | Baseline CI | Run 48792840476 / job 150010139265 SUCCESS on baseline 1c42884912a2121a75549f6e30eb177533ac834e; not final-SHA evidence |
 | Branch administration | Branch API metadata says `protected=false`; protection detail endpoint returned 403; no administrative setting changed |
-| Current phase | Implement contract test, layout contract, inventory workflow and matrix reconciliation; then run all package checks and verify exact-SHA CI/read-back |
+| Current phase | Repair the three missing tracked-file inventory rows identified by run 48795137009; rerun full repository tests, layout, inventory and exact-SHA Actions; then read back all package paths |
 | Exclusions | No Child writes, App build/APK, Release/signing, issue creation, Firmware compile/flash/OTA, device/serial/GPIO, electrical/load or physical operations |
 
 ### Exact write set consumed
@@ -32,7 +32,7 @@
 
 - Full canonical Master Prompt Standard, both Parent starters, AGENTS, manifest, policies, status, active checkpoint, exact package, memory/project indexes and architecture standard were read from live main.
 - Recursive tree is complete. The active package's READY status and live path/operation allowlist were re-read immediately before this change.
-- Source/test implementation is now in progress; tests and final Actions verification have not yet run on an execution SHA.
+- First exact-SHA validation (run 48795137009 / job 150018178234 on 35d4f9b5e0ef16b408870958a5cef11716956215) passed 12/12 repository tests and layout enforcement, then failed at inventory: three already-tracked paths were absent from the inventory. Root cause and repair are inside the inventory allowlist. Reconcile the rows, then rerun full validation on the new exact SHA.
 
 ---
 
