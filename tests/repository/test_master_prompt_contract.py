@@ -1,0 +1,103 @@
+"""Regression tests for the Parent Master Prompt governance contract."""
+from pathlib import Path
+import unittest
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def read_repo_file(relative_path: str) -> str:
+    path = ROOT / relative_path
+    if not path.is_file():
+        raise AssertionError(f"Required repository file is missing: {relative_path}")
+    return path.read_text(encoding="utf-8")
+
+
+def parent_starter_sections(text: str) -> tuple[str, str]:
+    diskusi_marker = "## 1. Parent Diskusi!"
+    eksekusi_marker = "## 2. Parent Eksekusi!"
+    if diskusi_marker not in text or eksekusi_marker not in text:
+        raise AssertionError("Both canonical Parent starter sections must exist")
+    diskusi = text.split(diskusi_marker, 1)[1].split(eksekusi_marker, 1)[0]
+    eksekusi = text.split(eksekusi_marker, 1)[1]
+    return diskusi, eksekusi
+
+
+class MasterPromptContractTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.standard = read_repo_file("brain/operations/MASTER_PROMPT_STANDARD.md")
+        cls.standard_lower = cls.standard.casefold()
+        cls.starters = read_repo_file("brain/operations/CHAT_TRANSFER_PROMPTS.md")
+        cls.diskusi, cls.eksekusi = parent_starter_sections(cls.starters)
+
+    def test_canonical_standard_defines_the_required_compilation_contract(self):
+        self.assertTrue((ROOT / "brain/operations/MASTER_PROMPT_STANDARD.md").is_file())
+        required_concepts = (
+            ("ordinary-language input", ("ordinary language", "automatically normalize")),
+            ("role-aware compilation", ("role-aware master prompt",)),
+            ("owner intent preservation", ("authoritative intent", "preserve")),
+            ("no implied authorization", ("not a new authorization",)),
+            ("exact scope", ("exact target paths", "permitted operations")),
+            ("autonomous recovery", ("autonomous recovery", "exact-sha")),
+            ("acceptance and evidence", ("acceptance and evidence",)),
+            ("durable GitHub memory", ("github memory", "read-back verified")),
+            ("safety and permission boundaries", ("safety", "permissions")),
+        )
+        for label, terms in required_concepts:
+            with self.subTest(concept=label):
+                for term in terms:
+                    self.assertIn(term, self.standard_lower)
+
+    def test_required_parent_entry_points_reference_the_canonical_standard(self):
+        entry_points = (
+            "AGENTS.md",
+            "brain/maps/REPOSITORY_LOAD_MANIFEST.md",
+            "brain/policy/MASTER_POLICY.md",
+            "brain/policy/OPERATING_MODEL.md",
+        )
+        for relative_path in entry_points:
+            with self.subTest(path=relative_path):
+                self.assertIn("MASTER_PROMPT_STANDARD.md", read_repo_file(relative_path))
+
+    def test_both_parent_starters_compile_ordinary_requests_internally(self):
+        # The standard defines no-prefix ordinary input; each role starter must
+        # compile ordinary owner messages internally and point to that standard.
+        self.assertIn("special prefix", self.standard_lower)
+        for role, block in (("Diskusi", self.diskusi), ("Eksekusi", self.eksekusi)):
+            with self.subTest(role=role):
+                lower = block.casefold()
+                self.assertIn("ordinary", lower)
+                self.assertIn("internally compile", lower)
+                self.assertIn("brain/operations/master_prompt_standard.md", lower)
+                self.assertIn("preserve", lower)
+
+    def test_parent_starters_keep_distinct_parent_role_boundaries(self):
+        diskusi = self.diskusi.casefold()
+        eksekusi = self.eksekusi.casefold()
+        self.assertIn("parent diskusi", diskusi)
+        self.assertIn("do not implement child code", diskusi)
+        self.assertIn("prepare a ready package", diskusi)
+        self.assertIn("parent eksekusi", eksekusi)
+        self.assertIn("exact repository/path/operation allowlist", eksekusi)
+        self.assertIn("exactly the current live ready parent package", eksekusi)
+        self.assertIn("historic dec-brain-023", eksekusi)
+        self.assertIn("not current authority", eksekusi)
+        for child_lane in ("eksekusi code full!", "eksekusi build app!"):
+            with self.subTest(child_lane=child_lane):
+                self.assertNotIn(child_lane, diskusi)
+                self.assertNotIn(child_lane, eksekusi)
+
+    def test_master_prompt_cannot_switch_lane_expand_scope_or_bypass_gates(self):
+        for phrase in (
+            "never silently switch",
+            "does not change it",
+            "scope expansion by implication",
+            "safety",
+            "permissions",
+        ):
+            with self.subTest(invariant=phrase):
+                self.assertIn(phrase, self.standard_lower)
+
+
+if __name__ == "__main__":
+    unittest.main()

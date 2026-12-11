@@ -2,7 +2,45 @@
 
 # Brain-Memory Active Checkpoint
 
-## READY Parent execution package — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — 2026-12-11
+## BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — ACTIVE EXECUTION — PROMPT 1/10 — 2026-12-11
+
+| Field | Value |
+|---|---|
+| Status | IN_PROGRESS — exactly one current READY Parent package consumed; no scope expansion |
+| Repository / branch | TenzoNkz/Brain-Memory / main |
+| Execution conversation | Parent Eksekusi! — new conversation; current owner-message counter PROMPT 1/10 — NORMAL |
+| Prior Parent Eksekusi history | Separate earlier conversation's last read-back checkpoint was PROMPT 5/10; its current counter was UNVERIFIED. This new conversation starts at 1/10 and does not inherit that counter. |
+| Parent Diskusi | PROMPT 5/10 — NORMAL; bounded save-state markers remain protected and byte-for-byte unchanged |
+| Package | BRAIN-MASTER-PROMPT-ENFORCEMENT-001; exact package definition remains in PARENT_EXECUTION_PACKAGE.md |
+| Live baseline | `1c42884912a2121a75549f6e30eb177533ac834e`; tree `d23b574bef9fdf2e82befa18c944b484d3d6822d`; 160 recursive entries; `truncated=false` |
+| READY package authority | Current status narrative and this active checkpoint both named this exact package before consumption; no competing current READY/IN_PROGRESS Parent task was found |
+| Scope | Brain-Memory only; exact ADD/MODIFY paths from the live package; all other paths READ ONLY |
+| Preflight | Target blob SHAs matched the live package; current Issues list empty; Actions artifacts list empty; Documentation Validation workflow active |
+| Baseline CI | Run 48792840476 / job 150010139265 SUCCESS on baseline 1c42884912a2121a75549f6e30eb177533ac834e; not final-SHA evidence |
+| Branch administration | Branch API metadata says `protected=false`; protection detail endpoint returned 403; no administrative setting changed |
+| Current phase | Implement contract test, layout contract, inventory workflow and matrix reconciliation; then run all package checks and verify exact-SHA CI/read-back |
+| Exclusions | No Child writes, App build/APK, Release/signing, issue creation, Firmware compile/flash/OTA, device/serial/GPIO, electrical/load or physical operations |
+
+### Exact write set consumed
+
+- MODIFY: `.github/workflows/documentation-validation.yml`, `scripts/check_repository_layout.py`, `tests/repository/test_check_repository_layout.py`, `brain/maps/REPOSITORY_UPGRADE_PLAN.md`, `brain/registries/projects/ADOPTION_MATRIX.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, active checkpoint region of `brain/operations/CHAT_TRANSFER.md`, and current projection/closeout in `brain/operations/00_WORK_STATUS.md`.
+- ADD: `tests/repository/test_master_prompt_contract.py`.
+- Parent Diskusi region preservation check: required byte-for-byte; no edits allowed.
+- No other repo/path/operation is in scope.
+
+### Initial execution evidence
+
+- Full canonical Master Prompt Standard, both Parent starters, AGENTS, manifest, policies, status, active checkpoint, exact package, memory/project indexes and architecture standard were read from live main.
+- Recursive tree is complete. The active package's READY status and live path/operation allowlist were re-read immediately before this change.
+- Source/test implementation is now in progress; tests and final Actions verification have not yet run on an execution SHA.
+
+---
+
+### Prior READY handoff snapshot
+
+# Brain-Memory Active Checkpoint
+
+## READY Parent execution package — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — preparation snapshot before consumption (2026-12-11)
 
 | Field | Value |
 |---|---|
@@ -56,6 +94,7 @@
 | Registered bodies | Brain-Memory, JE X FYZ and LOGOS S10. Separate JE firmware artifact repository is not registered in the Parent adoption matrix and was not changed. |
 
 Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 closes the current bounded request and emits the final handoff. A fresh conversation starts at 1/10. The counter is a workflow convention, not a client-enforced performance guarantee.
+
 
 
 <!-- PARENT_DISKUSI_STATE_START -->

@@ -1,3 +1,11 @@
+## Parent Eksekusi — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — IN_PROGRESS — PROMPT 1/10 — 2026-12-11
+
+- Current live READY package is consumed in this new Parent Eksekusi conversation. Live base `1c42884912a2121a75549f6e30eb177533ac834e`; recursive tree `d23b574bef9fdf2e82befa18c944b484d3d6822d` (160 entries; `truncated=false`).
+- Counter: PROMPT 1/10 — NORMAL. The earlier, separate Parent Eksekusi checkpoint at PROMPT 5/10 is historical and is not carried into this new conversation. Parent Diskusi independently remains PROMPT 5/10.
+- Exact scope: Brain-Memory only; exact package ADD/MODIFY paths. No Child, App/Firmware, build, artifact, signing, Release, issue, device or physical operation.
+- Preflight: Issues empty; Actions artifacts empty; Documentation Validation workflow active. Baseline run 48792840476 / job 150010139265 succeeded on `1c42884912a2121a75549f6e30eb177533ac834e` only; final-SHA validation pending. Branch endpoint says `protected=false`; protection details unavailable (403).
+- Current phase: deterministic contract test, layout/inventory enforcement and adoption reconciliation, followed by package validation and exact-SHA closeout.
+
 # Brain-Memory — Current Work Status
 
 
@@ -16,11 +24,11 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 
 | Field | Value |
 |---|---|
-| Session status | PARENT_DISKUSI / OWNER SUCCESSOR DIRECTION RECORDED — DEC-BRAIN-025. Two new Kotlin/Compose Android successor repositories are registered; migration and implementation have NOT STARTED. |
-| Parent Diskusi prompt counter | PROMPT 2/10 — NORMAL (starter PROMPT 1 plus one subsequent owner message; owner messages only). |
-| Parent Eksekusi prompt counter | Last read-back-verified checkpoint PROMPT 5/10; current counter in its separate conversation UNVERIFIED. Independent; not advanced or inferred. |
-| Current workspace | PARENT DISKUSI — migration direction, successor profiles, and legacy preservation planning. |
-| Active Parent package | NONE READY. BRAIN-JE-LOGOS-CLEAR-001 remains consumed PARTIAL / BLOCKED; BRAIN-JE-FULL-APP-REBUILD-001 remains superseded. No new Parent execution package has been prepared or dispatched. |
+| Session status | PARENT_EKSEKUSI / BRAIN-MASTER-PROMPT-ENFORCEMENT-001 IN_PROGRESS — Brain-Memory only; no Child implementation/build scope. |
+| Parent Diskusi prompt counter | PROMPT 5/10 — NORMAL (independent bounded Diskusi region; preserved byte-for-byte). |
+| Parent Eksekusi prompt counter | PROMPT 1/10 — NORMAL (new conversation; no carry-over from prior Eksekusi chat). |
+| Current workspace | PARENT EKSEKUSI — BRAIN-MASTER-PROMPT-ENFORCEMENT-001; Brain-Memory exact allowlist. |
+| Active Parent package | BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — IN_PROGRESS; historic DEC-BRAIN-023 work remains consumed and is not current authority. |
 | Parent main before this status write | `96d5cfe0298076780a2539cce3adccc9b1bc132e`; tree `db60338dcd45ca8c1113ff56bb802bd1d4cae29b`; 159 entries; `truncated=false`. |
 | Legacy JE source | TenzoNkz/JEXFYZ-App main `e0483cfb78fef252fff6e49b315c76a95b7174eb`; tree `7ff9426a41378af8c56db52f0f8eac52032f689e`; 368 entries; complete. Existing Flutter App, BLE/GATT/P1, ESP32-C3 V7.3, current release and security/firmware contracts remain legacy authority. |
 | JE successor | TenzoNkz/JE-Cooler-X-NewRepo — public, owner-administered, one README.md only. Owner-selected Android platform: Kotlin + Jetpack Compose. |
@@ -283,3 +291,10 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Parent Diskusi checkpoint is PROMPT 4/10; Parent Eksekusi remains a separate counter (last read-back checkpoint PROMPT 5/10, current count unverified).
 - No child starter, policy or workflow was changed; no code, build, APK, release, firmware, hardware or physical action occurred. Legacy Child adoption and actual starter integration remain NOT STARTED. No automatic cross-repo sync is claimed.
 - Next: integrate the standard into complete successor role starters/handoff templates, then separately inspect legacy JE/LOGOS chat starters and adopt through bounded changes.
+
+## Parent Eksekusi — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — execution log — 2026-12-11
+
+- Current live baseline `1c42884912a2121a75549f6e30eb177533ac834e`, complete recursive tree 160 entries, `truncated=false`.
+- Status: IN_PROGRESS. Parent Eksekusi new-conversation counter PROMPT 1/10; Parent Diskusi remains PROMPT 5/10 independently.
+- Package exact-scope implementation is underway. Current source/test commit has not yet been validated; the baseline Actions success is not execution acceptance.
+- No Child repository or protected product, Firmware, build, Release or physical operation was touched.

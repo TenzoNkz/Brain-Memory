@@ -23,3 +23,5 @@ jobs:
         run: PYTHONPATH=scripts python3 -m unittest discover -s tests/repository -p 'test_*.py' -v
       - name: Enforce root and shared paths
         run: python3 scripts/check_repository_layout.py
+      - name: Enforce tracked-file inventory
+        run: python3 scripts/check_repository_inventory.py
