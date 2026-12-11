@@ -111,19 +111,19 @@ Transfer rule: prompt 9 prepares the complete ready-to-paste handoff; prompt 10 
 
 | Field | Current value |
 |---|---|
-| Discussion ID | BRAIN-MASTER-PROMPT-UPGRADE-001 — Brain-Memory policy, Master Prompt, memory navigation and execution-readiness refresh; verified by Parent Eksekusi. |
-| Conversation | Parent Diskusi! — PROMPT 6/10 — NORMAL. Starter=1; owner messages: PROMPT 2 (Kotlin/Compose successors), PROMPT 3 (three-lane autonomy/GitHub memory), PROMPT 4 (automatic Master Prompt), PROMPT 5 (Brain-Memory upgrade request), PROMPT 6 (verify completion). Parent Eksekusi remains independent; the new execution chat's checkpoint is PROMPT 1/10 and task completed. |
-| Session status | BRAIN-MEMORY PARENT PACKAGE COMPLETED / VERIFIED / CHILD ADOPTION AND PRODUCT MIGRATIONS STILL PENDING. |
-| Parent main before this persistence | c0cbfae838d75bfc978a1af814a06060d147b0af; tree 8ac7e37bd4ce1a76588da2f77114de3ed2840019; 161 entries; truncated=false. |
-| Completed Parent task | `BRAIN-MASTER-PROMPT-ENFORCEMENT-001` — active execution checkpoint/status `COMPLETED / VERIFIED`; 12/12 tests, layout and inventory passed; exact-SHA Documentation Validation SUCCESS. |
-| Exact implementation SHA | `2ec8fcf564b27aec442c738ec3c5e61cf323da1c`; run `48795369136` / job `150018982038` SUCCESS; layout 102 tracked paths; inventory 102 files. |
-| Latest main verification | `b5aa9cf2408fe07f9c8557e818c8761a66bf2b2b`; recursive tree `312d411788fa3a45f781f11a61dfcdc9d4b9ce0b`; 161 entries; `truncated=false`. Latest-main Documentation Validation run `48795823957` / job `150020585260` SUCCESS. |
-| Post-validation drift | Compare from implementation SHA to latest main showed only four metadata paths changed: `00_WORK_STATUS.md`, `CHAT_TRANSFER.md`, `PARENT_EXECUTION_PACKAGE.md`, `ADOPTION_MATRIX.md`. No code/test/workflow source changed after implementation validation. |
-| Final Parent state note | `brain/operations/00_WORK_STATUS.md` Parent Diskusi verification record committed at `c0cbfae838d75bfc978a1af814a06060d147b0af`, read-back verified. |
-| Parent adoption result | Brain-Memory Parent DEC-BRAIN-027 integration ADOPTED. Both Parent starters load the Master Prompt Standard; policy/load/navigation and CI contract guard are in place. |
-| Still pending | Legacy JEXFYZ-App, legacy Logos-S10-App, JE Cooler X successor, Logos FrostLink X successor remain PENDING / NOT VERIFIED for local DEC-BRAIN-026/027 policy/starter adoption. Kotlin + Jetpack Compose migration and legacy history import are NOT STARTED. Six child role starters have not yet been built/adopted. |
-| Scope exclusions respected | No Child repository changes, App build/APK, signing, Release, issue, firmware compile/flash/OTA, device/serial/GPIO, electrical/load or physical test performed by this Brain package. |
-| Next action | A separate Parent Diskusi package is needed to inspect/adopt Master Prompt and autonomous three-lane contract in four JE/LOGOS repos and onboard successor repos. No rerun/reopen of BRAIN-MASTER-PROMPT-ENFORCEMENT-001 is needed. |
+| Discussion ID | BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — one coordinated Brain / JE / LOGOS package for four Child repositories. |
+| Conversation | Parent Diskusi! — PROMPT 7/10 — NORMAL. Owner request: execute all previously discussed remaining work together, not one repo/task at a time. |
+| Session status | UNIFIED CROSS-REPOSITORY PACKAGE READY_FOR_PARENT_EKSEKUSI. Legacy adoption, two successor initializations, history import, Kotlin/Compose migrations and exact-SHA validation are all in one package. |
+| Parent main baseline inspected | 6ebe61e32b7e52b055d367dcbbc10d903acf6d31; tree 849530d44efbc726bb0a6cfd8f69d30d9b46ad6f; 161 entries; truncated=false. |
+| Child baselines inspected | JEXFYZ-App e0483cfb78fef252fff6e49b315c76a95b7174eb / tree 7ff9426a41378af8c56db52f0f8eac52032f689e (368); Logos-S10-App ea1e7b45971700d70d0c72f88f446a793134c0ef / tree bd69b99e65ebfb00a9bc6b676dc8dc0fb9db5d04 (282); JE-Cooler-X-NewRepo 8e545ade3911b3edca4fd0d65b158ac8d87ceffd918177c984a300be0cb15d78 / tree 5ff1108ddd5204f6d583cf1352adf5bb545c33deeaab829f524c34243c981ee3 (1); Logos-FrostLink-X-NewRepo e44addffecd9a0ecfd255a29f5baa7de97862c67fa0682e4fe5b8e996ccb7e02 / tree d52e04a51e7b37ad5d4f372ef7ee09a20de8d103fcf258f2124e96e3f4c268b8 (1). All trees complete. |
+| Key governance conflict | Legacy JE local Master Policy/README still describes one owner-facing conversation. The newer Parent DEC-BRAIN-026 sets three independent Child lanes for both product families. Package explicitly reconciles the local policy while preserving valid JE product/release safeguards. |
+| LOGOS protected current work | LOGOS-FW-TFT28-TOUCH-001 remains READY and untouched. LOGOS App Build 004 remains COMPLETED; historical task/counter records preserved. LOGOS legacy simulator stays local-only. |
+| Successor current state | Both successor repositories contain only README.md. Neither has Kotlin/Compose scaffold or application source yet. |
+| Migration authorization | Owner-selected Kotlin + Jetpack Compose applies to JE Cooler X and Logos FrostLink X successor Android Apps only. Debug app IDs use .debug suffix for safe parallel install; production package/signing/upgrade remains a separate gate. |
+| Legacy preservation | Source repositories remain unchanged. Complete commit graph and LFS/tag integrity are to be imported under each successor archive prefix without snapshot/squash or history rewrite. |
+| Validation boundary | One combined parent package demands governance CI, exact-SHA Android source tests, automated non-publishing Debug APK artifacts, history proof and Parent adoption-matrix reconciliation. No Release, firmware flash, hardware or physical operation. |
+| Parent execution routing | New Parent Eksekusi conversation must consume BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 as one work order and initialize its new checkpoint. Old Brain upgrade package remains COMPLETED / VERIFIED. |
+| Next action | Owner transfers to the dedicated Parent Eksekusi! chat using the complete starter already in brain/operations/CHAT_TRANSFER_PROMPTS.md. No separate prompt per repository is required. |
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
