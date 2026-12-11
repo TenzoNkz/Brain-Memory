@@ -47,7 +47,7 @@ Parent Eksekusi loads each named repository exactly as a Child Code Full executo
 
 The latest explicit owner instruction may designate one Parent conversation as the single end-to-end executor for a bounded repository-family incident/takeover. When DEC-BRAIN-022 is active, the designated Parent conversation may coordinate and execute scoped work across Parent and registered Child repositories, including source/code implementation, source-quality CI, owner-gated App build/QC/artifact verification, and a separately owner-authorized Release. This supersedes ordinary role routing only for the named takeover and does not authorize unlisted paths or unrelated operations.
 
-For the current takeover, Parent Eksekusi is the designated single writer under DEC-BRAIN-023 and package BRAIN-JE-LOGOS-CLEAR-001. Parent Diskusi prepares and persists the handoff only; Parent Eksekusi executes the named code, Build App, QC and separately pre-authorized JE Release work. Child conversations must not concurrently modify or trigger these tasks.
+DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work and is not current authorization. Parent Eksekusi consumes only the live READY Parent package identified in current status/checkpoint; re-fetch its exact repository/path scope before writing.
 
 
 ## DEC-BRAIN-026 / DEC-BRAIN-027 load requirements
