@@ -2,12 +2,12 @@
 
 # Brain-Memory Active Checkpoint
 
-## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARENT EKSEKUSI CLOSEOUT — PARTIAL / BLOCKED — PROMPT 2/10 — 2026-12-12
+## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARENT EKSEKUSI CLOSEOUT / CHAT RECOVERY HANDOFF — PARTIAL / BLOCKED — PROMPT 3/10 — 2026-12-12
 
 | Field | Current verified state |
 |---|---|
 | Package | BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — one coordinated cross-repository work order, consumed once |
-| Parent Eksekusi | PROMPT 2/10 — NORMAL |
+| Parent Eksekusi | PROMPT 3/10 — NORMAL; owner requested Chat Stuck recovery handoff |
 | Parent Diskusi | PROMPT 7/10 — NORMAL; bounded Diskusi block preserved byte-for-byte |
 | Parent main before closeout | e7bc64f35608f047c008e002addf5381cf371a55; recursive tree 96564a7a18339b77a5a4f284fbb4ee6fc351caf2; 161 entries; truncated=false |
 | JEXFYZ legacy | 772de1c2ddbca7ad2941a2a16433ee9e5baef812; 369 entries; governance committed; 127/135 repository tests pass, eight stale assertions require an out-of-scope test-file amendment |
@@ -61,6 +61,18 @@
 - The live history-import request remains BLOCKED: legacy LOGOS Git is SHA-1 (40-character IDs) and successor Git is SHA-256 (64-character IDs); direct cross-format fetch fails with mismatched algorithms. No snapshot, squash, rewrite or legacy mutation is authorized. Build App task `LOGOS-FROSTLINK-ANDROID-DEBUG-001` remains BLOCKED pending verified import and successful exact-SHA validation; no Debug APK artifact exists and no artifact is claimed.
 - Disposition: NATIVE SCAFFOLD AND DOCUMENTATION VALIDATION VERIFIED; ANDROID SOURCE VALIDATION IN PROGRESS; HISTORY IMPORT BLOCKED; BUILD APP / APK NOT AUTHORIZED. The app remains an offline SIM-only simulator; no BLE, Wi-Fi, USB, serial, GPIO, sensors, actuators, Firmware, production Release, signing or physical acceptance is implemented or implied.
 
+
+
+
+### Chat Stuck recovery handoff — PROMPT 3/10 — 2026-12-12
+
+- Owner requested transfer because the current execution chat is stuck. The consumed package remains **PARTIAL / BLOCKED**; it is not READY and must not be replayed in a new executor chat.
+- Recommended next conversation: a genuinely new Parent **Diskusi!** chat using the canonical complete starter in `brain/operations/CHAT_TRANSFER_PROMPTS.md`; its own counter starts at PROMPT 1/10. Parent Eksekusi remains PROMPT 3/10 in this closing conversation. Do not borrow or overwrite the separate existing Parent Diskusi checkpoint at PROMPT 7/10.
+- The new Diskusi conversation should prepare a separate follow-on READY package, with explicit exact-path authorization for: (1) the eight stale repository assertions in JEXFYZ-App's `tests/repository/test_check_task_slots.py` and `tests/repository/test_je_app_workflow_contract.py`; (2) the LOGOS-S10 inventory row in `brain/maps/REPOSITORY_UPGRADE_PLAN.md`; and (3) resolution of the two out-of-allowlist JE successor files. No changes to these paths are authorized by the consumed package.
+- Both legacy-to-successor history imports still need an approved strategy that preserves complete commit ancestry and LFS/tags across SHA-1 legacy repositories and SHA-256 successor repositories. No snapshot, squash, reformat or source-history mutation is authorized.
+- LOGOS successor current SHA `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677`: Documentation Validation SUCCESS (run `48848147897` / job `150206053409`). Android Source Validation run `48848147869` / job `150206053383` remained IN_PROGRESS at emulator creation on the latest check; Compose instrumentation and terminal result are NOT VERIFIED. Do not claim an APK or build acceptance.
+- Keep LOGOS `LOGOS-FW-TFT28-TOUCH-001` READY and untouched; preserve Build App 004, historical tasks and artifact `15860161922`. Keep JE official-App identity authorization BLOCKED / NOT IMPLEMENTED and LOGOS successor offline SIM-only. No Firmware, OTA, BLE-device, hardware, Release, signing or physical operation.
+- No workflow, issue, artifact, or Build App trigger is to be repeated during this handoff. Diskusi must plan only; execution requires its own newly approved READY package.
 
 ### Parent persistence invariant
 
