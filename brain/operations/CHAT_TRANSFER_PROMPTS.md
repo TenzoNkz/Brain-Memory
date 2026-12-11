@@ -49,6 +49,7 @@ READ:
 - `AGENTS.md`
 - `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
 - `brain/policy/MASTER_POLICY.md`
+- `brain/operations/MASTER_PROMPT_STANDARD.md` — mandatory automatic request-to-Master-Prompt compilation standard
 - `brain/policy/OPERATING_MODEL.md`
 - `brain/policy/CHAT_RULES.md`
 - `brain/operations/00_WORK_STATUS.md`
@@ -60,6 +61,7 @@ READ:
 - For each named repository: live AGENTS, manifest, policies, status, active checkpoint, task slots, task packet, handover, exact target paths, callers, tests, configuration, workflows and evidence.
 
 CONTINUE:
+- Before substantive work, internally compile the owner's ordinary message and the active READY Parent package into a role-aware execution Master Prompt using `brain/operations/MASTER_PROMPT_STANDARD.md`; preserve the owner's intent and exact package scope.
 - Re-fetch each live `main`, complete recursive tree and target blobs; require `truncated=false`. Resolve compatible metadata drift from live contents. Stop for a real source, authorization, task, safety or scope conflict.
 - Consume exactly one live READY Parent package and write only its exact repository/path/operation allowlist. Never infer permission from a starter, historical packet or previous commit.
 - Recover from the last read-back-verified checkpoint. Inspect live Issues, Actions runs/jobs and artifact metadata before any external action; do not repeat consumed triggers or retry a blocked/exhausted task.
