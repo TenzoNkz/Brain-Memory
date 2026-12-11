@@ -1022,7 +1022,6 @@ MODIFY:
 - app/src/main/kotlin/com/horizontalzzz/jexfyz/security/DeviceAuthorization.kt
 - app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/theme/JeDesignTokens.kt
 - app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/theme/JeTheme.kt
-- app/build.gradle.kts
 - build.gradle.kts
 - gradle/libs.versions.toml
 - settings.gradle.kts
