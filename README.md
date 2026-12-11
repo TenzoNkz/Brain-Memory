@@ -9,7 +9,7 @@ Brain-Memory is the canonical Parent knowledge system for JE X FYZ and LOGOS S10
 - `archive/` — immutable historical records.
 - `app/`, `firmware/`, `hardware/` — README indexes only; Child implementation and hardware payload remain in the owning Child.
 - `brain/policy/` — Parent policy and role authority.
-- `brain/operations/` — live status, active checkpoint, prompt starters and synchronization protocol.
+- `brain/operations/` — live status, active checkpoint, role starters, [automatic Master Prompt standard](brain/operations/MASTER_PROMPT_STANDARD.md), execution packages and synchronization protocol.
 - `brain/memory/` — memory index, project state, handover and changelog.
 - `brain/maps/` — load manifest, tracked-file inventory, layout profile, repository guide and skills index.
 - `brain/registries/` — Parent-owned global bug, decision, discovery, project, standards, template and tool records.
@@ -25,4 +25,9 @@ JE X FYZ and LOGOS S10 retain three independent conversations: Diskusi!, Eksekus
 
 ## Required load order
 
-Read `AGENTS.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/operations/00_WORK_STATUS.md` and `brain/operations/CHAT_TRANSFER.md` before changing repository state.
+Read `AGENTS.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/00_WORK_STATUS.md` and `brain/operations/CHAT_TRANSFER.md` before changing repository state. Each ordinary owner request is normalized into a role-aware Master Prompt; Parent/Child role boundaries remain unchanged.
+
+
+## Master Prompt
+
+The owner may send ordinary language, shorthand or rough requests. The active assistant compiles each substantive request into a complete role-aware Master Prompt using live GitHub context and the canonical standard. The full prompt is normally internal and is displayed only on request or for a transfer. See [DEC-BRAIN-027](brain/registries/decisions/DECISION_LOG.md) and [Master Prompt Standard](brain/operations/MASTER_PROMPT_STANDARD.md).
