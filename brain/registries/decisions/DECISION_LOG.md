@@ -292,3 +292,44 @@ For successor App tasks, the default Build App outcome is a verified Debug APK/a
 This decision sets the target operating model for JE Cooler X and Logos FrostLink X. Their two successor profiles must link this decision. Existing legacy repositories and their current local policies remain source authorities until inspected and updated through a bounded adoption package; no old repository, prompt, workflow or task is silently overwritten or migrated by this record alone. No code, app scaffold, workflow, task issue, build, artifact, release or physical operation is created by this decision.
 
 **Evidence:** OWNER-DECIDED for the three-lane topology, Diskusi-only planning, and requested autonomy/GitHub-first persistence; existing Brain Master Policy SOURCE-INSPECTED for Parent/Child topology, exact-scope packages, per-response GitHub persistence, read-back and safety/permission constraints. Implementation of automation and adoption in all four product repositories remains NOT STARTED / NOT VERIFIED.
+
+
+## DEC-BRAIN-027 — Automatic Master Prompt compilation from ordinary owner requests — 2026-12-11
+
+**Status:** OWNER-DECIDED — the owner wants every ordinary, informal or shorthand request in the Brain-Memory, JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS conversation system to be automatically converted by the assistant into a complete, role-aware Master Prompt before substantive action.
+
+### Owner-facing behavior
+
+- The owner does not need to type `MASTER PROMPT:`, use a special command, complete a form or rewrite a rough request. Natural-language messages, brief phrases and shorthand are valid inputs.
+- The assistant preserves the owner's intent and converts the request into a clear, precise, self-contained task instruction using relevant live repository context and prior owner decisions.
+- The Master Prompt should normally be compiled and applied internally. Display it in full only when requested, when it is the intended deliverable, or when a complete paste-ready inter-chat handoff is required.
+- For a simple conversational question, use a proportionate compact instruction; do not turn every casual message into an unnecessarily large work package.
+
+### Required compilation fields for substantive work
+
+Role/active lane; objective and measurable outcome; target project/repository/branch and live source context; exact scope and operations; invariants and exclusions; ordered work phases/dependencies; autonomous diagnostic and repair envelope; validation/acceptance and evidence; GitHub persistence and closeout; final response contract.
+
+Use live canonical files, current branch HEAD/tree, project profile, load manifest, master policy, active checkpoint, task slots, requirements, source/tests/workflows and shared Brain standards to enrich the prompt. Preserve evidence classes and mark assumptions. Never invent repository state, source behavior, permissions, test results, artifacts or capabilities.
+
+### Role-aware execution
+
+- Parent Diskusi compiles requests into research, architecture/governance decisions, discussion artifacts and exact READY/DRAFT packages; it does not perform Child App/Firmware implementation or Child App builds.
+- Parent Eksekusi compiles and executes only its one current READY Parent package and exact allowlist.
+- Child Diskusi compiles requests into plans, decisions, CODE_WORK_PACKAGE / BUILD_APP_TASK definitions and handoffs; it does not implement App/Firmware code, implementation tests or builds.
+- Child Eksekusi Code Full compiles the active CODE_WORK_PACKAGE and autonomously implements, tests and repairs within exact paths and its pre-authorized repair envelope.
+- Child Eksekusi Build App compiles the linked BUILD_APP_TASK and autonomously builds/QCs/repairs permitted App/build failures within its repair envelope.
+- A Master Prompt never changes the active conversation or silently moves work to another execution lane. For a task belonging elsewhere, prepare the complete role-matched transfer instruction.
+
+### Ambiguity, recovery and limits
+
+Proceed with safe, reversible, evidence-based defaults when intent is clear. Ask only for an essential owner choice when different interpretations materially alter product behavior, migration/data handling, app identity, signing, security, production release, hardware or irreversible scope. Routine in-scope source/build failures are not blockers and must be repaired autonomously by the relevant execution lane. Every execution instruction must have a concrete repair envelope, exact validation gates and terminal SUCCESS / VERIFIED or BLOCKED / EXTERNAL DEPENDENCY criteria. No blind retries, infinite no-change loops, unauthorized scope expansion or weakened gates.
+
+### GitHub memory
+
+The canonical standard is `brain/operations/MASTER_PROMPT_STANDARD.md`. Persist the durable compiled task definition in the appropriate work package/checkpoint, not as a verbatim transcript or private reasoning. Continue the GitHub-first rule: save concise durable state before each assistant response and at closeout; fetch/read back writes; preserve commit/run/artifact evidence; never store credentials or signing/private keys. Cross-repository adoption is complete only after each repository's own changes are committed and verified.
+
+### Scope and implementation state
+
+This decision applies to Brain-Memory Parent conversations and the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS project families. Other projects require explicit adoption and are not silently changed. The decision itself does not create starters, workflows, Actions automation or implementation code. The standard document and successor project profiles are being updated; legacy child repositories still require separate inspection and bounded adoption. Parent two-chat and Child three-chat topology remain unchanged.
+
+**Evidence:** OWNER-DECIDED for ordinary-prompt auto-compilation and role-aware Master Prompt behavior; SOURCE-INSPECTED for existing Parent/Child role separation, current task package contracts and GitHub memory requirements. Fully automated prompt starter deployment and per-child adoption remain NOT VERIFIED until the relevant repository commits and live starter read-backs are complete.
