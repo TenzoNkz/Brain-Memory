@@ -1,3 +1,13 @@
+## 2026-12-11 — Brain-Memory Master Prompt and autonomous delivery governance — DEC-BRAIN-026 / 027
+
+- Added the canonical `brain/operations/MASTER_PROMPT_STANDARD.md` and recorded DEC-BRAIN-027: ordinary owner requests are compiled internally into complete role-aware Master Prompts; no special prefix is required.
+- Recorded DEC-BRAIN-026 for JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS: three independent product conversations, Diskusi planning-only, and evidence-led autonomous Code Full / Build App recovery within exact pre-authorized repair envelopes.
+- Kept Brain-Memory Parent on exactly two conversations and kept project-family rules out of the global defaults for unrelated Children.
+- Updated Parent policy, operating model, chat rules, Parent starters, recursive load manifest, README and memory navigation to point to the canonical Master Prompt Standard.
+- Clarified historical/consumed DEC-BRAIN-023 routing so a stale takeover is not treated as current execution authority. Only a live READY Parent package in current status/checkpoint authorizes execution.
+- Automation claim remains limited: GitHub stores canonical decisions and state; no background prompt service or cross-repository sync is claimed. Deterministic repository checks and exact-SHA validation are prepared as the next Parent Eksekusi task.
+- Legacy JE/LOGOS chat starter adoption and successor repository onboarding remain pending separate bounded work. No product source, firmware, build, release or physical operation changed.
+
 ## 2026-12-02 — Parent Diskusi and Eksekusi split into two dedicated conversations — BRAIN-PARENT-TWO-SUBCHAT-001
 
 - Adopted exactly two separate Parent conversations: `Diskusi!` and `Eksekusi!`. Each has a complete independent starter, counter, transfer lifecycle and recovery state; the command tokens are no longer mode switches within one chat.
