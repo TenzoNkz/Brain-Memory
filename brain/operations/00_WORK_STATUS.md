@@ -1,5 +1,17 @@
 # Brain-Memory — Current Work Status
 
+
+## Parent Diskusi — Brain-Memory Master Prompt upgrade and READY execution handoff — PROMPT 5/10 — 2026-12-11
+
+- Owner requested a Brain-Memory upgrade before switching to Parent Eksekusi. DEC-BRAIN-026 / DEC-BRAIN-027 are now wired into Parent governance, role starters, live load manifest, README, memory index, sync protocol and changelog. Both Parent starter blocks instruct automatic internal Master Prompt compilation and retain the Parent two-chat model.
+- `brain/operations/MASTER_PROMPT_STANDARD.md` remains the canonical standard. The owner can send ordinary language or shorthand without a prefix; the active assistant compiles a role-aware prompt internally, preserves intent and exact authority, and only displays it when requested or needed for handoff.
+- Updated/read-back verified in Brain-Memory: `AGENTS.md` (final historical-routing correction `d453aa85d61c45ae0fcabd6d9c5227cba2293206`); `MASTER_POLICY.md` (`7347629e5fb530e9cbc564cda7340ea9cdbb3830`); `OPERATING_MODEL.md` (`06c5ff44ca52d2af60a7dda77dca39549ddf61e6`); `CHAT_RULES.md` (`ce1b63f76f2c8591128dc8383750a1680e773399`); `CHAT_TRANSFER_PROMPTS.md` (`ad7b106b5d6efe3813e92c3875d5d9cded962294`); `REPOSITORY_LOAD_MANIFEST.md` (`4a28bfe577a8140f61718a455f668fcb155f8939`); `README.md` (`20294d44b00330ced0180a788ddad4da201030d8`); `MEMORY_INDEX.md` (`12ebea64c99ccf200dc2f02272d744abd49d1514`); operations README (`26b9d5c2ad68ec99846c0712c17a08a879e70057`); `SYNC_PROTOCOL.md` (`a334243f3db0f57da31b99f390d251d3abbfef42`); `REPOSITORY_UPGRADE_PLAN.md` (`abef87768cf868a5514f12305cb58f589732d35b`); `CHANGELOG.md` (`deeaac98140fe1fff98fdca4bbb316493ec746a0`).
+- Corrected stale Parent starter/authority text: DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical PARTIAL / BLOCKED / consumed. Only a live READY Parent package named by current status/checkpoint grants execution authority.
+- READY Parent package `BRAIN-MASTER-PROMPT-ENFORCEMENT-001` appended/read-back verified in `brain/operations/PARENT_EXECUTION_PACKAGE.md`, commit `a0e2f85144ce5d5c0dbf30ff51f90e5d7cdaf150`. It is Brain-Memory-only and authorizes deterministic Master Prompt contract tests, layout requirements, inventory CI, adoption-matrix reconciliation and exact-SHA closeout.
+- Active Parent execution checkpoint names the same READY package, commit `298816a3ae99668aa2aa489f5fab826d94122df4`. Parent Diskusi bounded state records PROMPT 5/10. Parent Eksekusi last read-back checkpoint remains PROMPT 5/10; current counter is not inferred. Continue same Eksekusi chat only after recovering its counter; a genuinely new chat starts from its full starter at 1/10.
+- Automated contract tests and Documentation Validation are still NOT RUN and are assigned to Parent Eksekusi. No Child repository, App/Firmware source, issue, workflow dispatch, build, APK, release, signing, firmware flash, device or physical operation was performed by Diskusi.
+- Legacy JE/LOGOS repositories and successor repos have not adopted the refreshed local starters/policies in this package; their adoption remains pending separate bounded work. No universal cross-repo auto-sync is claimed.
+- Next: owner transfers to Parent Eksekusi and consumes exactly `BRAIN-MASTER-PROMPT-ENFORCEMENT-001`.
 Last updated: 2026-12-11 (Asia/Jakarta)
 
 | Field | Value |
