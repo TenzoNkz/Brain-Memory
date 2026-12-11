@@ -1,6 +1,6 @@
 # Cross-Repository Brain Adoption Matrix
 
-Last reconciled: 2026-12-07 (Asia/Jakarta).
+Last reconciled: 2026-12-12 (Asia/Jakarta).
 
 ## Historical baseline — original Shared Brain adoption
 
@@ -444,3 +444,21 @@ The legacy repositories remain authoritative for deployed product behavior, exis
 | Logos FrostLink X successor | TenzoNkz/Logos-FrostLink-X-NewRepo / main | Successor repository has not adopted the local DEC-BRAIN-027 standard/starter contract in this task. | PENDING / NOT VERIFIED |
 
 The Parent result is limited to Brain-Memory. Parent policy adoption does not propagate a committed implementation into a Child repository; each Child requires its own live inspection, bounded authorization, local commit and read-back evidence. This task does not modify Child repositories or claim automatic synchronization.
+
+
+## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — current adoption and migration result — 2026-12-12
+
+| Repository | Current main / complete tree | Exact evidence | Adoption / migration disposition |
+|---|---|---|---|
+| Brain-Memory Parent | `e7bc64f35608f047c008e002addf5381cf371a55`; 161 entries; truncated=false | Canonical Master Prompt standard / DEC-BRAIN-027 implementation previously validated on exact Parent source SHA `2ec8fcf564b27aec442c738ec3c5e61cf323da1c`, run `48795369136` / job `150018982038` SUCCESS. | PARENT STANDARD ADOPTED; this package execution checkpoint is PARTIAL / BLOCKED. |
+| JEXFYZ-App legacy | `772de1c2ddbca7ad2941a2a16433ee9e5baef812`; tree `7b6fd3db21b3e695b4272040e308159dedda9a89`; 369 entries | Unified Validation run `48802970996` / job `150045680382`: dependencies/formatter/analyzer/product tests pass; repository tests 127/135 pass. | GOVERNANCE COMMITTED; exact-SHA repository validation BLOCKED by eight stale retired-lane assertions in files outside current allowlist. |
+| Logos-S10-App legacy | `0b2d99bbd5e670ea46fa88c7a61afda1452b9f94`; tree `1fe50574679b37a59357e0e6404eb3979dda1b11`; 283 entries | Docs run `48804883620` / job `150052429175`: 68/68 tests and task-slot/Markdown checks pass; inventory fails on missing new test row. | GOVERNANCE COMMITTED; documentation validation BLOCKED by inventory path outside current allowlist; READY Firmware task preserved. |
+| JE Cooler X successor | `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8`; tree `035a8e2b8b3fcafce58f54c67fa10d58d2deebea2a8ee000de2e475b4878ab6a`; 48 entries | Full base-to-main compare exposed two unlisted ADD paths: `DeviceStateReducer.kt` and `P1AckWaiters.kt` beneath the JE app domain. | PARTIAL / SCOPE CONFLICT; no more successor writes; no validation/build/cutover claim. |
+| Logos FrostLink X successor | `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677`; tree `aeba6a6ae457c750f801fc01ee48738c3597655604169d35591d74009688ae28`; 103 entries | Docs Validation run `48848147897` / job `150206053409` SUCCESS. Android Source Validation run `48848147869` / job `150206053383` IN_PROGRESS at last read-back; Gradle/lint/unit tests/Debug compilation pass, emulator/instrumentation outstanding. | SCAFFOLD + DOCS VERIFIED; SOURCE VALIDATION IN PROGRESS; history import and Build App blocked; no APK. |
+
+### Shared migration blockers and preserved boundaries
+
+- Both history imports remain blocked by legacy SHA-1 versus successor SHA-256 Git object formats. No snapshot, squash, rewrite or mutation of legacy history was attempted.
+- JE's official-App identity gap remains NOT IMPLEMENTED / BLOCKED. Legacy and successor signed Release identities remain untouched.
+- LOGOS successor remains offline SIM-only. Legacy Firmware task `LOGOS-FW-TFT28-TOUCH-001`, Build App 004 and artifact `15860161922` remain preserved.
+- No Production Release, signing, APK artifact, Firmware compilation/flash/OTA, device/serial/GPIO, energized load or physical operation is claimed.

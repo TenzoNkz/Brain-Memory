@@ -4,9 +4,9 @@
 
 - Successor product name: JE Cooler X.
 - Successor repository: [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo), branch main.
-- Status: OWNER-DECIDED SUCCESSOR TARGET — repository created; migration and onboarding NOT STARTED.
-- Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, inspected at e0483cfb78fef252fff6e49b315c76a95b7174eb, 368 recursive entries, truncated=false.
-- The successor repo currently contains only README.md. No Android project, Kotlin source, Compose UI, workflow, policy or migration inventory is present yet.
+- Status: SUCCESSOR SCAFFOLD STARTED — migration PARTIAL / BLOCKED by exact-path allowlist conflict; no cutover.
+- Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, current inspected main 772de1c2ddbca7ad2941a2a16433ee9e5baef812, 369 recursive entries, truncated=false.
+- Successor main 51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8 has a partial Kotlin/Compose/Gradle scaffold and initial source. Full migration, Source Validation, history import, build/artifact and cutover remain NOT VERIFIED.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
 
 ## Owner-selected platform
@@ -79,3 +79,15 @@ This is the target workflow for the successor product. Adoption in the legacy JE
 ## Automatic Master Prompt behavior
 
 Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner message in the JE Cooler X conversation family is automatically compiled into a role-aware Master Prompt. No special prefix or prompt template is required from the owner. The compiler enriches the instruction from live JE repository state and this profile, preserves the requested intent, and includes exact scope, protected BLE/GATT/P1 and security constraints, repair envelope, acceptance evidence and GitHub closeout. Diskusi, Code Full and Build App each receive a different Master Prompt matching their role; no task silently changes lanes. Apply [MASTER_PROMPT_STANDARD.md](../../operations/MASTER_PROMPT_STANDARD.md). The full prompt is shown only when requested, when it is the deliverable, or for a paste-ready transfer.
+
+
+## Parent unified migration execution result — 2026-12-12
+
+## JE Cooler X successor — current Parent migration disposition — 2026-12-12
+
+- Main: `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8`; complete recursive tree `035a8e2b8b3fcafce58f54c67fa10d58d2deebea2a8ee000de2e475b4878ab6a`, 48 entries.
+- A native Kotlin/Compose/Gradle scaffold and initial BLE/P1/domain/storage source were committed. A complete file-by-file migration, exact-SHA validation and source/build acceptance were NOT achieved.
+- Scope audit found two added source paths that are not in the Parent package's exact JE successor ADD list: `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/DeviceStateReducer.kt` and `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1AckWaiters.kt`. This is a real allowlist conflict. No further JE successor writes were made after discovery. No DELETE/rollback was attempted because DELETE is not currently authorized either.
+- Disposition: PARTIAL / BLOCKED BY SCOPE CONFLICT. The two exact files and the full compare are recorded as visible evidence; a successor package/owner authorization must resolve retention or removal before work resumes. No production identity, BLE-device runtime, official-App trust, OTA, Firmware, Release, signing or physical test is claimed.
+- Security invariant: legacy `SYNC_READY`, BLE bonding/encryption and protocol-valid frames do not authenticate the official App. Trusted enrollment/backend/Firmware grant remains NOT IMPLEMENTED / BLOCKED.
+
