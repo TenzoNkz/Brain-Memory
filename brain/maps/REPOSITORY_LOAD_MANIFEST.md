@@ -4,11 +4,11 @@ This file describes the recursive loading scope for Brain-Memory. It is a path m
 
 ## Mandatory load — both Parent conversations
 
-Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
+Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
 
 ## Parent Diskusi! — dedicated planning conversation
 
-- Read Parent policy/operations, global registries, relevant standards, architecture and each affected Child's live manifest, policy, status, checkpoint, task slots, requirements and evidence.
+- Read Parent policy/operations, the Master Prompt Standard, global registries, relevant standards, architecture and each affected Child's live manifest, policy, status, checkpoint, task slots, requirements and evidence.
 - Recursively inspect exact affected Parent/Child scopes. Parent Diskusi is global Child-Diskusi equivalent: full repository READ/WRITE for discussion-owned requirements, research, decisions, specifications, governance, documentation, task packets, scripts/tooling and memory; no folder deny-list. It does not implement Code Full features or run App builds.
 - Before every response, commit and fetch back concise discussion state in the bounded Parent Diskusi region and matching status; preserve the Parent Eksekusi counter/state. Do not save private reasoning or transcripts.
 
@@ -48,3 +48,8 @@ Parent Eksekusi loads each named repository exactly as a Child Code Full executo
 The latest explicit owner instruction may designate one Parent conversation as the single end-to-end executor for a bounded repository-family incident/takeover. When DEC-BRAIN-022 is active, the designated Parent conversation may coordinate and execute scoped work across Parent and registered Child repositories, including source/code implementation, source-quality CI, owner-gated App build/QC/artifact verification, and a separately owner-authorized Release. This supersedes ordinary role routing only for the named takeover and does not authorize unlisted paths or unrelated operations.
 
 For the current takeover, Parent Eksekusi is the designated single writer under DEC-BRAIN-023 and package BRAIN-JE-LOGOS-CLEAR-001. Parent Diskusi prepares and persists the handoff only; Parent Eksekusi executes the named code, Build App, QC and separately pre-authorized JE Release work. Child conversations must not concurrently modify or trigger these tasks.
+
+
+## DEC-BRAIN-026 / DEC-BRAIN-027 load requirements
+
+For substantive tasks in Brain-Memory or the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS families, the Master Prompt Standard is mandatory input. Load the live Parent decision log entries DEC-BRAIN-026 and DEC-BRAIN-027, applicable successor/legacy project profile, exact active task packet, and the role-matched starter. The standard is an instruction compiler and context map, not authorization to expand paths or switch lanes. Parent remains two conversations; the named product families retain three separate conversations.
