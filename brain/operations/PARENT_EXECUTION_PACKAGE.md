@@ -901,3 +901,13 @@ For Parent Brain:
 - The package is READY_FOR_PARENT_EKSEKUSI and is the single current cross-repository work order.
 - The previous Parent Eksekusi package BRAIN-MASTER-PROMPT-ENFORCEMENT-001 stays COMPLETED / VERIFIED and immutable. A genuinely new Parent Eksekusi conversation starts at 1/10 with its complete canonical Eksekusi! starter, reads this exact package, and initializes a new active checkpoint without altering the bounded Parent Diskusi region or erasing prior execution history.
 - The executor must execute this entire package as one coordinated run, not stop after one repository and ask the owner for another command. Per-repository final states may differ only when a genuine blocker is evidenced.
+
+
+### BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — Parent Eksekusi consumption — PROMPT 2/10 — 2026-12-11
+
+- Status: IN_PROGRESS — consumed from live READY Parent status and active checkpoint.
+- Parent live main at consumption: `da7da03c92485a43936a9dc986e6a6a65c23adf2`; complete recursive tree `12435ae4a259498922acd4173c81307ef437d3e7`, 161 entries, `truncated=false`.
+- Compatible Parent drift from package preparation SHA is limited to `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md` and `brain/operations/PARENT_EXECUTION_PACKAGE.md`; those updates name the current READY package and do not change its allowlist.
+- All Child refs and complete recursive trees match package preparation records.
+- Issues, Actions runs/jobs and artifact metadata were inspected before external actions; historical issues/runs are not reused.
+- Parent Eksekusi PROMPT 2/10; Parent Diskusi PROMPT 7/10. The Parent Diskusi bounded save-state remains byte-for-byte unchanged.

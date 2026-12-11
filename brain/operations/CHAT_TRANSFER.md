@@ -2,6 +2,46 @@
 
 # Brain-Memory Active Checkpoint
 
+## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — ACTIVE EXECUTION — PROMPT 2/10 — 2026-12-11
+
+| Field | Value |
+|---|---|
+| Status | IN_PROGRESS — current live READY Parent package consumed as one coordinated cross-repository work order |
+| Execution conversation | Parent Eksekusi! — PROMPT 2/10 — NORMAL; starter was PROMPT 1/10 |
+| Parent Diskusi | PROMPT 7/10 — NORMAL; bounded Parent Diskusi save-state and counter are preserved byte-for-byte |
+| Package | BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001, appended in brain/operations/PARENT_EXECUTION_PACKAGE.md |
+| Parent live base | da7da03c92485a43936a9dc986e6a6a65c23adf2; tree 12435ae4a259498922acd4173c81307ef437d3e7; 161 entries; truncated=false |
+| JE legacy live base | e0483cfb78fef252fff6e49b315c76a95b7174eb; tree 7ff9426a41378af8c56db52f0f8eac52032f689e; 368 entries; complete |
+| LOGOS legacy live base | ea1e7b45971700d70d0c72f88f446a793134c0ef; tree bd69b99e65ebfb00a9bc6b676dc8dc0fb9db5d04; 282 entries; complete |
+| JE successor live base | 8e545ade3911b3edca4fd0d65b158ac8d87ceffd918177c984a300be0cb15d78; tree 5ff1108ddd5204f6d583cf1352adf5bb545c33deeaab829f524c34243c981ee3; 1 entry; complete |
+| LOGOS successor live base | e44addffecd9a0ecfd255a29f5baa7de97862c67fa0682e4fe5b8e996ccb7e02; tree d52e04a51e7b37ad5d4f372ef7ee09a20de8d103fcf258f2124e96e3f4c268b8; 1 entry; complete |
+| Source drift | Parent only: three metadata files differ from package preparation base; compatible status/checkpoint/package preparation drift. All four Child refs match package preparation SHAs. |
+| External preflight | Issues, Actions runs/jobs and artifact metadata were inspected across all five repositories. Historical/consumed JE issues and prior builds are immutable; LOGOS artifact 15860161922 is preserved. No current workflow trigger or issue is reused. |
+| Protected task | LOGOS-FW-TFT28-TOUCH-001 remains READY in legacy LOGOS checkpoint and is excluded; no LOGOS Firmware path or operation will be touched. |
+| Security boundary | JE official-App BLE identity authorization is NOT IMPLEMENTED / BLOCKED; no claim of implementation. LOGOS successor remains SIM-only. |
+| Current phase | Persist Parent execution checkpoint; then serialize bounded legacy governance adoption followed by successor bootstrap, history-preservation and Kotlin/Compose implementation. |
+| Exclusions | No legacy App/Firmware changes, no production signing/release, no Firmware compile/flash/OTA, no device/serial/GPIO/load or physical operations. |
+
+### Consumed package scope
+
+- Brain-Memory: only its eight explicitly listed package paths.
+- JEXFYZ-App: only the fourteen listed governance paths and the one listed new contract test.
+- Logos-S10-App: only the fourteen listed governance paths and the one listed new contract test; preserve its active READY Firmware packet and existing Debug artifact.
+- JE-Cooler-X-NewRepo and Logos-FrostLink-X-NewRepo: only package-listed scaffold, Android source/test/workflow/governance/docs paths; history import only under each exact declared archive prefix.
+- No other repository or path is authorized.
+
+### Progress evidence
+
+- Package READY status was confirmed in latest Parent status and current package/checkpoint records.
+- All five live main refs and complete recursive trees were re-fetched. Four Child refs match package preparation SHAs; Parent drift is limited to the exact metadata files identified above.
+- Existing Issues, Actions run/job and artifact metadata were inspected before any external action. No historical issue or exhausted trigger is reused.
+- No Child write or external operation has started yet.
+
+---
+
+
+# Brain-Memory Active Checkpoint
+
 ## BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — ACTIVE EXECUTION — PROMPT 1/10 — 2026-12-11
 
 | Field | Value |
