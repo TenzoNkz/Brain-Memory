@@ -437,7 +437,7 @@ The legacy repositories remain authoritative for deployed product behavior, exis
 
 | Body | Repository / branch | Current adoption evidence | DEC-BRAIN-027 disposition |
 |---|---|---|---|
-| Brain-Memory Parent | TenzoNkz/Brain-Memory / main | Parent standard, entry-point references and both Parent role starters are source-inspected; contract tests, layout enforcement and tracked inventory are in this bounded execution package. Exact-SHA validation is pending execution closeout. | IN PROGRESS — adoption is not marked complete before exact-SHA tests, CI and read-back succeed. |
+| Brain-Memory Parent | TenzoNkz/Brain-Memory / main | Canonical Master Prompt standard SHA `9f5895d82f6d7d76d4ea4e5441c4cb744fc831f8`; exact validated implementation SHA `2ec8fcf564b27aec442c738ec3c5e61cf323da1c`; Documentation Validation run `48795369136` / job `150018982038` SUCCESS; 12/12 repository tests; layout 102 paths; inventory 102 files; all nine allowed changed files read back. | ADOPTED — DEC-BRAIN-027 Parent contract enforced and exact-SHA validated. |
 | Legacy JE X FYZ | TenzoNkz/JEXFYZ-App / main | No local DEC-BRAIN-027 standard/starter adoption was inspected or committed in this task. | PENDING / NOT VERIFIED |
 | Legacy LOGOS S10 | TenzoNkz/Logos-S10-App / main | No local DEC-BRAIN-027 standard/starter adoption was inspected or committed in this task. | PENDING / NOT VERIFIED |
 | JE Cooler X successor | TenzoNkz/JE-Cooler-X-NewRepo / main | Successor repository has not adopted the local DEC-BRAIN-027 standard/starter contract in this task. | PENDING / NOT VERIFIED |
