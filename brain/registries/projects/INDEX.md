@@ -1,6 +1,6 @@
 # Registered Project Index
 
-The global Brain currently registers two project bodies.
+The global Brain tracks two legacy product bodies and their two owner-authorized successor repository targets. The successor targets are registered for migration planning; they do not become the live implementation authority until their migration and cutover gates pass.
 
 | Project | Canonical repository | Branch | Brain role | Local authority |
 |---|---|---|---|---|
@@ -57,4 +57,4 @@ The owner has selected two new Android-native successor targets. Existing reposi
 | JE Cooler X | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo) | Kotlin + Jetpack Compose (Android) | Created; README only; onboarding and migration not started |
 | Logos FrostLink X | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo) | Kotlin + Jetpack Compose (Android) | Created; README only; onboarding and migration not started |
 
-The new repositories are successor targets, not yet canonical replacements for deployed legacy products. See DEC-BRAIN-025 in the decision log and the JE Cooler X / Logos FrostLink X profiles.
+The new repositories are successor targets, not yet canonical replacements for deployed legacy products. See [DEC-BRAIN-025](../decisions/DECISION_LOG.md), the [JE Cooler X profile](JE_COOLER_X.md), and the [Logos FrostLink X profile](LOGOS_FROSTLINK_X.md).
