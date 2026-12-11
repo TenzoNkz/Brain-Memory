@@ -929,3 +929,324 @@ For Parent Brain:
 **Security/product boundary:** JE official-App identity authorization remains NOT IMPLEMENTED / BLOCKED; BLE bonding, encryption and SYNC_READY are not proof of official App identity. LOGOS legacy and successor Apps remain local/SIM-only; the successor adds no BLE/Wi-Fi/device/hardware integration. No Firmware compile/flash/OTA, BLE hardware, serial/GPIO, load energization, physical test, Production Release, signing or store publication occurred.
 
 **Parent counter and preservation:** Parent Eksekusi remains PROMPT 2/10 — NORMAL; Parent Diskusi remains independently PROMPT 7/10. The bounded Parent Diskusi checkpoint block is preserved byte-for-byte. This package is not COMPLETED / VERIFIED. Follow-on work requires explicit new scope for the stale JE tests, LOGOS inventory row, and JE successor path conflict; a separately approved compatible history-preservation design is required for both imports.
+
+
+# BRAIN-JE-LOGOS-UNBLOCK-002 — Follow-on repair, complete native app migration and automatic Debug delivery
+
+- Status: READY_FOR_PARENT_EKSEKUSI — prepared by Parent Diskusi on 2026-12-12 (Asia/Jakarta).
+- Parent owner request: “Perbaiki Blocked!” — resolve the genuine blockers from the consumed package, complete both successor Android migrations, and avoid repeating repositories or workflow actions that already have terminal evidence.
+- This is a **new** bounded package. The previous `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001` remains immutable and terminal PARTIAL / BLOCKED. Do not replay it or rewrite its evidence.
+- Execution shape: one coordinated Parent Eksekusi work order across all four Child repositories; all writes serialized per repository. It is not four owner prompts or four separately approved packages.
+- Scope: repair the two legacy repository validation blockers; finish both Kotlin/Compose successor applications; correct the LOGOS emulator-validation hang; automate exact-SHA, non-publishing Debug APK delivery; reconcile Parent records. The Git-history import is deliberately excluded from executable work pending one material owner choice described in §8. A missing history import must **not** block independent source validation or Debug APK compilation.
+- Parent Diskusi is planning-only. The package must be consumed by the dedicated Parent Eksekusi conversation using the canonical starter. A genuinely new Parent Eksekusi chat starts at 1/10.
+
+## 1. Live repository baselines
+
+Fetched from live `main` on 2026-12-12. Every recursive tree was complete (`truncated=false`). Re-fetch every head/tree/target blob immediately before writing and reconcile only compatible metadata drift.
+
+| Repository | Role | Main SHA | Recursive tree SHA | Tree entries |
+|---|---|---|---|---:|
+| TenzoNkz/Brain-Memory | Parent coordination | 15d63ef9d1d87d770af7598f2f65da42c8b1794b | d2d4062d64eeb78229898215b17c91d8551cec96 | 161 |
+| TenzoNkz/JEXFYZ-App | JE legacy authority | 772de1c2ddbca7ad2941a2a16433ee9e5baef812 | 7b6fd3db21b3e695b4272040e308159dedda9a89 | 369 |
+| TenzoNkz/Logos-S10-App | LOGOS legacy authority | 0b2d99bbd5e670ea46fa88c7a61afda1452b9f94 | 1fe50574679b37a59357e0e6404eb3979dda1b11 | 283 |
+| TenzoNkz/JE-Cooler-X-NewRepo | JE native successor | 51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8 | 035a8e2b8b3fcafce58f54c67fa10d58d2deebea2a8ee000de2e475b4878ab6a | 48 |
+| TenzoNkz/Logos-FrostLink-X-NewRepo | LOGOS native successor | e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677 | aeba6a6ae457c750f801fc01ee48738c3597655604169d35591d74009688ae28 | 103 |
+
+No repository is to be force-pushed, reset, deleted, renamed, recreated or have its Git object format changed. Branch APIs report `protected=false` for the five repositories; treat required-check enforcement as NOT VERIFIED and do not claim branch protection.
+
+## 2. Correct the two legacy validation blockers
+
+### A. JE X FYZ — reconcile stale repository tests to the adopted three-lane policy
+
+Evidence:
+- JEXFYZ-App main `772de1c2ddbca7ad2941a2a16433ee9e5baef812`.
+- Unified Validation Only run `48802970996`, job `150045680382`, exact tested source SHA `2f0cf670375b76c99dc32d38140c80573ba2bc04`.
+- Flutter dependency resolution, formatter (65 files / 0 changes), analyzer and all Flutter tests passed.
+- Repository tests: 127/135 passed; eight failed in stale contract checks. The failures still assert the retired single-chat `Perbaiki!` / one-conversation route and old live status/task shape despite DEC-BRAIN-026/027 and the newly committed three-lane starters.
+- Other failing adoption assertions require a literal canonical Master Prompt Standard URL in `brain/integration/PARENT_BRAIN.md` and an outdated exact phrase for the per-lane counter; fix the source pointer and make the contract assertion semantic rather than weakening the three-role requirement.
+
+Required work:
+1. Inspect every failing test and its assertions at the exact current live source; map each failure to the current adopted Master Policy, active checkpoint/status and the three live starters.
+2. Update fixtures and repository contract tests to require three distinct roles, correct bare starter tokens, independent per-chat counters, Diskusi planning-only boundaries, Code Full implementation ownership, Build App build/QC ownership, and automatic Master Prompt compilation.
+3. Update the live-status assertions for the actual completed current task slots. A completed/empty task slot must be represented as NONE correctly; historical tasks and signed Release records remain immutable history.
+4. Keep signed JE release authorization DEC-BRAIN-024, official signer/certificate identity, `APP_REPAIR_DOMAIN_V2`, exact validation/ancestry controls, two-asset source/APK parity, workflow permissions, BLE/P1, OTA and firmware safeguards intact. DEC-JE-026's obsolete one-chat routing must not be restored.
+5. Add the exact canonical Brain Master Prompt Standard URL to the JE Parent integration pointer; preserve the policy revision actually adopted. Update the stale current status wording that still labels the active workspace as a single workspace. Do not change technical release authority or create a new Release.
+
+### B. LOGOS S10 — repair tracked-file inventory
+
+Evidence:
+- Logos-S10-App main `0b2d99bbd5e670ea46fa88c7a61afda1452b9f94`.
+- Documentation Validation run `48804883620`, job `150052429175`: repository tests 68/68, task-slot check and Markdown links pass. Tracked inventory fails only because `brain/maps/REPOSITORY_UPGRADE_PLAN.md` lacks the row for the already-added `tests/repository/test_brain_master_prompt_adoption.py`.
+- This is a single evidence-backed inventory omission. Add the missing row in the existing sorted inventory table, preserve all existing rows and validate the exact final SHA.
+- Preserve the active legacy task `LOGOS-FW-TFT28-TOUCH-001` as READY byte-for-byte; do not modify, consume, reassign, close or supersede it. Preserve Build App 004 COMPLETED, artifact `15860161922`, and all historical superseded task records. Do not trigger a legacy LOGOS build.
+
+## 3. JE Cooler X — complete Kotlin / Jetpack Compose application
+
+Current exact baseline `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8` already contains a native Gradle/Kotlin scaffold and the following two files that were outside the *previous* package's ADD list:
+- `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/DeviceStateReducer.kt`
+- `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1AckWaiters.kt`
+
+These are now part of the current baseline, not an active unlisted diff. **Retain both files. Do not delete or roll them back.** Review and test them as normal current-source files.
+
+Complete the application to functional parity with the legacy JE App; do not stop at a BLE/protocol scaffold or visual shell.
+
+Required behavior and architecture:
+- Audit every relevant legacy Flutter behavior, native Android service, persisted setting/statistic, localization, permission, BLE/GATT lifecycle, P1 protocol field, command, ACK, notification and UI surface. Build a requirement-to-Kotlin-source-to-test traceability table before claiming parity.
+- Implement Kotlin domain models, pure P1 parser/command/telemetry/ACK/state transitions, and testable repositories/adapters. Android BLE, preferences/storage, foreground-service, notification and overlay APIs must remain isolated behind testable platform/data boundaries.
+- Complete BLE scanning, permission flow, scan arbitration, connection/reconnect/disconnect, GATT service/characteristic checks, CCCD notifications, P1 SYNC / SYNC_READY and telemetry, ACK timeout/cancellation, command writes and cleanup. Do not show fabricated live values as device telemetry.
+- Complete Home/Dashboard, Control, Temperature, Connection, Settings, Lighting and floating-monitor surfaces in Compose. Preserve state ownership, lifecycle cancellation, accessibility, reduced motion and product design semantics supported by the legacy source.
+- Complete native notification support, foreground connected-device service and opt-in floating overlay lifecycle. Preserve permission requirements and stop/cleanup behavior.
+- Keep the application identity namespace `com.horizontalzzz.jexfyz`; Debug uses `applicationIdSuffix = ".debug"` to install alongside legacy. No production signing, official package cutover or signer change.
+- `DeviceAuthorization` must remain fail-closed and honestly disclose that official-App identity authorization is NOT IMPLEMENTED. BLE bonding/encryption, valid P1 frames and SYNC_READY are not proof that the official App is trusted. Do not invent backend enrollment, signed grants or a firmware authorization mechanism.
+- No changes to legacy JE App/Firmware. The legacy source is read-only behavior authority until separate migration and cutover acceptance.
+
+Native app write paths (exact; MODIFY means already present in the current tree, ADD means absent at this baseline):
+
+MODIFY:
+- README.md
+- app/build.gradle.kts
+- app/src/main/AndroidManifest.xml
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/MainActivity.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/data/ble/BleScanCoordinator.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/data/ble/JeBleRepository.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/data/storage/SettingsRepository.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/data/storage/UsageStatsRepository.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/DeviceStateReducer.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/model/DeviceState.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/model/Telemetry.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1AckWaiters.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1CommandContract.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1FrameDecoder.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1TelemetryContract.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/platform/notifications/JeNotificationManager.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/security/DeviceAuthorization.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/theme/JeDesignTokens.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/theme/JeTheme.kt
+- app/build.gradle.kts
+- build.gradle.kts
+- gradle/libs.versions.toml
+- settings.gradle.kts
+- gradle.properties
+
+ADD:
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/JeCoolerApp.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/navigation/JeNavigation.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/HomeScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/ControlScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/TemperatureScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/ConnectionScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/SettingsScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/LightingScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/ui/screens/FloatingMonitorScreen.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/platform/foreground/JeForegroundService.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/platform/overlay/FloatingMonitorService.kt
+- app/src/main/kotlin/com/horizontalzzz/jexfyz/platform/notifications/JeNotificationUtils.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/P1FrameDecoderTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/P1CommandContractTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/P1TelemetryContractTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/P1AckWaitersTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/BleScanCoordinatorTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/DeviceStateReducerTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/SettingsRepositoryTest.kt
+- app/src/test/kotlin/com/horizontalzzz/jexfyz/UsageStatsRepositoryTest.kt
+- app/src/androidTest/kotlin/com/horizontalzzz/jexfyz/AppLaunchSmokeTest.kt
+- app/src/androidTest/kotlin/com/horizontalzzz/jexfyz/HomeScreenTest.kt
+
+JE successor governance / CI / docs:
+
+MODIFY:
+- brain/operations/00_WORK_STATUS.md
+- brain/operations/CHAT_TRANSFER.md
+- brain/integration/PARENT_BRAIN.md
+- brain/memory/CHANGELOG.md
+
+ADD:
+- AGENTS.md
+- .github/workflows/documentation-validation.yml
+- .github/workflows/android-validation.yml
+- .github/workflows/android-debug-apk.yml
+- brain/policy/MASTER_POLICY.md
+- brain/policy/OPERATING_MODEL.md
+- brain/policy/CHAT_RULES.md
+- brain/maps/REPOSITORY_LOAD_MANIFEST.md
+- brain/maps/SKILLS_INDEX.md
+- brain/operations/CHAT_TRANSFER_PROMPTS.md
+- brain/memory/MEMORY_INDEX.md
+- brain/memory/PROJECT_STATE.md
+- brain/memory/HANDOVER.md
+- docs/product/APP_SPECIFICATION.md
+- docs/architecture/APP_ARCHITECTURE.md
+- docs/validation/APP_VALIDATION_PLAN.md
+- scripts/check_repository_layout.py
+- scripts/check_repository_inventory.py
+- scripts/check_markdown_links.py
+- tests/repository/test_brain_master_prompt_adoption.py
+- tests/repository/test_android_workflows.py
+- tests/repository/test_repository_layout.py
+- tests/repository/test_repository_inventory.py
+- tests/repository/test_markdown_links.py
+- archive/README.md
+- archive/import-request.md
+
+The exact three successor role starters must follow DEC-BRAIN-026/027, each with independent prompt state. Build App delivery is automatic and non-publishing; no manual issue or owner-pasted SHA.
+
+## 4. Logos FrostLink X — unblock exact-SHA validation and Debug delivery
+
+Current main `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677` has a complete local-only Compose simulator, reducer, UI, unit tests, instrumentation tests, Gradle setup, Documentation Validation and Android workflows.
+
+### Verified emulator CI failure
+
+Android Source Validation run `48848147869`, job `150206053383`, exact SHA above, is terminal **CANCELLED**, not SUCCESS. JDK/SDK setup, wrapper verification, lint, unit tests and Debug compilation passed. Cancellation occurred inside the emulator setup step; Compose instrumentation was skipped. Job timeout was 55 minutes. The current workflow starts `adb wait-for-device` without a bound and does not collect emulator logs on failure. Repair the emulator bootstrap so startup has explicit finite timeouts, readiness polling with a deadline, diagnostics/log capture on failure and deterministic cleanup. A failed emulator must end as a clear failed job, never wait until a global timeout. Pin any additional Action to a verified full commit SHA and least-privilege permissions. Do not weaken or silently skip Compose instrumentation.
+
+### Debug build must not depend on the unrelated Git-history import
+
+A native Android Debug build depends on exact source validation and task readiness, not on whether an archive directory has been imported. Decouple the independent app-delivery gates:
+- Keep history preservation as `WAITING_OWNER_DECISION` and non-executable until the owner chooses one of the §8 methods.
+- Remove the history import status as a prerequisite in `android-debug-apk.yml`.
+- Require a live READY `BUILD_APP_TASK`, a successful Android Source Validation run/job for the exact workflow_run SHA, matching Documentation Validation success on the same SHA (or an equivalent all-in-one successful validation job), current main/tree ancestry, .debug application ID, and no Release/signing/publication.
+- Replace manual-only dispatch with a guarded `workflow_run` trigger from successful Android Source Validation on main. The workflow itself resolves exact run/job/SHA from the triggering event; it must not rely on owner-supplied IDs.
+- Run one non-publishing `assembleDebug`, verify exactly one APK, record byte size/SHA-256, upload one artifact, download it, and confirm byte-for-byte identity. Include run/job/step and artifact metadata in the job summary; persist the final record in the task/status checkpoint.
+- Keep the build task BLOCKED until Source Validation succeeds; once the final source commit is validated, Code Full may set the exact task READY and the workflow_run event performs the Debug build automatically. A missing or stale READY task must produce a safe no-op, not packaging.
+
+### Required product invariants
+
+- Exactly two destinations: Control and Lighting.
+- App remains offline and local-only. No BLE, Wi-Fi, USB, serial, network, accounts, backend, GPIO, sensors, actuator or firmware interfaces.
+- Telemetry is generated demo data; retain explicit SIM / SIM °C / SIM W labels.
+- One explicit simulator state owner and pure typed reducer.
+- Peltier OFF forces output to zero; values clamp/quantize in 10-point steps; Peltier ON forces Pump and Fan ON and disables individual OFF controls; Peltier OFF preserves current pump/fan state and speeds.
+- Lighting state remains local and is mirrored to the read-only 1.8-inch preview.
+- English-only UI/accessibility text, minimum 48 dp touch targets, reduced-motion support and existing dark Liquid Glass design.
+- Debug application ID is `com.horizon.logoss10ultra.debug`; no Release, AAB, signing, store or production identity changes.
+
+LOGOS successor paths:
+
+MODIFY:
+- README.md
+- .github/workflows/android-validation.yml
+- .github/workflows/android-debug-apk.yml
+- app/build.gradle.kts
+- app/src/main/AndroidManifest.xml
+- app/src/main/kotlin/com/horizon/logoss10ultra/LogosS10App.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/MainActivity.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/domain/SimulatorReducer.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/domain/model/SimulatorEvent.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/domain/model/SimulatorState.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/navigation/LogosNavigation.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/FanCard.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/GlassPanel.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/ModeSelector.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/PeltierCard.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/PumpCard.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/RgbControls.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/components/TelemetryPreview.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/screens/ControlScreen.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/screens/LightingScreen.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/theme/LogosDesignTokens.kt
+- app/src/main/kotlin/com/horizon/logoss10ultra/ui/theme/LogosTheme.kt
+- app/src/test/kotlin/com/horizon/logoss10ultra/SimulatorReducerTest.kt
+- app/src/androidTest/kotlin/com/horizon/logoss10ultra/SimulatorUiTest.kt
+- brain/operations/00_WORK_STATUS.md
+- brain/operations/CHAT_TRANSFER.md
+- archive/import-request.md
+
+ADD:
+- tests/repository/test_android_workflows.py
+
+Do not modify the LOGOS legacy repository's `app/**`, `firmware/**`, `hardware/**`, active Firmware Code Work Package, legacy Build App task records, or any physical/electrical safety requirements in this successor fix.
+
+## 5. Legacy repository exact allowlists
+
+### TenzoNkz/JEXFYZ-App
+
+MODIFY:
+- README.md
+- brain/operations/00_WORK_STATUS.md
+- brain/operations/CHAT_TRANSFER.md
+- brain/integration/PARENT_BRAIN.md
+- brain/operations/CHAT_TRANSFER_PROMPTS.md
+- brain/memory/CHANGELOG.md
+- tests/repository/test_check_task_slots.py
+- tests/repository/test_je_app_workflow_contract.py
+- tests/repository/test_brain_master_prompt_adoption.py
+
+No legacy JE App, Firmware, Android, Gradle/Pub manifest/lockfile, workflow source, release, signer, OTA, BLE/P1 protocol, secret, issue or artifact path may change.
+
+### TenzoNkz/Logos-S10-App
+
+MODIFY:
+- brain/maps/REPOSITORY_UPGRADE_PLAN.md
+- brain/operations/00_WORK_STATUS.md
+- brain/operations/CHAT_TRANSFER.md
+
+No legacy LOGOS App/Firmware/hardware/physical source, safety document, dependency, workflow, active task or artifact path may change.
+
+## 6. Cross-repository CI and acceptance
+
+All four Child repositories:
+- Complete recursive tree, `truncated=false`.
+- Every new/modified file read back and compared with the final committed blob.
+- Full changed-path diff exactly matches the package allowlist.
+- Documentation/Source Validation is terminal SUCCESS on the exact final content SHA; a success on a prior SHA does not validate a later repair.
+- Parent pointers identify the Brain revision actually consumed and link the correct Master Prompt Standard.
+- Current governance tests verify the three Child roles and ordinary-message Master Prompt compilation.
+
+Legacy JE:
+- All repository tests, Flutter tests, formatter/analyzer and unified Validation Only succeed on final exact SHA.
+- All eight recorded stale assertion failures are resolved by updating assertions/fixtures to the current DEC-BRAIN-026/027 model, not by deleting tests or reducing coverage.
+- Existing Flutter, firmware and build/release blobs are unchanged from the current package base.
+- No Build App, APK, issue, signed Release, firmware, hardware or physical operation.
+
+Legacy LOGOS:
+- Documentation Validation succeeds on exact final SHA. Inventory includes the new adoption test exactly once, alphabetically sorted.
+- Existing App/Firmware/hardware content and current task records remain unchanged. No Build App or physical action.
+
+JE successor:
+- Native Kotlin/Compose app is functional and traceable to the legacy JE requirements; all P1/state/storage/BLE/permission/service tests pass.
+- JDK/Gradle wrapper/dependencies, Android lint, JVM unit tests, emulator instrumentation, Android Debug compilation and repository/doc tests pass on exact final SHA.
+- Successful validation automatically gates one Debug APK; verify .debug application ID, exactly one artifact, checksum, download and byte equality. No production signer/release.
+
+LOGOS successor:
+- Documentation Validation and Android Source Validation terminal SUCCESS on exact final main SHA; emulator boots within the bounded startup deadline and Compose instrumentation passes.
+- A successful exact-SHA validation with READY task automatically gates one Debug APK. Verify .debug application ID, exactly one artifact, size, SHA-256 and byte-for-byte round trip.
+- History import remains WAITING_OWNER_DECISION and does not block the independent Debug build.
+- App continues to be SIM-only; no device/physical claims.
+
+Parent Brain:
+- Update adoption matrix and both successor profiles only with actual final commit/tree/run/job/artifact evidence.
+- Update active Parent checkpoint and current status with one coordinated terminal result, including each Child's true disposition, next action and history-import decision state.
+- Preserve the completed Brain-only upgrade and the previous unified-migration PARTIAL/BLOCKED closeout as immutable history.
+- Parent Diskusi bounded state/counter is persisted separately; Parent Eksekusi state/counter remains independent.
+
+## 7. Exclusions and stop conditions
+
+- No changes to either legacy repository's product App/Firmware source, hardware, wiring, GPIO, power, thermal, hydraulic, condensation, ArduinoDroid or physical records.
+- No production package identity/cutover, signing key, secret, Release, AAB, store publication, OTA, firmware compile/flash, BLE device, USB/serial/GPIO, energized load or physical test.
+- No old issue, workflow run, artifact, Release or task ID is reused.
+- Do not delete/rollback the two JE successor Kotlin files that caused the previous diff audit; they are accepted as the current baseline.
+- Stop only the affected stage for a concrete security, tool permission, runner, missing input, unresolved product/security requirement or unexpected scope/path conflict. Continue independent stages.
+- Do not weaken tests, skip instrumentation without explicit evidence and honest NOT RUN marking, or claim a cancelled workflow as a pass.
+- The history import stage is excluded until the owner approves one method in §8. Do not attempt Git fetch/push across hash formats, alter repository object formats, or create a snapshot/squash to bypass this restriction.
+- Use exact-source re-fetch and read-back for every change. No guessed path, wildcard or silent allowlist expansion.
+
+## 8. Legacy history import — hard dependency decision, excluded from READY write scope
+
+Official GitHub documentation states SHA-256 repositories are public preview; a repository's hash algorithm cannot be changed after creation, and GitHub cannot push/fetch between repositories using different hash algorithms. The two legacy repositories are SHA-1 while both successor targets are SHA-256. See:
+- https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories#about-sha-256-repositories
+- https://git-scm.com/docs/hash-function-transition
+- https://git-scm.com/docs/git-fast-export
+
+Two viable preservation classes exist, but they are not equivalent:
+
+**Option A — exact original Git objects and IDs:** preserve the SHA-1 history as an immutable Git bundle (and preserve any LFS payloads separately), alongside a source-tree archive snapshot/manifest. All original commit IDs, tag objects and signatures stay exact and verifiable in the bundle. The bundle is not a native commit ancestor/subtree in the SHA-256 successor, so the prior native ancestry acceptance criterion must be relaxed to a verified immutable sidecar archive and reconstruction test.
+
+**Option B — native subtree with converted object IDs:** use a controlled Git export/import into the SHA-256 successor, preserve commit graph topology, parent relationships, author/committer metadata, timestamps, messages, file trees, branches and tag names, and publish a complete SHA-1-to-SHA-256 object-ID mapping. The object IDs are necessarily regenerated; any commit/tag signatures that cover changed objects cannot be claimed valid and must be reported explicitly. This preserves the logical history graph natively but is a hash-format conversion/history transformation, not exact original object identity.
+
+Do not execute either option under this package. A single explicit owner decision is required: choose **A (exact IDs in bundle, no native subtree)** or **B (native SHA-256 subtree, regenerated IDs and mapping)**. Until then both history-import request records remain `WAITING_OWNER_DECISION`; source repositories remain untouched; app validation and Debug builds continue independently.
+
+## 9. Execution handoff
+
+- This package is the sole new READY Parent work order for unblocking the legacy governance tests and completing both native app migrations.
+- It is safe to start without a decision on history import because that stage is explicitly excluded and does not gate the independent Debug APK workflow.
+- A genuinely new Parent Eksekusi conversation begins at 1/10 using the complete canonical starter; it must load this exact package and initialize its new active checkpoint. Do not replay `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001`.
+- Do not ask the owner for one prompt per repository. Execute the entire allowlist as one coordinated work order, recording honest per-repository dispositions.
