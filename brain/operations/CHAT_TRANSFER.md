@@ -2,6 +2,26 @@
 
 # Brain-Memory Active Checkpoint
 
+## READY Parent execution package — BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — 2026-12-11
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — prepared in Parent Diskusi; execution NOT STARTED |
+| Package | `brain/operations/PARENT_EXECUTION_PACKAGE.md` → `BRAIN-MASTER-PROMPT-ENFORCEMENT-001` |
+| Prepared Parent main | `a0e2f85144ce5d5c0dbf30ff51f90e5d7cdaf150`; tree `a0e2f85144ce5d5c0dbf30ff51f90e5d7cdaf150`; 160 entries; truncated=false |
+| Scope | Brain-Memory only. Automated Master Prompt contract test, layout checker requirement, tracked-file inventory workflow step, adoption matrix and exact-SHA closeout. Exact paths are defined by the package; no Child repository writes. |
+| Objective | Make the Brain Master Prompt integration mechanically testable and ensure documentation validation checks the full tracked-file inventory. |
+| Required checks | Full repository unittest discovery; repository layout check; tracked-file inventory check; existing GitHub Documentation Validation workflow terminal SUCCESS on the exact final SHA. |
+| Repair authority | Evidence-led autonomous repair within the package's exact allowlist. No arbitrary retry cap for meaningful in-scope fixes; no blind/no-change retries, weakened tests or scope widening. |
+| Parent Eksekusi state | Last read-back-verified checkpoint is PROMPT 5/10 — NORMAL (2026-12-07). Current counter is not advanced or inferred by Diskusi. If resuming that same conversation, recover its next counter; if a genuinely new conversation is started, use its complete starter at 1/10. |
+| Concurrency | Parent Eksekusi is the sole executor for this package. Parent Diskusi will not modify package paths during its execution. Child chats and product tasks are not part of this package. |
+| Handoff | Owner may now open the dedicated Parent `Eksekusi!` conversation and paste its complete starter. It must load this exact READY package from live status/checkpoint before writing. |
+
+---
+
+
+# Brain-Memory Active Checkpoint
+
 ## BRAIN-REPOSITORY-WORKFLOW-REALIGNMENT-001 — COMPLETED
 
 | Field | Value |
