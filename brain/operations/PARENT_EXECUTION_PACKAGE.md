@@ -544,3 +544,22 @@ The Parent Eksekusi starter must load this package from live `main`, confirm its
 - Evidence from job logs: the full repository unittest discovery passed 12/12; repository layout passed with 102 tracked paths. Inventory identified exactly three missing pre-existing rows: `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/registries/projects/JE_COOLER_X.md`, and `brain/registries/projects/LOGOS_FROSTLINK_X.md`.
 - Root cause: the live tracked-file inventory was stale for those three existing files. The test file's inventory row was present and was not reported missing. No tests were weakened or skipped.
 - Authorized repair: add the three evidence-backed tracked paths and keep the inventory table path-sorted; rerun full package validation on the resulting new SHA. No other path or operation is authorized.
+
+
+### BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — verified execution closeout — 2026-12-11
+
+| Acceptance item | Verified evidence |
+|---|---|
+| Final validated implementation SHA | `2ec8fcf564b27aec442c738ec3c5e61cf323da1c` |
+| Complete recursive tree | `a90f539a5d09a86113d6b1dc36fb10f55fab6348`; 161 entries; `truncated=false` |
+| Full repository unittest discovery | SUCCESS — 12/12 tests on the exact implementation SHA |
+| Repository layout check | SUCCESS — 102 tracked paths |
+| Tracked-file inventory check | SUCCESS — 102 tracked files; no missing, stale or duplicate rows |
+| GitHub Documentation Validation | SUCCESS — run `48795369136`, job `150018982038`, exact implementation SHA; every job step succeeded |
+| Baseline failure and repair | Run `48795137009` / job `150018178234` failed only at inventory after tests (12/12) and layout passed. Three missing pre-existing rows were added; no test was weakened or skipped. |
+| Changed-path audit | Exactly the eight MODIFY paths and one ADD path in this package; no unlisted path changed |
+| Read-back | All nine changed files fetched at the exact implementation SHA; blob IDs are listed in the Parent checkpoint |
+| Parent Diskusi preservation | `PARENT_DISKUSI_STATE_START/END` bytes match the pre-execution baseline exactly; Parent Diskusi stays PROMPT 5/10 |
+| Adoption | Brain-Memory Parent DEC-BRAIN-027 Master Prompt integration ADOPTED. Legacy JE/LOGOS and both successor repositories remain PENDING / NOT VERIFIED. |
+
+**Result: COMPLETED / VERIFIED** for the exact Brain-Memory package scope. No Child repository writes, App build/APK, signing, Release, issue creation, Firmware build/flash/OTA, device, hardware or physical operation was performed or authorized.
