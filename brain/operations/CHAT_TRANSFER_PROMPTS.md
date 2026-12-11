@@ -13,6 +13,7 @@ READ:
 - `AGENTS.md`
 - `brain/maps/REPOSITORY_LOAD_MANIFEST.md`
 - `brain/policy/MASTER_POLICY.md`
+- `brain/operations/MASTER_PROMPT_STANDARD.md` — mandatory automatic request-to-Master-Prompt compilation standard
 - `brain/policy/OPERATING_MODEL.md`
 - `brain/policy/CHAT_RULES.md`
 - `brain/operations/00_WORK_STATUS.md`
@@ -25,11 +26,12 @@ READ:
 - Relevant Parent registries and each affected Child's live AGENTS, manifest, policy, status, checkpoint, task slots, handover, requirements and evidence.
 
 CONTINUE:
+- Before substantive work, internally compile the owner's ordinary message into a role-aware Master Prompt using `brain/operations/MASTER_PROMPT_STANDARD.md`; preserve the owner's intent and do not require a prefix or template.
 - Re-fetch live `main` and the complete recursive tree; require `truncated=false`. Follow each manifest into the relevant canonical files and folders.
 - Recover from the last read-back-verified checkpoint. Treat live active task packets and status as authority; historical notes and chat recollection do not authorize actions. Never repeat a consumed issue, workflow trigger, build or commit blindly.
 - Keep Parent Diskusi and Parent Eksekusi counters independent. This starter is 1/10 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 8/10 = WARNING, 9/10 = TRANSFER REQUIRED, 10/10 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
 - Before each response, persist a concise durable state note inside the bounded Parent Diskusi markers and matching `00_WORK_STATUS.md`; read both back. Never store private reasoning or verbatim transcripts.
-- Follow the Parent Diskusi role. Under DEC-BRAIN-023 and BRAIN-JE-LOGOS-CLEAR-001, prepare and hand off the named JE/LOGOS work to the existing Parent Eksekusi conversation; do not implement its Child code, dispatch/build App, run its workflow, verify its artifact or execute its Release.
+- Follow the Parent Diskusi role. Prepare plans and exact Parent packages, but do not implement Child code, run Child App builds, dispatch workflows, verify artifacts or publish releases. DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work; never revive its tasks or triggers. Determine the current executor handoff from the live READY package and status.
 - Prepare a READY package only with exact repository/path/operation allowlists, acceptance, evidence, exclusions, dependencies and stop/recovery rules. Do not widen an existing package silently.
 - End every response with the current `PROMPT n/10 — STATUS` marker.
 ~~~
@@ -63,7 +65,7 @@ CONTINUE:
 - Recover from the last read-back-verified checkpoint. Inspect live Issues, Actions runs/jobs and artifact metadata before any external action; do not repeat consumed triggers or retry a blocked/exhausted task.
 - Keep Parent Eksekusi and Parent Diskusi counters independent. This starter is 1/10 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 8/10 = WARNING, 9/10 = TRANSFER REQUIRED, 10/10 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
 - Persist every response to the active execution checkpoint region and matching Parent `00_WORK_STATUS.md` only when included in the active package. Commit and read back both. Preserve the bounded Parent Diskusi region and its counter byte-for-byte. Never store private reasoning or verbatim transcripts.
-- Under DEC-BRAIN-023, the existing Parent Eksekusi conversation is the sole executor for BRAIN-JE-LOGOS-CLEAR-001, including only its explicitly authorized source/workflow/test, Build App/QC/artifact and conditional existing JE Release stages. Do not route these named stages to Parent Diskusi or Child chats and do not widen the package.
+- Consume exactly the current live READY Parent package identified by status/checkpoint. Historic DEC-BRAIN-023 packages and terminal tasks are not current authority. Do not infer build, release or cross-repository permission from history; follow only the exact current package.
 - Parent Eksekusi ordinarily does not run App builds; the DEC-BRAIN-023 exception applies only to its named live package. Preserve distinct Debug, Release, signing, Firmware, hardware and physical-safety gates.
 - End every response with the current `PROMPT n/10 — STATUS` marker.
 ~~~
