@@ -1,7 +1,7 @@
-## Parent Eksekusi — BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARTIAL / BLOCKED — PROMPT 2/10 — 2026-12-12
+## Parent Eksekusi — BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARTIAL / BLOCKED / CHAT RECOVERY HANDOFF — PROMPT 3/10 — 2026-12-12
 
 - Package disposition: PARTIAL / BLOCKED. One current Parent work order was consumed; per-repository outcomes differ only where live validation or exact-scope conflicts were evidenced.
-- Parent Eksekusi counter: PROMPT 2/10 — NORMAL. Parent Diskusi remains independently PROMPT 7/10; its bounded checkpoint bytes and counter are unchanged.
+- Parent Eksekusi counter: PROMPT 3/10 — NORMAL. Owner requested Chat Stuck transfer; new Parent Diskusi conversation should use its canonical starter at 1/10. Existing Parent Diskusi remains independently PROMPT 7/10; its bounded checkpoint bytes and counter are unchanged.
 - Parent main before this closeout: `e7bc64f35608f047c008e002addf5381cf371a55`; recursive tree `96564a7a18339b77a5a4f284fbb4ee6fc351caf2`, 161 entries, `truncated=false`.
 - JEXFYZ legacy: `772de1c2ddbca7ad2941a2a16433ee9e5baef812`; Governance committed. Validation run 48802970996 / job 150045680382 reported 127/135 repository tests passing; 8 retired one-chat/Perbaiki assertions remain outside current allowlist.
 - LOGOS legacy: `0b2d99bbd5e670ea46fa88c7a61afda1452b9f94`; governance committed. Documentation run 48804883620 / job 150052429175: 68/68 tests, task-slot and Markdown pass; inventory blocked by one missing new-test row in a path outside the current allowlist. READY Firmware task LOGOS-FW-TFT28-TOUCH-001 remains untouched.
@@ -10,6 +10,8 @@
 - Both history imports remain BLOCKED by SHA-1 legacy versus SHA-256 successor object-format incompatibility. No snapshot/squash/rewrite was attempted. No Build App task is READY for the successors; no Debug APK artifact was produced.
 - No Production Release/signing, legacy App/Firmware source modification, Firmware compile/flash/OTA, BLE/device, serial/GPIO, load energization, hardware or physical operation occurred.
 - Next resolver: separate owner-authorized follow-on package(s) for out-of-scope legacy test/inventory repairs and the JE successor scope conflict; an approved compatible history-preservation design is required before successor Build App can become READY.
+
+- Recovery handoff: the consumed package is PARTIAL / BLOCKED and not replayable. A new Parent Diskusi chat should prepare a separately authorized follow-on READY package for the stale legacy tests, missing LOGOS inventory row, JE successor path conflict and SHA-1/SHA-256 history-import design. Current LOGOS Android Source Validation remains IN_PROGRESS at emulator setup; final result and instrumentation are NOT VERIFIED.
 
 ## Parent Diskusi — unified JE / LOGOS execution package prepared — PROMPT 7/10 — 2026-12-11
 
