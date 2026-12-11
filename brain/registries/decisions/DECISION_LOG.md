@@ -241,3 +241,54 @@ This is the canonical log for owner decisions that govern Brain-Memory or its cr
 - **Initial architecture direction:** Keep the repository root contract and place the standalone native Android Gradle project under app/ (Gradle wrapper and project settings inside that directory), with Kotlin source/tests/assets under the same project. Use a small, explicit domain/data/presentation boundary, Compose UI, lifecycle-aware state (ViewModel/StateFlow where justified), typed device/protocol interfaces and deterministic test fakes. Avoid speculative microservices, excess Gradle modules, unbounded dependencies or copying the old Flutter architecture literally.
 - **Execution status:** This decision records direction and safeguards only. No legacy file has been moved; no new-repository scaffold, Kotlin source, firmware source, build workflow, issue, artifact or release has been created by this decision. A later execution package must name exact repositories/paths/operations, acceptance, evidence, dependencies, exclusions and recovery rules.
 - **Evidence:** OWNER-DECIDED for the target repository names and Kotlin/Compose direction; SOURCE-INSPECTED for repository names, visibility, one-README target state, legacy tree counts and the current legacy App/firmware/hardware contracts. Migration completeness and target implementation remain NOT STARTED.
+
+
+## DEC-BRAIN-026 — Three-lane product conversations, GitHub-first memory and autonomous bounded recovery — 2026-12-11
+
+**Status:** OWNER-DIRECTED operating model for the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS product families. This decision refines their project-local workflows; it does not change the global workflow for unrelated projects or the two-chat Parent Brain topology.
+
+### Three independent product conversations
+
+Each active product repository in these product families uses three distinct, continuing conversations with separate complete starters, counters, checkpoints and transfer prompts:
+
+1. **Diskusi! — planning and durable plans only.** Owns requirements, research, decisions, architecture, change plans, exact work packages, acceptance criteria and discussion closeout records. It does not implement App/Firmware source, implementation tests, CI/workflow code, builds, release actions or physical operations. It must not become an approval relay for routine repairs already authorized by an execution package.
+2. **Eksekusi Code Full! — implementation.** Consumes one current, complete CODE_WORK_PACKAGE. It autonomously inspects, implements, tests, diagnoses and repairs in-scope source/test/workflow defects, and commits the verified result. It does not dispatch the Android Build App pipeline unless a package explicitly names that as its job.
+3. **Eksekusi Build App! — Android build and artifact delivery.** Consumes a linked BUILD_APP_TASK whose source SHA has completed the required Code Full/source validation. It runs the guarded Android pipeline, inspects failing jobs/steps, repairs App/build defects inside its pre-authorized repair envelope, revalidates every repair SHA, and repeats with a fresh task trigger where required. It verifies the APK and artifact provenance before closeout.
+
+The three conversations are not modes inside one chat. Their counters and state are independent. Parent Brain remains exactly two conversations, Parent Diskusi! and Parent Eksekusi!, under the global Master Policy. This product-local decision must not be copied into unrelated projects.
+
+### One-prompt autonomous execution
+
+The owner directs execution lanes to treat one complete task prompt as an autonomous end-to-end run: do not pause for routine discussion, ask Diskusi to approve ordinary code fixes, or return intermediate questions when the repair is already authorized. For every failure, the executor should collect the exact run/job/step and failing evidence, identify the root cause, make the smallest safe correction within the task's authorized paths and repair envelope, add or update regression coverage, rerun the relevant validation on the new exact SHA, and continue until a verified terminal result is reached.
+
+A task package must be written to support this autonomy. It must include objective, exact target repositories, allowed paths, operations, protected invariants, exclusions, acceptance tests, validation commands/workflows, artifact requirements, and a **pre-authorized repair envelope** that covers predictable adjacent failure paths. A failure within that envelope is an execution responsibility, not a reason to return to Diskusi. Each repair must be evidence-led; no blind retries, fabricated success or unbounded no-change loops. Use fresh task/issue triggers when the workflow consumes one-shot issue events; never reuse terminal or consumed issues.
+
+The executor must finish with one of two honest terminal dispositions:
+- **SUCCESS / VERIFIED:** all in-scope acceptance and exact-SHA evidence pass, with commit/run/artifact identifiers recorded; or
+- **BLOCKED / EXTERNAL DEPENDENCY:** a concrete item prevents safe progress, with the exact evidence, dependency owner/type and actionable resolver recorded.
+
+A genuine blocker is not a routine source or build error. Examples include missing GitHub/token permission, unavailable or revoked credentials, unavailable runner or exhausted quota, upstream outage, missing required owner product choice, protected scope expansion not covered by the package, a security/cryptographic design gap, or hardware/physical evidence that cannot be established in software. Do not ask Diskusi to solve these blockers; record them in the execution checkpoint and report them directly to the owner. Never invent access or claim that a user-level grant changes the effective permissions of the connected GitHub App/API.
+
+### GitHub as canonical durable memory
+
+GitHub is the canonical shared project memory, not the chat transcript. Record durable decisions, task state, source and tree SHAs, commits, validation runs, job/step outcomes, artifact IDs and SHA-256, defects and reusable fixes, blockers, exclusions, and next actions in the owning repository and the appropriate Brain registry.
+
+Memory persistence is event-driven and must happen **before each assistant response**, not only when a conversation is closed. At closeout, each lane must also leave a complete concise handoff/checkpoint so the next chat can resume from GitHub alone: current task and terminal state, latest exact SHA/tree, all relevant validation evidence, artifacts/releases if any, changes made, remaining blockers, and next action. Fetch and read back every written record. On a failed write or failed read-back, mark the record NOT SAVED and never imply persistence. Do not store verbatim transcripts, private reasoning, access tokens, passwords, signing keys, private keys or unrelated sensitive information.
+
+Child repositories keep product-local facts and implementation evidence; Brain keeps cross-project decisions and reusable findings with provenance and applicability. Cross-repository propagation is not magical: it is complete only after each named repository has received and verified its own commit. A GitHub Action or other synchronization automation may be called automatic only after it has been implemented, tested and its permissions/failure behavior verified.
+
+### GitHub automation and least-privilege controls
+
+Use GitHub capabilities where they improve repeatability: protected branches, topic branches/PRs, Actions, required exact-SHA checks, concurrency controls, fresh task issues/dispatch inputs, workflow artifacts, release assets and checksums, dependency/update automation, and machine-readable status where appropriate. Automate routine diagnosis, in-scope repair, validation, build, artifact QC and checkpoint commits where the configured connection and workflows support them. Pin third-party Actions, grant least privilege, avoid exposing secrets in logs, serialize writes to a repository, and preserve a complete audit trail. Do not add a self-modifying workflow, broad write token, automatic release or cross-repository synchronizer without an exact reviewed design and tests.
+
+### Authorization and non-negotiable boundaries
+
+The owner's full-access statement is recorded as authorization for high autonomy over ordinary GitHub repository work within explicit task scopes and the connected account's effective permissions. It does not create permissions the integration lacks, expose protected secrets, or make external/irreversible operations technically available. It does not waive source-of-truth, exact-SHA, security, hardware or physical-safety evidence.
+
+For successor App tasks, the default Build App outcome is a verified Debug APK/artifact unless a task explicitly names an already approved release target and its signing/publication gates. Production publication, signing identity/key changes, secret creation/rotation, firmware flashing/OTA, BLE/device/serial/GPIO operations, electrical/load energization and physical testing remain separate explicit task/safety gates. The user instruction does not permit reporting an unverified software result as physical or production acceptance.
+
+### Adoption and state
+
+This decision sets the target operating model for JE Cooler X and Logos FrostLink X. Their two successor profiles must link this decision. Existing legacy repositories and their current local policies remain source authorities until inspected and updated through a bounded adoption package; no old repository, prompt, workflow or task is silently overwritten or migrated by this record alone. No code, app scaffold, workflow, task issue, build, artifact, release or physical operation is created by this decision.
+
+**Evidence:** OWNER-DECIDED for the three-lane topology, Diskusi-only planning, and requested autonomy/GitHub-first persistence; existing Brain Master Policy SOURCE-INSPECTED for Parent/Child topology, exact-scope packages, per-response GitHub persistence, read-back and safety/permission constraints. Implementation of automation and adoption in all four product repositories remains NOT STARTED / NOT VERIFIED.
