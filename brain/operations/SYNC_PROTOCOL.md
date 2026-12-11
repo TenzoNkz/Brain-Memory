@@ -134,3 +134,10 @@ Shared bugs and discoveries flow upward with source SHA, reproducible evidence, 
 A single READY Parent package may authorize exact operations across all named registered repositories. Do not request duplicate Child-local approval or require a duplicate READY slot for those same paths. All Child roles read the complete repository; Diskusi writes canonical decisions/checkpoints/status/memory/task packets only; Code Full implements its CODE_WORK_PACKAGE; Build App performs authorized Flutter/Android checks and may repair only paths/operations in its BUILD_APP_TASK REPAIR_ALLOWLIST, with a default cap of three cycles.
 
 For each repository independently:
+
+
+## 10. Automatic Master Prompt compilation — DEC-BRAIN-027
+
+Every ordinary owner request is normalized by the assistant into a role-aware Master Prompt before substantive work. The prompt is derived from the live Parent and affected Child repositories, current recursive trees, canonical policies, project profiles, task slots, checkpoints, tests, workflows and evidence. It preserves the owner's intent and defines the active role, objective, exact scope, invariants, phases, pre-authorized repair envelope, acceptance and GitHub persistence. The owner does not need a special prefix or format. The full prompt is normally applied internally and shown only when requested or needed as a handoff. This does not switch chats, create a work package by itself or grant additional permission.
+
+For JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS under DEC-BRAIN-026, routine in-scope failures belong to the matching Code Full or Build App executor. New tasks may continue through evidence-led root-cause corrections without an arbitrary fixed repair-cycle cap, but only inside the exact package envelope. Every attempt must use an observed failure, preserve/add regression coverage, revalidate the new SHA, and use a fresh one-shot trigger when required. No blind retries or unbounded no-change loops. Record genuine external/security/safety/permission/owner/scope blockers with evidence and actionable resolution. Other Child projects keep their locally adopted retry caps.
