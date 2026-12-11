@@ -61,3 +61,16 @@ The old Firmware/OTA policy and physical safety contracts remain protected. Do n
 - Secure App identity authorization: BLOCKED until its trusted backend and compatible Firmware design are approved and implemented.
 - No production Release, new secrets, Firebase production deployment, Firmware rewrite, compile/flash, OTA, BLE hardware operation, device/serial/GPIO access or physical test is authorized by this profile.
 - Old JEXFYZ-App remains the legacy source of truth until successor migration and cutover acceptance are complete.
+
+
+## Conversation and autonomous delivery model
+
+Governing operating decision: [DEC-BRAIN-026](../decisions/DECISION_LOG.md). The JE Cooler X product family uses three separate conversations, each with its own complete starter, prompt counter, active checkpoint and transfer prompt:
+
+- **Diskusi!** is planning and memory only: requirements, research, architecture decisions, change plans, CODE_WORK_PACKAGE / BUILD_APP_TASK design, acceptance criteria and durable handoff. It does not implement App/Firmware source, implementation tests or CI workflows, nor run builds.
+- **Eksekusi Code Full!** owns the task's approved implementation scope. It must diagnose and repair source/test/workflow failures autonomously inside the package's exact paths and pre-authorized repair envelope, validate every new SHA and close with evidence. Routine in-scope failures do not go back to Diskusi.
+- **Eksekusi Build App!** consumes the linked BUILD_APP_TASK after exact-SHA source validation, autonomously repairs App/build failures inside the declared repair envelope, revalidates each repair SHA and repeats fresh task triggers as required. It verifies package/application identity, version, signer where applicable, APK integrity, artifact download/round-trip and SHA-256. Default successor output is a verified Debug APK/artifact; production release needs a separately named approved release target and complete signing/publication gates.
+
+Each lane must persist concise durable state to its owning GitHub repository before each assistant response and leave a read-back-verified closeout checkpoint. Record exact source/tree/commit SHAs, workflow run/job/step, test outcomes, artifact IDs/hashes, blockers and next action. Do not store transcripts, private reasoning or secrets. An execution task must include a pre-authorized repair envelope; continue independently through routine failures and stop only for a concrete external dependency, missing authority/permission, security or safety gate, or required scope expansion not covered by the task. Report such blockers directly to the owner rather than routing them back to Diskusi.
+
+This is the target workflow for the successor product. Adoption in the legacy JEXFYZ-App repository requires its own inspected, bounded policy/prompt update. Parent Brain remains on its separate two-chat topology.
