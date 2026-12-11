@@ -253,3 +253,11 @@ Notable changes to the global Brain. This is a concise chronology, not a chat tr
 - Owner-approved common Child topology remains exactly three separate conversations with independent 10-prompt counters.
 - Standardized the intended lifecycle: Code Full source implementation → Source Validation only → owner-triggered Build App with task-scoped self-repair → verified non-publishing APK/artifact → later separately owner-authorized Release.
 - Added explicit repair/retry/marker/full-diff/cycle controls and preserved project-local Release/security/product boundaries. Child workflow adoption and exact-SHA validations remain pending.
+
+
+## 2026-12-12 — BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 execution closeout
+
+- Legacy JE/LOGOS governance and contract-test files committed inside package allowlists; exact validation blockers are the stale JEXFYZ repository tests (8/135) and the LOGOS legacy tracked-inventory row (inventory file outside allowlist).
+- LOGOS FrostLink X successor scaffold and documentation validation are committed; Android Source Validation remains IN_PROGRESS at emulator setup with Gradle/lint/unit tests/Debug compile passed. History import remains blocked by SHA-1/SHA-256 Git object-format mismatch; no Debug APK is produced.
+- JE Cooler X successor is PARTIAL / BLOCKED by two ADD paths outside the package allowlist. No further successor write/cleanup occurred after scope conflict discovery.
+- Both legacy repositories remain authoritative; LOGOS READY Firmware task, completed Build App 004, and artifact 15860161922 are preserved. No production Release, signing, Firmware/device/physical operation occurred.

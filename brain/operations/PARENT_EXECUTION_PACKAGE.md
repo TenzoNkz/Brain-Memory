@@ -911,3 +911,21 @@ For Parent Brain:
 - All Child refs and complete recursive trees match package preparation records.
 - Issues, Actions runs/jobs and artifact metadata were inspected before external actions; historical issues/runs are not reused.
 - Parent Eksekusi PROMPT 2/10; Parent Diskusi PROMPT 7/10. The Parent Diskusi bounded save-state remains byte-for-byte unchanged.
+
+
+### BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — Parent Eksekusi closeout — PARTIAL / BLOCKED — 2026-12-12
+
+**Package disposition: PARTIAL / BLOCKED.** The one live READY package was consumed and the coordinated execution ran across all four named Child repositories. No historic package, issue trigger or terminal task was reopened.
+
+| Repository | Current main / complete tree | Verified result | Remaining disposition |
+|---|---|---|---|
+| JEXFYZ-App legacy | `772de1c2ddbca7ad2941a2a16433ee9e5baef812` / `7b6fd3db21b3e695b4272040e308159dedda9a89`; 369 entries | Governance + role-aware Parent Master Prompt test committed in exactly the authorized 15-path diff. Run 48802970996 / job 150045680382: Flutter deps/formatter/analyzer/product tests pass; repository tests 127/135 pass. | Eight stale repository assertions expect the superseded Perbaiki!/one-chat route in two files outside this package's exact legacy-JE allowlist. No test was altered or weakened. |
+| Logos-S10-App legacy | `0b2d99bbd5e670ea46fa88c7a61afda1452b9f94` / `1fe50574679b37a59357e0e6404eb3979dda1b11`; 283 entries | Governance + Parent adoption test committed in exactly the authorized 15-path diff. Documentation run 48804883620 / job 150052429175: 68/68 tests, task-slot and Markdown checks pass. | Inventory fails for missing row for the added Parent adoption test in `brain/maps/REPOSITORY_UPGRADE_PLAN.md`, a path outside this package's LOGOS legacy allowlist. READY Firmware task LOGOS-FW-TFT28-TOUCH-001 untouched. |
+| JE-Cooler-X-NewRepo | `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8` / `035a8e2b8b3fcafce58f54c67fa10d58d2deebea2a8ee000de2e475b4878ab6a`; 48 entries | Native scaffold and initial BLE/P1/domain source began. Full compare is recorded. | Exact scope conflict: `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/DeviceStateReducer.kt` and `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1AckWaiters.kt` were added outside the live successor ADD allowlist. All successor writes stopped. No DELETE/rollback was attempted without permission. No Source Validation/build/Release acceptance is claimed. |
+| Logos-FrostLink-X-NewRepo | `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677` / `aeba6a6ae457c750f801fc01ee48738c3597655604169d35591d74009688ae28`; 103 entries | Documentation Validation run 48848147897 / job 150206053409 SUCCESS on exact SHA. Android Source Validation run 48848147869 / job 150206053383 remains IN_PROGRESS at last read-back: SDK/wrapper setup, lint, unit tests and Debug compilation SUCCESS; emulator setup still running; instrumentation pending. | History import and Build App remain blocked. No APK artifact or production Release is claimed. App remains SIM-only. |
+
+**Shared history-import blocker:** both legacy source repositories have SHA-1 Git object IDs while the successor repositories use SHA-256. Git refuses direct cross-format fetch. No non-squashed subtree proof is currently possible; no snapshot, squash, rewrite or legacy source mutation was attempted. The import requests remain BLOCKED.
+
+**Security/product boundary:** JE official-App identity authorization remains NOT IMPLEMENTED / BLOCKED; BLE bonding, encryption and SYNC_READY are not proof of official App identity. LOGOS legacy and successor Apps remain local/SIM-only; the successor adds no BLE/Wi-Fi/device/hardware integration. No Firmware compile/flash/OTA, BLE hardware, serial/GPIO, load energization, physical test, Production Release, signing or store publication occurred.
+
+**Parent counter and preservation:** Parent Eksekusi remains PROMPT 2/10 — NORMAL; Parent Diskusi remains independently PROMPT 7/10. The bounded Parent Diskusi checkpoint block is preserved byte-for-byte. This package is not COMPLETED / VERIFIED. Follow-on work requires explicit new scope for the stale JE tests, LOGOS inventory row, and JE successor path conflict; a separately approved compatible history-preservation design is required for both imports.
