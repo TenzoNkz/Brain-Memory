@@ -41,6 +41,7 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 | [brain/memory/README.md](../../brain/memory/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/00_WORK_STATUS.md](../../brain/operations/00_WORK_STATUS.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/CHAT_TRANSFER.md](../../brain/operations/CHAT_TRANSFER.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
+| [brain/operations/MASTER_PROMPT_STANDARD.md](../../brain/operations/MASTER_PROMPT_STANDARD.md) | Canonical standard for compiling ordinary owner requests into role-aware Master Prompts. | TRACKED |
 | [brain/operations/CHAT_TRANSFER_PROMPTS.md](../../brain/operations/CHAT_TRANSFER_PROMPTS.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/README.md](../../brain/operations/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/SYNC_PROTOCOL.md](../../brain/operations/SYNC_PROTOCOL.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
