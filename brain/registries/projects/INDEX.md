@@ -46,3 +46,15 @@ The shared lifecycle is adopted and validated in both registered Child bodies. J
 - New JE Code Work Package: JE-DEBUG-GRADLE-BOOTSTRAP-ALIGNMENT-001, exact implementation scope is only the Debug workflow and its repository contract test. A fresh run-only Debug task JE-DEBUG-APK-LATEST-003 is created only after exact-SHA Documentation and Source Validation succeed.
 - JE Release remains conditional on successful new Debug APK/QC/artifact acceptance and the separately recorded 2026-12-06 owner authorization. LOGOS main c3467d61c9719cb3b705deb2aea82ff208e0e2e8 retains task 004 COMPLETED and its existing artifact; no rebuild or Release is authorized.
 - Firmware, hardware and physical validation remain separate and WAITING_OWNER / BLOCKED. No Child source, workflow, issue, build, artifact or Release was changed by Parent Diskusi.
+
+
+## Owner-authorized successor repositories — DEC-BRAIN-025
+
+The owner has selected two new Android-native successor targets. Existing repositories remain the verified legacy product authorities until their migration and cutover gates are independently accepted.
+
+| Product family | Legacy source repository | Successor target repository | Successor platform | Current target state |
+|---|---|---|---|---|
+| JE Cooler X | [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App) | [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo) | Kotlin + Jetpack Compose (Android) | Created; README only; onboarding and migration not started |
+| Logos FrostLink X | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo) | Kotlin + Jetpack Compose (Android) | Created; README only; onboarding and migration not started |
+
+The new repositories are successor targets, not yet canonical replacements for deployed legacy products. See DEC-BRAIN-025 in the decision log and the JE Cooler X / Logos FrostLink X profiles.
