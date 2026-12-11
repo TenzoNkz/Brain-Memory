@@ -26,8 +26,8 @@ The validated governance/content commits above remain the Brain-policy adoption 
 ## Integration boundaries
 
 - No JE App or Firmware source was copied into LOGOS.
-- JE retains its Flutter, ESP32-C3, BLE/P1, OTA, product and release contracts.
-- LOGOS retains its Kotlin/Jetpack Compose App decision, ESP32-S3, Peltier, power, thermal, coolant, condensation, GPIO and ArduinoDroid constraints.
+- Legacy JE X FYZ currently uses Flutter with ESP32-C3, BLE/P1, OTA, product and release contracts; its owner-authorized JE Cooler X successor target uses Kotlin + Jetpack Compose.
+- Legacy LOGOS S10 currently uses Flutter for an offline simulator and retains ESP32-S3, Peltier, power, thermal, coolant, condensation, GPIO and ArduinoDroid constraints; its owner-authorized Logos FrostLink X successor target uses Kotlin + Jetpack Compose.
 - LOGOS keeps its nine project-specific engineering skills and uses a documented crosswalk to mature reusable JE process skills.
 - Flutter/Dart plugins and Flutter-only tools are not applicable to LOGOS's current Kotlin/Compose and ESP32-S3 architecture unless the owner approves a future architecture change.
 - Tool registry entries are evaluations and source pins, not installation proof. No tool was installed or account permission granted by this migration.
@@ -422,3 +422,13 @@ Parent Diskusi did not edit a Child repository, change a Child task slot, create
 | Independent product acceptance | Visual/OEM, live BLE/cooler, OTA security, Firmware and physical/thermal bench evidence remain separate; not established by this software Release |
 
 This is a project-local delivery status update, not a new global policy adoption and not a claim that other projects are release-enabled.
+
+
+## DEC-BRAIN-025 — Kotlin/Compose successor targets — 2026-12-11
+
+| Product family | Legacy authority | Successor target | Live target inventory | Adoption disposition |
+|---|---|---|---|---|
+| JE Cooler X | TenzoNkz/JEXFYZ-App main e0483cfb78fef252fff6e49b315c76a95b7174eb; 368 entries; complete | TenzoNkz/JE-Cooler-X-NewRepo main | Public owner-administered repo; one README.md; recursive tree complete | REGISTERED SUCCESSOR TARGET — Brain policy adoption, scaffold, migration inventory and Kotlin/Compose implementation NOT STARTED |
+| Logos FrostLink X | TenzoNkz/Logos-S10-App main ea1e7b45971700d70d0c72f88f446a793134c0ef; 282 entries; complete | TenzoNkz/Logos-FrostLink-X-NewRepo main | Public owner-administered repo; one README.md; recursive tree complete | REGISTERED SUCCESSOR TARGET — Brain policy adoption, scaffold, migration inventory and Kotlin/Compose implementation NOT STARTED |
+
+The legacy repositories remain authoritative for deployed product behavior, existing releases, firmware/hardware facts and historical evidence until migration acceptance. The new repositories are not yet cut over. DEC-BRAIN-025 is a project-specific Kotlin/Compose exception; it does not change the global Flutter default. Kotlin/Compose applies to Android Apps only; embedded ESP32 firmware remains a separately governed C/C++ workstream.
