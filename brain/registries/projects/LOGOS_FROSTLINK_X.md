@@ -58,3 +58,16 @@ Do not import the old Flutter package into the active Kotlin app tree. Preserve 
 - BLE/Wi-Fi device protocol, App-device authorization, telemetry semantics, firmware control path and actuator state transitions: NOT APPROVED / NOT SPECIFIED.
 - No firmware rewrite, compile/flash, open OTA deployment, BLE/Wi-Fi/serial/GPIO/device access, load energization, physical test, signing, production Release or publication is authorized by this profile.
 - Old Logos-S10-App remains the legacy source of truth until successor migration and cutover acceptance are complete.
+
+
+## Conversation and autonomous delivery model
+
+Governing operating decision: [DEC-BRAIN-026](../decisions/DECISION_LOG.md). Logos FrostLink X uses three separate conversations, each with its own complete starter, prompt counter, active checkpoint and transfer prompt:
+
+- **Diskusi!** is planning and memory only: requirements, research, architecture decisions, migration plans, CODE_WORK_PACKAGE / BUILD_APP_TASK design, safety requirements, acceptance criteria and durable handoff. It does not implement App/Firmware source, implementation tests or CI workflows, nor run builds.
+- **Eksekusi Code Full!** owns the task's approved implementation scope. It autonomously diagnoses and repairs App/source/test/workflow failures inside the exact paths and pre-authorized repair envelope, runs required source validation, and persists every verified repair SHA. Routine in-scope failures do not go back to Diskusi. Any ESP32 firmware task must remain a separate embedded C/C++ work item with its own exact scope and hardware/safety gates.
+- **Eksekusi Build App!** consumes the linked BUILD_APP_TASK after exact-SHA source validation, autonomously repairs Android App/Gradle/build failures inside the declared repair envelope, revalidates every new SHA and repeats fresh task triggers where required. It verifies application/package identity, version, APK integrity, artifact download/round-trip and SHA-256. Default successor output is a verified Debug APK/artifact; production release requires a separately named approved target and complete signing/publication gates.
+
+Each lane must persist concise durable state to its owning GitHub repository before each assistant response and leave a read-back-verified closeout checkpoint. Record exact source/tree/commit SHAs, workflow run/job/step, test outcomes, artifact IDs/hashes, blockers and next action. Never store transcripts, private reasoning or secrets. An execution task must include a pre-authorized repair envelope; continue independently through routine failures and stop only for a concrete external dependency, missing authority/permission, security or safety gate, or required scope expansion not covered by the task. Report such blockers directly to the owner, not to Diskusi for routine triage.
+
+FrostLink X starts in the existing decision's visibly SIM-labelled simulator mode. This conversation topology does not authorize BLE/Wi-Fi/device control, firmware flashing, power/load energization or physical testing. Adoption in the legacy Logos-S10-App repository requires its own inspected, bounded policy/prompt update. Parent Brain remains on its separate two-chat topology.
