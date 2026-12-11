@@ -444,3 +444,85 @@ After Phase 1 and Phase 2 are complete:
 - The linked Child Build App task JE-APP-REPAIR-TO-RELEASE-001 will be created only after exact-SHA Code Full validation closes successfully. Build App then repairs observed App code/build errors inside its repair envelope and repeats with fresh exact-SHA validation and fresh owner issue events until the existing jexfyz-latest GitHub Release is verified or a genuine blocker remains.
 - This is JE-only. LOGOS remains unchanged/read-only. Parent Eksekusi's PROMPT 5/10 checkpoint and counter are not transferred or incremented; no work should be dispatched to that chat for JE.
 - Existing JE tasks 001/002/003, issues #52/#53/#54, failed runs and zero-artifact results remain immutable consumed history. No retry, duplicate issue, Debug build, signing or Release was run by Parent Diskusi.
+
+---
+
+## BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — READY_FOR_PARENT_EKSEKUSI — 2026-12-11
+
+| Field | Value |
+|---|---|
+| Task ID | BRAIN-MASTER-PROMPT-ENFORCEMENT-001 |
+| Status | READY_FOR_PARENT_EKSEKUSI — discussion design, governance integration and exact path scope complete; execution has not started |
+| Owner authority | DEC-BRAIN-026 and DEC-BRAIN-027; latest request to upgrade Brain-Memory and prepare it for Parent Eksekusi |
+| Target repository | TenzoNkz/Brain-Memory only; branch main |
+| Preparation base | `a334243f3db0f57da31b99f390d251d3abbfef42` |
+| Preparation tree | `a334243f3db0f57da31b99f390d251d3abbfef42`; 160 entries; `truncated=false` |
+| Objective | Complete and mechanically enforce the Brain-Memory Master Prompt integration: verify canonical standard and both Parent starters, ensure required policy/load references cannot silently drift, and add tracked-file inventory validation to the existing documentation workflow. Reconcile adoption status and exact-SHA evidence in Parent records. |
+| Current governance work | Discussion-owned policy, starter, manifest, navigation and memory records are already updated/read-back verified before this package. The Executor must re-fetch them live; no assumption that the preparation SHA remains current. |
+| Execution owner | Existing Parent Eksekusi! conversation only. Consume this package as one task. Parent Diskusi is not a concurrent writer during execution. |
+| Repair model | Autonomously diagnose and repair all evidence-backed failures inside this exact allowlist. No arbitrary fixed retry cap for meaningful in-scope corrections; every attempt must fix an observed cause, retain regression coverage and revalidate the exact new SHA. No blind retries, no-change loops, weakened tests or scope expansion. |
+| Persistence | The exact Parent ACTIVE_CHECKPOINT region in `brain/operations/CHAT_TRANSFER.md` and the matching current status snapshot in `brain/operations/00_WORK_STATUS.md` are mandatory per-answer persistence paths and are included below. Preserve the bounded PARENT_DISKUSI_STATE_START/END region and its counter byte-for-byte. |
+
+### 1. Live baseline and mandatory preflight
+
+The listed preparation SHA/tree are reference snapshots only. Before execution, re-fetch Brain-Memory main, complete recursive tree (truncated=false), current branch protection/workflow state and every target blob. Read AGENTS.md; brain/policy/MASTER_POLICY.md, OPERATING_MODEL.md and CHAT_RULES.md; brain/operations/MASTER_PROMPT_STANDARD.md and CHAT_TRANSFER_PROMPTS.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md and REPOSITORY_UPGRADE_PLAN.md; brain/operations/CHAT_TRANSFER.md, 00_WORK_STATUS.md and this package; brain/registries/decisions/DECISION_LOG.md and brain/registries/projects/ADOPTION_MATRIX.md; scripts/check_repository_inventory.py, scripts/check_repository_layout.py, their current tests and .github/workflows/documentation-validation.yml.
+
+Confirm no conflicting current READY/IN_PROGRESS Parent task exists and no newer commit has changed the task's assumptions. Reconcile compatible metadata drift from the live files. Stop only for a concrete task, permission, source, safety or scope conflict.
+
+### 2. Exact Parent path/operation allowlist
+
+**MODIFY only:**
+- `.github/workflows/documentation-validation.yml` — add tracked inventory enforcement to the existing read-only documentation/layout workflow; preserve immutable Action pins, `contents: read`, concurrency and triggers.
+- `scripts/check_repository_layout.py` — require the canonical Master Prompt standard and the new Master Prompt contract test in the shared repository layout.
+- `tests/repository/test_check_repository_layout.py` — add regression assertion(s) for the required Master Prompt paths while preserving existing fixture behavior.
+- `brain/maps/REPOSITORY_UPGRADE_PLAN.md` — add the new test path to the tracked-file inventory and reconcile any path disposition discovered by the allowlisted work.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — record Parent Brain integration and accurately mark legacy/successor Child adoption as PENDING / NOT VERIFIED unless live exact evidence proves adoption.
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — preserve every historical package; append only this task's execution closeout and any in-scope evidence.
+- `brain/operations/CHAT_TRANSFER.md` — modify only the `ACTIVE_CHECKPOINT_START/END` region for this task's execution checkpoint; preserve the bounded Parent Diskusi region and all history byte-for-byte.
+- `brain/operations/00_WORK_STATUS.md` — current Parent status projection and dated execution closeout only.
+
+**ADD only:**
+- `tests/repository/test_master_prompt_contract.py` — deterministic standard-library unittest coverage for the canonical Master Prompt contract.
+
+All other paths are READ ONLY. In particular: `brain/operations/MASTER_PROMPT_STANDARD.md`, Parent policy/starter files, `AGENTS.md`, all skill mirrors, all other tests/scripts/workflows, `brain/registries/decisions/DECISION_LOG.md`, app/firmware/hardware, artifacts, secrets and releases are not writable in this task. Their content is a validation input only.
+
+### 3. Implementation requirements
+
+1. Add a stable unit-test contract that verifies:
+   - `brain/operations/MASTER_PROMPT_STANDARD.md` exists and contains the required intent-preservation, role-aware compilation, exact-scope/authorization, evidence/acceptance, recovery and GitHub persistence concepts.
+   - `AGENTS.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md` and both complete Parent starter blocks reference the canonical standard.
+   - Both Parent starters explicitly compile an ordinary request internally without a special prefix and retain the correct Parent role boundary; no Child three-chat model is imported into Parent.
+   - Parent Eksekusi starter consumes only the current live READY Parent package. Historic DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 wording must not be treated as a current active designation.
+   - The Master Prompt never silently changes chat lane, expands a task allowlist or bypasses safety/effective-permission constraints.
+   Keep tests resilient to harmless wording changes; assert canonical requirements, not a large brittle exact sentence.
+2. Extend the existing repository layout check to require the canonical standard and `tests/repository/test_master_prompt_contract.py`.
+3. Add the existing inventory checker to `.github/workflows/documentation-validation.yml` after layout enforcement. The workflow must continue to run the full `tests/repository` unittest discovery and must not acquire write permissions, secrets or deployment steps.
+4. Keep `REPOSITORY_UPGRADE_PLAN.md` exact: one row per tracked file, no stale or duplicate inventory rows.
+5. Update `ADOPTION_MATRIX.md` conservatively. Parent Brain policy/starter integration may be marked adopted only with its exact final SHA and read-back. Legacy JEXFYZ-App, Logos-S10-App and new successor targets must remain PENDING / NOT VERIFIED until their live repos are separately inspected and locally committed. Do not infer child adoption from the Parent pointer/profile.
+6. After each correction, run focused tests then the entire required documentation validation. Re-fetch current main and verify every changed blob and full changed-path set.
+
+### 4. Required validation and acceptance
+
+All checks must run against the same final Parent source SHA:
+- `PYTHONPATH=scripts python3 -m unittest discover -s tests/repository -p 'test_*.py' -v`
+- `python3 scripts/check_repository_layout.py`
+- `python3 scripts/check_repository_inventory.py`
+- Existing GitHub Actions workflow `Repository Documentation and Layout Validation` must reach terminal SUCCESS on the exact final commit (push or PR path as live repository controls permit).
+
+Acceptance:
+1. The complete changed-path set equals the exact ADD/MODIFY allowlist above; no unlisted paths.
+2. New contract tests prove both Parent starters and required Brain entry points load the Master Prompt Standard and preserve role boundaries.
+3. Repository layout and tracked-file inventory validations pass.
+4. GitHub Actions succeeds on the exact final commit SHA; record run/job IDs and step results. A workflow that is skipped, absent or not triggered is NOT VERIFIED, not a pass.
+5. Fetch and read back all changed paths; record final HEAD/tree, exact blob SHAs, tests and CI evidence in Parent checkpoint/status/package closeout.
+6. Preserve the current Parent Diskusi bounded save-state and counter byte-for-byte.
+
+### 5. Stop conditions and exclusions
+
+Stop with `BLOCKED / EXTERNAL DEPENDENCY` only for a concrete permission/runner/branch-control/dependency/source conflict or for a required change outside the allowlist. Report exact evidence and resolver. Do not route an ordinary test or YAML failure back to Diskusi; repair it within the allowlist.
+
+No Child repository writes, prompt starter migrations to Child repos, Kotlin/Compose source, App/Firmware source, App builds/APKs, signing, production release, GitHub issue creation, external deployment, secrets, token or permission changes, firmware flashing/OTA, serial/device/GPIO, electrical/load or physical operations are authorized. No background sync or automatic prompt service is created by this package.
+
+### 6. Handoff
+
+The Parent Eksekusi starter must load this package from live `main`, confirm its READY status in the current Parent status/checkpoint, and execute only this task. The starter message counter is 1/10 only in a genuinely new Eksekusi conversation; if resuming an existing one, recover its own last read-back-verified counter. Parent Diskusi remains independently at PROMPT 5/10 during this handoff. Do not alter either counter by inference.
