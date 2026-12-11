@@ -2,6 +2,23 @@
 
 # Brain-Memory Active Checkpoint
 
+## READY Parent execution package — BRAIN-JE-LOGOS-UNBLOCK-002 — prepared by Parent Diskusi — 2026-12-12
+
+| Field | Value |
+|---|---|
+| Status | READY_FOR_PARENT_EKSEKUSI — one coordinated follow-on package |
+| Package | `brain/operations/PARENT_EXECUTION_PACKAGE.md` → BRAIN-JE-LOGOS-UNBLOCK-002 |
+| Parent Eksekusi routing | A genuinely new Parent Eksekusi chat starts at PROMPT 1/10 with the canonical starter. The prior execution chat remains closed PARTIAL / BLOCKED at PROMPT 3/10. |
+| Parent Diskusi | New conversation PROMPT 2/10 — NORMAL. Keep the bounded Diskusi save-state separate and preserve it during execution. |
+| Five baselines | Brain 15d63ef9d1d87d770af7598f2f65da42c8b1794b; JE legacy 772de1c2ddbca7ad2941a2a16433ee9e5baef812; LOGOS legacy 0b2d99bbd5e670ea46fa88c7a61afda1452b9f94; JE successor 51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8; LOGOS successor e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677. All recursive trees complete at package preparation. |
+| Scope | Legacy JE test reconciliation, legacy LOGOS inventory repair, complete JE native Android migration, LOGOS emulator CI repair, exact-SHA Android validation and automatic non-publishing Debug APK delivery. Exact write sets are in the package. |
+| History import | Excluded from executable scope pending the owner decision in §8. It does not gate independent Android validation/Debug compilation. |
+| Stop boundaries | Do not modify legacy App/Firmware/hardware or LOGOS READY Firmware task; no Release/signing/OTA/device/physical operations. |
+
+The preceding BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 closeout remains unchanged below as immutable history.
+
+# Brain-Memory Active Checkpoint
+
 ## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARENT EKSEKUSI CLOSEOUT / CHAT RECOVERY HANDOFF — PARTIAL / BLOCKED — PROMPT 3/10 — 2026-12-12
 
 | Field | Current verified state |
