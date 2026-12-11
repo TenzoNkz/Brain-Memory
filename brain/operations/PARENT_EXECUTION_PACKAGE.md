@@ -536,3 +536,11 @@ The Parent Eksekusi starter must load this package from live `main`, confirm its
 - Existing Documentation Validation run `48792840476` / job `150010139265` succeeded on baseline `1c42884912a2121a75549f6e30eb177533ac834e`; it is baseline evidence only, not validation of this execution commit.
 - Branch endpoint reports `protected=false`; branch-protection detail read returned 403 from the integration. No branch/security administration change is attempted.
 - Execution implementation and exact-SHA acceptance remain IN_PROGRESS; final run/job outcome and changed-path/read-back evidence will be appended after verification.
+
+### BRAIN-MASTER-PROMPT-ENFORCEMENT-001 — inventory failure diagnosis and repair — 2026-12-11
+
+- First implementation commit: `35d4f9b5e0ef16b408870958a5cef11716956215`.
+- Documentation Validation run `48795137009`, job `150018178234`, exact SHA `35d4f9b5e0ef16b408870958a5cef11716956215`: FAILURE at the new tracked-file inventory step.
+- Evidence from job logs: the full repository unittest discovery passed 12/12; repository layout passed with 102 tracked paths. Inventory identified exactly three missing pre-existing rows: `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/registries/projects/JE_COOLER_X.md`, and `brain/registries/projects/LOGOS_FROSTLINK_X.md`.
+- Root cause: the live tracked-file inventory was stale for those three existing files. The test file's inventory row was present and was not reported missing. No tests were weakened or skipped.
+- Authorized repair: add the three evidence-backed tracked paths and keep the inventory table path-sorted; rerun full package validation on the resulting new SHA. No other path or operation is authorized.
