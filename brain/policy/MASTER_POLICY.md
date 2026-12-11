@@ -314,3 +314,24 @@ This decision applies to **JE X FYZ App only**. It does not change LOGOS S10 or 
 - The Parent package BRAIN-JE-FULL-APP-REBUILD-001 prepared for Parent Eksekusi is superseded for JE routing. Future JE App work returns to the three dedicated Child conversations and their local CODE_WORK_PACKAGE / BUILD_APP_TASK slots.
 - DEC-BRAIN-023's LOGOS read-only preservation remains unchanged. No LOGOS rebuild or Release is authorized by this decision.
 - Preserve the distinct Parent Diskusi/Parent Eksekusi and Child Diskusi/Code Full/Build App counters and existing repository-specific safety controls.
+
+
+## DEC-BRAIN-026 — JE Cooler X / Logos FrostLink X three-lane autonomy and GitHub-first memory — 2026-12-11
+
+This owner-directed decision applies specifically to the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS product families, including their successor repositories. It does not change the global default for unrelated projects or the Parent Brain topology.
+
+- Each active product repository has three separate conversations: `Diskusi!`, `Eksekusi Code Full!`, and `Eksekusi Build App!`, each with its own complete starter, prompt counter, checkpoint and transfer lifecycle.
+- Product `Diskusi!` owns planning, research, decisions, architecture, change plans, CODE_WORK_PACKAGE / BUILD_APP_TASK definitions, acceptance and handoff only. It does not implement App/Firmware source, implementation tests, CI/workflow code, builds or physical operations.
+- Code Full and Build App autonomously diagnose and repair routine in-scope failures under exact repository/path/operation allowlists and a pre-authorized repair envelope. Each retry must be evidence-led, address a real root cause, add regression coverage where appropriate and revalidate the new exact SHA. No fixed repair-cycle cap applies to new tasks in these named product families; no blind or infinite no-change retry is permitted. Existing consumed task records retain their historical caps and terminal states.
+- A task ends SUCCESS / VERIFIED or BLOCKED / EXTERNAL DEPENDENCY with exact evidence and an actionable resolver. Do not route routine in-scope code/build errors back to Diskusi.
+- GitHub is canonical durable memory. Save concise durable state before each assistant response and at closeout, read back each write, and record exact commits, SHAs, runs, jobs, artifacts and blockers. Do not store transcripts, private reasoning or secrets.
+- The owner's full-access instruction enables high autonomy only within effective connector permissions and exact task scopes; it does not create missing permissions or bypass secrets, security, production release, firmware/OTA, device, electrical or physical-safety gates.
+
+See [DEC-BRAIN-026](../registries/decisions/DECISION_LOG.md), [JE Cooler X profile](../registries/projects/JE_COOLER_X.md), and [Logos FrostLink X profile](../registries/projects/LOGOS_FROSTLINK_X.md).
+
+
+## DEC-BRAIN-027 — automatic Master Prompt compilation — 2026-12-11
+
+Every ordinary owner request, including shorthand or an informal sentence, is automatically converted into a complete, role-aware Master Prompt before substantive action. No special prefix, form or formatting is required. The compiled prompt preserves the original intent, is enriched from live canonical repository context, and includes role/lane, objective, source context, exact scope, invariants/exclusions, ordered phases, autonomous repair envelope, acceptance/evidence, GitHub persistence and response contract. Use safe reversible defaults where intent is clear; ask only for an essential owner decision where ambiguity materially affects product behavior, migration, app identity/signing, security, release, hardware or irreversible scope.
+
+The compiled prompt is normally applied internally. Display the full text only when requested, when it is the deliverable, or for a paste-ready transfer. It never switches the active chat, adds authority, bypasses a READY package or weakens safety. Canonical specification: [MASTER_PROMPT_STANDARD.md](../operations/MASTER_PROMPT_STANDARD.md).
