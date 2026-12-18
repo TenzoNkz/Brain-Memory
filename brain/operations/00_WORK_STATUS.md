@@ -1,3 +1,10 @@
+## Parent Diskusi — direct-main NewRepo migration package prepared — PROMPT 7/10 — 2026-12-18
+
+- Owner requested direct GitHub `main` execution for both successor migrations: JE legacy Flutter → JE Cooler X NewRepo Kotlin/Compose and LOGOS legacy Flutter → Logos FrostLink X NewRepo Kotlin/Compose.
+- Live GitHub heads and complete recursive trees were re-fetched for Brain, both legacy authorities and both successors. The current `BRAIN-JE-LOGOS-UNBLOCK-002` package now explicitly authorizes direct non-force fast-forward writes to named successor `main` paths, while legacy repositories remain read-only authorities; no PR or feature branch is required.
+- Legacy repositories remain read-only source authorities. History import remains excluded pending the owner's Option A/B choice and must not be replaced by snapshot/squash. No Child implementation, workflow dispatch, build, artifact, release, firmware, device, hardware or physical operation was performed.
+- Next action: transfer this exact package to a genuinely new Parent Eksekusi conversation at its own PROMPT 1/10 for direct-main execution and per-repository read-back verification.
+
 ## Parent Diskusi — GitHub push verified; Parent-as-team state current — PROMPT 6/10 — 2026-12-18
 
 - Parent governance commit `a08f4b9dc2165d53302129792d24dcf7775f60e5` was pushed directly to `origin/main` on `github.com/TenzoNkz/Brain-Memory`.
