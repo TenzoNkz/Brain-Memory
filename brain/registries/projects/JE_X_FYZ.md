@@ -65,7 +65,7 @@ Current execution facts are maintained in JE live status/checkpoint, not inferre
 
 ## DEC-BRAIN-019 current Parent-led reset
 
-Parent Diskusi/Parent Eksekusi can perform their respective discussion and Code Full roles across exact named JE paths under one READY Parent package; no duplicate JE Code Full task slot is required for those paths. Parent Eksekusi does not run App builds. JE Child Build App remains Child-local and may repair minimum build blockers only under an exact task WRITE_OBJECTIVE/WRITE_SCOPE and declared retry cap. This reset preserves the JE hardware/product hold and sets both Child task slots to NONE; current exact task and issue status is recorded in live JE checkpoint/status after adoption.
+Parent Diskusi prepares the coordinated JE work package; Parent Eksekusi can perform both Code Full and Build App phases across exact named JE paths under one READY Parent package, including source validation, App build/QC and artifact verification when explicitly gated. No duplicate JE approval is required for those exact paths. JE Child Build App remains available for work outside the Parent package and may repair minimum build blockers only under an exact task WRITE_OBJECTIVE/WRITE_SCOPE and declared retry cap. This reset preserves the JE hardware/product hold and sets both Child task slots to NONE; current exact task and issue status is recorded in live JE checkpoint/status after adoption.
 
 ## DEC-BRAIN-021 — verified Child App delivery adoption — 2026-12-06
 

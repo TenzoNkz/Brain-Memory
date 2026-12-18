@@ -2,7 +2,7 @@
 
 Active work: `BRAIN-GLOBAL-CHILD-EXECUTION-RESET-001` — IN_PROGRESS in the dedicated Parent Eksekusi conversation.
 
-Parent authority: DEC-BRAIN-019. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE. Parent Eksekusi is global Child Code Full equivalent for the exact Parent READY package and source-level validation only; it MUST NOT run/trigger Child Build App, invoke Flutter/Gradle/Android App builds, or create/verify APK/AAB artifacts. Child Build App remains Child-local and may make only minimum repairs under exact BUILD_APP_TASK WRITE_OBJECTIVE/WRITE_SCOPE and its declared retry cap.
+Parent authority: DEC-BRAIN-017/019 as clarified by the owner. Parent Diskusi is global Child-Diskusi equivalent with role-relevant cross-repository READ/WRITE and prepares the coordinated package. Parent Eksekusi is the Parent-as-team equivalent to Child Code Full and Child Build App for the exact Parent READY package; it may implement, source-validate, run explicitly named Flutter/Gradle/Android builds, perform QC and verify APK/AAB artifacts under exact WRITE_OBJECTIVE/WRITE_SCOPE and package gates. Child Build App remains available for Child-local work outside the package. Children remain independent and all product, security, release, Firmware, device and physical-safety gates remain binding.
 
 Package order: Parent governance → JE Child reset → LOGOS Child reset → conditional closure of 17 stale JE Build App trigger issues → exact-SHA checker/tests/Documentation Validation/read-back. Child slots must end NONE/NONE; completed task evidence is retained. LOGOS task 003 is SUPERSEDED by this reset. JE hardware/product remains PAUSED — WAITING_FOR_HARDWARE.
 

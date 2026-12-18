@@ -38,12 +38,12 @@ This index is navigation only. Each fact has one authoritative home.
 - [Shared bug register](../registries/bugs/SHARED_BUG_REGISTER.md)
 - [Findings log](../registries/discoveries/FINDINGS_LOG.md)
 
-- [DEC-BRAIN-019 — Parent global Diskusi/Code Full roles and Child task-scoped Build App write scope](../registries/decisions/DECISION_LOG.md): Parent Diskusi has role-relevant cross-repository READ/WRITE; Parent Eksekusi is global Code Full and never App-builds; Child Build App remains Child-local with exact WRITE_OBJECTIVE/WRITE_SCOPE.
+- [DEC-BRAIN-017 / DEC-BRAIN-019 — Parent-as-team execution](../registries/decisions/DECISION_LOG.md): Parent Diskusi is the global Child-Diskusi planning lane; Parent Eksekusi is the coordinated team equivalent to Child Code Full and Child Build App for exact READY Parent phases, paths and operations. Children remain independent outside the package.
 
 
 ## Unified Child App delivery — DEC-BRAIN-021
 
-- [Decision Log](../registries/decisions/DECISION_LOG.md#dec-brain-021) — common Child three-chat, 10-prompt, Code Full → Source Validation → self-repairing Build App → APK artifact → separately authorized Release lifecycle.
+- [Decision Log](../registries/decisions/DECISION_LOG.md#dec-brain-021) — common Child three-chat lifecycle; Parent Eksekusi may execute the Code Full → Source Validation → Build App → APK artifact phases together only when a live READY Parent package explicitly names them.
 - [Finding Log](../registries/discoveries/FINDINGS_LOG.md#find-brain-021) — source-inspected JE/LOGOS pipeline differences, reusable repair controls and adoption requirement.
 - Parent policy, operating model and chat rules contain the authoritative lifecycle. Child adoption evidence remains tracked in [Adoption Matrix](../registries/projects/ADOPTION_MATRIX.md).
 

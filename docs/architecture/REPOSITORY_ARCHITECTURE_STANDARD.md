@@ -38,9 +38,9 @@ Parent owns global registries. Child registry paths are local indexes/pointers, 
 
 ## Role boundaries — DEC-BRAIN-017
 
-Parent has exactly two dedicated, separate conversations: Diskusi! and Eksekusi!. Parent Diskusi writes only concise state inside the bounded save-state markers and matching current status; Parent Eksekusi implements one READY package and persists through its exact metadata allowlist.
+Parent has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`, which together form one Parent-as-team operating model. Parent Diskusi is the global Child-Diskusi equivalent and prepares the coordinated READY package, persisting its bounded state. Parent Eksekusi is the team executor equivalent to both Child Code Full and Child Build App for the exact package; it may implement, source-validate, build/QC and verify artifacts only when those phases and exact operations are listed.
 
-Each Child has three distinct conversations. All roles read the complete repository. Diskusi writes decisions, discussion checkpoints, status/memory and approved task packets only. Code Full implements CODE_WORK_PACKAGE with task-scoped writes across the repository. Build App executes BUILD_APP_TASK and may repair minimum build-blocking App/test/Android configuration/designated workflow defects only within exact REPAIR_ALLOWLIST paths and operations; the default maximum is three repair cycles. A Parent READY package is the single authorization for its enumerated operations across every named repository; no duplicate Child-local approval is required. Child-local work outside the Parent package retains its local task authority.
+Each Child has three distinct conversations for independent local work. All roles read the complete repository. Child Diskusi writes decisions, discussion checkpoints, status/memory and approved task packets only. Child Code Full implements CODE_WORK_PACKAGE with task-scoped writes across the repository. Child Build App executes BUILD_APP_TASK and may repair minimum build-blocking App/test/Android configuration/designated workflow defects only within exact REPAIR_ALLOWLIST paths and operations; the default maximum is three repair cycles. A Parent READY package is the single authorization for its enumerated operations across every named repository; no duplicate Child-local approval is required for those operations. Children remain independent outside the Parent package.
 
 Preserve product and evidence ownership, protected firmware and hardware boundaries, least-privilege workflow permissions, pinned actions, immutable history and separate production/release/signing/device/physical-operation gates.
 
@@ -54,11 +54,11 @@ New/modified text uses UTF-8 without BOM, LF and exactly one final newline. Mark
 
 ## DEC-BRAIN-019 — current Parent/Child execution role boundaries
 
-- Parent Brain-Memory retains two separate conversations: Diskusi! (global Child-Diskusi equivalent) and Eksekusi! (global Child Code Full equivalent). Parent Diskusi may read/write role-relevant discussion artifacts across assigned repositories without folder deny-list; Parent Eksekusi implements only one exact READY Parent package at a time.
-- Parent Eksekusi may modify Child App/Firmware/code paths only when explicitly listed in that Parent package and may run source-level validation. Ordinarily it must not invoke App build workflows, Android/Gradle/Flutter build commands or APK/AAB artifact operations; a live DEC-BRAIN-023 package may authorize only the exact named Parent Eksekusi exception.
-- JE X FYZ and LOGOS S10 retain three Child-local conversations. Child Build App remains Child-owned and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE. A run-only task uses WRITE_SCOPE=NONE and zero repair cycles; otherwise exact path/operation entries and a 1–3 retry cap are required.
+- Parent Brain-Memory retains two separate conversations: `Diskusi!` (global Child-Diskusi equivalent and team planning) and `Eksekusi!` (Parent-as-team executor equivalent to Child Code Full and Child Build App). Parent Eksekusi may implement, source-validate, build/QC and verify artifacts only for one exact READY Parent package at a time.
+- A Parent App/build phase must explicitly name the repository, source SHA/tree, workflow/trigger, exact paths/operations, artifact/QC gates, repair scope and stop conditions. No build or artifact is inferred from source validation.
+- JE X FYZ and LOGOS S10 retain three Child-local conversations for work outside the Parent package. Child Build App remains available for Child-local work and may repair only exact task-declared WRITE_OBJECTIVE/WRITE_SCOPE. A run-only task uses WRITE_SCOPE=NONE and zero repair cycles; otherwise exact path/operation entries and a 1–3 retry cap are required.
 - Role capability is not blanket task authorization. Preserve product interfaces, requirements, source ownership, security, release, Firmware and physical-safety constraints. No role may modify an unlisted path or perform a high-impact external action by implication.
-- This current section supersedes older active architecture wording that makes Parent Diskusi save-state-only or Child Build App universally repository-read-only.
+- This current section supersedes older active architecture wording that makes Parent Eksekusi Code Full-only or reserves all Parent App/build execution to Child Build App.
 
 ## DEC-BRAIN-022 — Active owner-delegated Parent takeover
 

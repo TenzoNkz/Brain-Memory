@@ -21,9 +21,9 @@ See [ADOPTION_MATRIX.md](ADOPTION_MATRIX.md) for the exact Brain revision each b
 
 ## Shared-team operating model
 
-General role authority remains DEC-BRAIN-019 / DEC-BRAIN-021: Parent Diskusi is the global Child-Diskusi equivalent for planning, decisions and role-relevant memory; Parent Eksekusi is global Code Full for exact READY Parent paths; Child Build App ordinarily owns Child-local App builds/QC and task-scoped repairs.
+General role authority is the Parent-as-team model clarified by DEC-BRAIN-017 / DEC-BRAIN-019: Parent Diskusi is the global Child-Diskusi equivalent for planning and team-package preparation; Parent Eksekusi is the coordinated executor equivalent to Child Code Full and Child Build App for exact READY Parent phases, paths and operations. Child repositories remain independent for work not named by the Parent package.
 
-Bounded override: DEC-BRAIN-023 designates the existing Parent Eksekusi! conversation as the sole executor for the named BRAIN-JE-LOGOS-CLEAR-001 takeover, including Amendment 1. Parent Diskusi prepares and hands off the exact package only; it does not execute Child code, build, workflow or Release operations in that package. This exception does not create general future build authority. See DECISION_LOG.md, PARENT_EXECUTION_PACKAGE.md and ADOPTION_MATRIX.md.
+Historical boundary: DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is consumed PARTIAL / BLOCKED and must not be revived. Current Parent Eksekusi authority comes from the live READY Parent package under the Parent-as-team contract; it may include Code Full and Build App phases only when exact scope and gates are named. See DECISION_LOG.md, PARENT_EXECUTION_PACKAGE.md and ADOPTION_MATRIX.md.
 
 ## DEC-BRAIN-021 — current Child App delivery lifecycle adoption — 2026-12-06
 

@@ -100,7 +100,7 @@ The LOGOS ESP32-S3, Peltier, power, thermal, hydraulic, coolant, condensation, G
 
 ## DEC-BRAIN-019 current Parent-led reset
 
-Parent Diskusi is global discussion authority and Parent Eksekusi is global Code Full for exact named LOGOS paths in a READY Parent package. Parent Eksekusi never runs the LOGOS App build. The Child-local Build App lane owns its own build/QC/artifacts and may make only minimum task-scoped repairs described by WRITE_OBJECTIVE/WRITE_SCOPE; no folder wildcard. This reset supersedes LOGOS task 003 and clears both current Child slots to NONE while preserving completed regression and Source Validation evidence. Exact commits and validations are added after Child closeout.
+Parent Diskusi is global discussion authority and Parent Eksekusi is the Parent-as-team executor for exact named LOGOS paths in a READY Parent package. Parent Eksekusi may execute the LOGOS Code Full and App build/QC/artifact phases when the package explicitly names their source provenance, workflow, gates and repair scope. The Child-local Build App lane remains available for work outside the Parent package and may make only minimum task-scoped repairs described by WRITE_OBJECTIVE/WRITE_SCOPE; no folder wildcard. This reset supersedes LOGOS task 003 and clears both current Child slots to NONE while preserving completed regression and Source Validation evidence. Exact commits and validations are added after Child closeout.
 
 ## DEC-BRAIN-021 — verified Child App delivery adoption — 2026-12-06
 
