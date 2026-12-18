@@ -75,10 +75,13 @@ class MasterPromptContractTests(unittest.TestCase):
         diskusi = self.diskusi.casefold()
         eksekusi = self.eksekusi.casefold()
         self.assertIn("parent diskusi", diskusi)
-        self.assertIn("do not implement child code", diskusi)
+        self.assertIn("do not execute child", diskusi)
         self.assertIn("prepare a ready package", diskusi)
         self.assertIn("parent eksekusi", eksekusi)
-        self.assertIn("exact repository/path/operation allowlist", eksekusi)
+        self.assertTrue(
+            "exact repository/path/phase/operation allowlist" in eksekusi
+            or "exact repository/path/operation allowlist" in eksekusi
+        )
         self.assertIn("exactly the current live ready parent package", eksekusi)
         self.assertIn("historic dec-brain-023", eksekusi)
         self.assertIn("not current authority", eksekusi)
@@ -86,6 +89,34 @@ class MasterPromptContractTests(unittest.TestCase):
             with self.subTest(child_lane=child_lane):
                 self.assertNotIn(child_lane, diskusi)
                 self.assertNotIn(child_lane, eksekusi)
+
+    def test_parent_is_a_team_executor_while_children_remain_independent(self):
+        policy = read_repo_file("brain/policy/MASTER_POLICY.md").casefold()
+        operating_model = read_repo_file("brain/policy/OPERATING_MODEL.md").casefold()
+        load_manifest = read_repo_file("brain/maps/REPOSITORY_LOAD_MANIFEST.md").casefold()
+        architecture = read_repo_file(
+            "docs/architecture/REPOSITORY_ARCHITECTURE_STANDARD.md"
+        ).casefold()
+        decision_log = read_repo_file(
+            "brain/registries/decisions/DECISION_LOG.md"
+        ).casefold()
+        parent_team_sources = "\n".join(
+            (policy, operating_model, load_manifest, architecture, decision_log)
+        )
+        self.assertIn("parent-as-team", parent_team_sources)
+        self.assertIn("children remain independent", parent_team_sources)
+
+        eksekusi = self.eksekusi.casefold()
+        for capability in (
+            "child code full",
+            "child build app",
+            "build",
+            "qc",
+            "artifact",
+            "exact repository/path/operation allowlist",
+        ):
+            with self.subTest(capability=capability):
+                self.assertIn(capability, eksekusi)
 
     def test_master_prompt_cannot_switch_lane_expand_scope_or_bypass_gates(self):
         for phrase in (

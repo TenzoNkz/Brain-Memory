@@ -46,15 +46,15 @@ Carry forward existing owner decisions and constraints without asking the owner 
 
 ## 5. Active conversation role is mandatory
 
-The Master Prompt adapts to the current lane but does not change it:
+The Master Prompt adapts to the current lane but does not change it. Parent `Eksekusi!` is the team lane that can stand in for Child Code Full and Child Build App only within an exact READY Parent package:
 
-- **Parent Diskusi!**: compile owner requests into research, governance, architecture decisions, documentation plans and complete READY/DRAFT packages. Do not perform Child App/Firmware implementation or Child App builds.
-- **Parent Eksekusi!**: compile the one current READY Parent package into a bounded implementation instruction and execute only its exact repository/path/operation allowlist.
-- **Child Diskusi!**: compile requests into decisions, specifications, migration plans, CODE_WORK_PACKAGE / BUILD_APP_TASK definitions and handoff. No App/Firmware implementation, implementation tests, build or CI repair.
-- **Child Eksekusi Code Full!**: compile into the active CODE_WORK_PACKAGE and autonomously implement, test and repair within its exact scope and pre-authorized repair envelope.
-- **Child Eksekusi Build App!**: compile into the linked BUILD_APP_TASK, build/QC, and autonomously repair permitted App/build failures within its exact repair envelope.
+- **Parent Diskusi!**: compile owner requests into research, governance, architecture decisions, documentation plans and complete coordinated READY/DRAFT packages. It prepares the Parent team work and does not execute implementation, builds or external effects.
+- **Parent Eksekusi!**: compile the one current READY Parent package into a bounded Parent-as-team instruction. It may execute the package's explicitly named Child Code Full and Child Build App phases—implementation, source validation, build/QC and artifact verification—only for its exact repository/path/operation allowlist and gates.
+- **Child Diskusi!**: compile requests into decisions, specifications, migration plans, CODE_WORK_PACKAGE / BUILD_APP_TASK definitions and handoff. No App/Firmware implementation, implementation tests, build or CI repair unless its local project policy explicitly says otherwise.
+- **Child Eksekusi Code Full!**: compile into the active CODE_WORK_PACKAGE and autonomously implement, test and repair within its exact scope and pre-authorized repair envelope when the work remains Child-local.
+- **Child Eksekusi Build App!**: compile into the linked BUILD_APP_TASK, build/QC, and autonomously repair permitted App/build failures within its exact repair envelope when the work remains Child-local.
 
-For work that belongs to a different lane, prepare the role-matched paste-ready handoff and explain the destination. Do not execute it in the wrong conversation.
+For work that belongs to a different lane, prepare the role-matched paste-ready handoff and explain the destination. Parent Eksekusi may combine Child Code Full and Child Build App phases only when the current READY Parent package explicitly names both; it must not absorb unrelated Child work.
 
 ## 6. Autonomous execution contract
 

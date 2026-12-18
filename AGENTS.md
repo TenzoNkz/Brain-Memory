@@ -4,19 +4,19 @@ Load the complete recursive Git tree from live `main`; require `truncated=false`
 
 ## Exact Parent roles
 
-Brain-Memory uses two dedicated, separate continuing conversations. Start each from its complete matching block in `brain/operations/CHAT_TRANSFER_PROMPTS.md`; never use the commands as mode switches in one chat.
+Brain-Memory uses two dedicated, separate continuing conversations. They are the two lanes of one Parent-as-team operating model, not one-to-one copies of Child chats. Start each from its complete matching block in `brain/operations/CHAT_TRANSFER_PROMPTS.md`; never use the commands as mode switches in one chat.
 
-- `Diskusi!`: global Child-Diskusi equivalent across registered repositories. Full repository READ/WRITE for discussion-owned requirements, research, specs, decisions, docs, governance, task packets and memory; no folder deny-list. It does not take over Code Full implementation or App-build execution. Compile ordinary owner messages into a complete Master Prompt using live Brain context and this active role. Persist concise durable discussion state in the bounded Parent Diskusi region and current status.
-- `Eksekusi!`: global Child Code Full equivalent across all named repositories. Compile the active READY Parent package into a complete execution Master Prompt, consume exactly one package and write only its exact allowlisted paths/operations. Re-fetch live heads/blobs, preserve history, serialize commits, validate exact SHAs and read back every changed path. It may run source-level checks/tests but never an App build or Child Build App workflow unless an explicit live owner-authorized exception names it.
+- `Diskusi!`: global Child-Diskusi equivalent across registered repositories. Full repository READ/WRITE for discussion-owned requirements, research, specs, decisions, docs, governance, task packets and memory; no folder deny-list. It prepares the team plan and READY package but does not execute Child implementation, App builds or external effects. Compile ordinary owner messages into a complete Master Prompt using live Brain context and this active role. Persist concise durable discussion state in the bounded Parent Diskusi region and current status.
+- `Eksekusi!`: Parent-as-team executor equivalent to the Child `Eksekusi Code Full!` and `Eksekusi Build App!` roles for every named repository in one exact READY Parent package. It may implement, source-validate, build/QC and verify artifacts only when the package explicitly names those phases, paths, operations and gates. Re-fetch live heads/blobs, preserve history, serialize per-repository commits, validate exact SHAs and read back every changed path. It does not silently take over unrelated Child work; Children remain independent outside the package.
 
-Each Parent conversation has its own independent 10-message counter. Its starter message is 1/10. The Child repositories retain their separate three-conversation model.
+Each Parent conversation has its own independent 10-message counter. Its starter message is 1/10. The Child repositories retain their separate three-conversation model and may work independently when a Parent package does not name them.
 
 ## Child role contract
 
 - Default Child `Diskusi!` policy remains governed by each project's adopted Master Policy. For JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS under DEC-BRAIN-026, Diskusi is planning, research, decision and memory only: no App/Firmware implementation, implementation tests, CI/workflow code or builds. This project-family exception supersedes older general wording that allowed ordinary non-App/non-Firmware code edits.
 - Other Child `Diskusi!` roles retain their explicitly adopted local write boundaries; do not copy the JE/LOGOS exception to unrelated repositories.
 - Child `Eksekusi Code Full!` has full task-scoped repository read/write.
-- Child `Eksekusi Build App!` remains the ordinary Child-local Build App lane for its own READY BUILD_APP_TASK and App build/QC/artifact work. A task may authorize minimum evidence-led repairs only through exact `WRITE_OBJECTIVE` and `WRITE_SCOPE`; `WRITE_SCOPE=NONE` is run-only. Parent Eksekusi ordinarily does not run or trigger App builds, except when the live active package explicitly invokes DEC-BRAIN-023 for its exact named repositories and operations.
+- Child `Eksekusi Build App!` remains the ordinary Child-local Build App lane for its own READY BUILD_APP_TASK and App build/QC/artifact work. A task may authorize minimum evidence-led repairs only through exact `WRITE_OBJECTIVE` and `WRITE_SCOPE`; `WRITE_SCOPE=NONE` is run-only. Parent Eksekusi may execute Code Full and Build App phases together when the live active Parent package explicitly names their repositories, operations and gates.
 
 ## Non-negotiable repository hygiene
 
@@ -26,10 +26,10 @@ New/modified text uses UTF-8 without BOM, LF, exactly one final newline and no t
 
 ## DEC-BRAIN-017 — registered Child execution contract
 
-Parent remains Diskusi!/Eksekusi!. Registered Children retain three independent conversations. All Child roles read the full recursive repository. Diskusi writes decisions, checkpoints, task packets and memory only; Code Full implements its exact CODE_WORK_PACKAGE; Build App executes BUILD_APP_TASK and repairs only paths/operations in its REPAIR_ALLOWLIST, normally for no more than three cycles. A READY Parent package is the single authorization for its exact cross-repository paths; do not ask for duplicate Child approval. Preserve each project's product, technical, security and safety constraints.
+Parent remains the two-lane Parent-as-team model: `Diskusi!` prepares and `Eksekusi!` executes. Registered Children retain three independent conversations and remain independent outside the active Parent package. All Child roles read the full recursive repository. Diskusi writes decisions, checkpoints, task packets and memory only; Code Full implements its exact CODE_WORK_PACKAGE; Build App executes BUILD_APP_TASK and repairs only paths/operations in its REPAIR_ALLOWLIST, normally for no more than three cycles. A READY Parent package is the single authorization for its exact named repository/phase/path/operation entries; do not ask for duplicate Child approval for those entries. Preserve each project's product, technical, security and safety constraints.
 
 ## DEC-BRAIN-019 — Parent global roles and Child Build App write contract
-Parent Diskusi is global Child-Diskusi equivalent; Parent Eksekusi is global Child Code Full equivalent and never executes App builds. Child Build App is Child-local and uses task-declared WRITE_OBJECTIVE/WRITE_SCOPE. Product, Firmware, security, release and physical safety gates remain binding.
+Parent Diskusi is global Child-Diskusi equivalent; Parent Eksekusi is the Parent-as-team executor equivalent to Child Code Full and Child Build App for exact named package phases. Child Build App remains available for Child-local work and uses task-declared WRITE_OBJECTIVE/WRITE_SCOPE. Product, Firmware, security, release and physical safety gates remain binding.
 
 ## DEC-BRAIN-022 — Active owner-delegated Parent takeover
 

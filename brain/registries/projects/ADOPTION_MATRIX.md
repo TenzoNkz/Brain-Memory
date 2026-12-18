@@ -215,15 +215,13 @@ This is the current authoritative snapshot after the owner-approved workflow rea
 
 ### Adopted Parent/Child role contract
 
-- Parent Diskusi! researches and plans changes across every affected repository. It may edit only the bounded Parent Diskusi save-state markers in CHAT_TRANSFER.md and the interaction snapshot in 00_WORK_STATUS.md. It may not change ordinary Parent files or any Child files.
-- Parent Eksekusi! implements one complete READY cross-repository package, changing only exact repository/path/operation allowlists in the Parent checkpoint.
-- Child Diskusi! can directly maintain normal repository files and non-App/non-Firmware implementation code. It must not change App or Firmware implementation source.
-- Child Eksekusi Code! consumes only CODE_EXECUTION_TASK and owns Code/Firmware implementation.
-- Child Eksekusi App! consumes only APP_EXECUTION_TASK and owns App implementation. It diagnoses, repairs and re-tests fixable in-scope failures until acceptance or a genuine blocker.
-- Child Code and App are separate conversations, starters and authorization lanes. Neither task slot authorizes the other.
+- Parent Diskusi! is the global Child-Diskusi equivalent and prepares coordinated plans, decisions, task packets and READY packages across affected repositories. It persists its bounded Parent state and does not execute the package.
+- Parent Eksekusi! is the Parent-as-team executor equivalent to Child Code Full and Child Build App. It may implement, source-validate, build/QC and verify artifacts only for the exact repositories, phases, paths and operations named in one READY Parent package.
+- Child repositories keep their three local conversations—Diskusi!, Eksekusi Code Full! and Eksekusi Build App!—for work not named by the Parent package. Children remain independent; Parent execution does not silently cancel, duplicate or absorb unrelated Child work.
+- Every Parent App/build phase must record exact source provenance, workflow/trigger, acceptance, artifact/QC gates, repair scope, retry/cap semantics and exclusions. No build or artifact is inferred from source validation.
 - Every repository has a REPOSITORY_LOAD_MANIFEST.md. Transfer prompts point to stable manifests that recursively load the actual role folders and canonical files from live main; prompts do not duplicate mutable hardware facts, architecture summaries, current task state or source excerpts.
 - Child executor prompts are each sent once as the complete single message, without a separate command, task title or appended words. Only Diskusi! accepts additional context.
-- A Parent READY checkpoint may authorize exact Child paths without a duplicate Child task slot. Local product, technical, verification and stricter safety controls remain binding.
+- A Parent READY checkpoint may authorize exact Child paths and phases without a duplicate Child task slot. Local product, technical, verification and stricter safety controls remain binding.
 
 ### Status-only closeout commits
 
@@ -360,8 +358,8 @@ Adoption means local policy, manifest, starters, task contract/checker and memor
 ### DEC-BRAIN-019 verified role contract
 
 - Parent Diskusi is the global Child-Diskusi equivalent for role-relevant READ/WRITE across assigned repositories; it does not take over source implementation or App builds.
-- Parent Eksekusi is the global Child Code Full equivalent for exact READY Parent paths and source-level checks. It MUST NOT run or trigger Child Build App, Flutter/Gradle/Android App build operations or APK/AAB artifact verification.
-- Child Build App remains Child-local, not universally read-only. Its BUILD_APP_TASK defines WRITE_OBJECTIVE and exact WRITE_SCOPE; NONE is run-only with zero cycles, while a non-empty scope has a 1–3 cap, task marker, retry state and actual failing-step evidence. A task never authorizes an unlisted path.
+- Parent Eksekusi is the Parent-as-team equivalent to Child Code Full and Child Build App for exact READY Parent phases, paths and operations. It may run source validation, App build/QC and artifact verification only when the package explicitly names their provenance and gates.
+- Child Build App remains Child-local for work outside the Parent package, not universally read-only. Its BUILD_APP_TASK defines WRITE_OBJECTIVE and exact WRITE_SCOPE; NONE is run-only with zero cycles, while a non-empty scope has a 1–3 cap, task marker, retry state and actual failing-step evidence. A task never authorizes an unlisted path.
 - The JE stale Build App trigger issues #33, #35–#44 and #46–#51 were individually re-fetched with exact old title/marker and no comments, then closed as `not_planned`. All 17 now read `closed/not_planned`; no Build App run was active. No new trigger issue was created.
 - All three repository trees were checked as complete. Each child received an independent commit history and exact read-back; no automatic/background synchronization is claimed.
 - The Parent package is **PARTIALLY COMPLETED** until JE Validation Only run `47210696537` reaches terminal SUCCESS on exact SHA `dbc3f47762baf72683b5e5e152921004d8bcb54c`. No App build/APK, release/signing, Firmware compile/flash, BLE/device, or physical operation is claimed.

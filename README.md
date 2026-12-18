@@ -19,13 +19,13 @@ Brain-Memory is the canonical Parent knowledge system for JE X FYZ and LOGOS S10
 
 ## Parent conversation model
 
-Brain-Memory has two separate Parent conversations: `Diskusi!` and `Eksekusi!`, with independent counters. Parent Diskusi is the global Child-Diskusi equivalent across assigned repositories for discussion-owned READ/WRITE; Parent Eksekusi is the global Child Code Full equivalent for one exact READY cross-repository package. Eksekusi performs source-level checks but never runs/triggers App builds or creates/verifies APK/AAB artifacts. Both persist concise per-answer state in their authorized Parent checkpoint/status paths.
+Brain-Memory has two separate Parent conversations: `Diskusi!` and `Eksekusi!`, with independent counters. Together they form one Parent-as-team model. Parent Diskusi is the global Child-Diskusi equivalent across assigned repositories for discussion-owned READ/WRITE and team-package preparation. Parent Eksekusi is the coordinated executor equivalent to Child Code Full and Child Build App for one exact READY cross-repository package; it may implement, source-validate, build/QC and verify artifacts only when those phases and gates are explicitly named. Both persist concise per-answer state in their authorized Parent checkpoint/status paths.
 
 JE X FYZ and LOGOS S10 retain three independent conversations: Diskusi!, Eksekusi Code Full! and Eksekusi Build App!. All roles read the full repository. Code Full consumes CODE_WORK_PACKAGE. Build App remains Child-local, consumes BUILD_APP_TASK, and may make minimum evidence-led repairs only under exact task WRITE_OBJECTIVE/WRITE_SCOPE and its declared retry cap. A Parent READY package authorizes its exact named cross-repository paths without duplicate Child approval.
 
 ## Required load order
 
-Read `AGENTS.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/00_WORK_STATUS.md` and `brain/operations/CHAT_TRANSFER.md` before changing repository state. Each ordinary owner request is normalized into a role-aware Master Prompt; Parent/Child role boundaries remain unchanged.
+Read `AGENTS.md`, `brain/maps/REPOSITORY_LOAD_MANIFEST.md`, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/00_WORK_STATUS.md` and `brain/operations/CHAT_TRANSFER.md` before changing repository state. Each ordinary owner request is normalized into a role-aware Master Prompt; Parent remains a coordinated two-lane team and Child repositories remain independent outside exact Parent package scope.
 
 
 ## Master Prompt

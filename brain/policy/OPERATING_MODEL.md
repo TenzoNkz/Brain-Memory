@@ -1,15 +1,15 @@
 # Brain-Memory Operating Model
 
-Brain-Memory is the Parent Repository and canonical Shared Brain. It uses exactly two dedicated, separate continuing Parent conversations: Diskusi! and Eksekusi!. Each conversation has its own complete starter, independent prompt counter and durable state. These are not modes switched inside one chat.
+Brain-Memory is the Parent Repository and canonical Shared Brain. It uses exactly two dedicated, separate continuing Parent conversations: Diskusi! and Eksekusi!. Together they are one Parent-as-team operating model, not one-to-one copies of the Child lanes and not modes switched inside one chat. Each conversation has its own complete starter, independent prompt counter and durable state.
 
 ## Parent conversation contract
 
 | Dedicated conversation | Function | Repository write boundary |
 |---|---|---|
-| Diskusi! | Global Child-Diskusi equivalent: research, requirements, design, decisions and discussion-owned repository stewardship across assigned Child repositories. | Full repository READ/WRITE for role-relevant discussion artifacts without a folder deny-list; also persists its concise note in the bounded Parent Diskusi save-state and current status. |
-| Eksekusi! | Implement exactly one complete READY package at a time across its named repositories. | Only exact repository/path/operation entries in that package. Every package also includes the active execution checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md for per-answer persistence. |
+| Diskusi! | Global Child-Diskusi equivalent: research, requirements, design, decisions and discussion-owned repository stewardship across assigned Child repositories. | Full repository READ/WRITE for role-relevant discussion artifacts without a folder deny-list; it prepares the coordinated team plan and READY package and persists its concise note in the bounded Parent Diskusi save-state and current status. |
+| Eksekusi! | Parent-as-team executor equivalent to Child Eksekusi Code Full! and Child Eksekusi Build App! for the exact package. | May implement, source-validate, build/QC and verify artifacts only for exact repository/path/operation entries in that package. Every package also includes the active execution checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md for per-answer persistence. |
 
-The owner moves between Parent conversations by pasting the complete matching starter into the other dedicated chat. A command never switches the active conversation in-place. Parent Diskusi and Parent Eksekusi have independent counters and handoff state.
+The owner moves between Parent conversations by pasting the complete matching starter into the other dedicated chat. A command never switches the active conversation in-place. Parent Diskusi and Parent Eksekusi have independent counters and handoff state. Children remain independent for work not named by the active Parent package.
 
 ## 1. Diskusi! — cross-repository design and planning only
 
@@ -23,15 +23,15 @@ It must:
 - Mark the package READY_FOR_EXECUTION only when all material decisions, scope, authorization and evidence are complete; otherwise retain DRAFT and name the concrete blocker.
 
 It must not:
-- Take over the Code Full feature/source implementation objective or Child Build App build/QC/artifact execution.
-- Execute builds, deployments, releases, signing, flashing, serial/device activity or physical operations.
-- Change product App/Firmware implementation source except where a separate exact Parent code task explicitly assigns it to Parent Eksekusi.
+- Take over execution from Parent Eksekusi or perform work outside the exact package being prepared.
+- Execute builds, deployments, releases, signing, flashing, serial/device activity or physical operations while preparing a package.
+- Change product App/Firmware implementation source unless the discussion artifact is itself an explicitly authorized, exact Parent package operation.
 
 Parent Diskusi may write discussion-owned artifacts in any role-relevant repository path, without a folder deny-list. Before every user-facing reply, it must additionally commit and read back a concise note inside the PARENT_DISKUSI_STATE_START / PARENT_DISKUSI_STATE_END markers and matching current status snapshot. Record decisions, package state, evidence pointers, blockers, counter and next action; never record private reasoning or verbatim transcripts. Preserve Parent Eksekusi state and Child task ownership.
 
 ## 2. Eksekusi! — implement the agreed cross-repository package
 
-Eksekusi is a separate Parent implementation conversation. It executes exactly one active READY Parent package, which may contain coordinated changes across Brain-Memory and multiple named Child repositories.
+Eksekusi is the Parent-as-team execution conversation. It executes exactly one active READY Parent package, which may contain coordinated Code Full and Build App phases across Brain-Memory and multiple named Child repositories. Children remain independent outside that package.
 
 Before writing:
 1. Re-fetch live main HEAD and the complete recursive tree for each named repository; require truncated=false.
@@ -42,15 +42,18 @@ Before writing:
 
 Implementation rules:
 - One READY Parent package can contain all approved work across multiple repositories. Do not split one approved cross-repository change into redundant owner prompts.
-- Parent execution may edit a Child App/Firmware/code path only when that exact path and operation are listed in the Parent package. This is a Parent-authorized cross-repository task, not a silent takeover of a Child-local task slot. Child technical, App/Firmware ownership, testing and safety requirements remain binding.
-- Child-local work not named by the Parent package remains in the Child's own task slots and dedicated conversations.
-- Follow each repository's required validation. Repair failures within the authorized scope instead of abandoning a fixable task; never weaken tests or gates to manufacture a pass.
+- Parent execution may edit a Child App/Firmware/code path, run source validation, execute a build/QC phase or verify an artifact only when that exact repository, phase, path, operation and gate are listed in the Parent package. This is a Parent-authorized cross-repository team task, not a silent takeover of unrelated Child-local work. Child technical, App/Firmware ownership, testing and safety requirements remain binding.
+- Child-local work not named by the Parent package remains in the Child's own task slots and dedicated conversations. Children remain independent and may continue that work.
+- Follow each repository's required validation. Repair source and build failures within the authorized scope instead of abandoning a fixable task; never weaken tests or gates to manufacture a pass.
+- A package that includes Build App must name source-validation provenance, workflow/trigger, build/QC/artifact operations, repair envelope, retry/cap and stop conditions. Code completion never implicitly authorizes a build, and a build never implicitly authorizes Release.
 - Before every user-facing reply, persist a concise execution checkpoint to the active checkpoint in brain/operations/CHAT_TRANSFER.md and matching brain/operations/00_WORK_STATUS.md. Both paths must be included in the READY package's metadata allowlist. If either is missing, do not start the package until it is explicitly amended. Commit, fetch and verify exact read-back before replying.
 - Persist outcomes, task state, exact SHAs/commits, validation evidence, blockers, current counter and next action only. Never store private reasoning or full chat transcripts. If persistence fails, report NOT SAVED.
 - Physical hardware, firmware flashing/upload, serial/device control, power/load energization, production services, signing, release publication and irreversible external actions require separate explicit owner authorization and their own safety gates. A repository task alone does not imply them.
 - Review the full diff, prove every changed path is allowlisted, verify read-back and exact final SHAs, and record actual checks and NOT-RUN/BLOCKED evidence.
 
 ## 3. Child-local workflows remain distinct — DEC-BRAIN-017
+
+Parent-as-team execution does not merge the Child repositories or remove their independent local lanes. The Parent coordinates only the exact repositories, phases and operations named in its current READY package.
 
 Each registered Child retains three independent conversations:
 - **Diskusi!** — full-repository read; decision, research and memory lane. It writes canonical discussion checkpoints, status/memory records, approved task packets and decision records only. It does not implement App/Firmware code, edit App build workflows, run builds or trigger external effects.
@@ -63,14 +66,14 @@ The package must record exact source SHA/tree, workflow/trigger, expected artifa
 
 ### Build App request routing from Parent Diskusi
 
-Brain-Memory has no Parent-local Build App conversation or App-build executor. When an owner requests "Build App" from Parent Diskusi, do not classify the request as generically BLOCKED or send it back to Diskusi without inspecting the named Child:
+Parent Diskusi prepares the build phase in the coordinated Parent package when the owner asks the Parent team to execute it. When an owner requests "Build App" from Parent Diskusi:
 
-- Identify the target Child repository from the explicit repository/project context and load its live manifest, status, active checkpoint, Build App task, Build App starter, workflow and source-validation evidence.
-- If exactly one complete `BUILD_APP_TASK` is `READY_FOR_BUILD_COMMAND`, preserve it and route to that Child's dedicated `Eksekusi Build App!` conversation using its current starter and exact trigger payload/dispatch fallback. A completed linked Code Full task with `CODE_WORK_PACKAGE=NONE` is valid dependent-build provenance; do not require another READY Code slot.
-- If the task is `IN_PROGRESS`, continue only in its original Child Build App conversation; do not create a parallel executor or repeat an external side effect.
-- If the task is `NONE`, `DRAFT` or `SUPERSEDED`, inspect whether a completed Code Full closeout and exact-SHA Source Validation exist. Prepare a new Child task with a new ID only when the objective, source provenance, workflow trigger, acceptance, exclusions and WRITE_OBJECTIVE/WRITE_SCOPE are fully supported. Never revive a superseded ID.
-- Use `WAITING_FOR_BUILD_TASK` for a missing task packet and name the exact missing authorization/evidence and resolver. Use `BLOCKED` only for a real technical, permission, runner or external dependency. Do not report a valid READY task as blocked because of historical issue consumption, unrelated metadata drift, an empty Code Full slot or a stale superseded packet.
-- Parent Diskusi may research, prepare and persist the task, but does not dispatch or run its workflow. Under ordinary routing, only the matching Child `Eksekusi Build App!` lane initiates the initial build. A Parent Build App exception is permitted only when a currently live owner-designated READY package explicitly names the Child repository, task, workflow and operations. The historical BRAIN-JE-LOGOS-CLEAR-001 package is PARTIAL / BLOCKED and consumed; it must not be resumed or treated as current authority.
+- Identify the target Child repository and load its live manifest, status, active checkpoint, Build App task, workflow and source-validation evidence.
+- If the Parent package will execute the build, record the exact source SHA/tree, phase dependency, workflow/trigger, expected artifact, build/QC gates, WRITE_OBJECTIVE, exact WRITE_SCOPE or REPAIR_ALLOWLIST, retry/cap semantics, exclusions and stop conditions. Parent Eksekusi then performs the named Code Full and Build App phases as one team work order.
+- If the owner instead wants Child-local execution, a complete `BUILD_APP_TASK` may be routed to that Child's dedicated `Eksekusi Build App!` conversation using its current starter and exact trigger payload. A completed linked Code Full task with `CODE_WORK_PACKAGE=NONE` is valid dependent-build provenance.
+- If a Child task is `IN_PROGRESS`, continue only in its original Child Build App conversation unless a new Parent package explicitly names and supersedes that work; do not create a parallel executor or repeat an external side effect.
+- If the task is `NONE`, `DRAFT` or `SUPERSEDED`, prepare a new task with a new ID only when the objective, source provenance, workflow trigger, acceptance, exclusions and repair scope are fully supported. Never revive a superseded ID.
+- Use `WAITING_FOR_BUILD_TASK` for a missing Child-local packet and name the exact resolver. Use `BLOCKED` only for a real technical, permission, runner or external dependency. The Parent team may not infer a build phase from a Code phase or an artifact from source validation alone.
 
 Firmware is manually compiled by the owner in ArduinoDroid. Report that as OWNER-MANUAL / NOT VERIFIED until owner evidence is supplied. The first non-empty starter line is the exact bare command token; each Child chat and counter remains separate. CODE_EXECUTION_TASK and APP_EXECUTION_TASK are retired names, not aliases.
 
@@ -116,7 +119,7 @@ This rule supersedes older wording where it conflicts with the common Parent/Chi
 - Structural cleanliness is mechanically checked. New/modified text uses UTF-8 without BOM, LF and exactly one final newline; Markdown has consistent hierarchy/indentation and no trailing whitespace.
 
 ## DEC-BRAIN-019 current role clarification
-Parent Diskusi is global Child-Diskusi equivalent with full role-relevant cross-repository READ/WRITE; Parent Eksekusi is ordinarily the global Child Code Full equivalent and does not run App builds/artifact operations; any exception requires a live owner-designated READY package with exact named build scope. DEC-BRAIN-023 is historical and consumed. Child Build App remains Child-local and task-scoped, with WRITE_OBJECTIVE/WRITE_SCOPE, exact changed-path accountability and a declared retry cap. Older read-only sentences in historical context are superseded.
+Parent Diskusi is global Child-Diskusi equivalent with full role-relevant cross-repository READ/WRITE and prepares the coordinated team package. Parent Eksekusi is the Parent-as-team equivalent to Child Code Full and Child Build App for exact named READY package phases, paths and operations; it may implement, source-validate, build/QC and verify artifacts when those phases are explicit. Child Build App remains Child-local and task-scoped for work outside the Parent package, with WRITE_OBJECTIVE/WRITE_SCOPE, exact changed-path accountability and a declared retry cap. Older Code Full-only and Parent-no-build sentences are superseded for current Parent packages; historical records remain immutable.
 
 
 ## DEC-BRAIN-021 — Unified Child App build and release lifecycle
