@@ -130,5 +130,55 @@ class MasterPromptContractTests(unittest.TestCase):
                 self.assertIn(phrase, self.standard_lower)
 
 
+    def test_dec_brain_028_makes_blocked_a_recovery_signal_not_a_stop(self):
+        for phrase in (
+            "blocked", "diagnostic signal", "not a stop command",
+            "root cause", "exact run/job/step", "smallest evidence-backed correction",
+            "exact final source sha/tree", "continue through all downstream phases",
+            "do not route routine failures back to diskusi",
+            "no actionable in-scope repair",
+        ):
+            with self.subTest(requirement=phrase):
+                self.assertIn(phrase, self.standard_lower)
+
+    def test_recovery_scope_amendment_is_explicit_exact_and_fail_closed(self):
+        for phrase in (
+            "recovery-scope amendment", "exact repository", "exact path",
+            "exact operation", "commit and read back the amendment first",
+            "not implied wildcard access", "must not change the task objective",
+            "security/trust model", "permission/secret/token change",
+            "hardware", "physical operation", "irreversible external side effect",
+            "hard task retry cap", "consumed one-shot trigger",
+        ):
+            with self.subTest(requirement=phrase):
+                self.assertIn(phrase, self.standard_lower)
+
+    def test_parent_and_child_execution_lanes_do_not_hand_back_routine_failures(self):
+        policy = read_repo_file("brain/policy/MASTER_POLICY.md").casefold()
+        operating_model = read_repo_file("brain/policy/OPERATING_MODEL.md").casefold()
+        chat_rules = read_repo_file("brain/policy/CHAT_RULES.md").casefold()
+        agents = read_repo_file("AGENTS.md").casefold()
+        decisions = read_repo_file("brain/registries/decisions/DECISION_LOG.md").casefold()
+        combined = "\\n".join((policy, operating_model, chat_rules, agents, decisions))
+        self.assertIn("dec-brain-028", combined)
+        self.assertIn("do not route ordinary technical failures back to diskusi", combined)
+        self.assertIn("parent diskusi remains planning-only", combined)
+        self.assertIn("parent eksekusi", combined)
+
+    def test_both_parent_starters_require_autonomous_recovery(self):
+        self.assertIn("diagnose exact evidence", self.diskusi.casefold())
+        self.assertIn("do not hand routine work back", self.diskusi.casefold())
+        self.assertIn("blocked/failed/error/skipped/timeout", self.eksekusi.casefold())
+        self.assertIn("never send routine failures to diskusi", self.eksekusi.casefold())
+        self.assertIn("exact recovery-scope amendment", self.eksekusi.casefold())
+
+    def test_one_prompt_must_close_or_explain_only_irreducible_external_dependency(self):
+        self.assertIn("single owner prompt must be carried through", read_repo_file(
+            "brain/registries/decisions/DECISION_LOG.md"
+        ).casefold())
+        self.assertIn("partial / blocked — external dependency", self.standard_lower)
+        self.assertIn("one actionable resolver", self.standard_lower)
+
+
 if __name__ == "__main__":
     unittest.main()
