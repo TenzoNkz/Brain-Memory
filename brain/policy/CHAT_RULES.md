@@ -60,3 +60,12 @@ DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work and must no
 ## Master Prompt and execution autonomy — DEC-BRAIN-026 / DEC-BRAIN-027
 
 Compile every ordinary owner request into a role-aware Master Prompt before substantive action. Use live Brain and project files, preserve the request's intent, define scope/invariants/acceptance, and adapt to the active Parent or Child lane. Do not print the full prompt unless requested or required for handoff. Execution lanes must not send ordinary in-scope failures back to Diskusi; they repair within their exact package envelope and stop only for a concrete external, permission, owner, security, safety or scope blocker. Parent and Child counters and chat topology remain independent and unchanged.
+
+
+## DEC-BRAIN-028 — blocked means recover, not stop or hand back
+
+For every task, a `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout or failed preflight is an intermediate diagnostic state. The active lane must inspect the exact evidence, find the root cause, repair every in-scope issue, use a committed exact-path recovery-scope amendment for a necessary adjacent repository-local repair, rerun regression/source-validation gates on the new exact SHA and continue downstream/independent work. Do not ask the owner to return to Diskusi or resend the prompt for routine technical failures.
+
+No recovery amendment may use wildcards or change the approved objective, material product/data/security choices, permissions/secrets, app identity/signing/Release, Firmware/hardware/physical operations, safety limits or irreversible external effects. Hard retry caps, `retry=NO`, terminal tasks and consumed triggers remain immutable. A genuine external/owner/security/safety dependency is reported directly with proof and one actionable resolver after safe alternatives and independent work are complete.
+
+The response must end in SUCCESS / VERIFIED, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with evidence and resolver. Never leave an actionable in-scope repair unfinished or report a vague BLOCKED status. Parent Diskusi remains planning-only for Child implementation/build work; Parent Eksekusi remains the execution lane for its exact live READY package.
