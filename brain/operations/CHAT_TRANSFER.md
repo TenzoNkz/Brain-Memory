@@ -1,29 +1,37 @@
 <!-- ACTIVE_CHECKPOINT_START -->
 
-## Parent Diskusi — live-state recovery for BRAIN-JE-LOGOS-UNBLOCK-002 — PROMPT 1/10 — 2026-12-21
+## Parent Diskusi — BRAIN-JE-LOGOS-UNBLOCK-002 readiness amendment and recovery handoff — PROMPT 2/10 — 2026-12-21
 
-- Current role: Parent Diskusi. This is a genuinely new Parent Diskusi conversation at PROMPT 1/10 — NORMAL. Parent Eksekusi has a separate counter and remains UNVERIFIED.
-- Re-fetched Parent `main` = `f58b2100614805249295c4f3ebcf8a9e79622bee`; recursive tree has 161 entries, `truncated=false`. Current package scope in `brain/operations/PARENT_EXECUTION_PACKAGE.md` is unchanged.
-- Live Child heads/complete trees: JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` (369); Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` (283); JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` (53); Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` (104). All recursive trees returned `truncated=false`.
-- **Package-state conflict:** Parent checkpoint/package still labels `BRAIN-JE-LOGOS-UNBLOCK-002` READY, but the live FrostLink status and active checkpoint identify the same package as IN_PROGRESS, and commits/Actions runs exist on JE legacy and both successors. Do not re-consume or dispatch this package as fresh READY. Treat handoff as IN_PROGRESS / RECOVERY REQUIRED until the existing Parent Eksekusi execution state is reconciled. Parent Eksekusi identity/checkpoint/counter are UNVERIFIED; do not infer them from Child work.
-- Live evidence: JE legacy Validation Only run `50642231370` failed only in 8 repository contract tests; Flutter dependency, formatting, analyzer and Flutter tests passed. JE successor Docs/Source Validation runs `50644464591` / `50644464652` failed at checkout before checks; Source log reports SHA-1 client versus SHA-256 server. FrostLink Docs run `50641837065` failed one stale adoption assertion outside the package allowlist; Source run `50641837027` was cancelled during emulator startup before instrumentation. All corresponding Debug workflow runs were skipped; no successor APK evidence exists.
-- Legacy LOGOS remains unchanged; `LOGOS-FW-TFT28-TOUCH-001` stays READY in its independent Child Code Full chat, while Build App 004 remains COMPLETED. JE legacy Code Work remains COMPLETED and Build App slot NONE. Preserve all records and artifacts.
-- Parent Eksekusi is the coordinated executor for both Code Full and non-publishing Build App phases of the two named successors under this exact Parent package. The only unlisted Child-local task is the separate legacy LOGOS firmware package above. History import remains WAITING_OWNER_DECISION; no release, signing, device or physical operation is authorized.
-- FrostLink's failing assertion is in `tests/repository/test_brain_master_prompt_adoption.py`, which is not in the exact Stage D allowlist. Do not change it or silently widen the package. A separately explicit exact-scope amendment is required if that test must be reconciled with the approved no-history-prerequisite rule.
-- Parent Diskusi only rehydrated, audited and persisted this state. No Child implementation, build, dispatch, artifact verification or release was performed. Never revive consumed `DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001`.
+- Active role: Parent Diskusi. Current counter is PROMPT 2/10 — NORMAL. Parent Eksekusi is a separate conversation; its identity, checkpoint and counter remain UNVERIFIED.
+- Parent live `main` before this checkpoint update: `fda543c645b08a5be94668de1782626a5e303ddf`; recursive tree 161 entries, `truncated=false`.
+- The current bounded package `brain/operations/PARENT_EXECUTION_PACKAGE.md` was explicitly amended on 2026-12-21 from current CI evidence. Latest package commit: `fda543c645b08a5be94668de1782626a5e303ddf`; package blob `e1922761295e44548897dca7e0432bcd9e91cfe2`. Scope is READY FOR RESUMPTION; execution state is IN_PROGRESS / RECOVERY REQUIRED, not a fresh READY consumption. The previous package commit `f85dbfdcb71cef2e5eadc1d1a27f1107cafd3e72` contains the substantive scope amendment; the latest commit refreshed the Parent baseline and corrected the dormant-history note.
+- Four Child heads and complete recursive trees were re-fetched: JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` (369), Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` (283), JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` (53), Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` (104). All four recursive trees returned `truncated=false`.
+- JE legacy run `50642231370` / job `156264781757` remains terminal FAILURE (Flutter dependencies, formatter, analyzer and App tests PASS; repository tests 127/135 PASS, 8 FAIL). The package now explicitly allows the two previously unlisted governance/validator paths `brain/policy/OPERATING_MODEL.md` and `scripts/check_task_slots.py`, alongside its already-allowed checkpoint, starter, Parent pointer and contract-test paths.
+- JE successor runs `50644464591` / job `156271800831` and `50644464652` / job `156271801085` remain failed at checkout before tests/build due to SHA-1 client versus SHA-256 server. Package now explicitly requires SHA-256 object-format initialization before checkout in the three already-allowlisted documentation, source-validation and Debug workflows.
+- FrostLink Docs `50641837065` / job `156263541423` remains failed on one assertion requiring `Import Status: VERIFIED`; package amendment explicitly adds only `tests/repository/test_brain_master_prompt_adoption.py` to the FrostLink allowlist. FrostLink Source `50641837027` / job `156263541304` remains CANCELLED during emulator startup after lint/unit tests/Debug compile PASS; Compose instrumentation was skipped and must pass in a fresh exact-SHA run. Its live Android validation workflow no longer dispatches history import; preserve that no-dispatch state.
+- Successor Debug workflow follow-ons remain SKIPPED; no new APK evidence. No Child implementation, build, workflow dispatch, artifact verification or Release occurred in this Parent Diskusi turn.
+- Parent Eksekusi is the single coordinated executor for both Code Full and non-publishing Build App phases in the two successor repositories. No second executor may be opened until the existing Parent Eksekusi conversation/checkpoint is reconciled. Counter UNVERIFIED here; do not infer 1/10.
+- The only unlisted Child-local work remains legacy LOGOS Firmware `LOGOS-FW-TFT28-TOUCH-001` in its original Child Code Full chat. Legacy LOGOS Build App 004 remains COMPLETED; legacy JE Code Work remains COMPLETED with Build App NONE. History import remains WAITING_OWNER_DECISION. No legacy product, physical, signing or production Release work is in scope.
+- Parent Diskusi amended the Parent package and persisted its own checkpoint/status only. Preserve `DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001` and `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001` as immutable consumed history. Never repeat consumed commit/run/trigger evidence.
 
-## READY Parent execution package — BRAIN-JE-LOGOS-UNBLOCK-002 — live baseline verified — 2026-12-20
+## READY Parent execution package — BRAIN-JE-LOGOS-UNBLOCK-002 — scope ready; execution recovery required — 2026-12-21
 
 | Field | Current verified state |
 |---|---|
-| Status | `READY_FOR_PARENT_EKSEKUSI`; current package remains sole cross-repository work order. |
-| Package | `brain/operations/PARENT_EXECUTION_PACKAGE.md` → `BRAIN-JE-LOGOS-UNBLOCK-002`; exact repository/path/operation sets unchanged. |
-| Parent Eksekusi | Separate conversation. Mark counter UNVERIFIED unless confirmed genuinely new; if new, canonical starter begins PROMPT 1/10. |
-| Parent baseline | Pre-continuation `27bfecd9a9659a32a5179c58ff7b3ba9c772a203`, tree `ce4e374a0cbbd142e93d086e951e34863799a791`, 161 entries, `truncated=false`; exact-SHA Documentation Validation `50651959361/156295307307` SUCCESS. |
-| Legacy state | JE legacy Validation Only `50642231370/156264781757` failed eight repository-contract tests within package scope. LOGOS legacy stays unchanged; inventory already passed on `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` at `48865165112/150266361775`. |
-| JE successor | Docs/Source `50644464591` / `50644464652` failed checkout with `fatal: mismatched algorithms: client sha1; server sha256`; no successful source gate or APK artifact. |
-| FrostLink successor | Docs `50641837065/156263541423` failed a repository-contract test. Source `50641837027/156263541304` was cancelled during emulator creation; Compose instrumentation was skipped. Debug workflow run `50647810777` completed `skipped`; artifact count zero. |
-| Existing boundaries | History import `WAITING_OWNER_DECISION`; preserve LOGOS Firmware task READY and Build App 004/artifact `15860161922`; JE legacy Code Work COMPLETED and Build App slot NONE. No Child code, build, Release/signing, Firmware, device or physical actions in this Diskusi turn. |
+| Scope status | READY FOR RESUMPTION under the explicit 2026-12-21 scope amendment in `PARENT_EXECUTION_PACKAGE.md`. |
+| Execution status | IN_PROGRESS / RECOVERY REQUIRED. Child commits/Actions and FrostLink's live status/checkpoint prove execution has started. Do not treat as a fresh package consumption. |
+| Latest package | `PARENT_EXECUTION_PACKAGE.md` commit `fda543c645b08a5be94668de1782626a5e303ddf`; blob `e1922761295e44548897dca7e0432bcd9e91cfe2`. |
+| Parent Eksekusi | Separate conversation. Identity/checkpoint/counter UNVERIFIED; resume the existing execution chat after reconciling its active state. Do not start a parallel executor. |
+| Parent live baseline | `fda543c645b08a5be94668de1782626a5e303ddf`; recursive tree 161 entries, `truncated=false`. |
+| Child baselines | JE legacy `5ee3968…`; LOGOS legacy `4b53d13…`; JE successor `ac88cd4…`; FrostLink successor `0d131a8…`. All complete recursive trees. |
+| Legacy JE | Validation Only `50642231370/156264781757` FAILURE; 8 repository contract failures remain to be fixed in explicitly amended paths. No Build App or Release. |
+| Legacy LOGOS | NO-OP; inventory already accepted by `48865165112/150266361775`. Preserve Firmware `LOGOS-FW-TFT28-TOUCH-001` READY, Build App 004 COMPLETED and artifact `15860161922`. |
+| JE successor | Docs/Source runs `50644464591` / `50644464652` failed at checkout on SHA-1/SHA-256 mismatch. SHA-256 checkout repair is explicitly in the existing workflow allowlist. Native implementation and fresh exact-SHA validation remain incomplete. |
+| FrostLink successor | Docs `50641837065/156263541423` failed one now-allowlisted history assertion. Source `50641837027/156263541304` cancelled before Compose instrumentation. Emulator timeout/diagnostics repair and fresh same-SHA docs/source validation remain required. Debug task stays blocked until exact READY gates. |
+| Debug delivery | Both successor Debug follow-ons were SKIPPED; no new APK artifact evidence. Build App is included as a dependent phase of the coordinated Parent package, not a separate Child-local task. |
+| History import | WAITING_OWNER_DECISION (Option A/B); explicitly excluded and not a Debug prerequisite. No history-import workflow dispatch. |
+| Exclusions | No production Release/signing/AAB/store, no legacy product/Firmware mutation, no device/serial/GPIO/OTA/physical operation. No old issue/run/trigger reuse. |
+| Next | Existing Parent Eksekusi reconciles its own checkpoint/counter, resumes only unresolved allowlisted work from live heads, and obtains terminal exact-SHA validation before any dependent Debug build. |
 
 ## BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001 — PARENT EKSEKUSI CLOSEOUT / CHAT RECOVERY HANDOFF — PARTIAL / BLOCKED — PROMPT 3/10 — 2026-12-12
 
@@ -103,23 +111,22 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 
 <!-- PARENT_DISKUSI_STATE_START -->
 
-## Parent Diskusi Save-State — live-state recovery for BRAIN-JE-LOGOS-UNBLOCK-002 — PROMPT 1/10 — 2026-12-21
+## Parent Diskusi Save-State — BRAIN-JE-LOGOS-UNBLOCK-002 readiness amendment and recovery handoff — PROMPT 2/10 — 2026-12-21
 
 | Field | Current verified value |
 |---|---|
-| Role / counter | Parent Diskusi — PROMPT 1/10 — NORMAL. Parent Eksekusi is independent; identity, checkpoint and counter remain UNVERIFIED. |
-| Parent live baseline | `main` `f58b2100614805249295c4f3ebcf8a9e79622bee`; recursive tree 161 entries; `truncated=false`. |
-| Active package | `BRAIN-JE-LOGOS-UNBLOCK-002`; exact repository/path/operation allowlists in `PARENT_EXECUTION_PACKAGE.md` remain unchanged. |
-| Package state | Parent checkpoint/package still says READY, but live FrostLink status/checkpoint says IN_PROGRESS and three Child repos have package-stage commits/Actions. State is conflicting; do not consume/dispatch as a fresh package. Handoff = IN_PROGRESS / RECOVERY REQUIRED pending reconciliation by the existing Parent Eksekusi context. |
-| Child live baselines | JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` / 369 entries; Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` / 283; JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` / 53; Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` / 104. All recursive trees complete (`truncated=false`). |
-| JE legacy evidence | Validation Only `50642231370` / job `156264781757`: Flutter dependencies, formatter, analyzer and Flutter tests PASS; repository tests FAIL (8/135). Failures concern standard URL/starter assertions, stale routing/operating-model expectations and task-slot NONE lifecycle. Debug/release workflow follow-on skipped; no new build/release. |
-| JE successor evidence | Docs `50644464591` / job `156271800831` and Source `50644464652` / job `156271801085` both failed at checkout before tests/build. Source log: `mismatched algorithms: client sha1; server sha256`. Debug workflow `50644526784` skipped. Native App remains incomplete; no APK. |
-| FrostLink evidence | Docs `50641837065` / job `156263541423`: 23/24 repository tests PASS; one fails because existing `tests/repository/test_brain_master_prompt_adoption.py` still requires `Import Status: VERIFIED`, contrary to package §4 history-import independence. That file is outside current Stage D allowlist. Source `50641837027` / job `156263541304`: lint/unit tests/Debug compilation PASS; run cancelled during emulator startup; Compose instrumentation SKIPPED. Debug workflow `50647810777` skipped; no APK. |
-| Legacy LOGOS | Main unchanged at `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`. `LOGOS-FW-TFT28-TOUCH-001` remains READY in its separate Child Code Full chat; Build App 004 remains COMPLETED. Do not consume either. |
-| Coordinated execution role | This Parent package covers Code Full plus non-publishing Build App phases for both successor repositories. No extra Child-local App build task is to be dispatched for the package. The separate legacy LOGOS Firmware task remains Child-local. |
-| Unresolved scope | Do not widen FrostLink Stage D silently. A distinct explicit amendment is required for `tests/repository/test_brain_master_prompt_adoption.py` if it must be reconciled. History remains WAITING_OWNER_DECISION and is not a Debug prerequisite. |
-| Exclusions / history | No release/signing/AAB/store, old issue/run/trigger reuse, firmware/hardware/device/serial/GPIO/physical action. Preserve `DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001` as consumed history; never revive it. |
-| Parent Diskusi action | Read-only rehydration/audit plus this state persistence only. No Child implementation, build dispatch, artifact verification or release. |
+| Role / counter | Parent Diskusi — PROMPT 2/10 — NORMAL. Parent Eksekusi identity/checkpoint/counter are independent and remain UNVERIFIED. |
+| Parent live baseline | `main` `fda543c645b08a5be94668de1782626a5e303ddf`; recursive tree 161 entries; `truncated=false`. |
+| Package | `BRAIN-JE-LOGOS-UNBLOCK-002`; latest package commit `fda543c645b08a5be94668de1782626a5e303ddf`, blob `e1922761295e44548897dca7e0432bcd9e91cfe2`. |
+| Package disposition | Scope READY FOR RESUMPTION under explicit amendment; execution IN_PROGRESS / RECOVERY REQUIRED. Existing Parent Eksekusi must reconcile before continuing. Do not consume as fresh READY or start a parallel executor. |
+| Child live baselines | JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` / 369; Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` / 283; JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` / 53; Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` / 104. All recursive trees complete (`truncated=false`). |
+| JE legacy | Run `50642231370` / `156264781757`: FAILURE; 8/135 repository tests failed; Flutter deps, formatter, analyzer and App tests passed. Scope amendment adds `brain/policy/OPERATING_MODEL.md` and `scripts/check_task_slots.py`; the other required docs/tests are already allowlisted. |
+| JE successor | Runs `50644464591` / `156271800831` and `50644464652` / `156271801085`: failed at checkout due to SHA-1 client vs SHA-256 server. Existing workflow allowlist covers SHA-256 initialization before checkout. No APK. |
+| FrostLink successor | Docs `50641837065` / `156263541423`: 23/24 tests passed; one failing `Import Status: VERIFIED` assertion is now explicitly allowlisted for correction. Source `50641837027` / `156263541304`: cancelled during emulator setup after lint/unit/Debug compile pass; instrumentation skipped. No APK. |
+| Legacy LOGOS | Unchanged. `LOGOS-FW-TFT28-TOUCH-001` remains READY in its independent Child Code Full chat; Build App 004 and artifact `15860161922` remain completed/preserved. |
+| Coordinated execution | Parent Eksekusi owns Code Full plus non-publishing Build App phases for both successor repositories under this package. No extra Child-local successor Build App task. Legacy LOGOS firmware is the only unlisted Child-local work. |
+| History import | WAITING_OWNER_DECISION; no import dispatch, not a Debug prerequisite. |
+| Parent Diskusi work | Amended Parent package, refreshed active checkpoint and status only; no Child implementation, CI dispatch, build, artifact verification or Release. Preserve DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 and previous unified migration as consumed immutable history. |
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
