@@ -171,3 +171,14 @@ For these two product families, the three conversations remain separate: Diskusi
 ## DEC-BRAIN-027 — automatic Master Prompt compilation
 
 Before substantive work, convert each ordinary owner message into an internal Master Prompt using the current live repository and the active role. Preserve owner intent; include the objective, project context, exact scope, constraints, phase plan, repair envelope, acceptance/evidence, GitHub memory and response contract. Use a proportional compact prompt for ordinary discussion; do not display the full prompt unless requested or needed as a handoff. The compiler never changes the active lane or expands the authorization. See [MASTER_PROMPT_STANDARD.md](../operations/MASTER_PROMPT_STANDARD.md).
+
+
+## 4. DEC-BRAIN-028 — one-prompt autonomous recovery and closeout
+
+A failure label is not a handoff. Every `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout or preflight failure starts evidence collection, root-cause isolation and recovery in the active lane. The owner must not be asked to return to Diskusi or resend a prompt for routine technical defects.
+
+Parent Eksekusi diagnoses and repairs all routine in-scope Child implementation, CI, source-validation and Build App failures covered by its live Parent package. It continues through all dependent phases whose prerequisites pass. Child Code Full / Build App does the same within its current local task. Parent Diskusi fixes its own discussion-owned repository/governance defects but remains planning-only for Child implementation and builds; this policy never changes lanes or grants execution authority to Diskusi.
+
+When a routine root cause requires an additional exact repository-local path to fulfil the same approved objective, the active execution lane records and commits a recovery-scope amendment listing exact paths and operations, root-cause evidence, necessity, risk, exclusions and regression checks **before** writing there. This bounded owner-delegated amendment does not permit wildcard paths or changes to product requirements/behavior, security/trust, permissions/secrets, app identity/signing/Release, firmware, hardware, physical safety or irreversible external effects. Existing task caps, terminal states and consumed triggers are not reopened.
+
+A task can be closed only after all authorized and independent work is completed and revalidated on exact SHAs, or after a proven external/owner/security/safety dependency makes the remaining gate impossible to resolve safely. The latter is recorded as PARTIAL / BLOCKED with one concrete resolver; it is not sent back to Diskusi as an approval relay. See DEC-BRAIN-028 in the global decision log and section 6 of the canonical Master Prompt Standard.
