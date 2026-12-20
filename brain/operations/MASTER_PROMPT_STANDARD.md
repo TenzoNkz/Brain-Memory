@@ -99,7 +99,8 @@ The Master Prompt feature is operational in a conversation only when:
 - the assistant interprets it using the active role and live repository context;
 - a complete, bounded instruction is generated before substantive action;
 - execution remains within permissions, task scope and safety gates;
-- routine authorized errors are repaired without returning to Diskusi;\n- every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal receives evidence-led root-cause analysis and the full DEC-BRAIN-028 recovery loop;
+- routine authorized errors are repaired without returning to Diskusi;
+- every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal receives evidence-led root-cause analysis and the full DEC-BRAIN-028 recovery loop;
 - necessary adjacent-path repairs use an exact, committed recovery-scope amendment before any write;
 - no actionable in-scope repair or independent phase is left unfinished at response closeout;
 - durable task state and closeout are written to GitHub and read-back verified;
