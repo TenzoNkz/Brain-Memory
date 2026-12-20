@@ -1,7 +1,7 @@
 # Master Prompt Standard
 
-Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027  
-Applies to: Brain-Memory Parent conversations and the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS product conversations. Adoption by another project requires its own recorded decision or explicit parent policy.
+Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028  
+Applies to: Brain-Memory Parent conversations and all registered Child execution lanes, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
 
 ## 1. Default behavior — ordinary prompt becomes a Master Prompt
 
@@ -60,11 +60,31 @@ For work that belongs to a different lane, prepare the role-matched paste-ready 
 
 Every execution Master Prompt must be self-contained enough to finish without routine follow-up. Include exact repository and paths, operations, invariants, tests, workflows, artifact expectations, repair envelope and stop conditions. On failure, inspect the actual run/job/step and logs, determine the root cause, apply the smallest permitted fix, add regression coverage as appropriate, rerun validations against the new exact SHA and continue using a fresh task trigger if the workflow consumes one.
 
+### 6.1 DEC-BRAIN-028 — a BLOCKED signal starts recovery; it does not end the task
+
+The status `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout, missing-file/configuration report or failed preflight is a diagnostic signal, not a stop command, handoff or reason to ask the owner to repeat the prompt. The active lane must complete this recovery loop before treating the request as terminal:
+
+1. Capture the exact repository, source SHA/tree, workflow/run/job/step, command, exit code and relevant log or assertion. Distinguish a real failure from a skipped/not-triggered gate.
+2. Reproduce or isolate the failing condition where safe. Identify and record the root cause; do not guess from a summary label.
+3. Classify the cause as (a) routine and already in exact scope, (b) a necessary adjacent repository-local repair, or (c) a genuine external / owner-decision / security / safety dependency.
+4. For (a), apply the smallest evidence-backed correction, preserve or add regression coverage, commit and re-run the affected checks on the new exact SHA.
+5. For (b), use a **recovery-scope amendment** before writing: record the exact repository, exact path(s), exact operation(s), failing evidence, why each path is strictly necessary for the same approved objective, risk/non-functional impact, regression/acceptance checks and exclusions. Commit and read back the amendment first; only then modify the newly listed exact paths. This is an explicit owner-delegated bounded authority under DEC-BRAIN-028, not implied wildcard access. Do not ask Diskusi to approve routine technical amendments.
+6. For (c), exhaust safe in-scope alternatives, complete every independent work item, preserve evidence and state the precise external dependency or single owner decision. Do not fabricate access or bypass a gate.
+7. Re-run every affected and dependent acceptance gate against the exact final source SHA/tree. Continue through all downstream phases whose prerequisites now pass; do not stop after the first recoverable failure.
+
+A recovery-scope amendment must not change the task objective or authorize a new feature, material product/UX/protocol/data-migration choice, trust or security model, permission/secret/token change, application identity, signing, Release/publication, firmware, device, hardware, physical operation, safety limit, destructive change or irreversible external side effect. Those remain separate explicit decisions/authorizations. A hard task retry cap, `retry=NO`, terminal/consumed task, one-shot issue or workflow trigger also remains binding: never reopen/reuse it. Create a fresh successor task/trigger only when the current owner-approved package already authorizes that operation; otherwise finish independent work and report the exact remaining gate.
+
+### 6.2 No routine handback; no abandoned work
+
+Execution lanes own technical diagnosis and repair. Parent Eksekusi must not send routine failures back to Parent Diskusi; Child Code Full / Build App must not send routine failures back to Child Diskusi. Parent Diskusi must resolve discussion-owned governance/documentation defects in its own lane and must not switch itself into implementation/build authority. Do not switch chats, ask for a re-prompt, or end with an unexplained `BLOCKED` while an authorized repair or independent phase remains.
+
+No blind retries, repeated identical SHAs, unchanged reruns, unbounded no-change loops, test weakening, fabricated evidence or silent scope expansion. Each new attempt must address a distinct observed root cause or a materially corrected environment/configuration. Existing hard retry caps and consumed history remain immutable.
+
 A terminal result must be one of:
 - **SUCCESS / VERIFIED** — all in-scope gates pass and evidence is read-back verified.
-- **BLOCKED / EXTERNAL DEPENDENCY** — concrete technical, permission, external, owner-decision, security or safety dependency prevents safe completion; record proof and resolver.
+- **PARTIAL / BLOCKED — EXTERNAL DEPENDENCY** — all safe, authorized and independent work is complete, but a proven external, permission, owner-decision, security or safety dependency prevents the remaining acceptance gate; record the exact proof, why no authorized workaround exists, the dependency owner and one actionable resolver. This is terminal only after the DEC-BRAIN-028 recovery loop is exhausted.
 
-No blind retries, unbounded no-change loops, test weakening, scope expansion by implication or fabricated evidence.
+No blind retries, unbounded no-change loops, test weakening, scope expansion by implication or fabricated evidence. A task is not terminal merely because a tool or workflow says BLOCKED: finish all recoverable work, exact-SHA revalidation and dependent phases first.
 
 ## 7. Memory and prompt persistence
 
@@ -79,7 +99,7 @@ The Master Prompt feature is operational in a conversation only when:
 - the assistant interprets it using the active role and live repository context;
 - a complete, bounded instruction is generated before substantive action;
 - execution remains within permissions, task scope and safety gates;
-- routine authorized errors are repaired without returning to Diskusi;
+- routine authorized errors are repaired without returning to Diskusi;\n- every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal receives evidence-led root-cause analysis and the full DEC-BRAIN-028 recovery loop;\n- necessary adjacent-path repairs use an exact, committed recovery-scope amendment before any write;\n- no actionable in-scope repair or independent phase is left unfinished at response closeout;
 - durable task state and closeout are written to GitHub and read-back verified;
 - the final response distinguishes verified success from NOT RUN, NOT VERIFIED and blocked items.
 
