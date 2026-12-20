@@ -1,12 +1,12 @@
-## Parent Diskusi — completion status and continuation plan — PROMPT 2/10 — 2026-12-20
+## Parent Diskusi — one-chat agent workflow decision request — PROMPT 3/10 — 2026-12-20
 
-- Direct answer: not complete. `BRAIN-JE-LOGOS-UNBLOCK-002` remains `READY_FOR_PARENT_EKSEKUSI`; its exact scope is unchanged.
-- Parent Diskusi PROMPT 2/10 — NORMAL. Parent Eksekusi counter is independent and UNVERIFIED here.
-- Brain main `e3718bb16e876fba20512de218e4dd7facddceec`; tree `ac863eab3f6cb589b41e780ee53544859a4cce97`; 161 entries; `truncated=false`. Parent Documentation Validation `50653675886/156300708041` passed on exact SHA.
-- Remaining: JE legacy eight repository-contract failures; JE successor Docs/Source exact-SHA checkout failure; FrostLink Docs contract failure and cancelled Source run before Compose instrumentation.
-- LOGOS legacy inventory passed `48865165112/150266361775`. Successor Debug runs `50644526784` and `50647810777` skipped; successor artifact counts zero. No APK delivery verified.
-- History import stays `WAITING_OWNER_DECISION`. Preserve all existing Child task slots and artifacts. Release/signing, Firmware/device and physical work remain excluded.
-- Next: separate Parent Eksekusi consumes current READY package, fixes only exact-scope failures, reruns exact-SHA gates, and verifies artifacts only after their gates pass. Diskusi performed no Child implementation or external side effect.
+- Owner requests one-chat task workflows in AndroidHarness/AI Agent, no hard 10-prompt limit, and a persistent count of executed prompts/messages.
+- This is a policy/topology decision request, not authorization to merge chats or execute the current READY package.
+- Brain main baseline: `be65b1525965c5b3858aa29b2fc976a3ac266fa0`; tree `e5aca575979af917dd5714c61e33ffe9b875f32c`; 102 paths. Parent Documentation Validation `50656000942` passed on exact SHA.
+- Current Parent model uses separate Diskusi and Eksekusi chats. JE/LOGOS product model uses three role chats. Role starters, internal Master Prompt compilation, independent counters, exact package authority and audit states are canonical constraints.
+- Current package `BRAIN-JE-LOGOS-UNBLOCK-002` stays READY and unchanged. Child validation blockers remain unresolved; no Child operation happened here.
+- Decision needed: one continuing chat per repository with role-aware task envelopes, or one shared Parent-and-Children conversation? Keep authority/safety boundaries and prompt count semantics explicit.
+- Next: draft reversible policy/starter/counter proposal after owner chooses; change no current chat topology first.
 
 ## Parent Diskusi — live rehydration, task-boundary reconciliation and READY handoff — PROMPT 1/10 — 2026-12-20
 
