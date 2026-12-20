@@ -1249,3 +1249,21 @@ Do not execute either option under this package. A single explicit owner decisio
 - It is safe to start without a decision on history import because that stage is explicitly excluded and does not gate the independent Debug APK workflow.
 - A genuinely new Parent Eksekusi conversation begins at 1/10 using the complete canonical starter; it must load this exact package and initialize its new active checkpoint. Do not replay `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001`.
 - Do not ask the owner for one prompt per repository. Execute the entire allowlist as one coordinated work order, recording honest per-repository dispositions.
+
+## 10. Live Child-task reconciliation — explicit Parent supersession — 2026-12-20
+
+The 2026-12-20 live read-back found one task-ownership conflict that must be resolved before execution. This clarification does not add a repository, path, operation, build phase, or acceptance gate; it binds the existing §3–§6 allowlists to the live Child checkpoint.
+
+### Logos FrostLink X successor — supersede only the consumed migration task
+
+- Live `TenzoNkz/Logos-FrostLink-X-NewRepo/main` checkpoint currently records `CODE_WORK_PACKAGE = IN_PROGRESS — LOGOS-FROSTLINK-ANDROID-MIGRATION-001`, whose Parent authority is the consumed `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001`. That prior Parent package is terminal PARTIAL / BLOCKED and cannot authorize further writes.
+- This current `BRAIN-JE-LOGOS-UNBLOCK-002` package explicitly supersedes the remaining execution ownership of that one Child `CODE_WORK_PACKAGE`, but only for the exact Logos FrostLink X successor paths, operations, source-validation work and dependent Debug phase already enumerated in §§4 and 6. Parent Eksekusi is the sole executor for this remaining package scope. The old Child task must not run concurrently or be treated as a second authorization.
+- During the already-allowlisted updates to the successor's `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md`, record `LOGOS-FROSTLINK-ANDROID-MIGRATION-001` as superseded by this Parent package. Preserve its existing commits, scaffold, test files and historical run evidence as the current baseline; do not replay or recreate an already-consumed workflow run, issue, commit, or validation.
+- The linked `BUILD_APP_TASK = BLOCKED — LOGOS-FROSTLINK-ANDROID-DEBUG-001` is not ready for dispatch at handoff. Parent Eksekusi may perform the Build App phase only after the exact final-source Documentation and Android Source Validation gates in §§4 and 6 have terminal SUCCESS on the same current SHA/tree, the live task is reconciled to READY with that exact provenance, and every workflow/task preflight passes. The Parent package's §4 history-independent Debug gate is the scoped controlling exception to the older history-import prerequisite recorded in the successor's `docs/validation/APP_VALIDATION_PLAN.md`; that document is not in this package's path allowlist and must not be edited under this work order. History import remains WAITING_OWNER_DECISION and excluded.
+- Retain the pre-existing `DeviceStateReducer.kt` and `P1AckWaiters.kt` baseline files identified in §3. The legacy `TenzoNkz/Logos-S10-App` Firmware task `LOGOS-FW-TFT28-TOUCH-001` is separate Child-local work, remains READY in its original Child Code Full conversation, and is not superseded, consumed, reassigned, modified or executed by this package.
+
+### Other Child task boundaries
+
+- `TenzoNkz/JEXFYZ-App` has no live Child-local READY Build App task; its current Code Work task is already COMPLETED. The Parent work in this package is the only authorization for the exact listed legacy-test/governance corrections and the JE successor migration/build phases. Do not create or revive a legacy JE App task or trigger.
+- `TenzoNkz/Logos-S10-App` retains its independent Child-local Firmware task `LOGOS-FW-TFT28-TOUCH-001` and completed legacy Build App task 004. Neither is part of this Parent work order; preserve both and artifact `15860161922` without a rebuild.
+- Children remain free to continue unlisted local work only in their own original task/conversation. No parallel execution is permitted for the exact paths/phases assigned to this Parent package.
