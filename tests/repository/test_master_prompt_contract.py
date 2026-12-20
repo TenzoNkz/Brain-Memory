@@ -133,7 +133,7 @@ class MasterPromptContractTests(unittest.TestCase):
     def test_dec_brain_028_makes_blocked_a_recovery_signal_not_a_stop(self):
         for phrase in (
             "blocked", "diagnostic signal", "not a stop command",
-            "root cause", "exact run/job/step", "smallest evidence-backed correction",
+            "root cause", "workflow/run/job/step", "smallest evidence-backed correction",
             "exact final source sha/tree", "continue through all downstream phases",
             "do not route routine failures back to diskusi",
             "no actionable in-scope repair",
@@ -146,9 +146,9 @@ class MasterPromptContractTests(unittest.TestCase):
             "recovery-scope amendment", "exact repository", "exact path",
             "exact operation", "commit and read back the amendment first",
             "not implied wildcard access", "must not change the task objective",
-            "security/trust model", "permission/secret/token change",
+            "trust or security model", "permission/secret/token change",
             "hardware", "physical operation", "irreversible external side effect",
-            "hard task retry cap", "consumed one-shot trigger",
+            "hard task retry cap", "one-shot issue or workflow trigger",
         ):
             with self.subTest(requirement=phrase):
                 self.assertIn(phrase, self.standard_lower)
