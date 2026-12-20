@@ -1,9 +1,12 @@
 <!-- ACTIVE_CHECKPOINT_START -->
 
-## Parent Diskusi — BRAIN-JE-LOGOS-UNBLOCK-002 readiness amendment and recovery handoff — PROMPT 2/10 — 2026-12-21
+## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
-- Active role: Parent Diskusi. Current counter is PROMPT 2/10 — NORMAL. Parent Eksekusi is a separate conversation; its identity, checkpoint and counter remain UNVERIFIED.
-- Parent live `main` before this checkpoint update: `fda543c645b08a5be94668de1782626a5e303ddf`; recursive tree 161 entries, `truncated=false`.
+- Active role/counter: Parent Diskusi PROMPT 3/10 — NORMAL. Parent Eksekusi is a separate conversation; its identity, checkpoint and counter remain UNVERIFIED.
+- Parent live `main` baseline before the DEC-BRAIN-028 governance updates: `7e0043004a3f26dc440d0f107ad564de439b181b`; recursive tree 161 entries, `truncated=false`.
+- Owner-directed objective: eliminate premature BLOCKED handoffs and make each owner prompt complete evidence capture, root-cause diagnosis, in-scope repair, exact-path recovery amendment when necessary, exact-SHA validation, dependent/independent work and durable closeout in the active lane.
+- DEC-BRAIN-028 adopted globally. Updated Master Prompt Standard, Parent policy/operating model/chat rules, AGENTS entrypoint, load manifest, both Parent starters, Decision Log, Changelog and regression tests. Hard authorization, safety, retry-cap and consumed-trigger boundaries remain binding.
+- Parent governance regression and Documentation Validation results will be recorded after exact-SHA verification. No Child repository, implementation, workflow dispatch, build, artifact verification, signing, Release or physical operation was performed.
 - The current bounded package `brain/operations/PARENT_EXECUTION_PACKAGE.md` was explicitly amended on 2026-12-21 from current CI evidence. Latest package commit: `fda543c645b08a5be94668de1782626a5e303ddf`; package blob `e1922761295e44548897dca7e0432bcd9e91cfe2`. Scope is READY FOR RESUMPTION; execution state is IN_PROGRESS / RECOVERY REQUIRED, not a fresh READY consumption. The previous package commit `f85dbfdcb71cef2e5eadc1d1a27f1107cafd3e72` contains the substantive scope amendment; the latest commit refreshed the Parent baseline and corrected the dormant-history note.
 - Four Child heads and complete recursive trees were re-fetched: JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` (369), Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` (283), JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` (53), Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` (104). All four recursive trees returned `truncated=false`.
 - JE legacy run `50642231370` / job `156264781757` remains terminal FAILURE (Flutter dependencies, formatter, analyzer and App tests PASS; repository tests 127/135 PASS, 8 FAIL). The package now explicitly allows the two previously unlisted governance/validator paths `brain/policy/OPERATING_MODEL.md` and `scripts/check_task_slots.py`, alongside its already-allowed checkpoint, starter, Parent pointer and contract-test paths.
@@ -111,22 +114,20 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 
 <!-- PARENT_DISKUSI_STATE_START -->
 
-## Parent Diskusi Save-State — BRAIN-JE-LOGOS-UNBLOCK-002 readiness amendment and recovery handoff — PROMPT 2/10 — 2026-12-21
+## Parent Diskusi Save-State — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
 | Field | Current verified value |
 |---|---|
-| Role / counter | Parent Diskusi — PROMPT 2/10 — NORMAL. Parent Eksekusi identity/checkpoint/counter are independent and remain UNVERIFIED. |
-| Parent live baseline | `main` `fda543c645b08a5be94668de1782626a5e303ddf`; recursive tree 161 entries; `truncated=false`. |
-| Package | `BRAIN-JE-LOGOS-UNBLOCK-002`; latest package commit `fda543c645b08a5be94668de1782626a5e303ddf`, blob `e1922761295e44548897dca7e0432bcd9e91cfe2`. |
-| Package disposition | Scope READY FOR RESUMPTION under explicit amendment; execution IN_PROGRESS / RECOVERY REQUIRED. Existing Parent Eksekusi must reconcile before continuing. Do not consume as fresh READY or start a parallel executor. |
-| Child live baselines | JEXFYZ-App `5ee39681990b0b8b69680b798d5c1d73b26fa631` / 369; Logos-S10-App `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` / 283; JE-Cooler-X-NewRepo `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` / 53; Logos-FrostLink-X-NewRepo `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` / 104. All recursive trees complete (`truncated=false`). |
-| JE legacy | Run `50642231370` / `156264781757`: FAILURE; 8/135 repository tests failed; Flutter deps, formatter, analyzer and App tests passed. Scope amendment adds `brain/policy/OPERATING_MODEL.md` and `scripts/check_task_slots.py`; the other required docs/tests are already allowlisted. |
-| JE successor | Runs `50644464591` / `156271800831` and `50644464652` / `156271801085`: failed at checkout due to SHA-1 client vs SHA-256 server. Existing workflow allowlist covers SHA-256 initialization before checkout. No APK. |
-| FrostLink successor | Docs `50641837065` / `156263541423`: 23/24 tests passed; one failing `Import Status: VERIFIED` assertion is now explicitly allowlisted for correction. Source `50641837027` / `156263541304`: cancelled during emulator setup after lint/unit/Debug compile pass; instrumentation skipped. No APK. |
-| Legacy LOGOS | Unchanged. `LOGOS-FW-TFT28-TOUCH-001` remains READY in its independent Child Code Full chat; Build App 004 and artifact `15860161922` remain completed/preserved. |
-| Coordinated execution | Parent Eksekusi owns Code Full plus non-publishing Build App phases for both successor repositories under this package. No extra Child-local successor Build App task. Legacy LOGOS firmware is the only unlisted Child-local work. |
-| History import | WAITING_OWNER_DECISION; no import dispatch, not a Debug prerequisite. |
-| Parent Diskusi work | Amended Parent package, refreshed active checkpoint and status only; no Child implementation, CI dispatch, build, artifact verification or Release. Preserve DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 and previous unified migration as consumed immutable history. |
+| Role / counter | Parent Diskusi — PROMPT 3/10 — NORMAL. Parent Eksekusi identity/checkpoint/counter remain independent and UNVERIFIED. |
+| Parent baseline | `main` `7e0043004a3f26dc440d0f107ad564de439b181b`; recursive tree 161 entries; `truncated=false`. |
+| Owner objective | Fix premature BLOCKED handling: one prompt must complete diagnosis, authorized repair, validation, dependency continuation and closeout without returning routine failures to Diskusi. |
+| Decision | DEC-BRAIN-028 — global autonomous blocked recovery, bounded exact-path self-amendment, no routine handback, one-prompt terminal completion. |
+| Changed Parent files | `AGENTS.md`; `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; `brain/policy/MASTER_POLICY.md`; `brain/policy/OPERATING_MODEL.md`; `brain/policy/CHAT_RULES.md`; `brain/operations/MASTER_PROMPT_STANDARD.md`; `brain/operations/CHAT_TRANSFER_PROMPTS.md`; `brain/registries/decisions/DECISION_LOG.md`; `brain/memory/CHANGELOG.md`; `tests/repository/test_master_prompt_contract.py`; this checkpoint; `brain/operations/00_WORK_STATUS.md`. |
+| Recovery rule | BLOCKED/FAILED/ERROR/SKIPPED/timeout starts root-cause recovery. Necessary adjacent paths require exact committed amendments before writes. No wildcard, no change to product/security/permission/secret/Release/Firmware/hardware/physical-safety boundaries; hard caps and consumed triggers stay immutable. |
+| Existing coordinated package | `BRAIN-JE-LOGOS-UNBLOCK-002` unchanged: scope READY FOR RESUMPTION; execution IN_PROGRESS / RECOVERY REQUIRED. Existing Parent Eksekusi must reconcile its own chat/checkpoint; no parallel executor. |
+| Child state | No Child work performed or triggered in this task; all previously recorded Child baselines/evidence remain unchanged. |
+| Validation | Exact-SHA regression and Documentation Validation results pending read-back. |
+| Next | Verify every changed blob, complete tree/diff and checkpoint markers; run Parent validation; persist terminal evidence. |
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
