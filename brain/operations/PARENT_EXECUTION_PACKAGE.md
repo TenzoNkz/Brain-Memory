@@ -932,7 +932,7 @@ For Parent Brain:
 
 # BRAIN-JE-LOGOS-UNBLOCK-002 — Direct-main native migration and automatic Debug delivery
 
-- Status: READY_FOR_PARENT_EKSEKUSI — direct-to-main migration amendment prepared by Parent Diskusi on 2026-12-18 (Asia/Jakarta).
+- Scope readiness: READY FOR RESUMPTION — explicitly amended by Parent Diskusi on 2026-12-21 (Asia/Jakarta). Execution state: IN_PROGRESS / RECOVERY REQUIRED; this is not a fresh package consumption or new trigger. The live FrostLink status/checkpoint is IN_PROGRESS and Child commits/Actions already exist. Parent Eksekusi identity/checkpoint/counter remain UNVERIFIED and must be reconciled in its own conversation before any new execution session is started.
 - Parent owner request: move JE X FYZ App from the legacy Flutter authority into `TenzoNkz/JE-Cooler-X-NewRepo` and move Logos S10 App from the legacy Flutter authority into `TenzoNkz/Logos-FrostLink-X-NewRepo`, using the new Kotlin + Jetpack Compose Android engine, while preserving the legacy repositories as immutable authorities until cutover gates pass.
 - This is the current bounded package. The previous `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001` remains immutable and terminal PARTIAL / BLOCKED. Do not replay it or rewrite its evidence.
 - Execution shape: one coordinated Parent Eksekusi work order across the named legacy and successor repositories; all writes serialized per repository and committed directly to each repository's `main` branch with non-force fast-forward commits. Do not open a pull request, create a feature branch, force-push, reset, delete, rename or overwrite a legacy repository.
@@ -942,35 +942,40 @@ For Parent Brain:
 
 ## 1. Live repository baselines
 
-Baselines re-fetched from live GitHub `main` on 2026-12-18 for this direct-main amendment; every recursive tree was complete (`truncated=false`). Parent Eksekusi must re-fetch every head/tree/target blob immediately before writing and reconcile only compatible metadata drift.
+Baselines re-fetched from live GitHub `main` on 2026-12-21 for this readiness amendment; all recursive trees were complete (`truncated=false`). The commit SHAs below are current recovery references, not immutable write preconditions. Parent Eksekusi must re-fetch every head/tree/target blob immediately before writing and reconcile only compatible metadata drift. Existing commits and Actions runs are consumed evidence and must never be repeated blindly.
 
 | Repository | Role | Main SHA | Recursive tree SHA | Tree entries |
+| Repository | Role | Live main SHA | Recursive tree status | Tree entries |
 |---|---|---|---|---:|
-| TenzoNkz/Brain-Memory | Parent coordination | bf9d26d757046e04d7e62ca50107a564e696eccd | c8b1a1b292accf263055b1976a37a177f7586739 | 102 |
-| TenzoNkz/JEXFYZ-App | JE legacy authority | 772de1c2ddbca7ad2941a2a16433ee9e5baef812 | 7b6fd3db21b3e695b4272040e308159dedda9a89 | 369 |
-| TenzoNkz/Logos-S10-App | LOGOS legacy authority | 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b | 5b8fdaceb8311f61f53dda03565b55a063721250 | 283 |
-| TenzoNkz/JE-Cooler-X-NewRepo | JE native successor | 51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8 | 035a8e2b8b3fcafce58f54c67fa10d58d2deebea2a8ee000de2e475b4878ab6a | 48 |
-| TenzoNkz/Logos-FrostLink-X-NewRepo | LOGOS native successor | e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677 | aeba6a6ae457c750f801fc01ee48738c3597655604169d35591d74009688ae28 | 103 |
+| TenzoNkz/Brain-Memory | Parent coordination | `1fcffc52dd1d184ad22303931ddce6567d0a26dc` | complete; `truncated=false` | 161 |
+| TenzoNkz/JEXFYZ-App | JE legacy authority | `5ee39681990b0b8b69680b798d5c1d73b26fa631` | complete; `truncated=false` | 369 |
+| TenzoNkz/Logos-S10-App | LOGOS legacy authority | `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` | complete; `truncated=false` | 283 |
+| TenzoNkz/JE-Cooler-X-NewRepo | JE native successor | `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` | complete; `truncated=false` | 53 |
+| TenzoNkz/Logos-FrostLink-X-NewRepo | LOGOS native successor | `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` | complete; `truncated=false` | 104 |
+
 
 No repository is to be force-pushed, reset, deleted, renamed, recreated or have its Git object format changed. Branch APIs report `protected=false` for the five repositories; treat required-check enforcement as NOT VERIFIED and do not claim branch protection.
 
 ## 2. Correct the two legacy validation blockers
 
 ### A. JE X FYZ — reconcile stale repository tests to the adopted three-lane policy
-
 Evidence:
-- JEXFYZ-App main `772de1c2ddbca7ad2941a2a16433ee9e5baef812`.
-- Unified Validation Only run `48802970996`, job `150045680382`, exact tested source SHA `2f0cf670375b76c99dc32d38140c80573ba2bc04`.
-- Flutter dependency resolution, formatter (65 files / 0 changes), analyzer and all Flutter tests passed.
-- Repository tests: 127/135 passed; eight failed in stale contract checks. The failures still assert the retired single-chat `Perbaiki!` / one-conversation route and old live status/task shape despite DEC-BRAIN-026/027 and the newly committed three-lane starters.
-- Other failing adoption assertions require a literal canonical Master Prompt Standard URL in `brain/integration/PARENT_BRAIN.md` and an outdated exact phrase for the per-lane counter; fix the source pointer and make the contract assertion semantic rather than weakening the three-role requirement.
+- Current JEXFYZ-App main `5ee39681990b0b8b69680b798d5c1d73b26fa631`; complete recursive tree, 369 entries, `truncated=false`.
+- Latest Validation Only run `50642231370`, job `156264781757`, exact SHA `5ee39681990b0b8b69680b798d5c1d73b26fa631`, terminal FAILURE. Locked dependencies, formatter, analyzer and all Flutter tests PASS; repository tests FAIL (127/135 PASS, 8 FAIL).
+- The eight exact failures are: (1) adopted Master Prompt Standard URL absent from `brain/integration/PARENT_BRAIN.md`; (2) starter contract counts four fenced blocks because a retired `Perbaiki!` compatibility block remains; (3) task-slot validator still requires `Perbaiki!` and an explicit active `BUILD_APP_TASK — NONE` placeholder; (4) signed-release lifecycle contract also requires the active NONE placeholder while preserving the completed `JE-APP-REPAIR-TO-RELEASE-001` packet; (5) signed-release contract test uses brittle string expectations for manual issues; (6) Build App slot/checkpoint contract finds no active NONE placeholder; (7) `brain/policy/OPERATING_MODEL.md` has a contradictory Single-Workspace title and an ending statement that future work follows DEC-JE-026 in one conversation; (8) short-starter contract expects the retired compatibility block.
+- Live status says `CODE_WORK_PACKAGE = COMPLETED` and `BUILD_APP_TASK = NONE`. The active checkpoint lacks the explicit `BUILD_APP_TASK — NONE` placeholder with one backticked NONE status line; a historical placeholder outside active markers is insufficient.
+- Commit `5ee39681990b0b8b69680b798d5c1d73b26fa631` and run `50642231370` are already consumed evidence. Do not repeat the commit, validation run or any issue/build trigger.
 
 Required work:
-1. Inspect every failing test and its assertions at the exact current live source; map each failure to the current adopted Master Policy, active checkpoint/status and the three live starters.
-2. Update fixtures and repository contract tests to require three distinct roles, correct bare starter tokens, independent per-chat counters, Diskusi planning-only boundaries, Code Full implementation ownership, Build App build/QC ownership, and automatic Master Prompt compilation.
-3. Update the live-status assertions for the actual completed current task slots. A completed/empty task slot must be represented as NONE correctly; historical tasks and signed Release records remain immutable history.
-4. Keep signed JE release authorization DEC-BRAIN-024, official signer/certificate identity, `APP_REPAIR_DOMAIN_V2`, exact validation/ancestry controls, two-asset source/APK parity, workflow permissions, BLE/P1, OTA and firmware safeguards intact. DEC-JE-026's obsolete one-chat routing must not be restored.
-5. Add the exact canonical Brain Master Prompt Standard URL to the JE Parent integration pointer; preserve the policy revision actually adopted. Update the stale current status wording that still labels the active workspace as a single workspace. Do not change technical release authority or create a new Release.
+1. Reconcile all eight failing contracts against live `AGENTS.md`, Master Policy, the three current role starters, active checkpoint and status; do not weaken or delete coverage.
+2. Update the exact allowlisted tests and validator to recognize exactly three active role starters (`Diskusi!`, `Eksekusi Code Full!`, `Eksekusi Build App!`) with bare first lines and independent counters. Remove the retired fourth `Perbaiki!` compatibility block from the canonical starter document; preserve DEC-JE-026 only as historical policy context.
+3. Update `brain/policy/OPERATING_MODEL.md` to a three-workspace current heading/model and clearly label the former DEC-JE-026 one-conversation routing as historical/superseded. Do not change the Parent's two-conversation model.
+4. Add exactly one active `BUILD_APP_TASK — NONE` placeholder with one status line whose value is the literal backticked `NONE`. Update tests to prove the active slot is NONE while retaining the completed signed task packet, its authorization and consumed issue/run history unchanged.
+5. Add the exact canonical Brain Master Prompt Standard URL to `brain/integration/PARENT_BRAIN.md`; update only the live Parent-main review pointer to the current Parent revision consumed by this package. Keep adopted policy pin `b5aa9cf2408fe07f9c8557e818c8761a66bf2b2b` unchanged.
+6. Update signed-release contract assertions semantically: retain `APP_REPAIR_DOMAIN_V2`, exact `workflow_run`/main/source-validation checks, no manual issue or owner-pasted SHA requirement, no-handback rule, signer/certificate, least-privilege permissions, source archive parity and downloaded artifact integrity. Do not alter workflow definitions, the V2 classifier or signer.
+7. Preserve DEC-BRAIN-024 Release authorization, signer/certificate identity, exact validation/ancestry controls, two-asset source/APK parity, workflow permissions, BLE/P1, OTA and Firmware safeguards. Do not restore DEC-JE-026 as the active one-chat route.
+8. No new legacy JE task, issue, Build App, APK, signing, Release, Firmware, device or physical operation.
+
 
 ### B. LOGOS S10 — tracked-file inventory already repaired; no-op
 
@@ -981,7 +986,7 @@ Required work:
 
 ## 3. JE Cooler X — complete Kotlin / Jetpack Compose application
 
-Current exact baseline `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8` already contains a native Gradle/Kotlin scaffold and the following two files that were outside the *previous* package's ADD list:
+Current live exact main is `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` (53 entries; complete tree). Its prior package baseline was `51f5cb32546e9db9c516f732bbf7acd453096b6ae2a1be610d28825cc8d5b7c8`. The already-consumed commit at the current head added Android validation workflows, Debug workflow and Compose theme change. Retain the current files and repair checkout; do not repeat the commit.
 - `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/DeviceStateReducer.kt`
 - `app/src/main/kotlin/com/horizontalzzz/jexfyz/domain/protocol/P1AckWaiters.kt`
 
@@ -1052,6 +1057,9 @@ ADD:
 
 JE successor governance / CI / docs:
 
+Current failure evidence: Documentation Validation run `50644464591` / job `156271800831` and Android Source Validation run `50644464652` / job `156271801085` failed at checkout before tests, Gradle or instrumentation. Source logs explicitly report `mismatched algorithms: client sha1; server sha256`. In the three already-allowlisted workflows (`documentation-validation.yml`, `android-validation.yml`, `android-debug-apk.yml`), initialize repository object format to SHA-256 at job scope before checkout using `GIT_CONFIG_COUNT: "1"`, `GIT_CONFIG_KEY_0: init.defaultObjectFormat`, and `GIT_CONFIG_VALUE_0: sha256`; then verify checkout HEAD and `git rev-parse --show-object-format`. Preserve full-SHA action pins and least-privilege permissions.
+
+
 MODIFY:
 - brain/operations/00_WORK_STATUS.md
 - brain/operations/CHAT_TRANSFER.md
@@ -1090,13 +1098,16 @@ The exact three successor role starters must follow DEC-BRAIN-026/027, each with
 
 ## 4. Logos FrostLink X — unblock exact-SHA validation and Debug delivery
 
-Current main `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677` has a complete local-only Compose simulator, reducer, UI, unit tests, instrumentation tests, Gradle setup, Documentation Validation and Android workflows.
+Current live main is `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` (104 entries; complete tree), based on prior package baseline `e68db5facc6d8b55f520c469cab90a135f3bd18c6e3dd4d3d65b73e4e678c677`. Its already-consumed commit updates Android Debug/validation workflows, status/checkpoint and workflow tests. Preserve those changes and continue from this exact head; do not repeat the commit or previous validation runs.
 
 ### Verified emulator CI failure
 
-Android Source Validation run `48848147869`, job `150206053383`, exact SHA above, is terminal **CANCELLED**, not SUCCESS. JDK/SDK setup, wrapper verification, lint, unit tests and Debug compilation passed. Cancellation occurred inside the emulator setup step; Compose instrumentation was skipped. Job timeout was 55 minutes. The current workflow starts `adb wait-for-device` without a bound and does not collect emulator logs on failure. Repair the emulator bootstrap so startup has explicit finite timeouts, readiness polling with a deadline, diagnostics/log capture on failure and deterministic cleanup. A failed emulator must end as a clear failed job, never wait until a global timeout. Pin any additional Action to a verified full commit SHA and least-privilege permissions. Do not weaken or silently skip Compose instrumentation.
+Android Source Validation run `50641837027`, job `156263541304`, exact SHA `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02`, terminal **CANCELLED** during emulator setup. SHA-256 checkout, JDK/SDK, Gradle wrapper/distribution verification, lint, unit tests and Debug compilation completed SUCCESS; Compose instrumentation was SKIPPED. The live workflow has an unbounded `adb wait-for-device` before the boot-completion poll. Replace it with finite device-readiness timeout, a separate absolute boot deadline, emulator/device log capture on failure and deterministic cleanup. This run is not a pass and must not be repeated unchanged.
 
 ### Debug build must not depend on the unrelated Git-history import
+
+Documentation Validation run `50641837065`, job `156263541423`, exact SHA `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02`, completed with 23/24 repository tests passing. The single failure is in `tests/repository/test_brain_master_prompt_adoption.py`: it still asserts the Debug workflow contains `Import Status: VERIFIED`, contradicting this package's history-independent Debug gate. The test path was absent from the earlier exact allowlist and is added explicitly in §12.3. Update the test to require the archive request remain `WAITING_OWNER_DECISION` and Android source/Debug workflows neither dispatch nor require history import.
+
 
 A native Android Debug build depends on exact source validation and task readiness, not on whether an archive directory has been imported. Decouple the independent app-delivery gates:
 - Keep history preservation as `WAITING_OWNER_DECISION` and non-executable until the owner chooses one of the §8 methods.
@@ -1151,6 +1162,9 @@ MODIFY:
 ADD:
 - tests/repository/test_android_workflows.py
 
+MODIFY:
+- tests/repository/test_brain_master_prompt_adoption.py — replace the stale `Import Status: VERIFIED` Debug prerequisite assertion with the history-independent source/Debug workflow contract; retain object-format, pinned-action, offline/SIM-only and `.debug` identity assertions.
+
 Do not modify the LOGOS legacy repository's `app/**`, `firmware/**`, `hardware/**`, active Firmware Code Work Package, legacy Build App task records, or any physical/electrical safety requirements in this successor fix.
 
 ## 5. Legacy repository exact allowlists
@@ -1158,6 +1172,8 @@ Do not modify the LOGOS legacy repository's `app/**`, `firmware/**`, `hardware/*
 ### TenzoNkz/JEXFYZ-App
 
 MODIFY:
+- brain/policy/OPERATING_MODEL.md
+- scripts/check_task_slots.py
 - README.md
 - brain/operations/00_WORK_STATUS.md
 - brain/operations/CHAT_TRANSFER.md
@@ -1190,8 +1206,10 @@ All four Child repositories:
 - Current governance tests verify the three Child roles and ordinary-message Master Prompt compilation.
 
 Legacy JE:
-- All repository tests, Flutter tests, formatter/analyzer and unified Validation Only succeed on final exact SHA.
-- All eight recorded stale assertion failures are resolved by updating assertions/fixtures to the current DEC-BRAIN-026/027 model, not by deleting tests or reducing coverage.
+- All repository tests, Flutter tests, formatter/analyzer and unified Validation Only succeed on the final exact SHA.
+- All eight recorded failures are resolved. The task-slot validator accepts exactly the three current bare role starters and the explicit active NONE placeholder; no active `Perbaiki!` route is required or published.
+- The active Operating Model has no Single-Workspace / DEC-JE-026 routing contradiction. Parent integration carries the exact Standard URL and current Parent-main review pointer; the adopted policy pin is unchanged.
+- Existing APP_REPAIR_DOMAIN_V2, signed Release, task, issue and artifact contracts remain protected.
 - Existing Flutter, firmware and build/release blobs are unchanged from the current package base.
 - No Build App, APK, issue, signed Release, firmware, hardware or physical operation.
 
@@ -1200,12 +1218,14 @@ Legacy LOGOS:
 - Existing App/Firmware/hardware content and current task records remain unchanged. No Build App or physical action.
 
 JE successor:
-- Native Kotlin/Compose app is functional and traceable to the legacy JE requirements; all P1/state/storage/BLE/permission/service tests pass.
+- Native Kotlin/Compose app is functional and traceable to legacy JE requirements; all P1/state/storage/BLE/permission/service tests pass.
+- Documentation, Android Source Validation and Debug workflows initialize SHA-256 before checkout and verify exact triggering/current HEAD plus repository object format.
 - JDK/Gradle wrapper/dependencies, Android lint, JVM unit tests, emulator instrumentation, Android Debug compilation and repository/doc tests pass on exact final SHA.
 - Successful validation automatically gates one Debug APK; verify .debug application ID, exactly one artifact, checksum, download and byte equality. No production signer/release.
 
 LOGOS successor:
-- Documentation Validation and Android Source Validation terminal SUCCESS on exact final main SHA; emulator boots within the bounded startup deadline and Compose instrumentation passes.
+- Documentation Validation and Android Source Validation terminal SUCCESS on exact final main SHA; the adoption test no longer requires import VERIFIED and the archive request remains WAITING_OWNER_DECISION.
+- Emulator startup and `adb wait-for-device` use finite deadlines, capture diagnostics on failure, clean up the process and complete Compose instrumentation successfully. Instrumentation may not be skipped or counted as a pass.
 - A successful exact-SHA validation with READY task automatically gates one Debug APK. Verify .debug application ID, exactly one artifact, size, SHA-256 and byte-for-byte round trip.
 - History import remains WAITING_OWNER_DECISION and does not block the independent Debug build.
 - App continues to be SIM-only; no device/physical claims.
@@ -1244,10 +1264,11 @@ Do not execute either option under this package. A single explicit owner decisio
 
 ## 9. Execution handoff
 
-- This package is the sole new READY Parent work order for unblocking the legacy governance tests and completing both native app migrations.
-- It is safe to start without a decision on history import because that stage is explicitly excluded and does not gate the independent Debug APK workflow.
-- A genuinely new Parent Eksekusi conversation begins at 1/10 using the complete canonical starter; it must load this exact package and initialize its new active checkpoint. Do not replay `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001`.
-- Do not ask the owner for one prompt per repository. Execute the entire allowlist as one coordinated work order, recording honest per-repository dispositions.
+- This is the sole coordinated Parent work order. Its **scope is READY for resumption**, but execution is already IN_PROGRESS / RECOVERY REQUIRED because the live FrostLink status/checkpoint and Child commits/Actions show the package has been started. This is not a fresh consumption and must not start a second executor in parallel.
+- Parent Eksekusi must first reconcile its own current chat/checkpoint/counter. Its identity and counter are independent and are not inferred from Parent Diskusi. Resume the existing Parent Eksekusi conversation if it exists. Only if no active executor can be recovered may a new Parent Eksekusi conversation be opened after explicit checkpoint reconciliation; a genuinely new chat starts at 1/10, otherwise preserve its existing counter.
+- Resume from current Child heads and exact Actions evidence. Do not repeat commits `5ee3968…`, `ac88cd4…`, `0d131a8…`, runs `50642231370`, `50644464591`, `50644464652`, `50641837065`, `50641837027`, or skipped Debug follow-ons. Correct a distinct observed root cause, then run fresh exact-SHA validation.
+- History import is not required for independent Debug delivery gates and remains excluded until the owner chooses Option A or B.
+- Execute the entire allowlist as one coordinated Parent-as-team work order; do not split it into owner prompts per repository. Preserve `BRAIN-JE-LOGOS-UNIFIED-MIGRATION-001` and `DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001` as immutable history.
 
 ## 10. Live Child-task reconciliation — explicit Parent supersession — 2026-12-20
 
@@ -1288,9 +1309,9 @@ No other Parent path is writable under this package. In particular, Parent Eksek
 Live `Logos-FrostLink-X-NewRepo` source validation workflow currently contains a step named `Dispatch history compatibility preflight` that invokes `import-legacy-history.yml` after Android Source Validation. This would initiate a history workflow even though §8 excludes import pending an owner decision. That automatic side effect is not authorized.
 
 Within the existing successor allowlist:
-- MODIFY `.github/workflows/android-validation.yml`: remove the `Dispatch history compatibility preflight` step and all commands/environment variables used only to dispatch it. Do not dispatch `import-legacy-history.yml`. Preserve the source-validation test/build gates, exact triggering-SHA checkout, action pins and emulator instrumentation. Reduce permissions to the minimum required for validation/read-only evidence inspection; `actions: write` is not justified once dispatch is removed.
+- MODIFY `.github/workflows/android-validation.yml`: the live `0d131a8…` commit already removed `Dispatch history compatibility preflight` and dispatch-only commands. Preserve the no-dispatch state; do not reintroduce `import-legacy-history.yml` dispatch. Retain read-only permissions, SHA-256 checkout, exact triggering-SHA checks, action pins and emulator instrumentation.
 - Leave `.github/workflows/import-legacy-history.yml` untouched and dormant. Do not trigger or rerun it. Keep `archive/import-request.md` in its existing BLOCKED / WAITING_OWNER_DECISION state.
-- MODIFY `.github/workflows/android-debug-apk.yml`: remove the hard requirement `Import Status: VERIFIED`; the history-import state must not gate the independently accepted native source or Debug build. Keep a fail-closed READY task check, successful exact-SHA Android Source Validation run/job, successful matching Documentation Validation run/job, current-main ancestry/content checks, `.debug` identity, one-APK integrity and byte-for-byte artifact round trip.
+- MODIFY `.github/workflows/android-debug-apk.yml`: the live `0d131a8…` commit already removed the hard requirement `Import Status: VERIFIED` and uses a successful exact-SHA `workflow_run`. Preserve the absence of history prerequisites and caller-supplied source/run/job IDs. Keep the fail-closed READY task check, exact-SHA Android Source Validation and Documentation Validation run/job gates, current-main ancestry/content checks, `.debug` identity, duplicate-artifact prevention, one-APK integrity and byte-for-byte round trip.
 - Replace caller-supplied `workflow_dispatch` IDs with a guarded `workflow_run` event from the successful Android Source Validation workflow on `main`. Resolve source SHA, run and job from the GitHub event/API, not owner input. Require a live READY `BUILD_APP_TASK` explicitly bound to that event SHA/tree. If the task becomes READY only after source validation finishes, poll the active task/checkpoint every 30 seconds for at most 15 minutes, accepting only READY bound to the exact workflow-event SHA/tree; timeout or mismatch must stop before packaging. Never build from a different or merely descendant source SHA.
 - Check that the matching Documentation Validation for the same event SHA is terminal SUCCESS before packaging. If it is still running, poll every 30 seconds for at most 10 minutes; failure, timeout or SHA mismatch must stop before build. Prevent duplicate builds for one source-validation run using a deterministic concurrency/idempotency guard.
 - Reduce Debug workflow token permissions to least privilege for checkout, read-only run/job lookup and artifact upload; no repository content write, signing, publication or Release capability is required. Preserve immutable full-SHA action pins and the existing artifact upload/download checks.
@@ -1303,4 +1324,42 @@ Within the existing successor allowlist:
 - Legacy JE remains a separate exact-SHA validation repair under §5. The `brain/memory/MEMORY_INDEX.md` wording conflict is out-of-allowlist as recorded above; no silent scope expansion.
 - For each successor, Code Full implementation and its source-validation proof precede the dependent Debug phase. Parent Eksekusi is the sole writer for the named Parent package paths; unlisted Child-local work remains with its original Child workspace.
 - The Parent package is consumed once. Routine evidence-backed failures inside each phase's existing exact write/repair envelope are repaired autonomously by Parent Eksekusi without an extra owner prompt. An unlisted path, material product/security decision, missing permission or physical-safety dependency remains a genuine stop condition; do not bypass it or revive a consumed issue/run/task.
+## 12. Explicit live-evidence scope amendment — 2026-12-21
 
+This owner-directed readiness amendment is explicit and limited to the exact paths below. It resolves observed failing tests and authoritative-policy contradictions; it does not add repositories, product capabilities, production operations, hardware access or Release authority. It supersedes only corresponding out-of-allowlist and leave-unchanged statements for these exact paths in earlier sections. All other allowlists and exclusions remain unchanged.
+
+### 12.1 JEXFYZ-App legacy governance validator and active routing
+
+Additional exact MODIFY paths:
+- `brain/policy/OPERATING_MODEL.md` — replace the stale Single-Workspace title/current one-conversation statement with the adopted three-Child-workspace model; label the former DEC-JE-026 route as historical/superseded and preserve the independent Parent two-conversation model.
+- `scripts/check_task_slots.py` — replace the retired single `Perbaiki!` starter requirement with fail-closed validation of exactly the three canonical role starter blocks and their bare first lines. Preserve task-slot identity, active NONE placeholder, source provenance, signed Release, APP_REPAIR_DOMAIN_V2 classifier, safety deny-list and repair-state checks without weakening them.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` (already in §5) — remove the retired fourth compatibility starter block; retain exactly the three active canonical role blocks and keep historical routing references non-executable.
+- `brain/operations/CHAT_TRANSFER.md` (already in §5) — add exactly one active `BUILD_APP_TASK — NONE` placeholder with exactly one status line whose value is backticked `NONE`. Keep completed historical `JE-APP-REPAIR-TO-RELEASE-001`, owner authorization, issue/run history and consumed evidence untouched.
+- `brain/integration/PARENT_BRAIN.md` (already in §5) — add the exact canonical Parent Master Prompt Standard URL and update only the live Parent-main review pointer; retain the actual adopted policy commit pin unchanged.
+- `tests/repository/test_brain_master_prompt_adoption.py`, `tests/repository/test_check_task_slots.py`, and `tests/repository/test_je_app_workflow_contract.py` (already in §5) — update the eight failing assertions to verify current roles, starters, active task slot, no manual owner issue, no-handback and protected signed-release semantics. Add focused validator regression coverage for three bare starters and rejection of a retired active starter. Do not delete tests, relax validation, alter workflow source or change APP_REPAIR_DOMAIN_V2.
+
+### 12.2 JE Cooler X successor SHA-256 checkout
+
+No new paths are added. Existing §3 MODIFY allowlist already includes:
+- `.github/workflows/documentation-validation.yml`
+- `.github/workflows/android-validation.yml`
+- `.github/workflows/android-debug-apk.yml`
+
+Set SHA-256 object-format initialization in each workflow job environment before checkout, then assert both the triggering/current SHA and `git rev-parse --show-object-format`. This addresses the observed `client sha1; server sha256` checkout failure. Do not change application identity, Gradle/JDK pins, product behavior, validation requirements, least-privilege permissions or the Debug-only distribution boundary.
+
+### 12.3 Logos FrostLink X successor test reconciliation
+
+Additional exact MODIFY path:
+- `tests/repository/test_brain_master_prompt_adoption.py` — update the stale assertion that requires `Import Status: VERIFIED` in the Debug workflow. Assert instead that the archive request remains `WAITING_OWNER_DECISION`, no Android validation/Debug workflow dispatches history import, and Debug delivery is independently gated on exact-SHA source/docs SUCCESS plus the live READY task. Keep SHA-256 checkout, full action pins, offline/SIM-only behavior, `.debug` identity and artifact checks intact.
+
+No other FrostLink test, workflow, policy or source path is added by this amendment. The live `android-validation.yml` already has no history dispatch; preserve that state.
+
+### 12.4 Resume order and no-duplicate execution
+
+1. Reconcile the existing Parent Eksekusi chat/checkpoint first; do not create a parallel executor or restart any consumed event.
+2. Complete JEXFYZ legacy governance corrections and exact-SHA unified Validation Only.
+3. Repair JE Cooler X workflow SHA-256 checkout on Docs/Source/Debug workflows; complete the native Kotlin/Compose application, exact-SHA validation and its gated non-publishing Debug artifact.
+4. Repair the single FrostLink adoption assertion and bounded emulator startup; run Docs and Android Source Validation on one exact final SHA with Compose instrumentation SUCCESS; only then bind the exact READY Debug task and let its guarded `workflow_run` deliver one artifact.
+5. Preserve legacy LOGOS no-op, `LOGOS-FW-TFT28-TOUCH-001` in its independent Child Code Full chat, and history import `WAITING_OWNER_DECISION`.
+
+The package is scope-ready for the existing executor to resume. It is not a clean new-start authorization while active Parent Eksekusi state remains unreconciled.
