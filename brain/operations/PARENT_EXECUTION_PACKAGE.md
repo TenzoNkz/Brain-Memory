@@ -947,7 +947,7 @@ Baselines re-fetched from live GitHub `main` on 2026-12-21 for this readiness am
 | Repository | Role | Main SHA | Recursive tree SHA | Tree entries |
 | Repository | Role | Live main SHA | Recursive tree status | Tree entries |
 |---|---|---|---|---:|
-| TenzoNkz/Brain-Memory | Parent coordination | `1fcffc52dd1d184ad22303931ddce6567d0a26dc` | complete; `truncated=false` | 161 |
+| TenzoNkz/Brain-Memory | Parent coordination | `f85dbfdcb71cef2e5eadc1d1a27f1107cafd3e72` | complete; `truncated=false` | 161 |
 | TenzoNkz/JEXFYZ-App | JE legacy authority | `5ee39681990b0b8b69680b798d5c1d73b26fa631` | complete; `truncated=false` | 369 |
 | TenzoNkz/Logos-S10-App | LOGOS legacy authority | `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` | complete; `truncated=false` | 283 |
 | TenzoNkz/JE-Cooler-X-NewRepo | JE native successor | `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` | complete; `truncated=false` | 53 |
@@ -1306,7 +1306,7 @@ No other Parent path is writable under this package. In particular, Parent Eksek
 
 ### 11.2 FrostLink history import must remain dormant and non-dispatchable
 
-Live `Logos-FrostLink-X-NewRepo` source validation workflow currently contains a step named `Dispatch history compatibility preflight` that invokes `import-legacy-history.yml` after Android Source Validation. This would initiate a history workflow even though §8 excludes import pending an owner decision. That automatic side effect is not authorized.
+The earlier FrostLink source-validation workflow contained a step named `Dispatch history compatibility preflight` that invoked `import-legacy-history.yml` after Android Source Validation. Live main `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` already removed this dispatch and the current source workflow is read-only. Preserve the no-dispatch state because §8 excludes history import pending an owner decision; do not reintroduce or rerun the history workflow.
 
 Within the existing successor allowlist:
 - MODIFY `.github/workflows/android-validation.yml`: the live `0d131a8…` commit already removed `Dispatch history compatibility preflight` and dispatch-only commands. Preserve the no-dispatch state; do not reintroduce `import-legacy-history.yml` dispatch. Retain read-only permissions, SHA-256 checkout, exact triggering-SHA checks, action pins and emulator instrumentation.
