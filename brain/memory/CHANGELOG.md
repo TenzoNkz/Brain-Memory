@@ -1,3 +1,12 @@
+## 2026-12-21 — Autonomous blocked recovery and bounded self-amendment — DEC-BRAIN-028
+
+- Recorded the owner's global directive: routine blocked/failed/skipped/timeout conditions must trigger evidence-led diagnosis and autonomous repair in the active lane, not a return to Diskusi or a request to repeat the prompt.
+- Defined the mandatory recovery loop, dependent-phase continuation, exact-SHA revalidation and terminal closeout discipline.
+- Authorized narrowly bounded recovery-scope amendments for exact adjacent repository-local paths, committed and read back before writing; wildcards and silent scope expansion remain prohibited.
+- Preserved product, data, security, permission, secrets, signing, Release, Firmware, hardware, physical-safety, irreversible-operation, hard retry-cap and consumed-trigger boundaries.
+- Updated the canonical Master Prompt Standard, Parent policies, entrypoints, load manifest and role starters; added regression tests for no-handback and bounded recovery.
+- No Child implementation, build, workflow dispatch, artifact verification, signing, release or physical operation was performed. Parent package BRAIN-JE-LOGOS-UNBLOCK-002 remains unchanged at READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED.
+
 ## 2026-12-11 — Brain-Memory Master Prompt and autonomous delivery governance — DEC-BRAIN-026 / 027
 
 - Added the canonical `brain/operations/MASTER_PROMPT_STANDARD.md` and recorded DEC-BRAIN-027: ordinary owner requests are compiled internally into complete role-aware Master Prompts; no special prefix is required.
