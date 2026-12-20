@@ -1,5 +1,19 @@
 <!-- ACTIVE_CHECKPOINT_START -->
 
+<!-- PARENT_EKSEKUSI_STATE_START -->
+## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — owner-confirmed sole-executor takeover — PROMPT 3/10 — 2026-12-21
+
+- Authority: owner explicitly confirmed takeover in this conversation on 2026-12-21. This conversation is the sole Parent Eksekusi for the existing package; no parallel Parent or Child executor is authorized for the package's named paths/phases.
+- Counter: PROMPT 3/10 — NORMAL. Count is based only on owner messages in this conversation; assistant/tool activity is excluded. Parent Diskusi counter remains PROMPT 2/10 and its bounded save-state must remain byte-for-byte unchanged.
+- Package: BRAIN-JE-LOGOS-UNBLOCK-002. Scope READY FOR RESUMPTION; execution IN_PROGRESS / RECOVERY REQUIRED. This is takeover recovery, not fresh package consumption.
+- Parent baseline at takeover: main e732fea7046b5287b4e17b24ae380ebd58789166; recursive tree must remain complete (truncated=false). Re-fetch each Child main/tree/target blob before its first write.
+- Live recovery: JE legacy eight repository contract failures; LOGOS legacy no-op/preserve firmware task and completed Build App 004; JE successor workflow checkout SHA-256 repair plus complete native implementation and exact-SHA validation; FrostLink stale adoption assertion and bounded emulator startup followed by exact-SHA validation and dependent Debug gate.
+- Consumed evidence remains immutable: do not repeat existing Child commits, Issues, workflow runs or Debug follow-ons. No old trigger/task reuse.
+- Exclusions: legacy product/Firmware/hardware; production Release/signing/AAB/store; history import (WAITING_OWNER_DECISION); BLE/device/serial/GPIO/OTA/flash/energized-load/physical activity. Do not weaken tests or infer skipped/cancelled gates as passes.
+- Next: execute the exact live allowlists in dependency order; commit/read back every repository independently, inspect new exact-SHA Actions jobs/logs, and persist the next checkpoint before responding.
+<!-- PARENT_EKSEKUSI_STATE_END -->
+
+
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
 - Active role/counter: Parent Diskusi PROMPT 3/10 — NORMAL. Parent Eksekusi is a separate conversation; its identity, checkpoint and counter remain UNVERIFIED.
