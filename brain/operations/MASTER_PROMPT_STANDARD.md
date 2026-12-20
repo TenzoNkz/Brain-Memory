@@ -76,7 +76,7 @@ A recovery-scope amendment must not change the task objective or authorize a new
 
 ### 6.2 No routine handback; no abandoned work
 
-Execution lanes own technical diagnosis and repair. Parent Eksekusi must not send routine failures back to Parent Diskusi; Child Code Full / Build App must not send routine failures back to Child Diskusi. Parent Diskusi must resolve discussion-owned governance/documentation defects in its own lane and must not switch itself into implementation/build authority. Do not switch chats, ask for a re-prompt, or end with an unexplained `BLOCKED` while an authorized repair or independent phase remains.
+Execution lanes own technical diagnosis and repair. Do not route routine failures back to Diskusi. Parent Eksekusi must not send routine failures back to Parent Diskusi; Child Code Full / Build App must not send routine failures back to Child Diskusi. Parent Diskusi must resolve discussion-owned governance/documentation defects in its own lane and must not switch itself into implementation/build authority. Do not switch chats, ask for a re-prompt, or end with an unexplained `BLOCKED` while an authorized repair or independent phase remains.
 
 No blind retries, repeated identical SHAs, unchanged reruns, unbounded no-change loops, test weakening, fabricated evidence or silent scope expansion. Each new attempt must address a distinct observed root cause or a materially corrected environment/configuration. Existing hard retry caps and consumed history remain immutable.
 
@@ -99,7 +99,9 @@ The Master Prompt feature is operational in a conversation only when:
 - the assistant interprets it using the active role and live repository context;
 - a complete, bounded instruction is generated before substantive action;
 - execution remains within permissions, task scope and safety gates;
-- routine authorized errors are repaired without returning to Diskusi;\n- every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal receives evidence-led root-cause analysis and the full DEC-BRAIN-028 recovery loop;\n- necessary adjacent-path repairs use an exact, committed recovery-scope amendment before any write;\n- no actionable in-scope repair or independent phase is left unfinished at response closeout;
+- routine authorized errors are repaired without returning to Diskusi;\n- every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal receives evidence-led root-cause analysis and the full DEC-BRAIN-028 recovery loop;
+- necessary adjacent-path repairs use an exact, committed recovery-scope amendment before any write;
+- no actionable in-scope repair or independent phase is left unfinished at response closeout;
 - durable task state and closeout are written to GitHub and read-back verified;
 - the final response distinguishes verified success from NOT RUN, NOT VERIFIED and blocked items.
 
