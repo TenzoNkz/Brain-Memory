@@ -972,13 +972,12 @@ Required work:
 4. Keep signed JE release authorization DEC-BRAIN-024, official signer/certificate identity, `APP_REPAIR_DOMAIN_V2`, exact validation/ancestry controls, two-asset source/APK parity, workflow permissions, BLE/P1, OTA and firmware safeguards intact. DEC-JE-026's obsolete one-chat routing must not be restored.
 5. Add the exact canonical Brain Master Prompt Standard URL to the JE Parent integration pointer; preserve the policy revision actually adopted. Update the stale current status wording that still labels the active workspace as a single workspace. Do not change technical release authority or create a new Release.
 
-### B. LOGOS S10 — repair tracked-file inventory
+### B. LOGOS S10 — tracked-file inventory already repaired; no-op
 
-Evidence:
-- Logos-S10-App main `0b2d99bbd5e670ea46fa88c7a61afda1452b9f94`.
-- Documentation Validation run `48804883620`, job `150052429175`: repository tests 68/68, task-slot check and Markdown links pass. Tracked inventory fails only because `brain/maps/REPOSITORY_UPGRADE_PLAN.md` lacks the row for the already-added `tests/repository/test_brain_master_prompt_adoption.py`.
-- This is a single evidence-backed inventory omission. Add the missing row in the existing sorted inventory table, preserve all existing rows and validate the exact final SHA.
-- Preserve the active legacy task `LOGOS-FW-TFT28-TOUCH-001` as READY byte-for-byte; do not modify, consume, reassign, close or supersede it. Preserve Build App 004 COMPLETED, artifact `15860161922`, and all historical superseded task records. Do not trigger a legacy LOGOS build.
+- The originally reported inventory omission is already resolved on live `Logos-S10-App/main` = `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`. The sorted `tests/repository/test_brain_master_prompt_adoption.py` row is present exactly once in `brain/maps/REPOSITORY_UPGRADE_PLAN.md`; do not add a duplicate row or create another inventory commit.
+- Documentation Validation run `48865165112`, job `150266361775`, is terminal SUCCESS on that exact live main SHA. Its task-slot, repository tests, Markdown links and tracked inventory steps all passed.
+- The allowlisted inventory path remains available only if a fresh live diff or exact-SHA validation proves a new inventory defect; otherwise this stage is NO-OP / already accepted.
+- Preserve active legacy task `LOGOS-FW-TFT28-TOUCH-001` as READY byte-for-byte; do not modify, consume, reassign, close or supersede it. Preserve Build App 004 COMPLETED, artifact `15860161922`, and all historical superseded task records. Do not trigger a legacy LOGOS build.
 
 ## 3. JE Cooler X — complete Kotlin / Jetpack Compose application
 
@@ -1268,3 +1267,40 @@ The 2026-12-20 live read-back found one task-ownership conflict that must be res
 - `TenzoNkz/Logos-S10-App` retains its independent Child-local Firmware task `LOGOS-FW-TFT28-TOUCH-001` and completed legacy Build App task 004. Neither is part of this Parent work order; preserve both and artifact `15860161922` without a rebuild.
 - Children remain free to continue unlisted local work only in their own original task/conversation. No parallel execution is permitted for the exact paths/phases assigned to this Parent package.
 - The live JEXFYZ `brain/memory/MEMORY_INDEX.md` begins with the adopted three-lane summary but retains contradictory one-conversation statements in older summary/history paragraphs. This path is not in §5's exact JEXFYZ allowlist. Treat the live AGENTS, Master Policy, Chat Rules, active checkpoint and three starters as current routing authority; do not edit MEMORY_INDEX or weaken repository tests under this package. If a failing in-scope assertion genuinely requires changing that unlisted file, stop only that acceptance item and request a separate explicit path/operation amendment while continuing independent package stages.
+
+## 11. Final execution-readiness corrections — live evidence 2026-12-20
+
+This section closes preparation gaps found during live validation of the already-authorized package. It does not add a repository, phase, implementation path, build operation, or product capability. Operations below are constrained to paths already enumerated in §§3–6.
+
+### 11.1 Exact Parent Brain write allowlist
+
+For `TenzoNkz/Brain-Memory`, Parent Eksekusi may MODIFY only:
+- `brain/operations/CHAT_TRANSFER.md` — its own active Parent Eksekusi checkpoint region only; preserve the entire bounded Parent Diskusi region and counter byte-for-byte.
+- `brain/operations/00_WORK_STATUS.md` — current Parent execution status projection, preserving dated history outside the current projection.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — actual evidence-backed adoption and result rows only.
+- `brain/registries/projects/JE_COOLER_X.md` — JE successor profile current state and evidence only.
+- `brain/registries/projects/LOGOS_FROSTLINK_X.md` — LOGOS successor profile current state and evidence only.
+
+No other Parent path is writable under this package. In particular, Parent Eksekusi does not modify global policy/decisions, memory index, architecture standard, or this Diskusi-owned package. Registry updates must follow, not precede, final Child read-back and exact-SHA evidence.
+
+### 11.2 FrostLink history import must remain dormant and non-dispatchable
+
+Live `Logos-FrostLink-X-NewRepo` source validation workflow currently contains a step named `Dispatch history compatibility preflight` that invokes `import-legacy-history.yml` after Android Source Validation. This would initiate a history workflow even though §8 excludes import pending an owner decision. That automatic side effect is not authorized.
+
+Within the existing successor allowlist:
+- MODIFY `.github/workflows/android-validation.yml`: remove the `Dispatch history compatibility preflight` step and all commands/environment variables used only to dispatch it. Do not dispatch `import-legacy-history.yml`. Preserve the source-validation test/build gates, exact triggering-SHA checkout, action pins and emulator instrumentation. Reduce permissions to the minimum required for validation/read-only evidence inspection; `actions: write` is not justified once dispatch is removed.
+- Leave `.github/workflows/import-legacy-history.yml` untouched and dormant. Do not trigger or rerun it. Keep `archive/import-request.md` in its existing BLOCKED / WAITING_OWNER_DECISION state.
+- MODIFY `.github/workflows/android-debug-apk.yml`: remove the hard requirement `Import Status: VERIFIED`; the history-import state must not gate the independently accepted native source or Debug build. Keep a fail-closed READY task check, successful exact-SHA Android Source Validation run/job, successful matching Documentation Validation run/job, current-main ancestry/content checks, `.debug` identity, one-APK integrity and byte-for-byte artifact round trip.
+- Replace caller-supplied `workflow_dispatch` IDs with a guarded `workflow_run` event from the successful Android Source Validation workflow on `main`. Resolve source SHA, run and job from the GitHub event/API, not owner input. Require a live READY `BUILD_APP_TASK` explicitly bound to that event SHA/tree. If the task becomes READY only after source validation finishes, use a finite, explicit polling deadline for the same task/SHA; timeout or mismatch must stop before packaging. Never build from a different or merely descendant source SHA.
+- Check that the matching Documentation Validation for the same event SHA is terminal SUCCESS before packaging. If it is still running, wait only within a finite deadline; failure, timeout or SHA mismatch must stop before build. Prevent duplicate builds for one source-validation run using a deterministic concurrency/idempotency guard.
+- Reduce Debug workflow token permissions to least privilege for checkout, read-only run/job lookup and artifact upload; no repository content write, signing, publication or Release capability is required. Preserve immutable full-SHA action pins and the existing artifact upload/download checks.
+- MODIFY the already-allowlisted `tests/repository/test_android_workflows.py` so it executes/asserts the actual workflow contract: no history-workflow dispatch from Android Source Validation; no history VERIFIED prerequisite in Debug; no manual SHA/run/job inputs; exact successful `workflow_run` SHA/job and same-SHA Documentation gate; READY task and finite waits; duplicate-run guard; pinned actions; least-privilege permissions; offline/SIM-only and `.debug` identity; exactly one APK plus size/SHA-256/byte-equality round trip; no Release/signing/publication. Do not reduce existing reducer/instrumentation coverage.
+- Re-run fresh Documentation Validation and Android Source Validation after the workflow/test repair. Source Validation must reach terminal SUCCESS with Compose instrumentation completed SUCCESS, not SKIPPED, on the exact final main SHA/tree. The cancelled run `48848147869` is immutable failure history; do not rerun it unchanged or claim it passed.
+
+### 11.3 Legacy evidence and sequencing
+
+- Legacy LOGOS inventory is already accepted by run `48865165112` / job `150266361775` on `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`; the Parent executor must verify the live row and leave the file unchanged unless fresh evidence proves otherwise.
+- Legacy JE remains a separate exact-SHA validation repair under §5. The `brain/memory/MEMORY_INDEX.md` wording conflict is out-of-allowlist as recorded above; no silent scope expansion.
+- For each successor, Code Full implementation and its source-validation proof precede the dependent Debug phase. Parent Eksekusi is the sole writer for the named Parent package paths; unlisted Child-local work remains with its original Child workspace.
+- The Parent package is consumed once. Routine evidence-backed failures inside each phase's existing exact write/repair envelope are repaired autonomously by Parent Eksekusi without an extra owner prompt. An unlisted path, material product/security decision, missing permission or physical-safety dependency remains a genuine stop condition; do not bypass it or revive a consumed issue/run/task.
+
