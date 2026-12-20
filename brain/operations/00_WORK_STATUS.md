@@ -1,3 +1,14 @@
+## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
+
+- Role/counter: Parent Diskusi PROMPT 3/10 — NORMAL. Parent Eksekusi identity, checkpoint and counter remain independent and UNVERIFIED.
+- Parent main immediately before this status write: `8b8f1047b48e887239fd5f27d7295878ca049cf8`; complete recursive tree has 161 entries and `truncated=false`.
+- Owner directive: every BLOCKED/FAILED/ERROR/SKIPPED/timeout signal must trigger autonomous evidence collection, root-cause diagnosis, authorized repair, exact-SHA revalidation and continuation of dependent/independent work; routine failures must not return to Diskusi or require a repeated prompt.
+- DEC-BRAIN-028 recorded globally. Master Prompt Standard, Parent policy/operating model/chat rules, AGENTS entrypoint, load manifest, Parent starters, Decision Log, Changelog and regression contract test have been updated.
+- Necessary adjacent-path repairs require an explicit exact repository/path/operation recovery-scope amendment committed and read back before writing. Wildcards, silent scope changes and all product/security/permission/secrets/Release/Firmware/hardware/physical-safety/irreversible-operation boundaries remain prohibited. Existing hard retry caps, terminal tasks and consumed triggers remain immutable.
+- Existing package `BRAIN-JE-LOGOS-UNBLOCK-002` is unchanged: scope READY FOR RESUMPTION; execution IN_PROGRESS / RECOVERY REQUIRED. Parent Eksekusi remains the single executor for its exact scope; identity/checkpoint/counter remain UNVERIFIED here. No parallel executor.
+- No Child implementation, workflow dispatch, build, artifact verification, signing, Release, Firmware, device, hardware or physical operation was performed. All Child heads and evidence remain unchanged.
+- Parent regression test and Documentation Validation are pending at this status write. Next: verify every changed blob, complete-tree/diff and checkpoint markers; run exact-SHA Parent validation; persist terminal evidence.
+
 ## Parent Diskusi — BRAIN-JE-LOGOS-UNBLOCK-002 readiness amendment and recovery handoff — PROMPT 2/10 — 2026-12-21
 
 - Role/counter: Parent Diskusi PROMPT 2/10 — NORMAL. Parent Eksekusi identity, checkpoint and counter remain independent and UNVERIFIED.
