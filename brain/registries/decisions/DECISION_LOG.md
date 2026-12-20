@@ -332,3 +332,26 @@ The canonical standard is `brain/operations/MASTER_PROMPT_STANDARD.md`. Persist 
 This decision applies to Brain-Memory Parent conversations and the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS project families. Other projects require explicit adoption and are not silently changed. The decision itself does not create starters, workflows, Actions automation or implementation code. The standard document and successor project profiles are being updated; legacy child repositories still require separate inspection and bounded adoption. Parent remains two coordinated team conversations; each Child retains its independent local three-chat topology.
 
 **Evidence:** OWNER-DECIDED for ordinary-prompt auto-compilation and role-aware Master Prompt behavior; SOURCE-INSPECTED for existing Parent/Child role separation, current task package contracts and GitHub memory requirements. Fully automated prompt starter deployment and per-child adoption remain NOT VERIFIED until the relevant repository commits and live starter read-backs are complete.
+
+
+## DEC-BRAIN-028 — Autonomous blocked recovery, bounded self-amendment and one-prompt terminal completion — 2026-12-21
+
+**Status:** OWNER-DECIDED — the owner directs the Brain system to resolve routine blockers autonomously in the active lane, without asking the owner to return to Diskusi, repeat a prompt or manually diagnose ordinary failures.
+
+### Decision
+
+1. A `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout, missing configuration or failed preflight label is a diagnostic signal, not a stop instruction, approval relay or terminal result.
+2. The active execution lane must inspect exact evidence, isolate the root cause, apply the smallest safe correction, preserve/add regression coverage, revalidate the new exact SHA and continue every downstream phase whose prerequisites pass. Independent in-scope work must continue while one item is being resolved.
+3. A necessary adjacent repository-local repair path may be authorized through a **recovery-scope amendment** before any write. The amendment must list exact repository, path and operation; evidence/root cause; why the path is indispensable to the same approved objective; risk/non-functional impact; regression/acceptance gates; and exclusions. Commit and read back that amendment before modifying the newly listed path. This is a bounded, explicit owner delegation; it is never a wildcard or silent expansion.
+4. This delegation cannot change the objective or make material product/data/security/trust decisions, escalate permissions/secrets, alter app identity/signing/Release, authorize Firmware/device/hardware/physical operations, weaken safety controls, perform destructive changes or invoke irreversible external effects. Such operations retain their separate authorization gates.
+5. Hard task retry caps, `retry=NO`, terminal tasks and consumed one-shot issues/workflow triggers remain immutable. A fresh successor task/trigger may be created only when the active owner-approved package already authorizes its creation and use. Never blindly repeat an unchanged SHA or consumed trigger.
+6. Do not route ordinary technical failures back to Diskusi. Parent Diskusi continues to plan and own discussion artifacts; Parent Eksekusi handles the exact Parent package as the coordinated execution lane; Child execution lanes own their local packages. No lane switch is implied.
+7. If a true external, permission, owner-decision, security or safety dependency remains, first exhaust safe alternatives and complete all other authorized work. Then close the task as PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with exact evidence, attempted remedies, why no authorized workaround remains, the responsible dependency and one actionable resolver. Never leave a vague BLOCKED or unexplained IN_PROGRESS state.
+
+### Meaning of one-prompt completion
+
+A single owner prompt must be carried through all available diagnosis, authorized repair, validation, dependent phases, persistence and closeout in the same active conversation. SUCCESS / VERIFIED is the goal. Where an actual external/owner/security/safety gate makes full success impossible, the prompt still closes all recoverable work and leaves only a precise, evidence-backed external dependency; it must not stop early or ask Diskusi to rediscover the problem.
+
+**Scope:** Global Parent Brain policy and all registered Child execution lanes, subject to stricter local safety and authorization controls. This decision does not merge chat roles, bypass the connected account's effective permissions or automatically authorize unrelated product operations.
+
+**Canonical implementation:** `brain/operations/MASTER_PROMPT_STANDARD.md` §6; reflected in Parent policy, operating model, chat rules, entrypoints, load manifest and starters. Regression coverage: `tests/repository/test_master_prompt_contract.py`.
