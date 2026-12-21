@@ -5,6 +5,8 @@ class LayoutTests(unittest.TestCase):
   self.assertEqual(len(ROOT_FILES),3); self.assertEqual(len(ROOT_DIRS),11)
  def test_master_prompt_contract_paths_are_required(self):
   self.assertIn("brain/operations/MASTER_PROMPT_STANDARD.md", REQUIRED)
+  self.assertIn("brain/operations/AI_AGENT_MASTER_PROMPT.md", REQUIRED)
+  self.assertIn("brain/operations/AI_AGENT_REPOSITORY_MATRIX.md", REQUIRED)
   self.assertIn("tests/repository/test_master_prompt_contract.py", REQUIRED)
  def test_valid_fixture(self):
   paths=set(ROOT_FILES)|REQUIRED|{d+"/README.md" for d in ROOT_DIRS}|{d+"/README.md" for d in CATEGORIES}
