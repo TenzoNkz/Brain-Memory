@@ -29,12 +29,9 @@ Historical boundary: DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is consumed PARTIA
 
 The shared lifecycle is adopted and validated in both registered Child bodies. JE X FYZ main is 414f681253183fe34b1815b37564ebaaaed05a4e: JE-DEBUG-APK-LATEST-001 remains READY/run-only and issue #52 remains OPEN. LOGOS S10 main is fe108cd35003c4ce2c38977884bdbca43a57ad20: task LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED and tasks 001/002/003 remain SUPERSEDED. Exact-SHA Source Validation and final Documentation Validation succeeded; ordinary pushes did not package an APK. Full evidence and Release/build/safety boundaries are recorded in ADOPTION_MATRIX.md, JE_X_FYZ.md and LOGOS_S10.md.
 
-## DEC-BRAIN-030 — Unified one-chat AI Agent / split-chat ChatGPT interoperability
+## DEC-BRAIN-030 — historical Agent counter / ChatGPT interoperability rules; topology superseded
 
-- One persistent AI Agent chat may handle Parent Diskusi/Eksekusi and Child Diskusi/Code Full/Build App as internal virtual roles across the connected family; its prompt counter is monotonic and has no fixed 10-message cap, but each owner message is counted.
-- ChatGPT remains split into the existing Parent two chats and Child three chats, each with its own maximum-10 counter. The Agent and ChatGPT share task/checkpoint state, not conversation counters.
-- The unified Agent prompt does not merge JE/Logos repositories or change task slots, product policy, build gates or safety permissions. Cross-surface handoffs re-fetch canonical GitHub state.
-- Canonical prompt/state: `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` and `brain/operations/AI_AGENT_SESSION_STATE.md`.
+DEC-BRAIN-030's former single family-wide Agent chat is superseded by DEC-BRAIN-031's five independent repository-bound Agent conversations. Preserve DEC-BRAIN-030's per-conversation owner-message counting, no fixed 10-message Agent cap, finite platform limits, independent counters and GitHub task/checkpoint continuity. ChatGPT remains two Parent chats and three Child chats per registered Child, each with its own maximum-10 counter and existing starter. The former `AI_AGENT_UNIFIED_MASTER_PROMPT.md` is deprecated history only; current Agent prompts/states are repository-local.
 
 ## DEC-BRAIN-022 / DEC-BRAIN-029 — Family-wide Parent team takeover
 
