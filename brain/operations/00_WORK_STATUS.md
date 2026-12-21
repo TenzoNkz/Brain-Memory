@@ -1,12 +1,12 @@
 ## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — recovered execution — PROMPT 2/10 — 2026-12-21
 
-- Existing package BRAIN-JE-LOGOS-UNBLOCK-002 remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED; original recovery checkpoint 128edbe65b69e250b286441363ea6fd2e71e927d; Parent main before this checkpoint d740a914f653eb780db6fac18e6a8b045a7b0f24; complete Parent tree 161 entries.
+- Package remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED; original Parent recovery checkpoint 128edbe65b69e250b286441363ea6fd2e71e927d; Parent main before this checkpoint 576755b1a8a386895ffd4b106be5bfc10fa14720; complete Parent tree 161 entries.
 - Legacy JE 914188e7ab5cd93dcfca2499659dafb25e7a6a43 / 369 entries: Validation Only 50679304241 / 156381017053 SUCCESS; Build App NONE.
 - Legacy LOGOS 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b / 283 entries: Docs 48865165112 / 150266361775 SUCCESS; preserve Firmware task, Build App 004 and artifact 15860161922.
-- JE successor main a245f6a2edec0a6b755abbde5ed7f109082307c28ad1e8527e34bc4e5130458e / 125 entries: Docs 50708266467 / 156472695561 SUCCESS exact SHA; Source 50708266261 / job 156472789225 IN_PROGRESS / queued after allowlist cleanup. Source still needs exact-SHA plugin, Gradle, KVM, API35 emulator and Compose instrumentation evidence. Helper/test files moved into the approved JeCoolerApp.kt and DeviceStateReducerTest.kt; unauthorized paths deleted. JE Debug remains scope-blocked by absent child brain/operations/CHAT_TRANSFER.md (§3 MODIFY, §12.2 no new path).
-- FrostLink main da2b1f8db3e4de835a732e53d8d490d7af77be5354f3e8f4798905444bddafa5 / 104 entries: Docs 50707587594 / 156470546026 SUCCESS exact SHA; Source 50707587558 / 156470638604 currently has lint/JVM/Debug compile, KVM and API36 AVD boot SUCCESS; Compose instrumentation step IN_PROGRESS. No APK result yet.
-- Frost history import WAITING_OWNER_DECISION. No production Release/signing/publication or legacy/Firmware/device/OTA/physical work. No successor APK verified.
-- Parent Eksekusi recovery counter PROMPT 2/10. Parent Diskusi state/counter remains unchanged and preserved below.
+- JE successor main a245f6a2edec0a6b755abbde5ed7f109082307c28ad1e8527e34bc4e5130458e / 125 entries: Docs 50708266467 / 156472695561 SUCCESS; Source 50708266261 / 156472789225 IN_PROGRESS at lint/JVM/Debug compilation after checkout, SDK, wrapper and plugin preflight success. Scope-clean tree verified. JE Debug gate remains blocked by missing authorized task checkpoint path.
+- FrostLink main 637f60e7fd228586565f8b7af14bd7c7c04b25b385a85de68950eb7720f103ea / 104 entries: Docs 50708544981 / 156473555294 SUCCESS; Source 50708545001 / 156473555400 IN_PROGRESS during SDK setup, prior source run on ancestor proved KVM and AVD boot but Compose failed one viewport assertion. Test corrected on 637f60e; new source run must prove it.
+- Frost instrumentation failure artifact 17399445920 uploaded (XML/logs; 109064 bytes; SHA-256 digest 2c3a01cf4031afd7e3a6ac93ae3cb50e08e74f6636974f87260cbb21c3bc1ec9). No failed/cancelled run is counted as validation success.
+- Frost history import WAITING_OWNER_DECISION. No successor APK verified. No production Release/signing/publication, legacy/Firmware/device/OTA/hardware/physical work. Parent Eksekusi recovery counter PROMPT 2/10; Parent Diskusi section remains unchanged.
 
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
