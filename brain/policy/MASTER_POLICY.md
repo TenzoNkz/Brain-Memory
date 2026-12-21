@@ -367,3 +367,9 @@ Brain-Memory and the registered JE/LOGOS family support two compatible interacti
 - Agent ↔ ChatGPT handoffs must carry objective, repository/task IDs, package/status, exact heads/trees/commits, allowlists, validation/build/artifact run/job evidence, consumed triggers/retries, blockers and one next action. Re-fetch live GitHub state at the destination; never restart or replay completed/consumed work.
 
 Canonical prompt: `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`. Canonical Agent counter/state: `brain/operations/AI_AGENT_SESSION_STATE.md`. Regression contract: `tests/repository/test_master_prompt_contract.py` and `scripts/check_repository_layout.py`.
+
+## DEC-BRAIN-031 — one repository-scoped Agent per Git repository
+
+Brain-Memory has one independent Parent Agent conversation bound only to this repository. It internally uses Parent Diskusi and Parent Eksekusi modes; it does not emulate Child Agent identities or represent a single Agent for the full family. Each of the four registered Child repositories has its own independent local Agent prompt, session state and counter. The Parent Agent coordinates Child work only through one exact live READY Parent package; Child work outside that package remains with the corresponding local Child Agent/ChatGPT lane. Never assume inter-Agent communication or create role-specific Agent chats.
+
+Each repository Agent has its own monotonic owner-message counter with no fixed 10-message cap, subject to actual platform limits. Each session initializes CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE; this decision does not create any Agent chat. Preserve DEC-BRAIN-030's owner-message counting, finite platform limits, cross-surface GitHub continuity and unchanged ChatGPT topology. ChatGPT remains two Parent chats plus three Child chats per registered Child, each with its own independent maximum-10 counter and existing starter.
