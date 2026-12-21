@@ -29,14 +29,13 @@ Historical boundary: DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is consumed PARTIA
 
 The shared lifecycle is adopted and validated in both registered Child bodies. JE X FYZ main is 414f681253183fe34b1815b37564ebaaaed05a4e: JE-DEBUG-APK-LATEST-001 remains READY/run-only and issue #52 remains OPEN. LOGOS S10 main is fe108cd35003c4ce2c38977884bdbca43a57ad20: task LOGOS-APP-DEBUG-BUILD-004 remains COMPLETED and tasks 001/002/003 remain SUPERSEDED. Exact-SHA Source Validation and final Documentation Validation succeeded; ordinary pushes did not package an APK. Full evidence and Release/build/safety boundaries are recorded in ADOPTION_MATRIX.md, JE_X_FYZ.md and LOGOS_S10.md.
 
-## DEC-BRAIN-022 — Owner-delegated Parent takeover
+## DEC-BRAIN-022 / DEC-BRAIN-029 — Family-wide Parent team takeover
 
-- Current applicability: Brain-Memory, JE X FYZ and LOGOS S10.
-- Status: OWNER-DECIDED; active while BRAIN-PARENT-END-TO-END-TAKEOVER-001 remains open.
-- Designated executor: current Parent Diskusi! conversation as single writer for all scoped tasks in the takeover.
-- Parent Eksekusi and Child chats retain their independent histories/counters but must not concurrently act on the same takeover work.
-- Scope includes scoped source/code repairs, tests, source/documentation CI and owner-gated Debug Build/QC/artifact runs. JE Release remains separately authorized and conditional on Debug/QC success; LOGOS Release remains unauthorized.
-- Hardware/device/firmware flash/OTA/BLE/P1/physical validation and secrets/signing administration remain protected and require separate approvals/evidence.
+- The original DEC-BRAIN-022 owner-delegated cross-repository objective remains in force, but its one-off designation of Parent Diskusi as the sole implementation/build executor is superseded by the owner's 2026-12-21 clarification in DEC-BRAIN-029.
+- Current routing: Parent Diskusi inventories all linked repositories and prepares one family-wide READY package; the existing Parent Eksekusi conversation is the single coordinated executor for every named Code Full, validation, Build App/QC and artifact phase in that package.
+- One package covers all actionable authorized workstreams across the named family, including relevant legacy and successor repositories. It needs no duplicate owner prompts, Child-local approvals or per-repo handoffs for exact listed work.
+- JE, Logos and their legacy/successor repositories remain independent: separate Git histories, product identities, local policies, task records, commits, validation and safety evidence. Child lanes remain active for all work not named by the Parent package.
+- The current live package and its active executor are always taken from Parent status/checkpoint; never revive historical tasks or open a parallel executor. Parent execution preserves Release/signing, security, Firmware, hardware/device and physical gates.
 
 
 ## DEC-BRAIN-023 — current JE/LOGOS takeover — Amendment 1 — 2026-12-07
