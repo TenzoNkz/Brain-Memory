@@ -1461,3 +1461,49 @@ No other repository or path is authorized. In particular, no legacy `JEXFYZ-App`
 - Preserve legacy source repositories and task histories read-only. Keep legacy LOGOS `LOGOS-FW-TFT28-TOUCH-001` independent and untouched; keep history import `WAITING_OWNER_DECISION` and dormant.
 - No production Release, signing, AAB/store/Firebase publication, app identity/cutover, permission/secret/token changes, workflow/event/Action changes, firmware compile/flash, OTA, BLE hardware session, USB/serial/GPIO, energized load, device install or physical/safety acceptance.
 - Terminal package outcome must be SUCCESS / VERIFIED for both upgraded Debug artifacts, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY only after DEC-BRAIN-028 recovery is exhausted and all independent safe work is complete. A current-source upgrade is not called complete if either successor has a failed/skipped/unverified gate.
+
+
+### 13.5 DEC-BRAIN-028 recovery-scope amendment — fresh Debug successor tasks after consumed READY-gate failures — 2026-12-21
+
+**Status:** OWNER-DIRECTED, EXACT SCOPE — added in response to the owner's instruction to resolve every actionable blocker through the Parent team. This amendment does not retry or reopen either consumed task 002 workflow event.
+
+#### Observed root cause and evidence
+
+Both dependency refreshes have exact-SHA Documentation and Android Source Validation SUCCESS, including Compose instrumentation, but the new Debug tasks were never bound to that evidence before their guarded workflow wait expired:
+
+| Repository | Validated source SHA | Documentation Validation | Android Source Validation | Consumed Debug preflight |
+|---|---|---|---|---|
+| JE Cooler X | 03ab20f1c56f5d9cd6b25f8aa887f9704ec8223d893ead7855e0f894fb2d49b7 | 50719439090 / 156508023960 / SUCCESS | 50719439082 / 156508024027 / SUCCESS | 50720170947 / 156510324480 / FAILURE |
+| Logos FrostLink X | 6c6cd58cb22f71e464838051909a1ab0f2c2ed77fe2ab9467769f8e72a484d68 | 50719765394 / 156509065113 / SUCCESS | 50719765414 / 156509065174 / SUCCESS | 50720640048 / 156511818953 / FAILURE |
+
+The actual Debug job logs report repeated READY-gate mismatch: task status remains BLOCKED — AWAITING SAME-SHA DOCUMENTATION AND ANDROID SOURCE VALIDATION; exact source SHA/tree and Docs/Source run/job fields remain PENDING. The 30 polling iterations expire. No APK build step, upload or artifact was reached. This is a task-state/provenance sequencing defect, not a compiler or AndroidX dependency failure.
+
+#### Immutable history and successor tasks
+
+- JE JE-COOLER-X-ANDROID-DEBUG-002 and Logos LOGOS-FROSTLINK-ANDROID-DEBUG-002 become immutable FAILED — READY-GATE TIMEOUT / NO APK records. Do not retry either consumed Debug workflow event, rewrite its history, claim it built, or reuse task 001 artifacts.
+- Create fresh successor Debug tasks JE-COOLER-X-ANDROID-DEBUG-003 and LOGOS-FROSTLINK-ANDROID-DEBUG-003, each linked to its existing dependency-refresh Code Work Package 001. The task IDs and workflow markers are distinct; the prior tasks remain preserved.
+
+#### Exact recovery paths and operations
+
+For JE repository TenzoNkz/JE-Cooler-X-NewRepo, MODIFY only:
+1. .github/workflows/android-debug-apk.yml — change the single guarded task-marker reference from Debug 002 to Debug 003. No other workflow logic, event, permission, timeout, action, artifact or build operation change.
+2. tests/repository/test_android_workflows.py — update/add the exact marker regression assertion for Debug 003; preserve all other tests.
+3. brain/operations/CHAT_TRANSFER.md — active checkpoint region only: close task 002 as the consumed READY-gate failure; create task 003 with the exact new task identity and validation-pending fields; after fresh validations complete, bind exact source SHA/tree and Docs/Source run/job IDs and set the task to READY. Preserve all prior history.
+4. brain/operations/00_WORK_STATUS.md — current projection only; distinguish task 002's failed preflight from task 003's current state and final artifact evidence.
+
+For Logos repository TenzoNkz/Logos-FrostLink-X-NewRepo, MODIFY only:
+1. .github/workflows/android-debug-apk.yml — change the single guarded task-marker reference from Debug 002 to Debug 003. No other workflow logic, event, permission, timeout, action, artifact or build operation change.
+2. tests/repository/test_android_workflows.py — update/add the exact marker regression assertion for Debug 003; preserve offline/SIM-only, history non-dispatch, instrumentation and artifact tests.
+3. brain/operations/CHAT_TRANSFER.md — active checkpoint region only: close task 002 as the consumed READY-gate failure; create task 003 with the exact new task identity and validation-pending fields; after fresh validations complete, bind exact source SHA/tree and Docs/Source run/job IDs and set the task to READY. Preserve history-import WAITING_OWNER_DECISION and all prior history.
+4. brain/operations/00_WORK_STATUS.md — current projection only; distinguish task 002's failed preflight from task 003's current state and final artifact evidence.
+
+#### Fresh trigger sequencing and acceptance
+
+1. Parent Eksekusi commits the exact Code/test/checkpoint/status repair separately in each repository. The test-path push triggers existing Android Source Validation and Documentation Validation; no manual Source Validation dispatch, Debug dispatch, duplicate issue or external trigger is needed.
+2. Create task 003 in the checkpoint before that push, initially awaiting exact validation provenance. After both Docs and Android Source Validation succeed on the same new SHA/tree (including Compose instrumentation SUCCESS, not SKIPPED), immediately write exact source SHA/tree plus successful Docs/Source run/job IDs and set task 003 to READY before the guarded Debug workflow's finite polling window expires. The existing workflow_run must derive its own Source Validation event provenance and continue normally.
+3. Build once, non-publishing. Verify the existing exact .debug application ID, one APK, non-zero size, SHA-256, artifact ID/name and byte-identical downloaded round trip. Record proof in each repository and Parent pointers only after read-back.
+4. If READY metadata cannot be committed in the polling window, do not extend polling or bypass the workflow guard. Capture the exact step/log, complete all safe independent work and apply DEC-BRAIN-028 again only with a new exact owner-authorized scope amendment.
+
+#### Risk and exclusions
+
+This is a narrow recovery for task sequencing and its regression contract; product source, UX, dependency pins, network/security/trust, app identity, package IDs, Android source-validation workflow, Gradle/toolchain, permissions, secrets and build semantics remain unchanged. No Release/signing/AAB/store, history import, Firmware, BLE/OTA, device, USB/serial/GPIO, hardware, energized load or physical test. JE official-App identity remains fail-closed; Logos remains offline SIM-only. Preserve task 001 and task 002 consumed history permanently.
