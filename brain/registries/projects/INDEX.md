@@ -64,3 +64,12 @@ The owner has selected two new Android-native successor targets. Existing reposi
 | Logos FrostLink X | [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App) | [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo) | Kotlin + Jetpack Compose (Android) | Created; README only; onboarding and migration not started |
 
 The new repositories are successor targets, not yet canonical replacements for deployed legacy products. See [DEC-BRAIN-025](../decisions/DECISION_LOG.md), the [JE Cooler X profile](JE_COOLER_X.md), and the [Logos FrostLink X profile](LOGOS_FROSTLINK_X.md).
+
+ 
+## DEC-BRAIN-031 — one repository-scoped Agent per Git repository
+
+Five independent Agent conversations are defined: Brain-Memory Parent, legacy JEXFYZ-App, JE-Cooler-X-NewRepo, legacy Logos-S10-App and Logos-FrostLink-X-NewRepo. Every repository has a local Agent prompt, session state and monotonic owner-message counter initialized NOT STARTED / 0; this package does not create any Agent chat.
+
+The Brain-Memory Agent is Parent-only and coordinates Child work only through one exact live READY Parent package. Each Child Agent operates only in its own repository, with applicable local modes internal to that one chat. No global family Agent or role-based Agent subchats exist. Git repositories, policies, task states and evidence remain independent.
+
+ChatGPT topology is unchanged: two Parent chats and three Child chats per registered Child, with independent maximum-10 counters and existing starters. DEC-BRAIN-030 is historical for its global topology; preserve its counter and cross-surface continuity semantics. See `brain/operations/AI_AGENT_REPOSITORY_MATRIX.md`.
