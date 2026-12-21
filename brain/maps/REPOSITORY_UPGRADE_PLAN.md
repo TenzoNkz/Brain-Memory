@@ -10,6 +10,10 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 
 | Repository path | Purpose / disposition | State |
 |---|---|---|
+| [brain/registries/release-keys/README.md](../registries/release-keys/README.md) | Release-key registry index | active |
+| [brain/registries/release-keys/je-cooler-x/RELEASE_SIGNING_RECORD.md](../registries/release-keys/je-cooler-x/RELEASE_SIGNING_RECORD.md) | JE Cooler X signing identity record | active |
+| [brain/registries/release-keys/je-cooler-x/release-signing.json](../registries/release-keys/je-cooler-x/release-signing.json) | Machine-readable signing identity for the release workflow | active |
+| [docs/validation/HANDOFF_2026-12-21.md](../../docs/validation/HANDOFF_2026-12-21.md) | JE Cooler X release-lane handoff | active |
 | [.agents/README.md](../../.agents/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [.agents/skills/README.md](../../.agents/skills/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [.agents/skills/repository-hygiene/README.md](../../.agents/skills/repository-hygiene/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
