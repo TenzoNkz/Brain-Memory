@@ -215,6 +215,58 @@
 - Mandatory precondition for `BRAIN-AI-AGENT-PER-REPOSITORY-001` is now satisfied. Next work proceeds in this same Parent Eksekusi conversation; do not create a parallel executor. The five Agent chats remain NOT CREATED / NOT STARTED until the owner actually creates them.
 
 
+
+## Parent Eksekusi — BRAIN-AI-AGENT-PER-REPOSITORY-001 — IN_PROGRESS — PROMPT 4/10 — 2026-12-21
+
+- Prerequisite satisfied: BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 is terminal COMPLETED. Parent Documentation/Layout Validation run 50758659875 / job 156632311322 SUCCESS on closeout SHA 13f1f113f54ee4efc3053a972b716f5fda37038f.
+- Sole executor: the existing Parent Eksekusi conversation. No parallel executor. Parent Eksekusi owner-message counter remains PROMPT 4/10. Parent Diskusi bounded checkpoint and counter remain unchanged.
+- Five complete live trees re-fetched: Brain-Memory 13f1f113f54ee4efc3053a972b716f5fda37038f / 163 entries; JEXFYZ legacy 97d6b58fb9f36aea783f088933c9f5fd2161e463 / 369; JE successor a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e / 127; Logos S10 legacy 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b / 283; Logos FrostLink X successor 67c5eb636d1ca86836f79d2442dfe7a57f84fec78911085d7fd87b1d74686890 / 104. Every recursive response returned truncated=false.
+- Objective: append DEC-BRAIN-031 and implement five independent AI Agent chats, prompts and session states. Brain-Memory Agent is Parent-only and coordinates the four Child repositories only through one exact READY Parent package. Each Child Agent is confined to its own repository. All applicable modes are internal modes in the same repo chat; never create role-based Agent subchats.
+- All five session states initialize CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE. The first owner message in an actually created Agent chat becomes prompt 1. Each Agent has its own monotonic counter without a fixed 10-prompt cap, subject to platform limits. Do not claim an Agent chat exists.
+- ChatGPT topology and the maximum 10 owner messages per existing ChatGPT chat remain unchanged. The Agent is an additive interface; preserve each repository's current local ChatGPT topology and starters.
+- Preserve independent histories and local authority. JEXFYZ-App and Logos-S10-App remain legacy repositories; JE Cooler X and Logos FrostLink X remain active successors. Preserve all local task slots, product identity, security and safety policy.
+
+### Exact Parent allowlist
+ADD:
+- brain/operations/AI_AGENT_MASTER_PROMPT.md
+- brain/operations/AI_AGENT_REPOSITORY_MATRIX.md
+MODIFY:
+- AGENTS.md
+- brain/policy/MASTER_POLICY.md
+- brain/policy/OPERATING_MODEL.md
+- brain/policy/CHAT_RULES.md
+- brain/maps/REPOSITORY_LOAD_MANIFEST.md
+- brain/operations/MASTER_PROMPT_STANDARD.md
+- brain/operations/CHAT_TRANSFER_PROMPTS.md
+- brain/operations/AI_AGENT_SESSION_STATE.md
+- brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md (deprecation notice only)
+- brain/registries/decisions/DECISION_LOG.md (append DEC-BRAIN-031 only)
+- brain/registries/projects/INDEX.md
+- brain/registries/projects/ADOPTION_MATRIX.md
+- brain/memory/CHANGELOG.md
+- brain/maps/REPOSITORY_UPGRADE_PLAN.md
+- scripts/check_repository_layout.py
+- scripts/check_repository_inventory.py
+- tests/repository/test_check_repository_layout.py
+- tests/repository/test_check_repository_inventory.py
+- tests/repository/test_master_prompt_contract.py
+- brain/operations/CHAT_TRANSFER.md (Parent Eksekusi region only; preserve Parent Diskusi block byte-for-byte)
+- brain/operations/00_WORK_STATUS.md
+- brain/registries/projects/JE_X_FYZ.md
+- brain/registries/projects/JE_COOLER_X.md
+- brain/registries/projects/LOGOS_S10.md
+- brain/registries/projects/LOGOS_FROSTLINK_X.md
+
+### Exact Child allowlists
+JEXFYZ-App ADD: brain/operations/AI_AGENT_MASTER_PROMPT.md; brain/operations/AI_AGENT_SESSION_STATE.md. MODIFY: AGENTS.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/policy/CHAT_RULES.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/operations/CHAT_TRANSFER.md (current Agent-state preface only); brain/operations/00_WORK_STATUS.md (current projection only); brain/maps/REPOSITORY_UPGRADE_PLAN.md (tracked inventory rows only); brain/memory/CHANGELOG.md (append-only); scripts/check_repository_layout.py; scripts/check_repository_inventory.py; tests/repository/test_check_repository_layout.py; tests/repository/test_check_repository_inventory.py; tests/repository/test_brain_master_prompt_adoption.py.
+JE-Cooler-X-NewRepo ADD: brain/operations/AI_AGENT_MASTER_PROMPT.md; brain/operations/AI_AGENT_SESSION_STATE.md. MODIFY: AGENTS.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/policy/CHAT_RULES.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/operations/CHAT_TRANSFER.md (current Agent-state preface only); brain/operations/00_WORK_STATUS.md (current projection only); scripts/check_repository_layout.py; scripts/check_repository_inventory.py; tests/repository/test_repository_layout.py; tests/repository/test_repository_inventory.py; tests/repository/test_brain_master_prompt_adoption.py.
+Logos-S10-App ADD: brain/operations/AI_AGENT_MASTER_PROMPT.md; brain/operations/AI_AGENT_SESSION_STATE.md. MODIFY: AGENTS.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/policy/CHAT_RULES.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/operations/CHAT_TRANSFER.md (current Agent-state preface only); brain/operations/00_WORK_STATUS.md (current projection only); brain/maps/REPOSITORY_UPGRADE_PLAN.md (tracked inventory rows only); brain/memory/CHANGELOG.md (append-only); scripts/check_repository_layout.py; scripts/check_repository_inventory.py; tests/repository/test_check_repository_layout.py; tests/repository/test_check_repository_inventory.py; tests/repository/test_brain_master_prompt_adoption.py.
+Logos-FrostLink-X-NewRepo ADD: brain/operations/AI_AGENT_MASTER_PROMPT.md; brain/operations/AI_AGENT_SESSION_STATE.md. MODIFY: AGENTS.md; brain/policy/MASTER_POLICY.md; brain/policy/OPERATING_MODEL.md; brain/policy/CHAT_RULES.md; brain/maps/REPOSITORY_LOAD_MANIFEST.md; brain/operations/CHAT_TRANSFER_PROMPTS.md; brain/operations/CHAT_TRANSFER.md (current Agent-state preface only); brain/operations/00_WORK_STATUS.md (current projection only); scripts/check_repository_layout.py; scripts/check_repository_inventory.py; tests/repository/test_check_repository_layout.py; tests/repository/test_check_repository_inventory.py; tests/repository/test_brain_master_prompt_adoption.py.
+
+### Execution/validation discipline
+- Serialize writes. Commits may be sequential within each repository, but never combine repositories into one commit. Re-fetch target blobs at the live base before writing; compare the complete changed-path set with that repository's exact allowlist; read back every final blob; require complete recursive tree at exact SHA.
+- Run contract regression tests, layout and inventory checks in each repository. Require Documentation Validation terminal SUCCESS on each exact final repository SHA, including Parent. Do not run APK/Build App, Release, signing, Firmware build/flash/OTA, hardware/device or physical operations for this governance work.
+- No out-of-allowlist path may be added without a new exact pre-write recovery amendment. Do not create Agent chats. Completion remains NOT SUCCESS until all five prompts/states and exact-SHA validations are verified.
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
