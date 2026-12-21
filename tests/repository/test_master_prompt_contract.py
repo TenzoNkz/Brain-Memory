@@ -211,7 +211,7 @@ class MasterPromptContractTests(unittest.TestCase):
         agents = read_repo_file("AGENTS.md").casefold()
 
         self.assertIn("parent-only", agent_prompt)
-        self.assertIn("exact live ready parent package", agent_prompt)
+        self.assertIn("an exact live ready parent package", agent_prompt)
         self.assertIn("no fixed 10-message cap", agent_prompt)
         self.assertIn("chat_created", agent_state)
         self.assertIn("not started", agent_state)
