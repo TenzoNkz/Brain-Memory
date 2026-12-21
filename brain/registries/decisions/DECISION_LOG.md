@@ -415,3 +415,19 @@ This decision supersedes the single-executor-in-Parent-Diskusi lane exception re
 ### Scope and non-goals
 
 Applies to Brain-Memory and the currently registered JE X FYZ / JE Cooler X and LOGOS S10 / Logos FrostLink X family. This establishes an Agent interface adapter, not automated repository access, connector installation, Action/workflow creation, background execution, automatic cross-repository writes, release authorization or hardware/physical operation. The owner or platform must provide the Agent's actual repository/tool permissions.
+
+
+## DEC-BRAIN-031 — one repository-scoped AI Agent per Git repository — 2026-12-21
+
+**Status:** OWNER-DIRECTED — the owner requires one independent AI Agent conversation for each actual repository in the Brain-Memory/JE/LOGOS family, with one repository-specific prompt, state and counter per conversation.
+
+### Decision
+
+1. Create five independent Agent configurations: Brain-Memory Parent, legacy JEXFYZ-App, JE-Cooler-X-NewRepo, legacy Logos-S10-App and Logos-FrostLink-X-NewRepo. Each Agent is bound to its own repository. There is no single family-wide/global Agent chat and no role-specific Agent subchats.
+2. The Brain-Memory Agent is Parent-only and internally selects Parent Diskusi or Parent Eksekusi. It coordinates Child work only through one exact current READY Parent package; it may act in a named Child repository only for the exact package task, phase, paths, operations and gates. Child work outside the package remains with that repository's independent local Agent/ChatGPT lane.
+3. Each Child repository owns one local Agent chat. Its applicable Diskusi, Code Full, Build App and local Firmware modes (where applicable) are internal modes within that same repository chat. The Child Agent may not write another repository or assume cross-repository orchestration authority.
+4. Every repository has its own `AI_AGENT_MASTER_PROMPT.md` and `AI_AGENT_SESSION_STATE.md`. Initial state is `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. The first separately submitted owner message after the owner actually creates that repository's Agent chat is prompt 1. Each counter is monotonic, counts every owner message once across internal modes and has no fixed 10-message cap; actual platform context, usage, tools, runtime and permission limits remain binding. This decision does not create any Agent chat.
+5. Preserve DEC-BRAIN-030's counter semantics, actual platform limits and cross-surface GitHub task/checkpoint continuity. Its one-family-wide-Agent topology is superseded. ChatGPT topology is unchanged: two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with a separate starter and independent maximum-10 owner-message lifecycle.
+6. Keep repositories independent: separate histories, identities, local policies, task slots, validation evidence, commits and safety boundaries. Do not assume Agent-to-Agent communication, shared permissions, wildcard access or concurrent writes. Prompts compile ordinary requests through the canonical Master Prompt Standard and do not create authority.
+
+**Canonical implementation:** Brain-Memory `AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md`, `AI_AGENT_REPOSITORY_MATRIX.md`, updated Parent policies/load map/ChatGPT starters and regression tests; each Child repository's corresponding local prompt/state and governance/test registration.
