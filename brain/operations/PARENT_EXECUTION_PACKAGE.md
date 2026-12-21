@@ -1666,6 +1666,36 @@ No Child task slot, issue, workflow, build, artifact, product source, dependency
 - Preserve consumed triggers, terminal tasks and existing retry caps. No issues, actions dispatches, App builds, artifacts, Releases or physical operations are part of this package.
 - Terminal result: SUCCESS / VERIFIED only after all five exact-SHA governance adoptions pass; otherwise PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with exact evidence and one resolver, after all safe independent work is complete.
 
+## 8. Live dependency closeout and READY transition — 2026-12-21
+
+**Predecessor gate — terminal verified**
+
+- The active Parent Eksekusi checkpoint records `BRAIN-AI-AGENT-PER-REPOSITORY-001 — COMPLETED`; its five repository-bound prompt/state pairs are present and read-back verified. The Child validation records below are terminal SUCCESS on their current exact main SHAs.
+- Brain-Memory Parent main: `338c335a7da597bc8f7a2a9058caaca06b180430`, 165 recursive entries, `truncated=false`. Final Parent Documentation/Layout run `50832017133`, job `156881413330`, exact HEAD match, terminal SUCCESS.
+- JEXFYZ legacy main: `9f870373a70e12d846d22d1032b0a653bcd0ddbb`, 371 entries, `truncated=false`. Validation Only `50829392173 / 156872385042`, exact HEAD match, terminal SUCCESS. Current slots: Code Work Package COMPLETED; Build App NONE.
+- JE Cooler X successor main: `ab57d5144a31a3f9da40990e273bc322c604c870d5cef4e77e84bc762c5aa989`, 129 entries, `truncated=false`. Documentation `50829403554 / 156872421595` and Android Source `50829403539 / 156872420949`, exact HEAD match, terminal SUCCESS. Dependency refresh and Debug-004 COMPLETED; failed tasks 002/003 remain immutable.
+- Logos S10 legacy main: `1da13fac4dc7565c830c80a5713dd3aec906ed56`, 285 entries, `truncated=false`. Documentation `50827995699 / 156867571854`, exact HEAD match, terminal SUCCESS. Firmware task `LOGOS-FW-TFT28-TOUCH-001` remains READY and Build App 004 remains COMPLETED with artifact `15860161922`.
+- Logos FrostLink X successor main: `8de86f6c1f80d5efced8ade14a55fa03a56d73be1faaf59c5c2ab06554914812`, 106 entries, `truncated=false`. Documentation `50829425760 / 156872525781` and Android Source `50829425523 / 156872506176`, exact HEAD match, terminal SUCCESS. Dependency refresh and Debug-004 COMPLETED; failed tasks 002/003 remain immutable; history import remains `WAITING_OWNER_DECISION`.
+
+These are preparation/read-back baselines, not substitutes for the mandatory fresh five-repository main/tree/target/task re-fetch at consumption. Existing issue/workflow/build/artifact IDs above are evidence only; do not replay, reopen or reuse any trigger.
+
+**Execution routing and package disposition**
+
+- `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` is READY for exactly one fresh Parent Eksekusi conversation at `PROMPT 1/5`. That Parent executor is the sole family-wide writer and executes only this package's five-repository governance/prompt/test phases, serially and with one independent commit history per repository.
+- The work is Code Full/governance-equivalent: policy, operating-model, starter, prompt, memory/index, checkpoint/status and contract-test changes. There is no Child Build App, App source, APK/QC, artifact, Release or Firmware phase in this package; Parent Eksekusi must not dispatch or run Build App.
+- One independent Child-local task remains outside this Parent work order: legacy LOGOS `LOGOS-FW-TFT28-TOUCH-001`, owned by the original Logos-S10-App Child Eksekusi Code Full chat. Preserve its READY packet, task counter, technical scope and stop gates byte-for-byte. Do not absorb it into this work order. Logos legacy Build App 004/artifact `15860161922` remains completed history, not a new build request.
+- JEXFYZ current Code Work Package is COMPLETED and Build App is NONE. JE Cooler X and FrostLink Debug-004 are terminal; their failed/consumed tasks remain immutable. FrostLink history import is a WAITING_OWNER_DECISION gate, not an executable task.
+- The next serial package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains `READY_AFTER_SERIAL_DEPENDENCIES`, not consumable until this role-budget package is terminal. DEC-BRAIN-033 remains unadopted. DEC-BRAIN-023 / `BRAIN-JE-LOGOS-CLEAR-001` is historical consumed work and must not be revived.
+
+**Execution-side DEC-BRAIN-028 preflight reconciliation — JEXFYZ legacy**
+
+- Live JEXFYZ `AGENTS.md`, active checkpoint and canonical ChatGPT starters define three separate Child workspaces under DEC-BRAIN-026/027. However, its current `brain/policy/MASTER_POLICY.md` still contains DEC-JE-026 single-conversation / single-counter wording, and `brain/memory/PROJECT_STATE.md` still declares one JE owner-facing conversation.
+- Before the first JEXFYZ write, the sole Parent Eksekusi executor MUST re-fetch those live blobs and self-amend this package under DEC-BRAIN-028 with these exact added operations: (1) modify `brain/policy/MASTER_POLICY.md` to mark the former DEC-JE-026 interaction prose as historical/superseded and make only the current DEC-BRAIN-026/027 + DEC-BRAIN-032 role budget authoritative; (2) modify `brain/memory/PROJECT_STATE.md` current owner-interaction/workspace summary to three independent ChatGPT roles and their role-specific budgets. Preserve the actual historical DEC-JE-026 record, all product/security/V2 facts and dated historical handover entries. Add or adjust the in-scope adoption regression as needed. This is a bounded governance reconciliation in the same authorized workstream; it is not an owner blocker and must not be returned to Parent Diskusi for routine approval.
+- Treat `brain/memory/HANDOVER.md` as dated handover history unless live evidence identifies a current active pointer there; do not rewrite old owner history merely to erase the superseded model.
+
+**No-write boundary of this preparation**
+
+Parent Diskusi performed reads and preparation only. It did not edit any Child repository, change a task slot, create an issue, dispatch a workflow, run an App build, verify a new artifact, modify a release/Firmware/device/hardware state or perform physical operations. All five repository heads/trees and validation IDs above must be freshly re-fetched by Parent Eksekusi at consumption.
 
 ## BRAIN-JE-LOGOS-FLUTTER-REVERSION-001 — owner-directed Flutter successor rebuild
 
@@ -1965,35 +1995,3 @@ The owner has authorized a comprehensive improvement pass for both named success
 - During this consolidated preparation, no Child file, task slot, issue, workflow, source code, dependency, lockfile, APK, artifact, Release, Firmware, device, hardware, serial/GPIO or physical work was changed or performed.
 
 - This audit is intentionally non-authoritative once any repository changes: exact SHA/tree and all task evidence MUST be freshly re-fetched at consumption. If any path, active task or security/product invariant materially differs, stop before writing and reconcile only within the package's exact permissions.
-
-## 8. Live dependency closeout and READY transition — 2026-12-21
-
-**Predecessor gate — terminal verified**
-
-- The active Parent Eksekusi checkpoint records `BRAIN-AI-AGENT-PER-REPOSITORY-001 — COMPLETED`; its five repository-bound prompt/state pairs are present and read-back verified. The Child validation records below are terminal SUCCESS on their current exact main SHAs.
-- Brain-Memory Parent main: `338c335a7da597bc8f7a2a9058caaca06b180430`, 165 recursive entries, `truncated=false`. Final Parent Documentation/Layout run `50832017133`, job `156881413330`, exact HEAD match, terminal SUCCESS.
-- JEXFYZ legacy main: `9f870373a70e12d846d22d1032b0a653bcd0ddbb`, 371 entries, `truncated=false`. Validation Only `50829392173 / 156872385042`, exact HEAD match, terminal SUCCESS. Current slots: Code Work Package COMPLETED; Build App NONE.
-- JE Cooler X successor main: `ab57d5144a31a3f9da40990e273bc322c604c870d5cef4e77e84bc762c5aa989`, 129 entries, `truncated=false`. Documentation `50829403554 / 156872421595` and Android Source `50829403539 / 156872420949`, exact HEAD match, terminal SUCCESS. Dependency refresh and Debug-004 COMPLETED; failed tasks 002/003 remain immutable.
-- Logos S10 legacy main: `1da13fac4dc7565c830c80a5713dd3aec906ed56`, 285 entries, `truncated=false`. Documentation `50827995699 / 156867571854`, exact HEAD match, terminal SUCCESS. Firmware task `LOGOS-FW-TFT28-TOUCH-001` remains READY and Build App 004 remains COMPLETED with artifact `15860161922`.
-- Logos FrostLink X successor main: `8de86f6c1f80d5efced8ade14a55fa03a56d73be1faaf59c5c2ab06554914812`, 106 entries, `truncated=false`. Documentation `50829425760 / 156872525781` and Android Source `50829425523 / 156872506176`, exact HEAD match, terminal SUCCESS. Dependency refresh and Debug-004 COMPLETED; failed tasks 002/003 remain immutable; history import remains `WAITING_OWNER_DECISION`.
-
-These are preparation/read-back baselines, not substitutes for the mandatory fresh five-repository main/tree/target/task re-fetch at consumption. Existing issue/workflow/build/artifact IDs above are evidence only; do not replay, reopen or reuse any trigger.
-
-**Execution routing and package disposition**
-
-- `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` is READY for exactly one fresh Parent Eksekusi conversation at `PROMPT 1/5`. That Parent executor is the sole family-wide writer and executes only this package's five-repository governance/prompt/test phases, serially and with one independent commit history per repository.
-- The work is Code Full/governance-equivalent: policy, operating-model, starter, prompt, memory/index, checkpoint/status and contract-test changes. There is no Child Build App, App source, APK/QC, artifact, Release or Firmware phase in this package; Parent Eksekusi must not dispatch or run Build App.
-- One independent Child-local task remains outside this Parent work order: legacy LOGOS `LOGOS-FW-TFT28-TOUCH-001`, owned by the original Logos-S10-App Child Eksekusi Code Full chat. Preserve its READY packet, task counter, technical scope and stop gates byte-for-byte. Do not absorb it into this work order. Logos legacy Build App 004/artifact `15860161922` remains completed history, not a new build request.
-- JEXFYZ current Code Work Package is COMPLETED and Build App is NONE. JE Cooler X and FrostLink Debug-004 are terminal; their failed/consumed tasks remain immutable. FrostLink history import is a WAITING_OWNER_DECISION gate, not an executable task.
-- The next serial package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains `READY_AFTER_SERIAL_DEPENDENCIES`, not consumable until this role-budget package is terminal. DEC-BRAIN-033 remains unadopted. DEC-BRAIN-023 / `BRAIN-JE-LOGOS-CLEAR-001` is historical consumed work and must not be revived.
-
-**Execution-side DEC-BRAIN-028 preflight reconciliation — JEXFYZ legacy**
-
-- Live JEXFYZ `AGENTS.md`, active checkpoint and canonical ChatGPT starters define three separate Child workspaces under DEC-BRAIN-026/027. However, its current `brain/policy/MASTER_POLICY.md` still contains DEC-JE-026 single-conversation / single-counter wording, and `brain/memory/PROJECT_STATE.md` still declares one JE owner-facing conversation.
-- Before the first JEXFYZ write, the sole Parent Eksekusi executor MUST re-fetch those live blobs and self-amend this package under DEC-BRAIN-028 with these exact added operations: (1) modify `brain/policy/MASTER_POLICY.md` to mark the former DEC-JE-026 interaction prose as historical/superseded and make only the current DEC-BRAIN-026/027 + DEC-BRAIN-032 role budget authoritative; (2) modify `brain/memory/PROJECT_STATE.md` current owner-interaction/workspace summary to three independent ChatGPT roles and their role-specific budgets. Preserve the actual historical DEC-JE-026 record, all product/security/V2 facts and dated historical handover entries. Add or adjust the in-scope adoption regression as needed. This is a bounded governance reconciliation in the same authorized workstream; it is not an owner blocker and must not be returned to Parent Diskusi for routine approval.
-- Treat `brain/memory/HANDOVER.md` as dated handover history unless live evidence identifies a current active pointer there; do not rewrite old owner history merely to erase the superseded model.
-
-**No-write boundary of this preparation**
-
-Parent Diskusi performed reads and preparation only. It did not edit any Child repository, change a task slot, create an issue, dispatch a workflow, run an App build, verify a new artifact, modify a release/Firmware/device/hardware state or perform physical operations. All five repository heads/trees and validation IDs above must be freshly re-fetched by Parent Eksekusi at consumption.
-
