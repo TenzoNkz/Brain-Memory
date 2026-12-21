@@ -189,14 +189,13 @@ When a routine root cause requires an additional exact repository-local path to 
 
 A task can be closed only after all authorized and independent work is completed and revalidated on exact SHAs, or after a proven external/owner/security/safety dependency makes the remaining gate impossible to resolve safely. The latter is recorded as PARTIAL / BLOCKED with one concrete resolver; it is not sent back to Diskusi as an approval relay. See DEC-BRAIN-028 in the global decision log and section 6 of the canonical Master Prompt Standard.
 
-## One-chat AI Agent and split-chat ChatGPT interoperability — DEC-BRAIN-030
+## Historical DEC-BRAIN-030 — former family-wide Agent topology (superseded by DEC-BRAIN-031)
 
-The same Parent-as-team and Child-local workflow is exposed through two interfaces:
+DEC-BRAIN-030's one-chat-for-the-whole-family routing is historical and superseded by DEC-BRAIN-031. Retain the valid interoperability rules: a repository Agent has one monotonic owner-message counter across only that repository's internal modes, with no fixed 10-message cap and finite platform limits; Agent counters remain independent from all ChatGPT counters; GitHub is the shared durable task/checkpoint layer.
 
-- **AI Agent:** default to one persistent chat for the whole connected Brain/JE/Logos family. The Agent internally selects virtual roles for Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App. It can continue through authorized, dependent phases inside that chat. It records one global monotonically increasing Agent prompt count with no fixed 10-message cap in `brain/operations/AI_AGENT_SESSION_STATE.md`.
-- **ChatGPT:** retain the current two Parent chats and three Child chats. Each real conversation keeps its own maximum-10 prompt lifecycle, independent counter and role-matched starter. The same commands identify the matching chat; they do not switch that chat's role in place.
+The current Agent topology is one independent Agent conversation per actual Git repository. Brain-Memory's Agent is Parent-only; each JE/LOGOS repository has its own local Child Agent. The Parent Agent can coordinate Child work only through one exact live READY Parent package. Each Child Agent is confined to its own repository. No global family Agent, cross-repository identity, implicit permission, inter-Agent messaging or role-based Agent subchat exists.
 
-This is an interface adapter only. Both surfaces use the same repository policies, task slots, family-wide Parent packages, Code → Source Validation → Documentation Validation → Build App/QC → artifact acceptance flow, and Release/security/Firmware/hardware/physical gates. One Agent chat does not mean merged repositories, implicit permissions, concurrent writers or skipped approval. Use GitHub task/checkpoint records as the shared continuity layer. See `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`.
+The ChatGPT topology remains unchanged: two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with an independent maximum-10 owner-message lifecycle and existing role-matched starter. Both surfaces use canonical GitHub task slots, task packages, exact repository/path/operation scope, validation gates, evidence and safety boundaries. The Agent interface does not merge repositories or grant authorization.
 
 
  
