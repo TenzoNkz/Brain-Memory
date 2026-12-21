@@ -5,7 +5,7 @@
 - Successor product name: JE Cooler X.
 - Successor repository: [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo), branch main.
 - Status: NATIVE KOTLIN/COMPOSE SUCCESSOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; production cutover and official-App authorization NOT COMPLETE.
-- Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, current inspected main `914188e7ab5cd93dcfca2499659dafb25e7a6a43`, 369 recursive entries, truncated=false; this repository remains read-only under the Parent package.
+- Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, current inspected main `97d6b58fb9f36aea783f088933c9f5fd2161e463`, 369 recursive entries, truncated=false; Validation Only run `50717480116 / 156501843737` passed on this exact SHA. The repository remains read-only apart from the package-authorized governance pointer.
 - Current successor main `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64` (127 recursive entries; complete) contains the native Kotlin/Compose successor. Exact source SHA `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9` passed same-SHA Documentation and Android Source Validation; the non-publishing Debug task and artifact round-trip are COMPLETED. Exact run/job and APK evidence is recorded in the 2026-12-21 closeout below. Production cutover and official-App authorization remain NOT COMPLETE.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
 
