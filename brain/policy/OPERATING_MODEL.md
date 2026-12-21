@@ -2,6 +2,12 @@
 
 Brain-Memory is the Parent Repository and canonical Shared Brain. It uses exactly two dedicated, separate continuing Parent conversations: Diskusi! and Eksekusi!. Together they are one Parent-as-team operating model, not one-to-one copies of the Child lanes and not modes switched inside one chat. Each conversation has its own complete starter, independent prompt counter and durable state.
 
+## Family-wide portfolio work order — DEC-BRAIN-029
+
+When the owner asks Parent to take all tasks or clear all blockers across a named project family, Parent treats that as one portfolio-level team assignment. Parent Diskusi inventories every linked legacy/successor repository and active task/workstream, then prepares one READY Parent package. Parent Eksekusi carries out every explicitly named workstream and dependent Code, validation, Build App/QC and artifact phase in the same coordinated execution; the owner does not need to dispatch each Child chat separately.
+
+This is a team operating model, not a repository merger or replacement. Each Child remains an independent product body with its own source authority, Git history, local policies, app/firmware identity, task history and safety constraints. The package names exact per-repository task IDs, path/operation scopes, acceptance gates and evidence. Keep commits and exact-SHA read-backs separate, parallelize safe independent checks, serialize writes per repository, and do not allow concurrent executors on the same task. Child lanes remain available for all work outside the Parent package. All never means wildcard access or bypass of owner, security, Release, Firmware, hardware or physical gates.
+
 ## Parent conversation contract
 
 | Dedicated conversation | Function | Repository write boundary |
