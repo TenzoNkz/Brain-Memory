@@ -201,5 +201,39 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("family-wide", self.eksekusi.casefold())
         self.assertIn("every named repository workstream", self.eksekusi.casefold())
 
+    def test_dec_brain_030_unifies_agent_chat_without_changing_chatgpt_topology(self):
+        agent_prompt = read_repo_file("brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md").casefold()
+        agent_state = read_repo_file("brain/operations/AI_AGENT_SESSION_STATE.md").casefold()
+        policy = read_repo_file("brain/policy/MASTER_POLICY.md").casefold()
+        operating_model = read_repo_file("brain/policy/OPERATING_MODEL.md").casefold()
+        rules = read_repo_file("brain/policy/CHAT_RULES.md").casefold()
+        agents = read_repo_file("AGENTS.md").casefold()
+
+        self.assertIn("one persistent agent conversation", agent_prompt)
+        self.assertIn("no fixed 10-prompt cap", agent_prompt)
+        self.assertIn("one monotonic counter", agent_prompt)
+        self.assertIn("child eksekusi code full", agent_prompt)
+        self.assertIn("child eksekusi build app", agent_prompt)
+        self.assertIn("chatgpt continues to use the existing dedicated conversations", agent_prompt)
+        self.assertIn("no fixed 10-prompt cap", agent_state)
+        self.assertIn("first separately submitted owner message", agent_state)
+        for source in (policy, operating_model, rules, agents):
+            with self.subTest(source=source[:30]):
+                self.assertIn("dec-brain-030", source)
+                self.assertIn("ai_agent_unified_master_prompt.md", source)
+                self.assertIn("chatgpt", source)
+        self.assertIn("maximum of 10 owner messages per actual conversation", policy)
+
+    def test_ai_agent_prompt_and_state_are_required_repository_paths(self):
+        layout = read_repo_file("scripts/check_repository_layout.py")
+        inventory = read_repo_file("brain/maps/REPOSITORY_UPGRADE_PLAN.md")
+        for path in (
+            "brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md",
+            "brain/operations/AI_AGENT_SESSION_STATE.md",
+        ):
+            with self.subTest(path=path):
+                self.assertIn(path, layout)
+                self.assertIn(path, inventory)
+
 if __name__ == "__main__":
     unittest.main()
