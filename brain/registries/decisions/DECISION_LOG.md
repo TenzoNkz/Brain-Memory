@@ -366,7 +366,7 @@ When the owner asks Brain/Parent to take over all tasks, all repositories, fix e
 
 ### One Parent team, two Parent lanes
 
-- Parent Diskusi remains the planning, research, governance and package-preparation lane. It inventories the whole family, reconciles task ownership and dependencies, and prepares one complete family-wide READY Parent package. It does not silently switch into Child implementation, build or external-effect authority.
+- Parent Diskusi remains the planning, research, governance and package-preparation lane. It inventories the whole family, reconciles task ownership and dependencies, and prepares one complete family-wide READY Parent package (one coordinated READY Parent package for all named repositories). It does not silently switch into Child implementation, build or external-effect authority.
 - Parent Eksekusi is the single coordinated execution lane for that package. It performs every explicitly named Code Full, source-validation, documentation-validation, App build/QC, artifact-verification and repository-governance phase across the named repositories in that same work order. Do not require a separate owner prompt, Child chat handoff or duplicate Child READY slot for exact work already authorized by the Parent package.
 - One family-wide package may contain multiple independent workstreams and sequential gates. The package is not split into one package per repository merely because the Git repositories differ. Use the existing Parent execution conversation; do not open a parallel executor.
 
