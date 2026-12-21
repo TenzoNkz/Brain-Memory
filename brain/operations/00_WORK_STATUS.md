@@ -794,3 +794,9 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Home restored to the predecessor contract rather than approximated: header geometry, seven 45 dp telemetry rows with 42 dp accent tiles, product hero on the flex-14 column, notification strip, flat cards. Asset and glyph fidelity comes from the read-only legacy repository plus `phosphor_icons`.
 - Release lane is prepared and deliberately inert: tag-driven, source-validation gated, fail-closed on four missing signing secrets, identity and signature verified, AAB and split-per-ABI APKs with `SHA256SUMS`, draft GitHub Release only.
 - Open: signing secrets, tag push, draft publication, Play upload, emulator instrumentation, Logos FrostLink X migration. No release was published and no store upload occurred.
+
+## Parent Eksekusi — JE Cooler X v1.0.0 draft release verified — PROMPT 16 — 2026-12-21
+
+- `release.yml` run `50891427987` SUCCESS on all 16 steps; `Validate the tagged source`, `Verify the signing identity`, `Build signed release App Bundle and split APKs`, `Verify release signing, identity and hashes` and `Publish the GitHub Release` all passed.
+- Draft release `JE Cooler X v1.0.0` carries `je-cooler-x-v1.0.0.aab` (54,146,730 B), `-arm64-v8a.apk` (22,593,053 B), `-armeabi-v7a.apk` (20,147,565 B), `-x86_64.apk` (23,828,805 B) and `SHA256SUMS`; all four digests match the values GitHub reports for the uploaded assets.
+- Release is a draft. Publishing it and any Play upload remain separate owner decisions.
