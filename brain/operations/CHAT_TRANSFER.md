@@ -504,6 +504,20 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 | Readiness / disposition | NOT READY TO CONSUME. The Flutter work package is fully prepared with the refined design direction but DEC-BRAIN-033 is not yet adopted and no JE/Logos child migration may start before both serial dependencies close. |
 | Execution boundary | Parent Diskusi only inspected the two read-only legacy Flutter source trees and amended the Parent package/checkpoint/status. No Child repository, task slot, issue, workflow, code, build, APK/artifact, Release, Firmware, device or physical operation was changed/performed. |
 | Next | Keep the coordinated Flutter work order queued. Re-fetch all five repository heads, complete trees, relevant blobs and task states at package consumption; continue with one executor only. |
+
+## Parent Diskusi — comprehensive successor improvement authorized — PROMPT 6/10 — 2026-12-21
+
+| Field | Current verified value |
+|---|---|
+| Role / counter | Parent Diskusi — sixth owner message in this actual conversation — PROMPT 6/10. Parent Eksekusi is a separate conversation with its independent 5-message budget. |
+| Owner authority | Owner authorized a comprehensive improvement pass for both successor Apps, not only a Flutter framework swap or a few UI screens. Routine UI/UX, design-system, architecture, refactoring, performance, accessibility, localization, reliability, testing and in-scope CI decisions may be made autonomously within the approved package. |
+| Expanded scope | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` Section 10 now includes whole-app screen/flow/state inventory; complete experience improvements; reusable Flutter design systems; responsive/font-scale/inset/keyboard behavior; screen-reader semantics/contrast/touch targets/reduced motion; performance and lifecycle; typed state/reducers/resilience; localization; privacy-safe diagnostics; comprehensive JE BLE/P1/session UX quality with immutable protocol/security/data contracts; comprehensive FrostLink Control/Lighting Liquid Glass quality with deterministic local simulation; expanded journey/widget/golden/accessibility/emulator/performance evidence. |
+| Autonomy boundary | The owner authorization applies to the two successor repositories and their exact allowlists. It does not authorize writes to legacy repos, changed trust/security/cryptographic identity, BLE/P1 firmware protocol, backend/cloud, app IDs/signing identity, data retention, new external product capability, Firmware/OTA, device/hardware/serial/GPIO, energized load or physical/safety work. No release, signing, AAB/store publication or device install. |
+| Package update | `brain/operations/PARENT_EXECUTION_PACKAGE.md` now contains the comprehensive owner-authorized quality charter after the JE legacy / Logos Liquid Glass visual direction. Commit `4b0338e80c06a92a9c048dca2194dd879793e1be`; new package blob `58251100716dda7e2947387fbaa55747bd801d18`. |
+| Serial dependency | `BRAIN-AI-AGENT-PER-REPOSITORY-001` is still the sole Parent Eksekusi package, `IN_PROGRESS`, at its active PROMPT 4/10 checkpoint. It must finish terminal COMPLETED first. Then `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` must be consumed/validated in its own fresh Parent Eksekusi chat. Only after that may the Flutter package start in another fresh Parent Eksekusi chat at PROMPT 1/5. |
+| Readiness | NOT READY TO CONSUME. Package completeness and broad owner autonomy do not remove the active single-writer lock or the second serial dependency. No parallel Parent executor or premature Child work. |
+| Persistence | This note is appended only inside the bounded Parent Diskusi save-state. Preserve the full Parent Eksekusi region byte-for-byte. Matching `00_WORK_STATUS.md` projection required and to be read back after commit. |
+| Next | Keep the Flutter family work order queued. On consumption, refresh all five repository heads/trees/task states; complete the comprehensive improvements using one Parent executor and separate JE/Logos commit sequences. |
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
