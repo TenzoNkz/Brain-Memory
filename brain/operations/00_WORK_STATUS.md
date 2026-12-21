@@ -1,3 +1,14 @@
+## Parent Eksekusi — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — IN_PROGRESS — PROMPT 2/10 — 2026-12-21
+
+- Consumed the new live READY package §13; prior BRAIN-JE-LOGOS-UNBLOCK-002 remains COMPLETED and is not replayed. Parent Eksekusi counter is 2/10 for this conversation.
+- Parent baseline at intake 1c06e9042973e57ddf7d2a841ffc8368e3c29345; package blob a87936d05f215c84d797c612347760ab50e486a1; tree 161 entries, complete.
+- JE Cooler X base cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64 (127, complete); FrostLink base 9b9ef9e180337812e037f2e90204a557f4af6f2b4a735628cf4eab1a6df8532c (104, complete). Both exact package baselines confirmed; no open issues or competing runs.
+- DEC-BRAIN-028 recovery amendment committed/read back in Parent checkpoint: exact extra MODIFY path .github/workflows/android-debug-apk.yml in each successor, limited to changing the hard-coded completed task 001 marker to the package's new Debug task 002 marker; add exact regression assertions to the already-allowlisted test_android_workflows.py. No workflow trigger, permission, action, build, source-validation or artifact logic change is authorized.
+- Dependency targets: both Core KTX 1.20.0 and Activity Compose 1.13.1; JE only Lifecycle 2.11.1 and Coroutines 1.11.0. Keep AGP 9.4.1/KGP 2.5.0/Compose BOM 2026.12.00/Gradle 9.8.1/JDK 17 and SDK identities unchanged.
+- Previous Build App task 001 artifacts remain immutable: JE artifact 17401681727; FrostLink artifact 17399608497. New task IDs end in DEBUG-002.
+- Phase: Code Full dependency refresh IN_PROGRESS in both successors. New Build App tasks remain BLOCKED pending exact same-SHA Documentation and Android Source Validation SUCCESS, including Compose instrumentation. Then bind exact SHA/tree/run/job, set READY, and allow the existing guarded workflow_run to build once.
+- Safety and exclusions unchanged: legacy repos read-only; JE official-App identity fail-closed; FrostLink offline SIM-only; history import WAITING_OWNER_DECISION; no Release/signing/AAB/store, Firmware/OTA, hardware/device or physical operation.
+
 ## Parent Diskusi — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — PROMPT 4/10 — 2026-12-21
 
 - Role/counter: Parent Diskusi PROMPT 4/10 — NORMAL. Parent Eksekusi remains a separate conversation; reconcile its latest final-audit checkpoint and current counter before package consumption. Do not create a parallel executor.
