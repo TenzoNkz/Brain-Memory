@@ -1,7 +1,7 @@
 # Master Prompt Standard
 
-Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029 / DEC-BRAIN-030  
-Applies to: ChatGPT Parent/Child conversations and the unified single-chat AI Agent interface across the registered project family, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
+Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029 / DEC-BRAIN-030 / DEC-BRAIN-031  
+Applies to: ChatGPT Parent/Child conversations and one repository-scoped AI Agent conversation per Git repository, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
 
 ## 1. Default behavior — ordinary prompt becomes a Master Prompt
 
@@ -56,15 +56,17 @@ The Master Prompt adapts to the current lane but does not change it. Parent `Eks
 
 For work that belongs to a different lane, prepare the role-matched paste-ready handoff and explain the destination. Parent Eksekusi may combine Child Code Full and Child Build App phases only when the current READY Parent package explicitly names both; it must not absorb unrelated Child work.
 
-### 5.2 DEC-BRAIN-030 — one-chat AI Agent adapter
+### 5.2 DEC-BRAIN-031 — repository-scoped AI Agent adapter
 
-When using an AI Agent, load `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` and its companion `AI_AGENT_SESSION_STATE.md`. The Agent may represent Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App as virtual roles within one persistent chat. It may move between those roles sequentially only when the owner's intent, live task/package state and required gates authorize the next phase. This is an interface change, not an authority change: exact task slots, READY packages, source validation, Build App triggers, Release/security/Firmware/hardware/physical boundaries and DEC-BRAIN-028 recovery remain binding.
+Use one independent persistent Agent conversation per actual Git repository. Load that repository's own `brain/operations/AI_AGENT_MASTER_PROMPT.md` and `AI_AGENT_SESSION_STATE.md`; Brain-Memory also loads `AI_AGENT_REPOSITORY_MATRIX.md`. The Brain-Memory Agent is Parent-only and internally selects Parent Diskusi or Parent Eksekusi. Each Child repository owns a separate local Agent and internally selects its applicable Diskusi, Code Full, Build App and local Firmware modes. Do not create a global family Agent, cross-repository Child identity or role-based Agent subchat.
 
-On the ChatGPT interface, keep the existing separate Parent and Child conversations and their role-matched starters. A role command never switches an existing ChatGPT chat in place. Handoff between Agent and ChatGPT carries the same task IDs, repository SHAs, evidence, blockers and next action through GitHub; each surface retains its own prompt counter.
+The Parent Agent may coordinate named Child work only through one exact current READY Parent package; its execution in a Child repository is limited to the exact repository/task/phase/path/operation/gate entries in that package. Work outside the package remains with the repository's local Agent/ChatGPT lane. Child Agents are confined to their own repository. No inter-Agent communication, shared permission or cross-repository write capability is implied.
+
+ChatGPT retains its existing separate Parent and Child conversations and role-matched starters. A role command never switches a ChatGPT chat in place. Agent↔ChatGPT continuity uses canonical GitHub task/checkpoint state, including task IDs, exact SHAs, evidence, blockers, consumed triggers and next action. This interface does not change task flow or authority.
 
 ### 5.3 Prompt-count adapter
 
-One AI Agent conversation uses one monotonic owner-message counter across all virtual roles and repositories, with no fixed 10-prompt cap. Count each separately submitted owner message once; assistant/tool activity and internal role changes do not count. Do not reset the counter during compaction or repository switches. This does not remove actual platform context, usage, tool, runtime or permission limits. ChatGPT continues its existing maximum of 10 owner messages per actual conversation, with independent Parent/Child counters and 8/9/10 lifecycle.
+Each repository Agent has its own monotonic owner-message counter across that repository's internal modes, with no fixed 10-prompt cap. Count each separately submitted owner message once; assistant/tool activity and internal role changes do not count. Never borrow or merge counters between repositories or with ChatGPT. A repository's state initializes `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0` and `ACTIVE_MODE=NONE`; the first owner message after the owner actually creates that Agent chat is prompt 1. Actual platform context, usage, tools, runtime and permissions remain finite. ChatGPT continues its maximum of 10 owner messages per actual conversation, with independent Parent/Child counters and 8/9/10 lifecycle.
 
 ### 5.1 DEC-BRAIN-029 — a family-wide request is one Parent team work order
 
