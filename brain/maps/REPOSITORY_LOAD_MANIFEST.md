@@ -20,6 +20,10 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 - Before every response, save a concise durable execution update to those authorized locations, commit and verify exact read-back. Preserve the other Parent conversation counter. Never save private reasoning or verbatim transcripts.
 - Validate exact SHAs, full changed-path allowlist, recursive tree (`truncated=false`), references, inventory, tests and exact-SHA CI. Report skipped/not-run checks distinctly.
 
+## DEC-BRAIN-029 — family-wide Parent work order loading
+
+When the owner requests all work/blockers across a named project family, load every linked legacy and successor repository listed in the live Project Index and Adoption Matrix, not only the latest successor or one currently mentioned repo. For each repository load its AGENTS, manifest, local Master Policy, status/checkpoint, active task slots and packets, project profile, relevant source/tests/workflows and current CI evidence. Build one per-repository workstream matrix for the single Parent package. Keep independent task IDs, Git histories, exact allowlists, validation runs and commits; parallelize read-only work where safe, serialize writes per repository. Child lanes remain available for tasks outside the named Parent package.
+
 ## Canonical ownership
 
 - `brain/policy/`: Parent policy and operating authority.
@@ -52,4 +56,4 @@ DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work and is not 
 
 ## DEC-BRAIN-026 / DEC-BRAIN-027 load requirements
 
-For substantive tasks in Brain-Memory or the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS families, the Master Prompt Standard is mandatory input. Load the live Parent decision log entries DEC-BRAIN-017, DEC-BRAIN-019, DEC-BRAIN-026, DEC-BRAIN-027 and DEC-BRAIN-028, applicable successor/legacy project profile, exact active task packet, and the role-matched starter. Apply the DEC-BRAIN-028 blocked-recovery loop: failures trigger autonomous diagnosis/repair in the active lane, not routine handback to Diskusi; any adjacent repair path requires an exact committed recovery-scope amendment before writing. The standard is an instruction compiler and context map, not authorization to expand paths or switch lanes. Parent remains two coordinated team conversations; the named product families retain three independent Child conversations.
+For substantive tasks in Brain-Memory or the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS families, the Master Prompt Standard is mandatory input. Load the live Parent decision log entries DEC-BRAIN-017, DEC-BRAIN-019, DEC-BRAIN-026, DEC-BRAIN-027, DEC-BRAIN-028 and DEC-BRAIN-029, applicable successor/legacy project profile, exact active task packet, and the role-matched starter. Apply the DEC-BRAIN-028 blocked-recovery loop: failures trigger autonomous diagnosis/repair in the active lane, not routine handback to Diskusi; any adjacent repair path requires an exact committed recovery-scope amendment before writing. The standard is an instruction compiler and context map, not authorization to expand paths or switch lanes. Parent remains two coordinated team conversations; the named product families retain three independent Child conversations.
