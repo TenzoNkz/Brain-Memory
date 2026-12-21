@@ -1363,3 +1363,101 @@ No other FrostLink test, workflow, policy or source path is added by this amendm
 5. Preserve legacy LOGOS no-op, `LOGOS-FW-TFT28-TOUCH-001` in its independent Child Code Full chat, and history import `WAITING_OWNER_DECISION`.
 
 The package is scope-ready for the existing executor to resume. It is not a clean new-start authorization while active Parent Eksekusi state remains unreconciled.
+
+
+## 13. Owner-directed latest stable AndroidX dependency refresh — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — 2026-12-21
+
+**Status:** NEW PARENT PACKAGE — READY FOR EXECUTION. This follow-on is distinct from, and does not reopen or alter, the completed BRAIN-JE-LOGOS-UNBLOCK-002 delivery. Parent Diskusi has inspected current source, dependencies, active task slots, toolchain compatibility and current CI/artifact evidence. Parent Eksekusi must still re-fetch all live heads, trees, blobs, checkpoints, Actions runs/jobs and artifacts before consumption.
+
+### 13.1 Objective and evidence-backed decision
+
+Owner request: ensure JE Cooler X and Logos FrostLink X have current Kotlin + Jetpack Compose Android apps and update/upgrade what is stale. Both successors already exist as native Kotlin/Compose applications and both have successful non-publishing Debug APK delivery evidence. The gap is stale AndroidX dependencies, not a missing application scaffold.
+
+Live baselines at package preparation:
+
+| Repository | Live main | Recursive tree | Current verified delivery |
+|---|---|---:|---|
+| Brain-Memory | `be7e9db0aba8d6ab8be33e76532cad67b043ab66` | 161, complete | Parent package and registry authority |
+| JE Cooler X | `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64` | 127, complete | Kotlin/Compose; Source/Docs/Compose instrumentation SUCCESS; Debug task 001 COMPLETED; artifact 17401681727 |
+| Logos FrostLink X | `9b9ef9e180337812e037f2e90204a557f4af6f2b4a735628cf4eab1a6df8532c` | 104, complete | Kotlin/Compose offline SIM; Source/Docs/Compose instrumentation SUCCESS; Debug task 001 COMPLETED; artifact 17399608497 |
+
+Official stable-version review dated 2026-12-21 establishes the following dependency refresh:
+
+- Both successors: AndroidX Core KTX `1.17.0 → 1.20.0`; Activity Compose `1.13.0 → 1.13.1`.
+- JE only: Lifecycle `2.10.0 → 2.11.1`; Kotlinx Coroutines `1.10.2 → 1.11.0`.
+- Keep unchanged in both: Android Gradle Plugin `9.4.1`, Kotlin Gradle Plugin `2.5.0`, Compose BOM `2026.12.00`, Gradle Wrapper `9.8.1`, JDK `17`, compile SDK `37.2`, Build Tools `36.0.0`.
+- Preserve JE target SDK 35 / min SDK 26 and Logos target SDK 36 / min SDK 26.
+- Logos must not acquire unused Lifecycle or Coroutines dependencies.
+
+The Kotlin 2.5.0 compatibility table fully supports Gradle 8.14–9.8.1 and AGP 8.8.2–9.4.1. Although AGP 9.6.0 is newer, its minimum Gradle 9.9.3 and AGP version exceed that KGP 2.5.0 full-support matrix. Do not perform an unverified AGP/Gradle bump in this task. Retain the latest compatible pinned toolchain and upgrade only the proven stale AndroidX libraries. The Compose BOM is already the current stable BOM and remains unchanged.
+
+Official references:
+- Kotlin Gradle compatibility: https://kotlinlang.org/docs/gradle-configure-project.html#apply-the-plugin
+- Android Gradle Plugin releases and compatibility: https://developer.android.com/build/releases/gradle-plugin
+- AndroidX Core: https://developer.android.com/jetpack/androidx/releases/core
+- AndroidX Activity: https://developer.android.com/jetpack/androidx/releases/activity
+- AndroidX Lifecycle: https://developer.android.com/jetpack/androidx/releases/lifecycle
+- Compose BOM: https://developer.android.com/develop/ui/compose/bom
+- Kotlinx Coroutines releases: https://github.com/Kotlin/kotlinx.coroutines/releases
+
+### 13.2 Exact Parent authorization and write allowlists
+
+One coordinated Parent Eksekusi is authorized to execute the Code Full dependency refresh and dependent Build App validation/delivery phases across both named successor repositories. No Child-local parallel executor may edit the same paths or dispatch the same task.
+
+**JE Cooler X — `TenzoNkz/JE-Cooler-X-NewRepo`**
+
+Code/configuration and regression MODIFY only:
+1. `gradle/libs.versions.toml` — update Core KTX, Activity Compose, Lifecycle and Coroutines pins exactly as listed in §13.1; retain AGP/Kotlin/Compose/other versions.
+2. `tests/repository/test_android_workflows.py` — add regression assertions for the exact current stable catalog pins, the retained AGP/Kotlin/Compose/Gradle baseline and the Gradle distribution checksum. Preserve all current protocol, BLE, emulator, workflow, artifact and trust-contract tests.
+3. `docs/validation/APP_VALIDATION_PLAN.md` — append a dated toolchain/dependency pin record, official compatibility rationale and source references; preserve existing validation requirements.
+4. `brain/operations/CHAT_TRANSFER.md` — update only the active Child checkpoint metadata for the new Code Work Package and linked Build App task; preserve completed task 001 and all history.
+5. `brain/operations/00_WORK_STATUS.md` — update current status projection with exact new source, CI and artifact evidence; preserve dated history.
+
+New task identities:
+- Code Work Package: `JE-COOLER-X-DEPENDENCY-REFRESH-001`.
+- Build App task: `JE-COOLER-X-ANDROID-DEBUG-002`; task 001 is immutable completed history and must not be reused.
+
+**Logos FrostLink X — `TenzoNkz/Logos-FrostLink-X-NewRepo`**
+
+Code/configuration and regression MODIFY only:
+1. `gradle/libs.versions.toml` — update Core KTX and Activity Compose exactly as listed in §13.1; retain AGP/Kotlin/Compose/Gradle and all other pins; do not add Lifecycle/Coroutines.
+2. `tests/repository/test_android_workflows.py` — add regression assertions for the exact stable catalog pins, the retained AGP/Kotlin/Compose/Gradle baseline and Gradle distribution checksum. Preserve all current offline/SIM-only, history non-dispatch, emulator, instrumentation, workflow, artifact and identity-contract tests.
+3. `docs/validation/APP_VALIDATION_PLAN.md` — append a dated toolchain/dependency pin record, official compatibility rationale and source references; preserve the current history-import decision and all validation requirements.
+4. `brain/operations/CHAT_TRANSFER.md` — update only the active Child checkpoint metadata for the new Code Work Package and linked Build App task; preserve completed task 001, history import decision and all history.
+5. `brain/operations/00_WORK_STATUS.md` — update current status projection with exact new source, CI and artifact evidence; preserve dated history.
+
+New task identities:
+- Code Work Package: `LOGOS-FROSTLINK-DEPENDENCY-REFRESH-001`.
+- Build App task: `LOGOS-FROSTLINK-ANDROID-DEBUG-002`; task 001 is immutable completed history and must not be reused.
+
+**Brain-Memory Parent records**
+
+Parent Diskusi owns this new package amendment and its bounded save-state/status update. Parent Eksekusi may MODIFY only:
+- `brain/operations/CHAT_TRANSFER.md` — its own Parent Eksekusi checkpoint region only; preserve Parent Diskusi's bounded save-state and counter byte-for-byte.
+- `brain/operations/00_WORK_STATUS.md` — current execution projection and append-only closeout evidence; preserve Parent Diskusi history.
+- `brain/registries/projects/JE_COOLER_X.md` — current verified toolchain, dependency adoption and exact source/docs/source-validation/debug/artifact pointers only.
+- `brain/registries/projects/LOGOS_FROSTLINK_X.md` — current verified toolchain, dependency adoption and exact source/docs/source-validation/debug/artifact pointers only.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — update the two named successor rows only after both repository read-backs and exact-SHA CI/artifact evidence are complete.
+
+No other repository or path is authorized. In particular, no legacy `JEXFYZ-App` or `Logos-S10-App` write is authorized; keep them read-only.
+
+### 13.3 Execution order and acceptance
+
+1. Reconcile the live Parent Eksekusi checkpoint/counter before work. The previous BRAIN-JE-LOGOS-UNBLOCK-002 package is COMPLETED according to the latest Parent Eksekusi final live-audit checkpoint; this is a new package, not a replay. Do not open a parallel Parent executor.
+2. Re-fetch both successor `main` heads, complete recursive trees (`truncated=false`), version catalog/test/doc/checkpoint/status target blobs and current artifact metadata. Reject unexpected source drift or a new active task. Existing Debug artifacts 17401681727 and 17399608497 remain completed history and are not re-used as proof for the upgraded source.
+3. Update only the version catalog, validation-plan documentation and repository workflow regression test in each successor. Do not change application source/UI/behavior, manifests, identity, wrapper, Gradle/AGP/Kotlin/Compose BOM, SDK levels, dependencies beyond the named pins, workflows, Actions, permissions, secrets or triggers.
+4. Commit each successor's Code Full changes separately. Run Documentation Validation and Android Source Validation on the same final source SHA/tree. Android Source Validation must complete lint, JVM tests, Debug compilation, emulator boot and Compose instrumentation SUCCESS; instrumentation must not be skipped. Documentation Validation must complete repository tests, Markdown links, inventory and layout checks SUCCESS on that exact same SHA.
+5. Before the successful Source Validation workflow's dependent Debug gate polls, bind the new task (`...DEBUG-002`) to the exact source SHA/tree and the matching Documentation/Source successful run/job IDs. The existing guarded `workflow_run` must derive the source event/run/job itself; do not manually dispatch or input IDs. Respect its finite poll/deadline, same-SHA and duplicate-artifact checks.
+6. Complete one non-publishing Debug APK per successor. Verify exact `.debug` applicationId, non-empty APK, one-file count, byte size, SHA-256, uploaded artifact ID/name and downloaded artifact byte-for-byte round trip. Record the exact source SHA/tree, Docs run/job, Source run/job, Debug run/job, artifact ID, size and hashes. Do not infer success from a skipped workflow step.
+7. Re-read every changed Child blob, full diff and complete recursive tree. The only implementation/documentation/test changes are the three exact Code paths per Child; the two named Child checkpoint/status paths are record-only. Any necessary additional repository-local path must be authorized first by a DEC-BRAIN-028 exact recovery-scope amendment committed/read back before writing; no wildcard.
+8. Read back the two Parent project profiles, adoption rows, active executor checkpoint and current status after evidence is complete. Close the package only with exact commit, source/tree SHA, successful CI and artifact evidence for both successors.
+
+### 13.4 Recovery envelope, invariants and exclusions
+
+- Routine dependency-resolution, compilation, lint, JVM test, instrumentation or build defects must be diagnosed and repaired autonomously within the exact named paths and the DEC-BRAIN-028 recovery procedure. Every retry must correct a distinct observed root cause; no blind/unmodified retries, test weakening or skipped instrumentation.
+- If a version proves incompatible, choose the smallest stable, supported version within the stated Kotlin/AGP/Gradle compatibility matrix; update the exact catalog and regression tests, then re-run all acceptance gates on a fresh SHA. Do not downgrade/upgrade AGP, KGP, Compose BOM or Gradle unless a new official compatibility review proves the current combination unsupported and the exact path/impact is covered by an explicit recovery amendment.
+- Preserve JE application ID `com.horizontalzzz.jexfyz`, Debug suffix `.debug`, protocol P1/BLE behavior, permissions, command/ACK semantics, interlocks, telemetry authority, local storage, notification/foreground/overlay behavior and fail-closed official-App identity (`NOT IMPLEMENTED`). No legacy release, signing, backend enrollment or Firmware trust claim.
+- Preserve Logos application ID `com.horizon.logoss10ultra`, Debug suffix `.debug`, local-only SIM mode, exactly Control and Lighting, no INTERNET/Bluetooth permissions, no BLE/Wi-Fi/network/device/account/backend/telemetry upload. SIM values remain visibly simulated and are not measured telemetry.
+- Preserve legacy source repositories and task histories read-only. Keep legacy LOGOS `LOGOS-FW-TFT28-TOUCH-001` independent and untouched; keep history import `WAITING_OWNER_DECISION` and dormant.
+- No production Release, signing, AAB/store/Firebase publication, app identity/cutover, permission/secret/token changes, workflow/event/Action changes, firmware compile/flash, OTA, BLE hardware session, USB/serial/GPIO, energized load, device install or physical/safety acceptance.
+- Terminal package outcome must be SUCCESS / VERIFIED for both upgraded Debug artifacts, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY only after DEC-BRAIN-028 recovery is exhausted and all independent safe work is complete. A current-source upgrade is not called complete if either successor has a failed/skipped/unverified gate.
