@@ -666,3 +666,13 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` is prepared in `brain/operations/PARENT_EXECUTION_PACKAGE.md`, status `READY_AFTER_SERIAL_DEPENDENCIES`, blob `f0562e5511ab689f8a3cc7e53503242ac90d96f5`. Its implementation must wait for both earlier packages to close.
 - Order: close Agent-topology package → consume and validate ChatGPT role-budget package in a fresh Parent Eksekusi chat → consume Flutter package in another fresh Parent Eksekusi chat at `1/5`. Re-fetch all five live repos before implementation.
 - No Child files, code, task slots, workflows, builds, APK/artifact, Release, Firmware, device or physical operation changed/performed during this check.
+
+## Parent Diskusi — JE legacy Flutter / Logos Liquid Glass direction refined — PROMPT 5/10 — 2026-12-21
+
+- Owner UI direction is now explicit: JE Cooler X must restore the legacy JEXFYZ Flutter visual presentation; Logos FrostLink X must receive a genuine dark Liquid Glass theme.
+- JE visual reference is read-only JEXFYZ-App main `97d6b58fb9f36aea783f088933c9f5fd2161e463`: dashboard/home/status composition, five-tab Voltage/Control/Adaptive/LED/Temperature hierarchy, original design tokens, icon/accent language and Default/Light/Dark presentation. Rebuild responsively in Flutter; preserve successor behavior/security requirements and do not copy legacy business/protocol logic.
+- Logos visual reference is read-only Logos-S10-App main `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`: graphite/gold/ice palette and Control/Lighting screen grouping. FrostLink must add clipped translucent surfaces with actual backdrop blur, subtle gradients/highlights, thin outlines and restrained depth. The legacy near-opaque GlassPanel is not sufficient.
+- `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` Section 10 updated and read back. Package commit `60c7e0b88839bd653f2982fda0a423840c6c052f`, blob `6f0978d6d190ab0f88a8c7817f524296645d2330`.
+- Parent Diskusi bounded checkpoint updated to PROMPT 5/10, commit `336a10069a88c69bafacae635f78d0654858c335`, blob `d29fbb5b13ffe2e6539bd91e21c3a3b67c1df593`. All content before and after the bounded Parent Diskusi region is preserved; the active Parent Eksekusi checkpoint remains unchanged.
+- Execution readiness remains NOT READY TO CONSUME. `BRAIN-AI-AGENT-PER-REPOSITORY-001` remains the sole Parent Eksekusi package, IN_PROGRESS at its separate PROMPT 4/10. `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` remains the second serial dependency. The Flutter package must wait for both closures and a fresh Parent Eksekusi conversation at PROMPT 1/5.
+- No DEC-BRAIN-033 adoption, Child repository write, new task/issue, workflow run, app source change, build/APK/artifact, Release, Firmware, device or physical operation occurred.
