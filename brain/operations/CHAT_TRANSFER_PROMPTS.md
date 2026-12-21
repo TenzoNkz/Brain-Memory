@@ -1,5 +1,7 @@
 # Parent Transfer Prompts — canonical starter blocks
 
+> **Interface note — DEC-BRAIN-030:** These starter blocks remain for the split-chat ChatGPT workflow only. For one AI Agent chat covering all Parent/Child roles, use [AI_AGENT_UNIFIED_MASTER_PROMPT.md](AI_AGENT_UNIFIED_MASTER_PROMPT.md) and [AI_AGENT_SESSION_STATE.md](AI_AGENT_SESSION_STATE.md). The Agent's virtual role changes do not alter task slots or gates; do not paste these starters as role switches inside a ChatGPT chat.
+
 ## 1. Parent Diskusi!
 
 ~~~text
