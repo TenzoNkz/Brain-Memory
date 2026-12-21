@@ -1,3 +1,16 @@
+## Parent Diskusi — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — PROMPT 4/10 — 2026-12-21
+
+- Role/counter: Parent Diskusi PROMPT 4/10 — NORMAL. Parent Eksekusi remains a separate conversation; reconcile its latest final-audit checkpoint and current counter before package consumption. Do not create a parallel executor.
+- Parent main baseline before package preparation: `be7e9db0aba8d6ab8be33e76532cad67b043ab66`; recursive tree 161 entries, `truncated=false`. New package append commit `d788b9fa703833ee168984737b324c3f93ad067f`; PARENT_EXECUTION_PACKAGE.md blob `a87936d05f215c84d797c612347760ab50e486a1`.
+- Owner request: determine whether JE Cooler X and Logos FrostLink X already have Kotlin + Jetpack Compose Android apps, and update/upgrade them if behind current stable dependencies.
+- Live findings: both successor repos already have native Kotlin/Compose implementations and successful previous exact-SHA Source/Docs/Compose instrumentation/Debug APK evidence. Those previous Build App task 001s and artifact IDs remain immutable completed history.
+- Dependency update package: `BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001`, READY FOR EXECUTION. Refresh both successors to Core KTX 1.20.0 and Activity Compose 1.13.1; JE additionally Lifecycle 2.11.1 and Coroutines 1.11.0. Keep AGP9.4.1, KGP2.5.0, Compose BOM2026.12.00, Gradle9.8.1, JDK17 and SDK identities unchanged because KGP2.5 full support tops at AGP9.4.1/Gradle9.8.1.
+- Exact Child allowlists and acceptance: each repo modifies only gradle/libs.versions.toml, tests/repository/test_android_workflows.py, docs/validation/APP_VALIDATION_PLAN.md, active checkpoint region in brain/operations/CHAT_TRANSFER.md, and current projection in brain/operations/00_WORK_STATUS.md. Require same-SHA Docs + Android Source Validation SUCCESS, Compose instrumentation SUCCESS (not skipped), then one guarded non-publishing .debug APK each with identity/count/size/SHA-256 and byte-for-byte artifact round trip.
+- New task IDs: JE Code JE-COOLER-X-DEPENDENCY-REFRESH-001, Debug JE-COOLER-X-ANDROID-DEBUG-002; Logos Code LOGOS-FROSTLINK-DEPENDENCY-REFRESH-001, Debug LOGOS-FROSTLINK-ANDROID-DEBUG-002. Completed task 001 records/artifacts must not be reused.
+- Safety/product boundaries: legacy JE and Logos repositories remain read-only; JE official-App trust stays NOT IMPLEMENTED/fail-closed; Logos remains offline SIM-only; legacy history import WAITING_OWNER_DECISION and dormant. No Release/signing/AAB/store, permission/secret/workflow, Firmware/OTA, BLE hardware, device, USB/serial/GPIO, energized load or physical test.
+- Parent Diskusi inspected and prepared the new exact package and saved its bounded checkpoint. No Child write, CI dispatch, build, artifact, signing, Release or physical operation was performed.
+- Next: existing Parent Eksekusi re-fetches all live main heads/trees/target blobs and task slots, reconciles its own counter, consumes only the new package, then runs exact-SHA validation and gated Debug delivery for both upgraded sources.
+
 ## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — final live audit — PROMPT 1/10 — 2026-12-21
 
 - Distinct fresh Parent Eksekusi conversation PROMPT 1/10, reconciled after the earlier terminal recovery checkpoint PROMPT 4/10; this is a live re-audit of the already-consumed package, not a second consumption.
