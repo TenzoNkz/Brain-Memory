@@ -150,6 +150,18 @@
 - Protected boundaries: no application source/UI/manifest, product identity, dependencies/toolchain, Android Source Validation workflow, Gradle wrapper, release/signing/AAB/store, secrets/permissions/triggers/action pins, legacy repository, history import, Firmware/OTA, BLE/network/device, hardware, USB/serial/GPIO, energized load or physical operation. JE official-App identity remains fail-closed. Logos remains offline SIM-only. All histories remain append-only.
 
 
+
+
+### Follow-on exact recovery amendment — JE task-004 workflow marker and test syntax repair — PROMPT 4/10 — 2026-12-21
+
+- Evidence: JE Documentation Validation run 50755551486 / job 156622166057 failed at Python import because the new test assertion had incorrectly escaped quotes, producing SyntaxError. The failure is isolated to tests/repository/test_android_workflows.py; repository layout, inventory and Markdown-link validation passed. The Android Source Validation run 50755551504 is in progress on the current JE source commit.
+- The first recovery commit e2ff2529dc195080e6327c482d2afc59e14a692d0a97c50c78dd8a8771ceb4c1 changed only the four JE-authorized paths. It already contains the surgical DOC_JOB jq correction, task-004 pending packet, current status projection and the failing assertion.
+- Additional exact MODIFY authorization for TenzoNkz/JE-Cooler-X-NewRepo:
+  1. .github/workflows/android-debug-apk.yml: in the existing Python READY-gate block only, replace the single marker literal JE-COOLER-X-ANDROID-DEBUG-003 with JE-COOLER-X-ANDROID-DEBUG-004. Retain the already-corrected DOC_JOB jq expression. No other workflow logic or line changes.
+  2. tests/repository/test_android_workflows.py: repair only the malformed doc_job_lookup regression assertion added in the prior recovery commit so the test module imports and checks the exact jq selection / absence of head -n1. Preserve all other test contracts.
+- No new task ID or new repository path is introduced. Task 003 remains immutable FAILED; task 004 remains the sole active new Debug task. Existing Source Validation run 50755551504 is evidence for the prior commit only and cannot be reused as final acceptance after this amendment; fresh Docs and Android Source Validation must both succeed on the new final source SHA/tree before READY binding and Debug acceptance.
+- All other prior recovery allowlist entries and product/safety exclusions are unchanged.
+
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
