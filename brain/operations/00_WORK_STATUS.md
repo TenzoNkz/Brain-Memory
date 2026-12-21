@@ -5,7 +5,7 @@
 - Five complete recursive trees re-fetched: Brain-Memory 163; JEXFYZ legacy 369; JE successor 127; Logos S10 legacy 283; FrostLink successor 104. All returned truncated=false.
 - DEC-BRAIN-031 establishes one independent Agent chat/prompt/state per repository, internal role modes, repo-local monotonic counter with initial state NOT STARTED / 0, and unchanged ChatGPT topology.
 - Exact per-repository ADD/MODIFY allowlists are recorded in the Parent Eksekusi checkpoint. No App/Firmware source, workflows, dependency, task packet, release, hardware, device or physical operations are included.
-- Progress: Parent-only prompt/state/matrix and DEC-BRAIN-031 governance are committed; JEXFYZ-App local Agent prompt/state/governance/checker/tests/inventory are committed. Next: complete remaining Child repositories and exact-SHA validation in all five.
+- Progress: five repository-specific Agent prompt/state pairs, Parent matrix, DEC-BRAIN-031 decision/policies, four Child governance/checkpoint/status/starter sets and local layout/inventory/regression registrations are committed in five independent Git histories. Next: validate exact final SHAs and Documentation Validation across all five. No App/Firmware/build/release operation is authorized.
 
 ## Parent Diskusi — family audit and active executor reconciliation — PROMPT 1/10 — 2026-12-21
 
