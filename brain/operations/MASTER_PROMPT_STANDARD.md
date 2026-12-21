@@ -1,7 +1,7 @@
 # Master Prompt Standard
 
-Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029  
-Applies to: Brain-Memory Parent conversations and all registered Child execution lanes, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
+Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029 / DEC-BRAIN-030  
+Applies to: ChatGPT Parent/Child conversations and the unified single-chat AI Agent interface across the registered project family, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
 
 ## 1. Default behavior — ordinary prompt becomes a Master Prompt
 
@@ -55,6 +55,16 @@ The Master Prompt adapts to the current lane but does not change it. Parent `Eks
 - **Child Eksekusi Build App!**: compile into the linked BUILD_APP_TASK, build/QC, and autonomously repair permitted App/build failures within its exact repair envelope when the work remains Child-local.
 
 For work that belongs to a different lane, prepare the role-matched paste-ready handoff and explain the destination. Parent Eksekusi may combine Child Code Full and Child Build App phases only when the current READY Parent package explicitly names both; it must not absorb unrelated Child work.
+
+### 5.2 DEC-BRAIN-030 — one-chat AI Agent adapter
+
+When using an AI Agent, load `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` and its companion `AI_AGENT_SESSION_STATE.md`. The Agent may represent Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App as virtual roles within one persistent chat. It may move between those roles sequentially only when the owner's intent, live task/package state and required gates authorize the next phase. This is an interface change, not an authority change: exact task slots, READY packages, source validation, Build App triggers, Release/security/Firmware/hardware/physical boundaries and DEC-BRAIN-028 recovery remain binding.
+
+On the ChatGPT interface, keep the existing separate Parent and Child conversations and their role-matched starters. A role command never switches an existing ChatGPT chat in place. Handoff between Agent and ChatGPT carries the same task IDs, repository SHAs, evidence, blockers and next action through GitHub; each surface retains its own prompt counter.
+
+### 5.3 Prompt-count adapter
+
+One AI Agent conversation uses one monotonic owner-message counter across all virtual roles and repositories, with no fixed 10-prompt cap. Count each separately submitted owner message once; assistant/tool activity and internal role changes do not count. Do not reset the counter during compaction or repository switches. This does not remove actual platform context, usage, tool, runtime or permission limits. ChatGPT continues its existing maximum of 10 owner messages per actual conversation, with independent Parent/Child counters and 8/9/10 lifecycle.
 
 ### 5.1 DEC-BRAIN-029 — a family-wide request is one Parent team work order
 
