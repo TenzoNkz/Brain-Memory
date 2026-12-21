@@ -19,6 +19,15 @@
 - No Child implementation, build, workflow dispatch, issue trigger, artifact verification, release, Firmware, hardware or physical operation was performed by Parent Diskusi.
 - Next: retain the active Parent execution lock; after its terminal closeout, re-fetch all five mains/trees and re-plan only remaining actionable work with exact scope.
 
+## Parent Diskusi — DEC-BRAIN-032 role-specific ChatGPT prompt budgets — PROMPT 2/10 — 2026-12-21
+
+- Owner-directed limits: every Parent/Child Diskusi chat remains 10; Parent Eksekusi and all Child Code Full / Build App chats become 5. Execution lifecycle: 1–3 NORMAL, 4 WARNING / handoff preparation, 5 LIMIT REACHED / close. Diskusi lifecycle remains 1–7 NORMAL, 8 WARNING, 9 TRANSFER REQUIRED, 10 LIMIT REACHED. The per-repository AI Agent counter remains uncapped.
+- This applies to ChatGPT conversations only. Existing counts are preserved; no role/chat/repository count is borrowed or reset. Unverified counters remain UNVERIFIED.
+- Existing Parent Eksekusi package `BRAIN-AI-AGENT-PER-REPOSITORY-001` remains IN_PROGRESS at its separate PROMPT 4/10 checkpoint and remains the sole executor. No overlapping governance path was written.
+- Follow-on family package `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` is appended to `brain/operations/PARENT_EXECUTION_PACKAGE.md` as `READY_FOR_PARENT_EKSEKUSI_AFTER_DEPENDENCY`; it is not consumable until the Agent-topology package is terminal COMPLETED and read-back verified.
+- Parent main after the package/checkpoint persistence: `2a54d0a1d611edc1a82290002fe67c8bc0f1263d` before this status commit; complete tree verified at the subsequent read-back.
+- No Child writes, task changes, workflow dispatches, App builds, artifacts, Releases, Firmware, hardware or physical operations were performed. `LOGOS-FW-TFT28-TOUCH-001` remains READY in the original LOGOS Child Code Full lane.
+
 ## Parent Eksekusi — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — COMPLETED / TERMINAL CLOSEOUT — PROMPT 4/10 — 2026-12-21
 
 - Parent workstream: COMPLETED. Both successor AndroidX dependency refreshes, exact-SHA Documentation and Android Source Validation, Compose instrumentation, guarded non-publishing Debug APK build, artifact download and byte-for-byte round-trip acceptance are terminal SUCCESS.
