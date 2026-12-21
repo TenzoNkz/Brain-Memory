@@ -179,20 +179,22 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 
 <!-- PARENT_DISKUSI_STATE_START -->
 
-## Parent Diskusi Save-State — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
+## Parent Diskusi Save-State — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — PROMPT 4/10 — 2026-12-21
 
 | Field | Current verified value |
 |---|---|
-| Role / counter | Parent Diskusi — PROMPT 3/10 — NORMAL. Parent Eksekusi identity/checkpoint/counter remain independent and UNVERIFIED. |
-| Parent baseline | `main` `7e0043004a3f26dc440d0f107ad564de439b181b`; recursive tree 161 entries; `truncated=false`. |
-| Owner objective | Fix premature BLOCKED handling: one prompt must complete diagnosis, authorized repair, validation, dependency continuation and closeout without returning routine failures to Diskusi. |
-| Decision | DEC-BRAIN-028 — global autonomous blocked recovery, bounded exact-path self-amendment, no routine handback, one-prompt terminal completion. |
-| Changed Parent files | `AGENTS.md`; `brain/maps/REPOSITORY_LOAD_MANIFEST.md`; `brain/policy/MASTER_POLICY.md`; `brain/policy/OPERATING_MODEL.md`; `brain/policy/CHAT_RULES.md`; `brain/operations/MASTER_PROMPT_STANDARD.md`; `brain/operations/CHAT_TRANSFER_PROMPTS.md`; `brain/registries/decisions/DECISION_LOG.md`; `brain/memory/CHANGELOG.md`; `tests/repository/test_master_prompt_contract.py`; this checkpoint; `brain/operations/00_WORK_STATUS.md`. |
-| Recovery rule | BLOCKED/FAILED/ERROR/SKIPPED/timeout starts root-cause recovery. Necessary adjacent paths require exact committed amendments before writes. No wildcard, no change to product/security/permission/secret/Release/Firmware/hardware/physical-safety boundaries; hard caps and consumed triggers stay immutable. |
-| Existing coordinated package | `BRAIN-JE-LOGOS-UNBLOCK-002` unchanged: scope READY FOR RESUMPTION; execution IN_PROGRESS / RECOVERY REQUIRED. Existing Parent Eksekusi must reconcile its own chat/checkpoint; no parallel executor. |
-| Child state | No Child work performed or triggered in this task; all previously recorded Child baselines/evidence remain unchanged. |
-| Validation | SUCCESS — final pre-closeout main SHA `308aa61f6c28d2e861add2a94c4611d7600d4bfa`, run `50677021729`, job `156373857844`; 18/18 tests, layout 102 paths and inventory 102 files PASS. Policy/test implementation SHA `6366d7a9…` also passed run `50676940347`. |
-| Final verification | Parent `main` code/test SHA `6366d7a9e7bd414d002bf7afc9f5179c36e3856b`; complete tree 161 entries, `truncated=false`; exact 12-path allowlist only; checkpoint markers and all changed file read-backs verified. |
+| Role / counter | Parent Diskusi — PROMPT 4/10 — NORMAL. Parent Eksekusi is independent; rehydrate its latest completed final-audit checkpoint before consuming this new package. Do not create a parallel executor. |
+| Parent baseline | `main` `be7e9db0aba8d6ab8be33e76532cad67b043ab66`; 161 recursive entries; `truncated=false`. New package commit: `d788b9fa703833ee168984737b324c3f93ad067f`; package blob `a87936d05f215c84d797c612347760ab50e486a1`. |
+| Owner objective | Confirm both successor Android apps are Kotlin + Jetpack Compose and refresh stale dependencies to the latest stable versions that remain fully compatible with the existing toolchain; validate/build fresh Debug APKs for the upgraded sources. |
+| Current verified disposition | JE and Logos already have native Kotlin/Compose app source and successful previous non-publishing Debug APKs. Those task 001 artifacts remain completed history and must not be reused as evidence for upgraded source. |
+| New package | `BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001` — READY FOR EXECUTION. Exact Child heads/trees and paths are recorded in PARENT_EXECUTION_PACKAGE.md §13. |
+| Version decision | Both: Core KTX 1.20.0, Activity Compose 1.13.1. JE only: Lifecycle 2.11.1 and Coroutines 1.11.0. Keep AGP 9.4.1, Kotlin 2.5.0, Compose BOM 2026.12.00, Gradle 9.8.1, JDK17 and existing SDK levels. Do not bump to AGP9.6/Gradle9.9 because KGP2.5.0 full support tops at AGP9.4.1/Gradle9.8.1. |
+| Exact Child scope | Per successor: MODIFY `gradle/libs.versions.toml`, `tests/repository/test_android_workflows.py`, `docs/validation/APP_VALIDATION_PLAN.md`, active `brain/operations/CHAT_TRANSFER.md` checkpoint only, and `brain/operations/00_WORK_STATUS.md` current projection only. No application source, workflow, wrapper, permission, secret or identity change. |
+| New task IDs | JE Code `JE-COOLER-X-DEPENDENCY-REFRESH-001` / Debug `JE-COOLER-X-ANDROID-DEBUG-002`; Logos Code `LOGOS-FROSTLINK-DEPENDENCY-REFRESH-001` / Debug `LOGOS-FROSTLINK-ANDROID-DEBUG-002`. Existing task 001 IDs remain COMPLETED and immutable. |
+| Acceptance | Same-SHA Documentation + Android Source Validation SUCCESS, including Compose instrumentation SUCCESS (not SKIPPED), then one new guarded non-publishing `.debug` APK each with exact identity/count/size/SHA-256 and byte-identical artifact round trip. No Release. |
+| Child activity | Parent Diskusi performed read-only inspection and prepared the package. No Child write, workflow dispatch, build or artifact operation occurred in this turn. |
+| Exclusions | Legacy repos read-only; JE official-App identity remains fail-closed; Logos remains offline SIM-only; Frost history import WAITING_OWNER_DECISION; no Release/signing/AAB/store/Firmware/device/physical operation. |
+| Next | Existing Parent Eksekusi re-fetches baselines and current task slots, consumes only this new package, implements the exact dependency/test/doc changes, then validates and rebuilds both successors. |
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
