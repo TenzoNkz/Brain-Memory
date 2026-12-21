@@ -616,6 +616,23 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 - Package `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` remains the intended next work order; consume in a genuinely new Parent Eksekusi conversation at `PROMPT 1/5`. Parent Eksekusi is the sole family-wide writer after a fresh five-repository preflight.
 - Keep the independent Child-local Firmware task `LOGOS-FW-TFT28-TOUCH-001` in its original Logos-S10-App Code Full chat; do not include it in the Parent package.
 - No Child writes, task-slot changes, issue/workflow dispatches, App build, artifact verification, Release, Firmware, hardware/device or physical work occurred in this response.
+
+
+## Parent Diskusi Save-State — AI Agent prompt routing and Flutter reversion locator — PROMPT 3/10 — 2026-12-21
+
+| Field | Verified state |
+|---|---|
+| Role / counter | Parent Diskusi — third owner message in this actual conversation — PROMPT 3/10. Parent Eksekusi and all repository-scoped AI Agent counters remain independent. |
+| Owner request | Identify the correct repository-scoped AI Agent prompt and locate the prior discussion/package for returning JE Cooler X and Logos FrostLink X to full Flutter. |
+| Parent AI Agent prompt | The Brain-Memory Parent Agent prompt is brain/operations/AI_AGENT_MASTER_PROMPT.md, with AI_AGENT_SESSION_STATE.md and AI_AGENT_REPOSITORY_MATRIX.md. It is bound only to TenzoNkz/Brain-Memory; it is not a global all-repository Child Agent. |
+| Child AI Agent prompts | Each Child repository owns its own brain/operations/AI_AGENT_MASTER_PROMPT.md and session state: TenzoNkz/JEXFYZ-App, TenzoNkz/JE-Cooler-X-NewRepo, TenzoNkz/Logos-S10-App, and TenzoNkz/Logos-FrostLink-X-NewRepo. No Agent chat is presumed created by the prompt files. |
+| Flutter work order | BRAIN-JE-LOGOS-FLUTTER-REVERSION-001 is in brain/operations/PARENT_EXECUTION_PACKAGE.md, status READY_AFTER_SERIAL_DEPENDENCIES, not consumed. It targets only the two successor repos: JE-Cooler-X-NewRepo and Logos-FrostLink-X-NewRepo; DEC-BRAIN-033 is reserved and not adopted yet. |
+| Dependency order | BRAIN-AI-AGENT-PER-REPOSITORY-001 is terminal COMPLETED. BRAIN-CHAT-ROLE-PROMPT-BUDGET-001 is the current sole next Parent Eksekusi package and must close before the Flutter package is consumed in another fresh Parent Eksekusi conversation at PROMPT 1/5. |
+| Prior Flutter discussion | Detailed owner direction and refinement remain in this bounded history under “JE legacy Flutter / Logos Liquid Glass direction refined — PROMPT 5/10”, “comprehensive successor improvement authorized — PROMPT 6/10”, and “consolidated pre-execution preparation — PROMPT 7/10”. The package contains the full implementation scope, allowlists, validation/build gates and exclusions. |
+| Verified Parent baseline | TenzoNkz/Brain-Memory main HEAD 3cf5a7fb6b05b79cbff1d256a159533527a8d55f; recursive tree 165 entries, truncated=false. |
+| Boundary | This response only located and explained canonical prompts and existing discussion/package state. No Child files, task slots, issues, workflows, source, builds, artifacts, releases, Firmware, device or physical operations changed. |
+| Next action | Use the repository-specific Agent prompt only for a genuinely created Agent chat. For the already-prepared family Flutter work order, preserve the current Parent Eksekusi package sequence; do not start Flutter before the role-budget package closes. |
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
