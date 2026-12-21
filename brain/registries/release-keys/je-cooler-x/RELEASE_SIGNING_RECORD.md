@@ -13,10 +13,10 @@ here deliberately, with full knowledge of the consequences.
 | Application id | `com.horizontalzzz.jexfyz` |
 | Key alias | `je-cooler-x` |
 | Keystore type | PKCS12 |
-| Key algorithm | RSA 4096, SHA384withRSA |
+| Key algorithm | RSA 4096, SHA256withRSA |
 | Created | 2026-12-21 |
 | Valid until | 2056-12-13 |
-| SHA-256 fingerprint | `BF:87:42:E7:FD:F9:6D:18:3E:3E:47:EA:59:AE:E0:8A:15:CF:E9:24:03:B8:A2:5E:3C:86:91:D5:06:78:AD:AD` |
+| SHA-256 fingerprint | `C6:6E:31:A8:0C:30:F5:CE:6E:C1:40:60:9B:F8:7F:C1:A6:63:C0:A7:DF:9A:92:0A:EE:8E:6E:25:25:DE:77:DB` |
 
 The keystore bytes and both passwords live in `release-signing.json` in this
 folder. That file is the single machine-readable source used by the release
