@@ -26,7 +26,16 @@
 - Frost history import remains WAITING_OWNER_DECISION and non-dispatchable. Shared exclusions remain: no history import/snapshot/squash/rewrite, legacy App/Firmware edits, production Release/signing/AAB/store, BLE device, OTA/flash, USB/serial/GPIO, energized load, or physical/electrical-safety validation.
 - Next: finish JE API35 boot and Compose/local-storage instrumentation on `7a262cbb...`; repair only exact failures in the current allowlist. After Source terminal SUCCESS and same-SHA Docs SUCCESS, use the just-committed exact-path amendment to add the JE Child checkpoint, bind exact evidence and let the existing guarded Debug workflow create and verify one non-publishing APK. Preserve separate legacy/no-op tasks. Verify both children and persist Parent closeout.
 
-<!-- PARENT_EKSEKUSI_STATE_END -->
+
+### DEC-BRAIN-028 RECOVERY-SCOPE AMENDMENT — JE Cooler X Child status projection
+
+- Repository: `TenzoNkz/JE-Cooler-X-NewRepo` (successor only).
+- Exact path: `brain/operations/00_WORK_STATUS.md`.
+- Operation: **ADD** one bounded Child status projection. The Parent package §3 lists this path as MODIFY, but the live Child baseline and current 125-entry tree do not contain it.
+- Direct evidence and necessity: Parent `REPOSITORY_LOAD_MANIFEST.md` requires each active Child Parent package to include both `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md` for checkpoint and per-answer persistence. The missing status file prevents the new Child checkpoint from satisfying the canonical handover contract even after the exact task gate path is added.
+- Risk / non-functional impact: Markdown-only status projection; no product source, workflow behavior, app identity or security model changes.
+- Acceptance: create only this exact path with current JE phase, exact source/docs run/job states, current Build App gate status, explicit official-App identity NOT IMPLEMENTED/fail-closed state, and preserve history/safety exclusions. Documentation Validation must pass on the resulting Child commit.
+- Exclusions: no other Child path; no Kotlin/Gradle/App code, signing/Release/AAB/store, history import, legacy repository, Firmware/device/BLE/OTA/hardware/physical safety, credentials or permission changes.<!-- PARENT_EKSEKUSI_STATE_END -->
 
 
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
