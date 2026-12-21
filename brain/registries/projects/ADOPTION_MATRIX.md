@@ -1,6 +1,6 @@
 # Cross-Repository Brain Adoption Matrix
 
-Last reconciled: 2026-12-12 (Asia/Jakarta).
+Last reconciled: 2026-12-21 (Asia/Jakarta).
 
 ## Historical baseline — original Shared Brain adoption
 
@@ -460,3 +460,18 @@ The Parent result is limited to Brain-Memory. Parent policy adoption does not pr
 - JE's official-App identity gap remains NOT IMPLEMENTED / BLOCKED. Legacy and successor signed Release identities remain untouched.
 - LOGOS successor remains offline SIM-only. Legacy Firmware task `LOGOS-FW-TFT28-TOUCH-001`, Build App 004 and artifact `15860161922` remain preserved.
 - No Production Release, signing, APK artifact, Firmware compilation/flash/OTA, device/serial/GPIO, energized load or physical operation is claimed.
+
+
+## Latest native successor Debug delivery closeout — 2026-12-21
+
+Both successor applications have terminal same-source-SHA Android Source Validation and Documentation Validation, guarded non-publishing Debug APK success, and artifact byte-round-trip verification. This is software build/CI evidence only, not a production Release, App/Firmware cutover or physical acceptance.
+
+| Successor | Final repository main / complete tree | Exact validated source and CI | Debug APK / artifact |
+|---|---|---|---|
+| JE Cooler X — [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo) | `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64`; 127 entries; truncated=false | Source `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9`, tree `b0016db335ac2a9576fb0cac534904dba593a0da8f6c935535cfe43cf5ec23c1`; Docs `50713100050 / 156487875355 / SUCCESS`; Source `50713099980 / 156487875110 / SUCCESS`; Debug `50713476208 / 156489080743 / SUCCESS`; final checkpoint Docs `50714253073 / 156491593516 / SUCCESS`. | `com.horizontalzzz.jexfyz.debug`; APK 20,128,548 bytes; SHA-256 `6e1541060ee3d91f68a787660a953a88e9a11aeab8989f88b3a0685404764a2b`; artifact [17401681727](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo/actions/runs/50713476208/artifacts/17401681727); ZIP 19,569,370 bytes; SHA-256 `631a07016a12b125b8f65356e9d38b1ac59b9280bb7c63f11988cda536a2235f`; exact one-file byte-identical round trip PASS. |
+| Logos FrostLink X — [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo) | `57cd8409cd314a0cc1b663d36ddd96097feeaed2588dcf380621123f7accb12f`; 104 entries; truncated=false | Source `ac9c4bfefc3cc6ec15fd5d37bcb864fc2db9ccb043f338588a1e0bbd8f4309e8`, tree `22765fc55a683aad73b399394e95a66461799a418288006343286fb0f6e9a083`; Docs `50710279218 / 156479002731 / SUCCESS`; Source `50710279309 / 156479033956 / SUCCESS`; Debug `50710690920 / 156480245934 / SUCCESS`; final checkpoint Docs `50711615483 / 156483161830 / SUCCESS`. | `com.horizon.logoss10ultra.debug`; APK 19,980,178 bytes; SHA-256 `7c88a035e7e27ad61948d188b1fd5a3c47a97922cff2fb4fd8d7a62f6f0e695d`; artifact [17399608497](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo/actions/runs/50710690920/artifacts/17399608497); ZIP 19,420,941 bytes; SHA-256 `8af5e821667cb63da852c60c1a0ff1fb35bbc7a7e556749c89b4547bd7ea11d6`; exact one-file byte-identical round trip PASS. |
+
+- JE Child task `JE-COOLER-X-ANDROID-DEBUG-001` — COMPLETED / DEBUG_APK_ARTIFACT_VERIFIED. Its exact-SHA Docs gate, Source gate, AndroidTest instrumentation, Debug build and artifact integrity checks all passed.
+- FrostLink Child task `LOGOS-FROSTLINK-ANDROID-DEBUG-001` — COMPLETED / DEBUG_APK_ARTIFACT_VERIFIED. Its earlier off-screen Compose assertion was corrected within the allowlisted instrumentation test and passed on fresh exact-SHA validation.
+- Legacy JE and LOGOS remain read-only. Preserve legacy LOGOS Firmware task `LOGOS-FW-TFT28-TOUCH-001`, legacy Build App 004 and artifact `15860161922`.
+- JE official-App identity authorization remains NOT IMPLEMENTED / fail-closed. FrostLink history import remains WAITING_OWNER_DECISION. No production Release/signing/AAB/store publication, device install, BLE/OTA/Firmware/hardware/energized-load/physical safety work is claimed or performed.

@@ -91,3 +91,9 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 - Disposition: PARTIAL / BLOCKED BY SCOPE CONFLICT. The two exact files and the full compare are recorded as visible evidence; a successor package/owner authorization must resolve retention or removal before work resumes. No production identity, BLE-device runtime, official-App trust, OTA, Firmware, Release, signing or physical test is claimed.
 - Security invariant: legacy `SYNC_READY`, BLE bonding/encryption and protocol-valid frames do not authenticate the official App. Trusted enrollment/backend/Firmware grant remains NOT IMPLEMENTED / BLOCKED.
 
+## Current successor Debug delivery closeout — 2026-12-21
+
+- Current Child main: `TenzoNkz/JE-Cooler-X-NewRepo` / `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64` (127 entries; complete).
+- Validated native source SHA/tree: `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9` / `b0016db335ac2a9576fb0cac534904dba593a0da8f6c935535cfe43cf5ec23c1`. Docs `50713100050 / 156487875355 / SUCCESS`; Source `50713099980 / 156487875110 / SUCCESS`; Debug `50713476208 / 156489080743 / SUCCESS`; final checkpoint Docs `50714253073 / 156491593516 / SUCCESS`.
+- Debug APK: `com.horizontalzzz.jexfyz.debug`, 20,128,548 bytes, SHA-256 `6e1541060ee3d91f68a787660a953a88e9a11aeab8989f88b3a0685404764a2b`. Artifact `17401681727`; archive 19,569,370 bytes, SHA-256 `631a07016a12b125b8f65356e9d38b1ac59b9280bb7c63f11988cda536a2235f`; exact one-APK upload/download, hash and byte cmp PASS.
+- Result: `JE-COOLER-X-ANDROID-DEBUG-001` COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED. No Release/signing/publication, device install or official-App identity claim. Official-App identity remains NOT IMPLEMENTED / fail-closed. Legacy JEXFYZ-App remains read-only.
