@@ -1729,6 +1729,8 @@ Repository: `TenzoNkz/JE-Cooler-X-NewRepo`.
 - `README.md` — describe the Flutter successor, run/test/build commands, product identity, permissions/platform adapters and explicit security/firmware exclusions.
 - `.gitignore` — cover Flutter/Dart generated outputs and Android host local/build outputs while retaining existing secret/key exclusions.
 - `brain/policy/MASTER_POLICY.md` — replace the current Kotlin/Compose implementation statement with DEC-BRAIN-033 Flutter-only first-party App policy; preserve all P1, BLE, identity, persistence, Firmware and safety gates.
+- `brain/memory/PROJECT_STATE.md` — update the current product/framework summary only.
+- `brain/memory/HANDOVER.md` — update current Source/Docs/Debug gate instructions to Flutter only; keep prior evidence historical.
 - `brain/operations/CHAT_TRANSFER.md` — add the new Flutter Code Work Package and linked Build App task in the current active checkpoint region only; preserve prior task packets, task 001–004 outcomes, immutable FAILED history and other historical records.
 - `brain/operations/00_WORK_STATUS.md` — update the current JE successor status projection only; preserve all historical source/run/artifact/task rows.
 - `docs/product/APP_SPECIFICATION.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/validation/APP_VALIDATION_PLAN.md` — update product, Dart architecture, plugin/adapter decisions, UI acceptance and Flutter validation.
@@ -1764,6 +1766,11 @@ Repository: `TenzoNkz/Logos-FrostLink-X-NewRepo`.
 - `README.md` — describe the Flutter app and local-only run/test/build steps; remove claims that Kotlin/Compose is the product UI.
 - `.gitignore` — include Dart/Flutter generated and nested Android build outputs; retain secret/key exclusions.
 - `brain/policy/MASTER_POLICY.md` — replace Kotlin/Compose framework wording with DEC-BRAIN-033 Flutter policy; retain role, product and history-import restrictions.
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md` — replace current Kotlin/Compose/Gradle Code Full load instructions with Flutter/Dart source, pubspec, test, Android host and workflow paths.
+- `brain/memory/MEMORY_INDEX.md` — update the current architecture pointer to Dart/Flutter; preserve historical entries.
+- `brain/memory/PROJECT_STATE.md` — update the current successor-purpose statement only; preserve historical import/decision notes.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — remove current Code Full starter's Kotlin/Compose source/Gradle instruction and require Dart/Flutter, app/android host and Flutter workflows instead; keep starter tokens and role counters unchanged.
+- `brain/integration/PARENT_BRAIN.md` — update the current successor platform description to Flutter; retain legacy repository authority and import status.
 - `brain/operations/CHAT_TRANSFER.md` — create the new Flutter Code Work Package and linked Build App task in the current active checkpoint only; preserve all prior task/failed-run evidence and the history-import decision.
 - `brain/operations/00_WORK_STATUS.md` — update the current FrostLink summary only; preserve prior completed Debug artifacts and immutable failed task evidence.
 - `docs/product/APP_SPECIFICATION.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/validation/APP_VALIDATION_PLAN.md` — define Flutter/Dart architecture, visual contract and Flutter validation/build gates.
