@@ -424,6 +424,20 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 | Cross-project invariants | Keep all four Child repositories, histories, product identities, policies, evidence and safety domains independent. JE official-App identity remains NOT IMPLEMENTED / fail-closed. FrostLink history import remains WAITING_OWNER_DECISION. LOGOS App remains local simulator only; no hardware/Firmware/physical acceptance is inferred. Existing completed Debug artifacts are historical non-publishing evidence, not Release authorization. |
 | Next action | Parent Diskusi remains planning/reconciliation only while the existing Parent Eksekusi package is active. Re-fetch Parent main, the current checkpoint/status and all Child heads after executor closeout; only then assess whether another exact family-wide Parent package is needed. No Child implementation/build/trigger/artifact/release was performed by this Diskusi turn. |
 
+
+## Parent Diskusi Save-State — DEC-BRAIN-032 role-specific ChatGPT prompt budgets — PROMPT 2/10 — 2026-12-21
+
+| Field | Current verified value |
+|---|---|
+| Role / counter | Parent Diskusi — this actual conversation's second owner message — PROMPT 2/10. Assistant/tool activity does not increment it. All Parent and Child Diskusi roles remain 10; this conversation is unchanged. |
+| Owner decision | Set ChatGPT maximums by role: Parent Diskusi and all four Child Diskusi chats stay 10; Parent Eksekusi, each Child Eksekusi Code Full and each Child Eksekusi Build App become 5. Discussion lifecycle stays 1–7 NORMAL / 8 WARNING / 9 TRANSFER / 10 CLOSE. Execution lifecycle becomes 1–3 NORMAL / 4 WARNING + handoff preparation / 5 LIMIT REACHED + close/handoff. AI Agent counters remain monotonic and without a fixed cap. |
+| Scope interpretation | This applies to the ChatGPT split-chat interface only. It does not merge chats, reset counters, transfer counts across repos or alter task lanes, task IDs, authorization, build/release/Firmware or safety gates. Existing counts must be recovered from their actual conversations; execution chats already at/above 5 close at the next safe response, and unverified counts remain UNVERIFIED. |
+| Current active executor | `BRAIN-AI-AGENT-PER-REPOSITORY-001` remains the sole Parent Eksekusi package, IN_PROGRESS at its separate PROMPT 4/10 checkpoint. Its current allowlist and executor region remain untouched. AndroidX prerequisite is COMPLETED. No parallel executor. |
+| Follow-on package | Prepared `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` in `brain/operations/PARENT_EXECUTION_PACKAGE.md`, status `READY_FOR_PARENT_EKSEKUSI_AFTER_DEPENDENCY`. It covers Brain-Memory plus JEXFYZ legacy, JE Cooler X successor, Logos S10 legacy and Logos FrostLink X successor, with exact per-repo allowlists, policy/starter/Agent-handoff updates, regression tests and final exact-SHA Documentation Validation. It cannot be consumed until BRAIN-AI-AGENT-PER-REPOSITORY-001 is terminal COMPLETED and all its five prompt/state pairs are read-back verified. |
+| Verified Parent main | `8994f10353b7b063e93ec0ebe25d5a937575e6ee`; recursive tree same SHA, 163 entries, `truncated=false`. New package blob is `113deb759f625449e83e30ce7a5f6cb2064558b1`. |
+| Exclusions and Child task preservation | No Child write, implementation, task reset, issue/workflow trigger, App build, APK, Release, Firmware compile/flash, hardware/device or physical action occurred. `LOGOS-FW-TFT28-TOUCH-001` remains READY in its original Child Code Full lane; all prior completed and immutable failed task evidence remains unchanged. |
+| Next action | After the active Agent-topology package closes, start a fresh Parent Eksekusi conversation at `1/5` to consume the dependency-gated prompt-budget package. Until its commit and exact-SHA validations pass, the requested new maxima are prepared but are not yet live in canonical policies/starters. |
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
