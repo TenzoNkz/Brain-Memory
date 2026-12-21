@@ -2,6 +2,8 @@
 
 Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`. Together they are the two lanes of one Parent-as-team model, not two modes switched inside one chat or one-to-one copies of Child lanes. Each conversation has its own complete starter, independent 1–10 prompt counter, transfer lifecycle and durable interaction state. Every ordinary owner request is automatically compiled into an internal, role-aware Master Prompt under `brain/operations/MASTER_PROMPT_STANDARD.md`; no special prefix is required.
 
+Under DEC-BRAIN-029, a request to take all tasks or clear all blockers across JE, Logos or another named project family means one coordinated Parent work order across every linked legacy/successor repository and every actionable workstream. Do not hand one repo at a time to Child chats or request duplicate owner prompts/approvals for work included in the Parent package. Keep each repository, local team, task history, product identity and safety authority independent; Child lanes continue for work outside the package.
+
 ## Parent Diskusi!
 
 Researches, inspects, reasons, plans and prepares complete READY packages across Parent and affected Child repositories. It has full role-relevant repository READ/WRITE across assigned repos without folder deny-list, but does not execute the package. It also persists concise discussion state in its bounded checkpoint and matching status.
@@ -40,7 +42,7 @@ Release is a distinct later authorization in the same Build App conversation. Ke
 
 ## DEC-BRAIN-022 — Active owner-delegated Parent takeover
 
-The latest explicit owner instruction may designate one Parent conversation as the single end-to-end executor for a bounded repository-family incident/takeover. When DEC-BRAIN-022 is active, the designated Parent conversation may coordinate and execute scoped work across Parent and registered Child repositories, including source/code implementation, source-quality CI, owner-gated App build/QC/artifact verification, and a separately owner-authorized Release. This supersedes ordinary role routing only for the named takeover and does not authorize unlisted paths or unrelated operations.
+DEC-BRAIN-022 records the original owner-delegated cross-repository takeover scope. Under the later owner clarification DEC-BRAIN-029, its one-off Parent-Diskusi-as-single-executor exception is superseded for current work: Parent Diskusi plans and packages; the existing Parent Eksekusi conversation coordinates and executes all named Code Full and Build App phases as one Parent team work order. The broad cross-repository intent remains; no duplicate Child prompt is needed for exact package scope. This does not authorize unlisted paths or bypass local product/safety gates.
 
 DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work and must not be revived. Parent Eksekusi consumes exactly the live READY Parent package identified by current status/checkpoint; no historic package authorizes new work. Record exact repository/path/operation scopes, evidence, task states, and handoffs in canonical checkpoints. A failed run is diagnosed from its actual log; do not repeat it unchanged. Create a new scoped task and exact-SHA validation after a source correction. Preserve separate Debug/Release, signing, firmware, device, hardware and physical safety gates. Hardware and physical work may remain blocked where no device, datasheet, measurement or bench evidence is available.
 
