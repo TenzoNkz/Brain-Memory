@@ -227,12 +227,13 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("dec-brain-031", agents)
         self.assertIn("maximum of 10 owner messages per actual conversation", policy)
 
-    def test_ai_agent_prompt_and_state_are_required_repository_paths(self):
+    def test_ai_agent_prompt_state_matrix_and_inventory_paths_are_required(self):
         layout = read_repo_file("scripts/check_repository_layout.py")
         inventory = read_repo_file("brain/maps/REPOSITORY_UPGRADE_PLAN.md")
         for path in (
-            "brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md",
+            "brain/operations/AI_AGENT_MASTER_PROMPT.md",
             "brain/operations/AI_AGENT_SESSION_STATE.md",
+            "brain/operations/AI_AGENT_REPOSITORY_MATRIX.md",
         ):
             with self.subTest(path=path):
                 self.assertIn(path, layout)
