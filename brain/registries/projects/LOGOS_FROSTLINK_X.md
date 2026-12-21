@@ -106,3 +106,8 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 - Artifact 17419176206 (`logos-frostlink-x-debug-apk-e33d43e200dd82b7ac97cc52fa6819c50403ff2384c6b5ca581caf32cb85ebb1`); archive 19,448,711 bytes; SHA-256 `f3464e98aed135e8d0c7354799e0503ab13c5549927171f5a37dae9e467ae16b`. Exact bounded visibility gate verified artifact ID/name/run/non-expired state; download by artifact ID yielded one APK; size/hash matched; byte-for-byte cmp SUCCESS.
 - Tasks 002/003 and first task004 preflight remain immutable failed history; task 001 remains prior completed artifact history. Legacy history import remains WAITING_OWNER_DECISION; no import/rewrite. Product remains offline SIM-only, exactly Control and Lighting, no BLE/network/device/hardware. No Release, Firmware or physical operation.
 
+
+ 
+## DEC-BRAIN-031 — repository-scoped Logos FrostLink X Agent
+
+Logos-FrostLink-X-NewRepo has its own independent repository-bound Agent prompt/state/counter. One local Agent chat internally selects Diskusi, Code Full and Build App modes; it does not emulate legacy Logos-S10-App or other repository identities and does not create role-based Agent subchats. Preserve the Kotlin/Compose offline/local SIM-only scope, current completed Debug evidence, history-import WAITING_OWNER_DECISION and all BLE/network/device/Firmware/physical exclusions. The Parent Agent may operate here only for exact work delegated through one current READY Parent package. ChatGPT's existing three separate Child conversations and maximum-10 counters remain unchanged. Initial Agent state is CHAT_CREATED=false / NOT STARTED / 0 / NONE; no Agent chat is created by this adoption.
