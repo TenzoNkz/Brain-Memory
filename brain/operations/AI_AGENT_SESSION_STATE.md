@@ -1,38 +1,28 @@
-# Unified AI Agent Session State
+# Brain-Memory Parent Agent Session State
 
-Purpose: durable state for the ONE persistent AI Agent chat that can operate the Parent/Child virtual roles. This state is separate from all ChatGPT conversation counters and checkpoints.
-
-## Active session
+This record belongs only to the Brain-Memory Parent Agent conversation. It does not represent or modify any Child Agent or ChatGPT conversation.
 
 | Field | Value |
 |---|---|
-| Session status | NOT STARTED — awaiting the first owner message in the unified AI Agent chat. |
-| Session label | PRIMARY_UNIFIED_AGENT_SESSION |
-| Prompt counter | 0 — the first separately submitted owner message in the Agent chat becomes prompt 1. |
-| Counter policy | Monotonic; every owner message counts once across all virtual roles and repositories; no fixed 10-prompt cap. Assistant/tool activity does not count. |
-| Active virtual role | NONE — select automatically from the next owner request and live repo/task state. |
+| Repository | TenzoNkz/Brain-Memory / main |
+| Decision | DEC-BRAIN-031 |
+| CHAT_CREATED | false |
+| SESSION_STATUS | NOT STARTED |
+| SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
+| PROMPT_COUNTER | 0 |
+| ACTIVE_MODE | NONE |
 | Current objective | NONE |
-| Active repository family | Brain-Memory / JE / Logos — verify live repository access at session start. |
-| Active package/task | NONE — load the current live package and task slots before starting work. |
-| Last verified Parent main | f78e7b581c3935524979b9d8b635ef8fc68ac7b1 (read-only baseline at 2026-12-21 session setup; re-fetch before use). |
-| Next action | Paste/configure AI_AGENT_UNIFIED_MASTER_PROMPT.md in one Agent chat, then submit the first owner request. |
+| Active Parent package | NONE — load the current live status/checkpoint before execution |
+| Last verified Parent main at setup | a84c1a0a6f020a67892bfcd48e29f6a42f391915 — re-fetch before use |
 
-## Per-response update template
+The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
 
-After each owner message, update this file with:
+Parent Agent modes are Parent Diskusi and Parent Eksekusi only. Child repositories have independent Agent prompt/state/counter pairs. The Parent Agent may coordinate Child work only through the exact current READY Parent package.
 
-- Session status and monotonically incremented Agent prompt count.
-- Active virtual role and why the role applies.
-- Objective and named repositories.
-- Active Parent package / Child task IDs and exact current statuses.
-- Current repository heads, trees, changed paths and commit SHAs.
-- Exact test / Documentation Validation / Source Validation / build/QC / artifact evidence, including skipped or failed gates.
-- Current blockers, consumed retries/triggers and exact next action.
-- Cross-surface handoff source/destination when applicable.
+ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats; each registered Child retains Diskusi, Eksekusi Code Full and Eksekusi Build App chats. Each actual ChatGPT chat retains its own maximum-10 owner-message lifecycle. Never borrow or update another surface's counter.
 
-Do not store private reasoning, raw chat transcripts, credentials, secrets, tokens, signing keys or unnecessary personal data. Never update or borrow a ChatGPT counter here.
+After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
-## Current session history
+## Session history
 
-- NOT STARTED. The prompt is installed as canonical guidance; no AI Agent chat or prompt count is claimed to exist yet.
-
+- NOT STARTED. No Parent Agent conversation has been created or claimed by this package.
