@@ -21,6 +21,7 @@
 - Recovery amendment 1 is committed/read-back; adjacent Child test fixes were restricted to the exact listed regression assertions. Parent Diskusi region remains byte-identical to baseline a84c1a0a6f020a67892bfcd48e29f6a42f391915. No Child task/terminal state/retry cap/consumed trigger changed and no App/Release/Firmware/hardware/physical action was performed.
 - Active Parent chat is this new Parent Eksekusi conversation at PROMPT 1/10; the source chat handed over at 4/10. Parent Diskusi counter/checkpoint remains separate and untouched.
 - Next: verify the final Documentation/Layout Validation triggered by this status commit on the exact new Parent HEAD, fetch all five complete final trees and read-back checkpoint/status. No subsequent package has been consumed.
+- Final Parent Documentation/Layout run 50831415485 / job 156879345240 exposed one literal-only contract assertion omission (“AI”); the canonical policy phrase is correct. Fixed only allowlisted `tests/repository/test_master_prompt_contract.py`, commit 4795001e700c423ed6767dc07c915f394746ed0d. This checkpoint/status commit triggers the final exact-HEAD validation; verify terminal SUCCESS and then stop tracked writes.
 
 ## Parent Diskusi — family audit and active executor reconciliation — PROMPT 1/10 — 2026-12-21
 
