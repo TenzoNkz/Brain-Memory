@@ -390,3 +390,28 @@ This decision supersedes the single-executor-in-Parent-Diskusi lane exception re
 **Scope:** Brain-Memory and the currently registered JE X FYZ / JE Cooler X and LOGOS S10 / Logos FrostLink X repository families. The same family-wide interpretation applies to another registered family when the owner explicitly names it.
 
 **Canonical implementation:** brain/operations/MASTER_PROMPT_STANDARD.md; Parent MASTER_POLICY.md, OPERATING_MODEL.md, CHAT_RULES.md, AGENTS.md, load manifest and transfer starters; regression test tests/repository/test_master_prompt_contract.py.
+
+## DEC-BRAIN-030 — One-chat AI Agent with unified virtual roles and ChatGPT interoperability — 2026-12-21
+
+**Status:** OWNER-DECIDED — the owner requests one AI Agent chat for all discussion and execution roles, while preserving ChatGPT's separate conversations to manage its 10-message context convention.
+
+### Decision
+
+1. Provide one canonical unified AI Agent prompt for the Brain-Memory project family. One persistent Agent conversation may internally emulate Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Eksekusi Code Full and Child Eksekusi Build App. Role changes occur as virtual mode transitions within that same Agent chat; the Agent must not create one conversation per role or request duplicate owner prompts solely to change roles.
+2. The one-chat interface does not change the underlying workflow or authority. The Agent must continue to use the same Parent/Child policies, registered repositories, task slots, Parent READY packages, exact path/operation allowlists, Code → Source Validation → Documentation Validation → Build App/QC → artifact acceptance sequence, evidence requirements and DEC-BRAIN-028 recovery contract. It may advance through dependent phases in one chat only when the owner request, active package/task state and all required gates authorize each phase.
+3. Brain-Memory remains the Parent team coordinator across named repositories. JE and Logos remain separate product bodies and Git repositories with independent histories, source authorities, local requirements, policies, task slots, commits, validation evidence and product/security/safety constraints. One Agent chat is not a repository merger, ownership transfer, wildcard write grant, concurrent-writer grant or permission bypass.
+4. The Agent maintains one monotonic prompt counter per Agent conversation across all virtual roles and repositories. Every separately submitted owner message counts exactly once; multiple instructions in one message still count once. Assistant responses, tool/connector activity and internal role changes do not count. The Agent counter has no fixed 10-message cap and is persisted in `brain/operations/AI_AGENT_SESSION_STATE.md`. Actual platform context, usage, tool, runtime and permission limits remain in force.
+5. ChatGPT retains its current split-chat topology: Parent Diskusi and Parent Eksekusi remain separate; each registered JE/LOGOS Child retains Diskusi, Eksekusi Code Full and Eksekusi Build App as separate chats. Each actual ChatGPT conversation keeps its own maximum of 10 owner messages, independent counter and 8/9/10 lifecycle. Agent prompts do not increment ChatGPT counters, and ChatGPT prompts do not increment the Agent counter.
+6. Agent ↔ ChatGPT switching uses the canonical GitHub task/checkpoint state. Handoffs preserve objective, repository/task/package IDs, source heads/trees, exact path allowlists, completed phases, validation/build/artifact run/job evidence, consumed retries/triggers, blockers and one next action. The destination always re-fetches live GitHub state and uses its own conversation counter; no phase is replayed and no task ID is reset.
+7. The canonical Agent prompt and state file are part of the Parent governance spine. Registered Child local policies remain authoritative for product-specific work; this decision does not silently modify Child prompt topology or authorize any Child repository write.
+
+### Canonical implementation
+
+- `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` — one copy-ready Agent instruction covering Parent/Child virtual roles, end-to-end task flow, one-chat counting and cross-surface handoff.
+- `brain/operations/AI_AGENT_SESSION_STATE.md` — monotonic Agent prompt count and durable current virtual-role/task state, independent from ChatGPT checkpoints/counters.
+- Parent policy, operating model, chat rules, AGENTS entrypoint, Master Prompt standard, load manifest, ChatGPT transfer starter index and inventory are aligned.
+- Regression coverage: `tests/repository/test_master_prompt_contract.py`; structural enforcement: `scripts/check_repository_layout.py`.
+
+### Scope and non-goals
+
+Applies to Brain-Memory and the currently registered JE X FYZ / JE Cooler X and LOGOS S10 / Logos FrostLink X family. This establishes an Agent interface adapter, not automated repository access, connector installation, Action/workflow creation, background execution, automatic cross-repository writes, release authorization or hardware/physical operation. The owner or platform must provide the Agent's actual repository/tool permissions.
