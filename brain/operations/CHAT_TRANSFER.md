@@ -162,6 +162,17 @@
 - No new task ID or new repository path is introduced. Task 003 remains immutable FAILED; task 004 remains the sole active new Debug task. Existing Source Validation run 50755551504 is evidence for the prior commit only and cannot be reused as final acceptance after this amendment; fresh Docs and Android Source Validation must both succeed on the new final source SHA/tree before READY binding and Debug acceptance.
 - All other prior recovery allowlist entries and product/safety exclusions are unchanged.
 
+
+
+### Live recovery progress — task 004 validation — PROMPT 4/10 — 2026-12-21
+
+- Parent recovery-scope amendments are committed in the active checkpoint; Parent head before this progress record is 33b5fa45b7e1bb7024ed1cdfb166d41dc687060f.
+- JE Cooler X recovery commits: initial task-004 packet and DOC_JOB jq repair e2ff2529dc195080e6327c482d2afc59e14a692d0a97c50c78dd8a8771ceb4c1; exact follow-on marker/test syntax correction 63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7. Final candidate tree contains 127 entries, truncated=false, with exactly the four package paths changed relative to the initial head.
+- JE Documentation Validation run/job 50755768443 / 156622889923 SUCCESS on 63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7. Android Source Validation run/job 50755768514 / 156622955748 is IN_PROGRESS; lint/unit/Debug compilation is in progress. Task 004 remains BLOCKED pending terminal source validation.
+- Logos FrostLink X task-004 packet/readiness implementation commit 4260603c828063083fb80ae9f0af499321efaa137e38ccadc67355ef0a4681e2; regression count correction commit a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158. Final candidate tree contains 104 entries, truncated=false, with exactly the four package paths changed relative to the initial head.
+- Logos Documentation Validation run/job 50755937332 / 156623469334 SUCCESS on a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158. Android Source Validation run/job 50755937298 / 156623600711 is IN_PROGRESS; checkout is in progress. Task 004 remains BLOCKED pending terminal source validation.
+- No task-004 READY binding, Debug build, APK or artifact has been claimed. Tasks 002/003 remain immutable failures; completed task-001 artifacts are not reused. Product, trust, legacy-history, Release, Firmware and physical-operation exclusions remain unchanged.
+
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 

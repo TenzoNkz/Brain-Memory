@@ -1,3 +1,11 @@
+## Parent Eksekusi — live task-004 validation progress — PROMPT 4/10 — 2026-12-21
+
+- Parent exact recovery scope is committed and read back. Follow-on JE marker/test amendment is also committed before touching the amended paths.
+- JE task-004 final candidate SHA 63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7; tree complete (127 entries). Documentation Validation 50755768443 / 156622889923 SUCCESS; Android Source Validation 50755768514 / 156622955748 IN_PROGRESS.
+- Logos task-004 final candidate SHA a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158; tree complete (104 entries). Documentation Validation 50755937332 / 156623469334 SUCCESS; Android Source Validation 50755937298 / 156623600711 IN_PROGRESS.
+- Both tasks remain BLOCKED pending terminal same-SHA source validation, including successful Compose instrumentation. No Debug task or artifact is yet accepted.
+
+
 ## Parent Eksekusi — JE task-004 regression repair — PROMPT 4/10 — 2026-12-21
 
 - JE task-004 preparation commit e2ff2529dc195080e6327c482d2afc59e14a692d0a97c50c78dd8a8771ceb4c1 was pushed with exact four-path scope. Layout/inventory/Markdown-link checks passed.
