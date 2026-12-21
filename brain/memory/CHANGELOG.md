@@ -1,3 +1,10 @@
+## 2026-12-21 — Unified single-chat AI Agent and split-chat ChatGPT interoperability — DEC-BRAIN-030
+
+- Added one copy-ready AI Agent prompt for all applicable Parent and Child roles in one persistent Agent chat, with internal virtual-role transitions and no separate role chats.
+- Added a separate AI Agent session-state record with one monotonic counter across roles; each owner message counts once, with no fixed 10-prompt cap. Actual platform context/usage/tool/permission limits still apply.
+- Preserved the existing ChatGPT topology and independent maximum-10 counters per actual Parent/Child chat.
+- Defined Agent ↔ ChatGPT handoff through canonical GitHub task/checkpoint state so repository identity, task IDs, exact SHAs, evidence, blockers, retries and next action survive interface changes.
+- Added policy/entrypoint/load-manifest/index/inventory alignment and contract/layout regression coverage. No Child source, workflows, task slots, APKs, Release, Firmware, hardware or physical operation changed.
 ## 2026-12-21 — Family-wide Parent team work order across independent repositories — DEC-BRAIN-029
 
 - Clarified the owner's group-work instruction: one Parent team package covers all actionable authorized work across every linked legacy/successor repository in a named family, without separate Child prompts or per-repo handoffs.
