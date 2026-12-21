@@ -226,6 +226,10 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("dec-brain-031", rules)
         self.assertIn("dec-brain-031", agents)
         self.assertIn("maximum of 10 owner messages per actual conversation", policy)
+        self.assertIn("former family-wide agent topology", policy)
+        self.assertIn("one independent agent conversation per actual git repository", operating_model)
+        self.assertNotIn("default to one persistent chat for the whole connected brain/je/logos family", operating_model)
+        self.assertNotIn("one persistent conversation with the canonical", rules)
 
     def test_ai_agent_prompt_state_matrix_and_inventory_paths_are_required(self):
         layout = read_repo_file("scripts/check_repository_layout.py")
