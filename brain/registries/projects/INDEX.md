@@ -32,7 +32,7 @@ The shared lifecycle is adopted and validated in both registered Child bodies. J
 ## DEC-BRAIN-022 / DEC-BRAIN-029 — Family-wide Parent team takeover
 
 - The original DEC-BRAIN-022 owner-delegated cross-repository objective remains in force, but its one-off designation of Parent Diskusi as the sole implementation/build executor is superseded by the owner's 2026-12-21 clarification in DEC-BRAIN-029.
-- Current routing: Parent Diskusi inventories all linked repositories and prepares one family-wide READY package; the existing Parent Eksekusi conversation is the single coordinated executor for every named Code Full, validation, Build App/QC and artifact phase in that package.
+- Current routing: Parent Diskusi inventories all linked repositories and prepares one coordinated READY Parent package covering the family; the existing Parent Eksekusi conversation is the single coordinated executor for every named Code Full, validation, Build App/QC and artifact phase in that package.
 - One package covers all actionable authorized workstreams across the named family, including relevant legacy and successor repositories. It needs no duplicate owner prompts, Child-local approvals or per-repo handoffs for exact listed work.
 - JE, Logos and their legacy/successor repositories remain independent: separate Git histories, product identities, local policies, task records, commits, validation and safety evidence. Child lanes remain active for all work not named by the Parent package.
 - The current live package and its active executor are always taken from Parent status/checkpoint; never revive historical tasks or open a parallel executor. Parent execution preserves Release/signing, security, Firmware, hardware/device and physical gates.
