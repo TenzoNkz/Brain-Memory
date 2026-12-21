@@ -4,7 +4,7 @@ This file describes the recursive loading scope for Brain-Memory. It is a path m
 
 ## Mandatory load — both Parent conversations
 
-Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`, `brain/operations/AI_AGENT_SESSION_STATE.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
+Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `brain/operations/AI_AGENT_SESSION_STATE.md`, `brain/operations/AI_AGENT_REPOSITORY_MATRIX.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
 
 ## Parent Diskusi! — dedicated planning conversation
 
@@ -20,9 +20,9 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 - Before every response, save a concise durable execution update to those authorized locations, commit and verify exact read-back. Preserve the other Parent conversation counter. Never save private reasoning or verbatim transcripts.
 - Validate exact SHAs, full changed-path allowlist, recursive tree (`truncated=false`), references, inventory, tests and exact-SHA CI. Report skipped/not-run checks distinctly.
 
-## DEC-BRAIN-030 — unified AI Agent single-chat loading
+## DEC-BRAIN-031 — repository-scoped AI Agent loading
 
-When the execution surface is one AI Agent chat, load `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` and `brain/operations/AI_AGENT_SESSION_STATE.md` in addition to the normal Parent/Child files. The Agent is one persistent chat with virtual Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App roles. It loads the current Parent package and the applicable live Child policies/task slots before any Child operation. Its one monotonic counter has no fixed 10-prompt cap and is persisted only in the Agent session-state file. ChatGPT retains its existing separate conversations, starters and independent 10-prompt counters. This section changes the interface adapter, not permissions or task flow.
+The Brain-Memory Agent is one Parent-only conversation bound to this repository. Load its `AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` and `AI_AGENT_REPOSITORY_MATRIX.md`. Every registered Child repository owns a separate local Agent conversation and matching prompt/state; no Agent emulates another repository's local identity. Parent coordination across repositories remains limited to one exact live READY Parent package. Agent counters are independent per repository, monotonic and uncapped at 10, with actual platform limits preserved. ChatGPT's split Parent/Child conversations, local starters and independent maximum-10 counters remain unchanged. DEC-BRAIN-030's one-family-Agent topology is superseded; its counter and ChatGPT interoperability rules remain.
 
 ## DEC-BRAIN-029 — family-wide Parent work order loading
 
