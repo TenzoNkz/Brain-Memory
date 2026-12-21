@@ -216,7 +216,7 @@
 
 
 
-## Parent Eksekusi — BRAIN-AI-AGENT-PER-REPOSITORY-001 — IN_PROGRESS — PROMPT 1/10 — 2026-12-21
+## Parent Eksekusi — BRAIN-AI-AGENT-PER-REPOSITORY-001 — COMPLETED — PROMPT 1/10 — 2026-12-21
 
 - Prerequisite satisfied: BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 is terminal COMPLETED. Parent Documentation/Layout Validation run 50758659875 / job 156632311322 SUCCESS on closeout SHA 13f1f113f54ee4efc3053a972b716f5fda37038f.
 - Sole executor: this new Parent Eksekusi conversation is the continuation writer. The preceding Parent Eksekusi chat handed over at PROMPT 4/10; this genuinely new chat begins at PROMPT 1/10. No parallel writer. Parent Diskusi bounded checkpoint and counter remain byte-for-byte unchanged.
@@ -312,6 +312,14 @@ Artifact registry shows no APK artifact from these latest automatic Debug events
 
 - Run 50831415485 / job 156879345240 on the preceding status SHA failed only `test_dec_brain_031_uses_repository_scoped_agents_without_changing_chatgpt_topology`: the operating-model canonical phrase is “one independent AI Agent conversation is bound to each actual Git repository”; the assertion omitted “AI”. The remaining 21 tests passed. No policy/content failure was found.
 - Corrected only the original allowlisted test assertion in `tests/repository/test_master_prompt_contract.py`, commit 4795001e700c423ed6767dc07c915f394746ed0d. No additional recovery scope was required. Final checkpoint/status update triggers a new Parent Documentation/Layout validation on its resulting exact HEAD; require terminal SUCCESS, full tree and read-back before closeout.
+
+### Terminal closeout — BRAIN-AI-AGENT-PER-REPOSITORY-001
+
+- Package workstreams, allowed governance changes, independent repository commits, recovery amendment 1, tests, exact-SHA read-backs and Child validations are complete. Parent Diskusi block is preserved byte-for-byte.
+- The corrected Parent test suite succeeded on intermediate SHA 4795001e700c423ed6767dc07c915f394746ed0d (run 50831526276). Parent Documentation/Layout validation also succeeded on the immediately preceding state SHA 2b3793335f67689304c34af79b79dd6fdf5ab334 (run 50831598470 / job 156879996325).
+- This terminal checkpoint/status commit triggers one final Parent Documentation/Layout run on its resulting exact SHA. Terminal closeout remains conditional on that new run reaching SUCCESS and its tree remaining complete/truncated=false. If it fails, reopen only the exact authorized regression scope and continue; no additional workstream or build permission is implied.
+- No more Child or App work is outstanding in this package. BuildApp automation failures described above were outside scope and occurred before Build/Artifact steps; their triggers are consumed and are not reopened. A future local workflow repair requires its own exact READY task.
+- Current Parent Eksekusi conversation closes this bounded request at PROMPT 1/10. Parent Diskusi's separate checkpoint/counter remains byte-identical and unchanged. No later package has been consumed.
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
