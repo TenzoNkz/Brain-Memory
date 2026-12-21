@@ -1507,3 +1507,162 @@ For Logos repository TenzoNkz/Logos-FrostLink-X-NewRepo, MODIFY only:
 #### Risk and exclusions
 
 This is a narrow recovery for task sequencing and its regression contract; product source, UX, dependency pins, network/security/trust, app identity, package IDs, Android source-validation workflow, Gradle/toolchain, permissions, secrets and build semantics remain unchanged. No Release/signing/AAB/store, history import, Firmware, BLE/OTA, device, USB/serial/GPIO, hardware, energized load or physical test. JE official-App identity remains fail-closed; Logos remains offline SIM-only. Preserve task 001 and task 002 consumed history permanently.
+
+
+# BRAIN-CHAT-ROLE-PROMPT-BUDGET-001 — differentiated ChatGPT prompt limits by role
+
+**Status:** READY_FOR_PARENT_EKSEKUSI_AFTER_DEPENDENCY — the existing `BRAIN-AI-AGENT-PER-REPOSITORY-001` must first reach terminal COMPLETED with its five repository prompts/states, commits and exact-SHA validation read-back verified. This package is not a second active executor and is not consumable while that package remains IN_PROGRESS. Once the dependency closes, consume this as one coordinated family-wide Parent work order in a fresh Parent Eksekusi conversation at `PROMPT 1/5`; do not reuse a closed conversation or open a parallel executor.
+
+**Owner directive:** Change ChatGPT conversation maxima by role. All Parent and Child `Diskusi!` chats remain capped at 10 owner messages. Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` each become capped at 5 owner messages.
+
+## 1. Objective and decision to adopt
+
+Append global owner decision **DEC-BRAIN-032** and propagate it across Brain-Memory and all four registered JE/LOGOS legacy/successor repositories. It changes only the ChatGPT role-specific prompt budget and lifecycle; it does not change task authorization, repository topology or execution permissions.
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent Diskusi! | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child Diskusi! in each of the four Child repos | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent Eksekusi! | 5 | 1–3 NORMAL; 4 WARNING / prepare complete handoff; 5 LIMIT REACHED / close |
+| Child Eksekusi Code Full! | 5 | 1–3 NORMAL; 4 WARNING / prepare complete handoff; 5 LIMIT REACHED / close |
+| Child Eksekusi Build App! | 5 | 1–3 NORMAL; 4 WARNING / prepare complete handoff; 5 LIMIT REACHED / close |
+
+Rules:
+1. Count each separately submitted owner message once in its actual conversation. Assistant replies, tool calls and connector activity do not count. Each role retains its own counter; Parent activity never increments a Child counter and one Child repo never increments another.
+2. A complete starter message is prompt 1 for a genuinely new chat. A handoff records the source count and full task/evidence state; a new conversation starts at 1 under its role's own maximum.
+3. Do not reset, truncate or transfer an existing conversation's count when this decision is adopted. For an execution chat whose verified current count is below 5, preserve the count and use the new `n/5` denominator. If it is already at or above 5, close at the next safe response with a complete handoff and do not begin new scope. If its count is UNVERIFIED, label it UNVERIFIED and do not assume remaining capacity; use the safe handoff/new-chat route where task ownership permits.
+4. Diskusi lifecycle remains unchanged at 10. This explicitly preserves every Parent and Child `Diskusi!` limit at 10.
+5. The one persistent AI Agent chat per repository introduced by DEC-BRAIN-031 is not a ChatGPT role chat. Its monotonic per-repository counter remains without a fixed 10- or 5-message cap across its internal virtual roles. The differentiated limits apply only when a user starts or resumes an actual ChatGPT conversation / handoff destination.
+6. Preserve DEC-BRAIN-012's owner-message counting, independent counters, fresh-chat restart and non-platform-enforced safeguard rationale. DEC-BRAIN-032 supersedes only its universal 10-message maximum and 8/9/10 thresholds for the three execution roles listed above; it does not supersede the 10-message Diskusi rule.
+7. Existing work/task ownership, READY packages, local task slots, repair envelopes, retry caps, workflows, source/Docs validation, App build gates, Release/signing, Firmware, hardware, device, physical-safety and repository-independence boundaries remain unchanged.
+
+## 2. Live family baseline and workstream matrix
+
+All five `main` branches and complete recursive trees were freshly re-fetched for preparation. Every response returned `truncated=false`.
+
+| Repository | Live main / tree entries | Current task/workstream authority | Budget adoption |
+|---|---|---|---|
+| Brain-Memory Parent | `e8e6820ebb8a6d9c18b5386bf69d2e8c1afccf44` / 163 | Current Parent executor owns `BRAIN-AI-AGENT-PER-REPOSITORY-001` IN_PROGRESS; this new package is dependency-gated behind its terminal closeout. | Parent Diskusi 10; Parent Eksekusi 5. |
+| JE legacy — `TenzoNkz/JEXFYZ-App` | `97d6b58fb9f36aea783f088933c9f5fd2161e463` / 369 | Current legacy Code Work Package COMPLETED; `BUILD_APP_TASK=NONE`. Preserve signed-release/V2 history and legacy source. | Child Diskusi 10; Code Full 5; Build App 5. |
+| JE successor — `TenzoNkz/JE-Cooler-X-NewRepo` | `a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e` / 127 | AndroidX dependency-refresh Code Work Package and Debug task `JE-COOLER-X-ANDROID-DEBUG-004` COMPLETED; Debug tasks 002/003 remain immutable FAILED history. | Child Diskusi 10; Code Full 5; Build App 5. |
+| LOGOS legacy — `TenzoNkz/Logos-S10-App` | `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` / 283 | App Code Work Package NONE; Build App 004 COMPLETED; independent Firmware task `LOGOS-FW-TFT28-TOUCH-001` remains READY in its original Child Code Full lane. | Child Diskusi 10; Code Full 5; Build App 5. |
+| LOGOS successor — `TenzoNkz/Logos-FrostLink-X-NewRepo` | `67c5eb636d1ca86836f79d2442dfe7a57f84fec78911085d7fd87b1d74686890` / 104 | AndroidX dependency-refresh Code Work Package and Debug task `LOGOS-FROSTLINK-ANDROID-DEBUG-004` COMPLETED; tasks 002/003 immutable FAILED; legacy history import WAITING_OWNER_DECISION. | Child Diskusi 10; Code Full 5; Build App 5. |
+
+The recorded heads are preparation evidence only; after the dependency closes the executor MUST re-fetch each live `main`, complete tree, target blob and current task state before writing. Do not assume these SHAs remain current.
+
+## 3. Exact Parent Brain allowlist
+
+**Repository:** `TenzoNkz/Brain-Memory`, branch `main`.
+
+MODIFY only:
+- `AGENTS.md` — current ChatGPT role budgets in the Parent entrypoint.
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md` — load DEC-BRAIN-032 and describe the distinct ChatGPT limits without changing folder scope.
+- `brain/policy/MASTER_POLICY.md` — replace the universal Parent/Child cap with the role matrix above; preserve Diskusi=10.
+- `brain/operations/MASTER_PROMPT_STANDARD.md` — update §5.3 / prompt-count adapter and ChatGPT handoff rules; explicitly keep AI Agent counters uncapped.
+- `brain/policy/OPERATING_MODEL.md` — update the prompt lifecycle section with the role-specific caps and thresholds.
+- `brain/policy/CHAT_RULES.md` — update Parent Diskusi/Eksekusi and Child role lifecycle rules.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — keep Parent Diskusi at `COUNTER: 1/10`; change only the Parent Eksekusi starter to `COUNTER: 1/5`, with prompt-4 warning/handoff prep and prompt-5 close.
+- `brain/registries/decisions/DECISION_LOG.md` — append DEC-BRAIN-032 only; do not rewrite DEC-BRAIN-012/030/031 historical entries.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — append one family adoption record with final exact commit/tree and validation evidence for each repository.
+- `brain/memory/MEMORY_INDEX.md` — add DEC-BRAIN-032 as a navigation pointer.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — after the prerequisite creates it, add only the ChatGPT handoff budget matrix (Agent itself remains uncapped).
+- `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` — deprecated notice only; point to DEC-BRAIN-032 and make clear its historical universal ChatGPT 10-cap text is no longer current authority.
+- `tests/repository/test_master_prompt_contract.py` — assert Diskusi=10, Parent Eksekusi=5, Child Code Full/Build App=5, thresholds, independent counters and the unchanged uncapped AI Agent.
+
+Persistence:
+- `brain/operations/CHAT_TRANSFER.md` — Parent Diskusi bounded region only for this package's decision/handoff note; preserve the active Parent Eksekusi region byte-for-byte.
+- `brain/operations/00_WORK_STATUS.md` — add a current Parent Diskusi status projection and package/adoption evidence; preserve the Parent Eksekusi status/checkpoint and existing task evidence except where the executor itself owns its matching projection.
+
+No other Parent path is authorized.
+
+## 4. Exact Child repository allowlists
+
+### A. JE legacy — `TenzoNkz/JEXFYZ-App`
+
+MODIFY only:
+- `AGENTS.md` — current three-role ChatGPT caps.
+- `README.md` — current Child workspace summary.
+- `brain/policy/MASTER_POLICY.md` — active DEC-BRAIN-026/027 counter section only; preserve historical DEC-JE-026 text.
+- `brain/policy/OPERATING_MODEL.md` — current three-role budget/lifecycle.
+- `brain/policy/CHAT_RULES.md` — Diskusi=10; Code Full/Build App=5.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — Diskusi starter remains `COUNTER: 1/10`; Code Full and Build App become `COUNTER: 1/5`; update each role's terminal markers and handoff instructions.
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint region only; update the current role-budget statement, not historical packets/counters/task records.
+- `brain/operations/00_WORK_STATUS.md` — current owner-prompt-budget projection only; preserve all historical rows.
+- `brain/integration/PARENT_BRAIN.md` — current Parent adoption summary only.
+- `brain/memory/MEMORY_INDEX.md` — current Child workspace model only; retain historical routing section unchanged.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — after the prerequisite creates it, record ChatGPT handoff destinations as Diskusi=10 and execution=5; Agent counter remains uncapped.
+- `tests/repository/test_brain_master_prompt_adoption.py` — enforce the role matrix and starters.
+
+### B. JE successor — `TenzoNkz/JE-Cooler-X-NewRepo`
+
+MODIFY only:
+- `AGENTS.md` — add the global role-specific ChatGPT budget rule to the active entrypoint.
+- `brain/policy/MASTER_POLICY.md` — adopt DEC-BRAIN-032 without weakening JE identity/BLE/P1/security constraints.
+- `brain/policy/OPERATING_MODEL.md` — record the three role counters and lifecycle.
+- `brain/policy/CHAT_RULES.md` — Diskusi=10; Code Full/Build App=5.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — keep the bare role starters and state the role-specific counter; do not change starter tokens.
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint preface only; add a concise budget policy pointer without touching task packets or immutable failed tasks.
+- `brain/operations/00_WORK_STATUS.md` — current projection only; preserve Debug-004 evidence and tasks 002/003.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — after the prerequisite creates it, add the ChatGPT handoff budget matrix only; Agent counter remains uncapped.
+- `tests/repository/test_brain_master_prompt_adoption.py` — add regression checks for role-specific budgets and Agent separation.
+
+### C. LOGOS legacy — `TenzoNkz/Logos-S10-App`
+
+MODIFY only:
+- `AGENTS.md` — active role-budget guidance and current task-slot authority; do not alter Firmware task ownership.
+- `README.md` — current three-role counter summary.
+- `brain/maps/REPOSITORY_LOAD_MANIFEST.md` — identify the role-specific counter policy as mandatory governance input.
+- `brain/policy/MASTER_POLICY.md` — active prompt-budget section only; preserve product, ESP32-S3 and physical-safety requirements.
+- `brain/policy/OPERATING_MODEL.md` — update role-specific lifecycle.
+- `brain/policy/CHAT_RULES.md` — Diskusi=10; Code Full/Build App=5.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — keep Diskusi `COUNTER: 1/10`; Code Full and Build App `COUNTER: 1/5`; update per-role thresholds.
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint/current preface only; preserve `LOGOS-FW-TFT28-TOUCH-001` READY packet and its exact scope byte-for-byte.
+- `brain/operations/00_WORK_STATUS.md` — current projection only; preserve Build App 004 COMPLETED, artifact `15860161922`, task slots and Firmware status.
+- `brain/integration/PARENT_BRAIN.md` — current Parent adoption summary only.
+- `brain/memory/MEMORY_INDEX.md` — current three-role summary only; historical records remain unchanged.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — after the prerequisite creates it, add the ChatGPT handoff budget matrix only; Agent counter remains uncapped.
+- `tests/repository/test_brain_master_prompt_adoption.py` — enforce role-specific counter values and starter payloads.
+
+### D. LOGOS successor — `TenzoNkz/Logos-FrostLink-X-NewRepo`
+
+MODIFY only:
+- `AGENTS.md` — active role-budget rule.
+- `brain/policy/MASTER_POLICY.md` — adopt DEC-BRAIN-032 while preserving offline/SIM-only controls.
+- `brain/policy/OPERATING_MODEL.md` — record the role-specific lifecycle.
+- `brain/policy/CHAT_RULES.md` — Diskusi=10; Code Full/Build App=5.
+- `brain/operations/CHAT_TRANSFER_PROMPTS.md` — Diskusi `COUNTER: 1/10`; Code Full and Build App `COUNTER: 1/5`; update per-role thresholds, preserving bare starter tokens.
+- `brain/operations/CHAT_TRANSFER.md` — active checkpoint preface only; preserve all Debug task history and history-import decision.
+- `brain/operations/00_WORK_STATUS.md` — current projection only; preserve Debug-004 acceptance and tasks 002/003 immutable FAILED evidence.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — after the prerequisite creates it, add the ChatGPT handoff budget matrix only; Agent counter remains uncapped.
+- `tests/repository/test_brain_master_prompt_adoption.py` — enforce role-specific budgets and Agent separation.
+
+No Child task slot, issue, workflow, build, artifact, product source, dependency, security identity, Firmware or physical operation is authorized by this package.
+
+## 5. Phases, dependencies and acceptance
+
+1. **Precondition / single-writer gate:** verify BRAIN-AI-AGENT-PER-REPOSITORY-001 is terminal COMPLETED; read back all five new Agent prompt/state pairs and exact-SHA validation evidence. If it remains IN_PROGRESS or terminal PARTIAL/BLOCKED, do not consume this package. No overlapping writer.
+2. **Live preflight:** re-fetch all five live `main` branches, complete recursive trees (`truncated=false`), all exact target blobs, current task slots/checkpoints and Parent policy. Confirm the four Child package path allowlists match this package. Resolve only compatible metadata drift; stop for a real scope conflict.
+3. **Decision and Parent adoption:** append DEC-BRAIN-032, update Parent policy/standard/starter/tests and the Parent adoption matrix. Parent Diskusi remains 10; Parent Eksekusi becomes 5; AI Agent remains uncapped.
+4. **Child adoption:** perform one separate serialized commit in each Child repository using only its exact allowlist above. Do not combine repository histories or write to a second repository in one commit. Preserve all Child-local task IDs and product/safety rules.
+5. **Validation:** run each repository's existing Documentation Validation / repository governance checks on the exact final SHA. Parent layout, inventory, link and contract tests must pass. Child layout, inventory, Markdown references and all repository contract tests must pass. Require terminal SUCCESS (not skipped/cancelled) on each exact SHA. Do not run App Source Validation, Build App, APK/QC, Release or Firmware build because no such phase is in scope.
+6. **Read-back and adoption closeout:** re-fetch every changed blob, inspect each full per-repo diff and complete recursive final tree (`truncated=false`), record exact commit/tree, test results and Documentation Validation run/job IDs; update and read back the Parent ADOPTION_MATRIX adoption entry and current status.
+
+## 6. Transition handling and preserved boundaries
+
+- The existing Parent Eksekusi conversation at preparation is recorded as `PROMPT 4/10` for the active Agent-topology work. Do not borrow this count for the new package. When this package is eventually consumed, use a genuinely new Parent Eksekusi chat at `PROMPT 1/5`; the current package executor must first close/handoff its own work. This enforces no parallel executor and avoids starting this second objective at an exhausted counter.
+- Preserve the current Parent Diskusi conversation's independent 10-message counter. This package does not cap Diskusi at 5.
+- For any Child execution chat already open at adoption, recover that actual conversation's current count from its own visible conversation/last verified marker. Preserve its count and apply the 5-message maximum; at/above 5 close at the next safe response with a complete handoff. Never invent or borrow a Child counter. A new Code Full or Build App chat begins at 1/5. All Child Diskusi chats remain 10.
+- Every new execution starter response uses `PROMPT n/5 — STATUS`; Diskusi starters and responses continue `PROMPT n/10 — STATUS`.
+- AI Agent chats retain their independent per-repository monotonic counter with no fixed message cap. A virtual role switch inside an Agent chat does not create or consume a ChatGPT counter.
+- Preserve legacy/successor separation, JE official-App identity NOT IMPLEMENTED / fail-closed, LOGOS App local-only simulator, LOGOS legacy Firmware task `LOGOS-FW-TFT28-TOUCH-001` READY in its original Child lane, FrostLink history import WAITING_OWNER_DECISION, and all completed/failed artifacts and task history.
+- No production Release/signing/AAB/store publishing, Firebase, BLE/network/device, OTA, Firmware compile/flash, ArduinoDroid, USB/serial/GPIO, hardware, energized load, device install or physical/safety acceptance.
+
+## 7. Stop / recovery rules
+
+- Do not begin until the Agent-topology dependency is terminal and its executor has relinquished the affected paths.
+- Re-fetch current target blobs immediately before writing. Rebase only through compatible metadata drift; do not force-push or rewrite history.
+- A missing path or a material deviation from the exact allowlist is not an implied permission. Apply DEC-BRAIN-028: diagnose and document the exact evidence; any indispensable adjacent path requires a separately committed exact recovery-scope amendment before writing.
+- If Documentation Validation or a contract test fails, inspect exact run/job/step and repair only the failed governance defect within this package's exact paths; re-run on a new exact SHA. No skipped gate is a pass.
+- Preserve consumed triggers, terminal tasks and existing retry caps. No issues, actions dispatches, App builds, artifacts, Releases or physical operations are part of this package.
+- Terminal result: SUCCESS / VERIFIED only after all five exact-SHA governance adoptions pass; otherwise PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with exact evidence and one resolver, after all safe independent work is complete.
+
