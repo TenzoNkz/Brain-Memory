@@ -1,3 +1,10 @@
+## 2026-12-21 — Repository-scoped AI Agents — DEC-BRAIN-031
+
+- Replaced the former global family-wide Agent topology with five independent repository-bound Agent conversations: Brain-Memory Parent, JEXFYZ-App, JE-Cooler-X-NewRepo, Logos-S10-App and Logos-FrostLink-X-NewRepo.
+- Added a Parent-only prompt/state and a five-repository matrix in Brain-Memory; each Child repository receives its own local prompt/state and internal role modes.
+- Preserved repository independence, exact Parent READY-package coordination, local task/safety authority, DEC-BRAIN-030 counter semantics and unchanged ChatGPT two-Parent/three-Child topology.
+- All Agent states initialize CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0, ACTIVE_MODE=NONE. No Agent chat was created by this governance change.
+
 ## 2026-12-21 — Unified single-chat AI Agent and split-chat ChatGPT interoperability — DEC-BRAIN-030
 
 - Added one copy-ready AI Agent prompt for all applicable Parent and Child roles in one persistent Agent chat, with internal virtual-role transitions and no separate role chats.
