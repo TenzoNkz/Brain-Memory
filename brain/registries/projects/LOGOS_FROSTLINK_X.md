@@ -6,7 +6,7 @@
 - Successor repository: [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo), branch main.
 - Status: OFFLINE LOCAL SIMULATOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; no production cutover or physical-device acceptance.
 - Legacy source authority: [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App), branch main, current inspected main `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`, 283 recursive entries, truncated=false; the live legacy repository and its Firmware/Build App tasks remain untouched.
-- Current successor main `9b9ef9e180337812e037f2e90204a557f4af6f2b4a735628cf4eab1a6df8532c` (104 entries; complete) contains the offline SIM-only Kotlin/Compose successor. The current checkpoint/status alignment passed final Documentation Validation run `50717171795 / 156500877305 / SUCCESS`; exact source/Docs/Debug/artifact evidence is recorded in the 2026-12-21 closeout below. History import remains WAITING_OWNER_DECISION; no production cutover or physical-device acceptance is claimed.
+- Current successor main `67c5eb636d1ca86836f79d2442dfe7a57f84fec78911085d7fd87b1d74686890` (104 recursive entries; complete) contains the offline SIM-only Kotlin/Compose successor. AndroidX refresh and Debug task 004 are COMPLETED on validated source SHA/tree `e33d43e200dd82b7ac97cc52fa6819c50403ff2384c6b5ca581caf32cb85ebb1` / `e9af4d8d591431089be88d7b9704164ccdfc5c39acba445aa929d831921a66a4`; catalog pins are Core KTX 1.20.0 and Activity Compose 1.13.1, with AGP 9.4.1, KGP 2.5.0 and Compose BOM 2026.12.00 unchanged. Docs 50756864325 / 156626466514 SUCCESS; Source 50756864362 / 156626466304 SUCCESS; Debug 50757412350 / 156628263136 SUCCESS. History import remains WAITING_OWNER_DECISION; no production cutover or physical-device acceptance is claimed.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
 
 ## Owner-selected platform
@@ -94,3 +94,15 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 - Validated native source SHA/tree: `ac9c4bfefc3cc6ec15fd5d37bcb864fc2db9ccb043f338588a1e0bbd8f4309e8` / `22765fc55a683aad73b399394e95a66461799a418288006343286fb0f6e9a083`. Docs `50710279218 / 156479002731 / SUCCESS`; Source `50710279309 / 156479033956 / SUCCESS`; Debug `50710690920 / 156480245934 / SUCCESS`; final checkpoint Docs `50711615483 / 156483161830 / SUCCESS`.
 - Debug APK: `com.horizon.logoss10ultra.debug`, 19,980,178 bytes, SHA-256 `7c88a035e7e27ad61948d188b1fd5a3c47a97922cff2fb4fd8d7a62f6f0e695d`. Artifact `17399608497`; archive 19,420,941 bytes, SHA-256 `8af5e821667cb63da852c60c1a0ff1fb35bbc7a7e556749c89b4547bd7ea11d6`; exact one-APK upload/download and byte cmp PASS.
 - Result: `LOGOS-FROSTLINK-ANDROID-DEBUG-001` COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED. App remains offline/local SIM-only; no BLE/Wi-Fi/Firmware/device/physical claim. Legacy history import remains WAITING_OWNER_DECISION; legacy Logos-S10-App and Firmware task remain unchanged.
+
+
+## AndroidX dependency refresh and Debug-004 terminal closeout — 2026-12-21
+
+- Current child main: `67c5eb636d1ca86836f79d2442dfe7a57f84fec78911085d7fd87b1d74686890`; recursive tree 104 entries; truncated=false.
+- Completed Code Work Package: `LOGOS-FROSTLINK-DEPENDENCY-REFRESH-001`. Exact validated source SHA/tree: `e33d43e200dd82b7ac97cc52fa6819c50403ff2384c6b5ca581caf32cb85ebb1` / `e9af4d8d591431089be88d7b9704164ccdfc5c39acba445aa929d831921a66a4`.
+- Dependency catalog: Core KTX 1.20.0 and Activity Compose 1.13.1. Retained AGP 9.4.1, Kotlin Gradle Plugin 2.5.0, Compose BOM 2026.12.00, Gradle 9.8.1 and JDK17. No Lifecycle or Coroutines dependency was added.
+- Documentation Validation run/job: 50756864325 / 156626466514 / SUCCESS. Android Source Validation: 50756864362 / 156626466304 / SUCCESS, including API36 Compose instrumentation (not skipped), instrumentation report upload and emulator cleanup.
+- Guarded non-publishing Debug task `LOGOS-FROSTLINK-ANDROID-DEBUG-004`: run/job 50757412350 / 156628263136 / SUCCESS. Application ID `com.horizon.logoss10ultra.debug`; exactly one APK, 20,013,134 bytes; SHA-256 `7f19891c397a2c69ba7d85ba1642a3ce58ef40a7fc0e97d1fc00e4a380397a86`.
+- Artifact 17419176206 (`logos-frostlink-x-debug-apk-e33d43e200dd82b7ac97cc52fa6819c50403ff2384c6b5ca581caf32cb85ebb1`); archive 19,448,711 bytes; SHA-256 `f3464e98aed135e8d0c7354799e0503ab13c5549927171f5a37dae9e467ae16b`. Exact bounded visibility gate verified artifact ID/name/run/non-expired state; download by artifact ID yielded one APK; size/hash matched; byte-for-byte cmp SUCCESS.
+- Tasks 002/003 and first task004 preflight remain immutable failed history; task 001 remains prior completed artifact history. Legacy history import remains WAITING_OWNER_DECISION; no import/rewrite. Product remains offline SIM-only, exactly Control and Lighting, no BLE/network/device/hardware. No Release, Firmware or physical operation.
+

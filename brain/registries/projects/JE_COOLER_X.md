@@ -6,7 +6,7 @@
 - Successor repository: [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo), branch main.
 - Status: NATIVE KOTLIN/COMPOSE SUCCESSOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; production cutover and official-App authorization NOT COMPLETE.
 - Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, current inspected main `97d6b58fb9f36aea783f088933c9f5fd2161e463`, 369 recursive entries, truncated=false; Validation Only run `50717480116 / 156501843737` passed on this exact SHA. The repository remains read-only apart from the package-authorized governance pointer.
-- Current successor main `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64` (127 recursive entries; complete) contains the native Kotlin/Compose successor. Exact source SHA `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9` passed same-SHA Documentation and Android Source Validation; the non-publishing Debug task and artifact round-trip are COMPLETED. Exact run/job and APK evidence is recorded in the 2026-12-21 closeout below. Production cutover and official-App authorization remain NOT COMPLETE.
+- Current successor main `a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e` (127 recursive entries; complete) contains the native Kotlin/Compose successor. AndroidX refresh is COMPLETED on validated source SHA/tree `63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7` / `0884055d2a2e4c4fc80e2c52311cd127734bd5958ddb25eebfe2692b8923e311`; catalog pins are Core KTX 1.20.0, Activity Compose 1.13.1, Lifecycle 2.11.1, Coroutines 1.11.0, with AGP 9.4.1, KGP 2.5.0 and Compose BOM 2026.12.00 unchanged. Docs 50755768443 / 156622889923 SUCCESS; Source 50755768514 / 156622955748 SUCCESS; Debug 50756255947 / 156624480567 SUCCESS. Task JE-COOLER-X-ANDROID-DEBUG-004 is COMPLETED; the 2026-12-21 terminal closeout below records the exact APK and artifact digests. Production cutover and official-App authorization remain NOT COMPLETE.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
 
 ## Owner-selected platform
@@ -97,3 +97,15 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 - Validated native source SHA/tree: `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9` / `b0016db335ac2a9576fb0cac534904dba593a0da8f6c935535cfe43cf5ec23c1`. Docs `50713100050 / 156487875355 / SUCCESS`; Source `50713099980 / 156487875110 / SUCCESS`; Debug `50713476208 / 156489080743 / SUCCESS`; final checkpoint Docs `50714253073 / 156491593516 / SUCCESS`.
 - Debug APK: `com.horizontalzzz.jexfyz.debug`, 20,128,548 bytes, SHA-256 `6e1541060ee3d91f68a787660a953a88e9a11aeab8989f88b3a0685404764a2b`. Artifact `17401681727`; archive 19,569,370 bytes, SHA-256 `631a07016a12b125b8f65356e9d38b1ac59b9280bb7c63f11988cda536a2235f`; exact one-APK upload/download, hash and byte cmp PASS.
 - Result: `JE-COOLER-X-ANDROID-DEBUG-001` COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED. No Release/signing/publication, device install or official-App identity claim. Official-App identity remains NOT IMPLEMENTED / fail-closed. Legacy JEXFYZ-App remains read-only.
+
+
+## AndroidX dependency refresh and Debug-004 terminal closeout — 2026-12-21
+
+- Current child main: `a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e`; recursive tree 127 entries; truncated=false.
+- Completed Code Work Package: `JE-COOLER-X-DEPENDENCY-REFRESH-001`. Exact validated source SHA/tree: `63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7` / `0884055d2a2e4c4fc80e2c52311cd127734bd5958ddb25eebfe2692b8923e311`.
+- Dependency catalog: Core KTX 1.20.0, Activity Compose 1.13.1, Lifecycle 2.11.1, Coroutines 1.11.0. Retained AGP 9.4.1, Kotlin Gradle Plugin 2.5.0, Compose BOM 2026.12.00, Gradle 9.8.1, JDK17 and SDK contract.
+- Documentation Validation run/job: 50755768443 / 156622889923 / SUCCESS. Android Source Validation: 50755768514 / 156622955748 / SUCCESS, including API35 Compose/local-storage instrumentation (not skipped), emulator boot and cleanup.
+- Guarded non-publishing Debug task `JE-COOLER-X-ANDROID-DEBUG-004`: run/job 50756255947 / 156624480567 / SUCCESS. Application ID `com.horizontalzzz.jexfyz.debug`; exactly one APK, 20,210,660 bytes; SHA-256 `8d8c11a7f9ff1411122d5061f67d79dc0b283659280624b451e2bae73fec5e94`.
+- Artifact 17419226715 (`je-cooler-x-debug-63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7`); archive 19,649,968 bytes; SHA-256 `e61edb8f0382b0a6cb36fa87204bcd3624813d550a49c747ec24b641565bc0c2`. Exactly one APK downloaded, size/hash matched and byte-for-byte cmp SUCCESS.
+- Tasks 002/003 remain immutable failures; task 001 remains prior completed artifact history. JE official-App identity remains NOT IMPLEMENTED / fail-closed. Legacy JEXFYZ-App remains read-only. No Release/signing/Firmware/device/physical action.
+
