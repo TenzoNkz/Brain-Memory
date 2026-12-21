@@ -1666,3 +1666,195 @@ No Child task slot, issue, workflow, build, artifact, product source, dependency
 - Preserve consumed triggers, terminal tasks and existing retry caps. No issues, actions dispatches, App builds, artifacts, Releases or physical operations are part of this package.
 - Terminal result: SUCCESS / VERIFIED only after all five exact-SHA governance adoptions pass; otherwise PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with exact evidence and one resolver, after all safe independent work is complete.
 
+
+## BRAIN-JE-LOGOS-FLUTTER-REVERSION-001 — owner-directed Flutter successor rebuild
+
+**Status:** READY_AFTER_SERIAL_DEPENDENCIES — prepared by Parent Diskusi on 2026-12-21. This is a new family-wide Parent work order. It is not consumed and no product/source/build operation has started.
+
+### 1. Owner objective and decision to be adopted
+
+Owner instruction: return the JE Cooler X and Logos FrostLink X successor applications to Flutter because the current Kotlin UI is considered rigid and visually unsatisfactory. Prepare both applications and their validation/build delivery for one coordinated Parent Eksekusi work order.
+
+Reserve **DEC-BRAIN-033** for this decision. Append it only after the active DEC-BRAIN-031 Agent-topology adoption and DEC-BRAIN-032 ChatGPT prompt-budget adoption have both completed. DEC-BRAIN-033 supersedes the Kotlin/Jetpack Compose platform selection in DEC-BRAIN-025 for the two named successor Apps only. It does not revoke or weaken other provisions of DEC-BRAIN-025.
+
+Decision substance to append as DEC-BRAIN-033:
+
+- **Owner decision:** Flutter/Dart is the required first-party application framework for both `TenzoNkz/JE-Cooler-X-NewRepo` and `TenzoNkz/Logos-FrostLink-X-NewRepo`. All first-party screens, navigation, presentation, application state, reducers, business/domain logic, protocol logic, persistence coordination and App-owned tests must be Dart/Flutter. Do not retain Jetpack Compose screens, Kotlin ViewModels, Kotlin reducers, Kotlin UI state or first-party Kotlin application/domain logic.
+- **Android host boundary:** the Flutter Android embedding and generated Gradle configuration are permitted. Keep the first-party Android entry point as the minimum Flutter host (prefer a Java `FlutterActivity` bootstrap); Kotlin DSL used only as Gradle build configuration is not a Kotlin application UI. Third-party Flutter plugins may contain their own native Kotlin/Java implementation. A custom first-party Android adapter is permitted only where a documented Flutter plugin cannot safely or correctly satisfy a required JE platform capability; keep it minimal, isolated behind a typed MethodChannel/EventChannel contract, and do not place product UI or domain decisions in it.
+- **Visual quality intent:** do not perform a mechanical language-only port. Rebuild the Flutter presentation with intentional visual hierarchy, coherent design tokens, spacing, typography, responsive composition, accessible semantics and restrained motion. Preserve the separate visual identity and product contract of each App. The current FrostLink dark Liquid Glass direction is retained and refined; JE must be grounded in its legacy visual identity and current successor requirements, not an invented brand or arbitrary redesign.
+- **Legacy separation:** `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App` remain read-only source/reference repositories. Do not move files, change branches, rewrite history, merge repositories or change their task state. Read legacy source and assets only as behavior/design references; record file provenance and licensing before copying any asset.
+- **JE product invariants:** preserve the existing Android application ID `com.horizontalzzz.jexfyz` and non-publishing Debug suffix `.debug`; official-App identity remains NOT IMPLEMENTED and fail-closed. Preserve BLE/GATT/P1 framing, synchronization, command/ACK mapping, telemetry semantics, reconnect ordering, Adaptive/voltage/Peltier/Fan interlocks, persisted settings, known-device state, 30-day local usage history, notifications, foreground connected-device work and opt-in floating monitor. Firmware-origin telemetry alone is authoritative; absent values stay unavailable. No simulated reading may be presented as real device telemetry.
+- **FrostLink product invariants:** preserve application identity `com.horizon.logoss10ultra` and non-publishing Debug suffix `.debug`; remain an offline/local-only simulator with exactly Control and Lighting destinations. No Bluetooth/BLE, Wi-Fi, network, USB, serial, GPIO, sensor, actuator, physical output, backend, accounts, analytics, permissions, Firmware or device integration. Generated values remain visibly labelled `SIM`, `SIM °C` and `SIM W`; no measurement, cooling, battery, thermal or physical-safety claim.
+- **Embedded boundary:** ESP32-C3 / ESP32-S3 firmware remains a separately governed embedded C/C++ deliverable. This decision does not authorize firmware edits, compile, flash, OTA, device sessions, electrical/load operation, hardware access, physical testing or safety acceptance.
+- **Delivery boundary:** each successor receives Flutter Source Validation and Documentation Validation on the same exact source SHA/tree, followed by a fresh, task-gated, non-publishing `.debug` APK build and artifact round-trip verification. No production signing, Release, AAB, store publishing, device install or cutover is authorized.
+
+### 2. Live baseline recorded for preflight (must be refreshed at consumption)
+
+| Repository | Live `main` at preparation | Complete recursive tree | Role in this package |
+|---|---|---:|---|
+| `TenzoNkz/Brain-Memory` | `fe3914e5e766717e4bf185e2ba7cbd79d73a087c` | 163 entries; `truncated=false` | Parent decision, coordination, per-repo adoption and execution memory |
+| `TenzoNkz/JEXFYZ-App` | `97d6b58fb9f36aea783f088933c9f5fd2161e463` | 369 entries; `truncated=false` | Read-only JE Flutter behavior/design authority |
+| `TenzoNkz/JE-Cooler-X-NewRepo` | `a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e` | 127 entries; `truncated=false` | JE successor to rebuild as Flutter |
+| `TenzoNkz/Logos-S10-App` | `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` | 283 entries; `truncated=false` | Read-only LOGOS Flutter simulator/design authority |
+| `TenzoNkz/Logos-FrostLink-X-NewRepo` | `67c5eb636d1ca86836f79d2442dfe7a57f84fec78911085d7fd87b1d74686890` | 104 entries; `truncated=false` | FrostLink successor to rebuild as Flutter |
+
+These are preparation references, not permission to write against stale SHAs. At package consumption, fetch the current five `main` heads, complete recursive trees (`truncated=false`), all target blobs, project profiles, task packets, workflow runs and current execution checkpoint again. Resolve compatible metadata drift only; any material source/path/task conflict must be documented before the affected write.
+
+### 3. Dependency and single-writer gate
+
+1. The current sole Parent executor must first finish `BRAIN-AI-AGENT-PER-REPOSITORY-001` as terminal COMPLETED, including all five repository Agent prompt/state pairs, commits, exact-SHA validations and read-back. Do not overlap its allowlist or take over its active Parent `CHAT_TRANSFER.md` execution region.
+2. Then consume and close the already-prepared `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001`. This package owns DEC-BRAIN-032 and the role-specific ChatGPT maxima. Do not duplicate it or combine its governance changes with App implementation.
+3. Only after both predecessors are terminal and their executors have relinquished the affected files, start a genuinely new Parent Eksekusi conversation at `PROMPT 1/5` for this package. This is the sole Parent executor for both named successor repositories.
+4. Keep Child repositories separate. Use one commit sequence per repository; never combine two repositories into one commit. Parent Eksekusi may stand in for Child Code Full and Child Build App only because this package explicitly names both implementation and non-publishing Debug phases for the two successors.
+5. Legacy JEXFYZ-App and Logos-S10-App are read-only. The independent LOGOS legacy Firmware task `LOGOS-FW-TFT28-TOUCH-001` remains READY in its original Child Code Full lane and is not part of this package.
+
+### 4. Flutter architecture and migration rules
+
+- Each successor becomes a conventional Flutter application rooted at `app/`, with a committed `app/pubspec.yaml`, reproducible `app/pubspec.lock`, Dart source under `app/lib/`, Dart unit/widget tests under `app/test/`, and emulator-backed integration tests under `app/integration_test/` where useful. Keep the shared repository root layout unchanged.
+- Generate the Android Flutter host inside `app/android/`. Preserve each package/application ID and `.debug` suffix. The host contains only Flutter embedding, manifest declarations and unavoidable platform adapters. Do not retain a parallel Compose UI or Kotlin domain layer.
+- Keep app state deterministic and typed. Extract pure Dart reducers and protocol/domain contracts so they can be exhaustively tested without a device. Keep hardware I/O behind repositories/interfaces and deterministic fakes.
+- Review Flutter plugin candidates against current stable releases, minimum Flutter/Dart/Android requirements, maintenance activity, platform APIs, license/usage terms, transitive dependencies and security history before selecting versions. Do not assume a legacy dependency remains suitable. In particular, the legacy JE `flutter_blue_plus` declaration must receive an explicit license review before reuse; do not silently inherit commercial-use terms or add Firebase/auth dependencies as a shortcut.
+- For JE, evaluate maintained BLE Central/GATT, permission, foreground-service, local-notification, overlay and local-storage options. Prefer supported Flutter packages. If no package satisfies a required foreground/overlay capability, write a short evidence-backed platform-adapter design and keep the adapter free of UI/domain state. Verify Android background-execution/permission restrictions against current official platform documentation.
+- For FrostLink, use a minimal dependency graph. There is no need for BLE, network, database, notification, overlay, permission or foreground-service plugins. Do not add them.
+- Never bulk-copy the legacy Flutter tree as a replacement without an inventory. Compare successor requirements, current Kotlin implementation/tests and legacy Dart source; migrate only required code/assets, preserve provenance/license and resolve behavioral differences in the successor specification. No secret, signing key, local config, machine state or credential may be copied.
+- Pin Flutter/Dart and all package versions at the versions selected after compatibility validation. Commit `pubspec.lock`; use locked dependency resolution in CI. Pin GitHub Actions by full commit SHA and retain SHA-256 Git checkout/object-format protections and least-privilege permissions.
+- Visual acceptance is part of Source Validation. Include Flutter golden/widget tests for critical screens and states, semantic/accessibility tests, responsive viewport coverage, font scaling, overflow checks, minimum 48 logical-pixel touch targets, readable contrast and reduced-motion behavior. A test may not be weakened or removed merely to make a visual change pass.
+
+### 5. JE Cooler X — exact repository scope
+
+Repository: `TenzoNkz/JE-Cooler-X-NewRepo`.
+
+**MODIFY only:**
+- `AGENTS.md` — make Flutter/Dart the only first-party App implementation stack; record native-host-only rule and all preserved JE invariants.
+- `README.md` — describe the Flutter successor, run/test/build commands, product identity, permissions/platform adapters and explicit security/firmware exclusions.
+- `.gitignore` — cover Flutter/Dart generated outputs and Android host local/build outputs while retaining existing secret/key exclusions.
+- `brain/policy/MASTER_POLICY.md` — replace the current Kotlin/Compose implementation statement with DEC-BRAIN-033 Flutter-only first-party App policy; preserve all P1, BLE, identity, persistence, Firmware and safety gates.
+- `brain/operations/CHAT_TRANSFER.md` — add the new Flutter Code Work Package and linked Build App task in the current active checkpoint region only; preserve prior task packets, task 001–004 outcomes, immutable FAILED history and other historical records.
+- `brain/operations/00_WORK_STATUS.md` — update the current JE successor status projection only; preserve all historical source/run/artifact/task rows.
+- `docs/product/APP_SPECIFICATION.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/validation/APP_VALIDATION_PLAN.md` — update product, Dart architecture, plugin/adapter decisions, UI acceptance and Flutter validation.
+- `.github/workflows/android-validation.yml` and `.github/workflows/android-debug-apk.yml` — replace the Gradle/Compose pipeline with Flutter/Dart Source Validation and task-gated non-publishing Flutter Debug APK delivery.
+- `tests/repository/test_android_workflows.py` — replace Kotlin/Gradle/Compose-specific contract assertions with Flutter pipeline, exact-SHA, gate, artifact and preserved-security-contract assertions.
+
+**DELETE only the obsolete native successor implementation/build paths:**
+- `app/build.gradle.kts` and all tracked files beneath `app/src/**` (the current Compose app, Kotlin domain/protocol/platform/UI source, Kotlin unit tests and Compose instrumentation tests).
+- Root `build.gradle.kts`, `settings.gradle.kts`, `gradle.properties`, `gradlew`, `gradlew.bat` and all tracked files beneath root `gradle/**`; these belong to the old standalone native Android project and must not remain as a second build root.
+
+**ADD only within the new Flutter application prefixes:**
+- `app/.metadata`, `app/pubspec.yaml`, `app/pubspec.lock`, `app/analysis_options.yaml` and any required Flutter project metadata/configuration.
+- `app/lib/**` for the complete first-party Dart App, design system, navigation, state/reducer, repositories, P1 framing/telemetry/command/ACK logic, BLE coordination and service adapters.
+- `app/test/**` for pure Dart protocol/domain tests, persistence tests, fake BLE/session tests, reducer tests, widget/golden tests and visual/accessibility regressions.
+- `app/integration_test/**` for deterministic emulator flows covering startup, permission-denied paths, mocked connection/session transitions, command gating, settings and floating-monitor/notification lifecycle where the platform harness can verify it without real hardware.
+- `app/android/**` for the Flutter Android host and required manifest/Gradle configuration. Prefer a minimal Java `MainActivity` extending Flutter's Android activity; no first-party Kotlin screens, ViewModels or product/domain source. Any custom native adapter must be individually justified in the architecture and tested through its channel contract.
+- `app/assets/**` only for required, license-verified JE brand/product assets with source SHA and provenance recorded.
+- Add `tests/repository/test_flutter_app_contract.py` for Flutter project, no-Compose-source, host-minimality, package-lock, permissions, app-ID, policy and product invariants.
+
+**Preserve unchanged:**
+- `.github/workflows/documentation-validation.yml`, `archive/import-request.md`, all archive/history records, repository checkers unless a proven failure requires a separately bounded amendment, all legacy repositories and all firmware/hardware evidence.
+- JE package identity `com.horizontalzzz.jexfyz`, Debug suffix `.debug`; official-App trust stays NOT IMPLEMENTED/fail-closed. BLE bonding, pairing, P1 SYNC or encryption must never be promoted to official-App identity proof.
+- P1 framing and command contracts, ACK queue/timeout/cancellation/disconnect behavior, GATT UUID/characteristic/CCCD checks, scan/connection arbitration, reconnect handling, voltage/Adaptive/Peltier/Fan interlocks and telemetry-only measurement semantics.
+- Settings, known-device metadata, language/theme/notification/Auto Connect preferences and 30-day local usage history. Auto Connect remains passive; no permission prompt or Bluetooth activation without explicit user action.
+- Foreground service and floating overlay behavior only where still required by the approved spec and supported by Android policy; overlay remains opt-in, permission-gated and attached to the current BLE session rather than opening a second connection.
+
+### 6. Logos FrostLink X — exact repository scope
+
+Repository: `TenzoNkz/Logos-FrostLink-X-NewRepo`.
+
+**MODIFY only:**
+- `AGENTS.md` — make Flutter/Dart the only first-party App framework; preserve exactly two destinations and offline/SIM-only product boundaries.
+- `README.md` — describe the Flutter app and local-only run/test/build steps; remove claims that Kotlin/Compose is the product UI.
+- `.gitignore` — include Dart/Flutter generated and nested Android build outputs; retain secret/key exclusions.
+- `brain/policy/MASTER_POLICY.md` — replace Kotlin/Compose framework wording with DEC-BRAIN-033 Flutter policy; retain role, product and history-import restrictions.
+- `brain/operations/CHAT_TRANSFER.md` — create the new Flutter Code Work Package and linked Build App task in the current active checkpoint only; preserve all prior task/failed-run evidence and the history-import decision.
+- `brain/operations/00_WORK_STATUS.md` — update the current FrostLink summary only; preserve prior completed Debug artifacts and immutable failed task evidence.
+- `docs/product/APP_SPECIFICATION.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/validation/APP_VALIDATION_PLAN.md` — define Flutter/Dart architecture, visual contract and Flutter validation/build gates.
+- `.github/workflows/android-validation.yml` and `.github/workflows/android-debug-apk.yml` — replace Gradle/Compose steps with Flutter/Dart Source Validation and task-gated, non-publishing Flutter Debug APK delivery.
+- `tests/repository/test_android_workflows.py` — replace native Kotlin/Compose assertions with Flutter source/build gate, artifact and SIM-only policy assertions.
+
+**DELETE only the obsolete native successor implementation/build paths:**
+- `app/build.gradle.kts` and all tracked files beneath `app/src/**` (Compose screens/components/theme, Kotlin simulator state/reducer, Kotlin unit and instrumentation tests).
+- Root `build.gradle.kts`, `settings.gradle.kts`, `gradle.properties`, `gradlew`, `gradlew.bat` and all tracked files beneath root `gradle/**`.
+
+**ADD only within the new Flutter application prefixes:**
+- `app/.metadata`, `app/pubspec.yaml`, `app/pubspec.lock`, `app/analysis_options.yaml` and required Flutter metadata/configuration.
+- `app/lib/**` for the complete first-party Dart simulator, typed state/events, pure deterministic reducer, Control/Lighting navigation, design system and responsive widgets.
+- `app/test/**` for reducer, state invariants, widget behavior, accessibility, responsive/golden and visual regression tests.
+- `app/integration_test/**` for startup/navigation and end-to-end local simulator interactions on emulator; no real BLE/network/device path.
+- `app/android/**` for a minimal Flutter host and app identity/manifest/build configuration only. No first-party Kotlin UI/domain/state; do not add unused platform adapters.
+- Add `tests/repository/test_flutter_app_contract.py` for Flutter-only first-party source, two-screen navigation, SIM labelling, offline manifest and no hardware/permission contract.
+
+**Preserve unchanged:**
+- `.github/workflows/documentation-validation.yml`, `.github/workflows/import-legacy-history.yml`, `archive/import-request.md`, archive/history records, all legacy LOGOS source, Firmware and hardware evidence.
+- FrostLink application identity `com.horizon.logoss10ultra`, Debug suffix `.debug`; history import remains `WAITING_OWNER_DECISION`. Do not import/snapshot/squash/rewrite history or dispatch the history-import workflow.
+- Exactly two destinations: Control and Lighting. Do not add Connection, Settings, Firmware, Device, Telemetry or other navigation destinations.
+- Existing deterministic invariants: Peltier OFF forces output exactly 0%; Peltier ON forces Pump/Fan ON and locks their OFF controls; turning Peltier OFF restores independent control without discarding Pump/Fan state or speeds; all percentage sliders quantize to 10-point increments; Adaptive is demo behavior, not a safety target.
+- Lighting RGB ON/OFF, preset, brightness and Steady/Pulse/Spectrum are local-only. Preview mirrors state but is read-only.
+- Every generated value must be explicitly `SIM`, `SIM °C` or `SIM W`. No real measurement, safe battery limit, cooling capability, dew-point protection, physical controller or telemetry claim.
+- No INTERNET/Bluetooth/BLE/Wi-Fi/USB/serial/GPIO/sensor/actuator permission or dependency; no accounts, backend, analytics, notification, foreground-service or storage plugin unless a separately verified requirement emerges (none is in the current specification).
+
+### 7. Parent Brain — exact Parent allowlist
+
+**MODIFY only:**
+- `brain/registries/decisions/DECISION_LOG.md` — append DEC-BRAIN-033 only, after DEC-BRAIN-031 and DEC-BRAIN-032 exist; preserve all earlier decision text byte-for-byte.
+- `brain/registries/projects/JE_COOLER_X.md` and `brain/registries/projects/LOGOS_FROSTLINK_X.md` — update current successor framework, migration and acceptance status only; retain legacy authority and product/safety facts.
+- `brain/registries/projects/ADOPTION_MATRIX.md` — add/update the two successor adoption rows with exact per-repo commit/tree, validation and Debug artifact evidence; do not mark cutover/official identity/physical acceptance.
+- `brain/memory/CHANGELOG.md` — append one concise, provenance-bearing DEC-BRAIN-033 / Flutter migration entry.
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — this package section only; later append terminal evidence without rewriting previous packages.
+- `brain/operations/CHAT_TRANSFER.md` — current Parent Eksekusi execution checkpoint only; never alter the active Agent-topology checkpoint while it owns it. Preserve the bounded Parent Diskusi state and every historical execution packet.
+- `brain/operations/00_WORK_STATUS.md` — current portfolio/status projection only; preserve history.
+
+No other Parent path is authorized. Update Parent targets only after their dependency package writers have closed and the current file blobs have been re-fetched.
+
+### 8. Fresh task identities and execution stages
+
+Create new child-local task identities only when this package is consumed; never reuse completed or failed tasks, issues, workflow runs or artifacts.
+
+| Repository | Fresh Code Work Package | Fresh Build App task |
+|---|---|---|
+| JE Cooler X | `JE-COOLER-X-FLUTTER-MIGRATION-001` | `JE-COOLER-X-FLUTTER-DEBUG-001` |
+| Logos FrostLink X | `LOGOS-FROSTLINK-FLUTTER-MIGRATION-001` | `LOGOS-FROSTLINK-FLUTTER-DEBUG-001` |
+
+Stage A — preflight and source mapping: inspect every current target/legacy file, asset and workflow; compare requirements, task packets, package IDs, persisted data, plugin licensing and platform capabilities. Capture exact source inventories and migration maps before deleting old source. No destructive legacy operation.
+
+Stage B — rebuild both first-party Apps in Flutter/Dart: implement each successor under app/ as specified above. Migrate JE protocol/state behavior with deterministic pure Dart tests and a fake BLE transport; build the local-only FrostLink simulator and polished UI in Dart. Keep repositories and commits separate.
+
+Stage C — documentation and source validation: run repository contract tests, layout/inventory/Markdown checks, `flutter pub get --enforce-lockfile`, `dart format --output=none --set-exit-if-changed`, `flutter analyze`, full `flutter test`, golden/widget/accessibility tests and emulator-backed `flutter test integration_test` on the exact source SHA. The JE emulator uses fakes and never pairs with real hardware. FrostLink tests prove it stays offline. Require both Documentation Validation and Flutter Source Validation terminal SUCCESS on the exact same source SHA/tree for each repository. Instrumentation skipped/cancelled is NOT SUCCESS.
+
+Stage D — Build App: only after both exact-SHA source/docs gates pass and the fresh linked Build App task is recorded READY with matching source SHA/tree and run/job provenance, build `flutter build apk --debug` from the exact validated commit. The Gradle debug variant must produce the preserved application ID plus `.debug` suffix. Verify the APK package identity, exactly one non-empty APK, size and SHA-256; upload one uniquely named artifact; resolve its immutable artifact ID; download by ID; verify archive and APK digests; ensure the downloaded APK byte-compares exactly with the built APK. Record run/job, source SHA/tree, artifact name/ID, byte count and SHA-256.
+
+Stage E — final read-back and closeout: fetch each repository `main`, complete final tree (`truncated=false`), full base-to-final diff and every changed blob. Confirm changed-path set is exactly the package allowlist, no Compose/Kotlin first-party UI/domain code remains, both workflow gates passed on exact source SHAs, and Debug artifacts pass byte-round-trip. Update Parent project profiles, adoption matrix, checkpoint/status and decision changelog. The two repositories must each have their own commit chain and terminal validation evidence.
+
+### 9. Flutter CI and package acceptance contract
+
+- Flutter SDK/Dart SDK versions must be selected from current stable releases and verified against the resolved plugin constraints at execution time; pin exact versions in CI. Do not blindly use the current latest if a package/toolchain compatibility gap exists.
+- Dependency resolution uses the committed lockfile and locked mode. No unbounded `any` dependency, floating Git branch, unpinned workflow action, unnecessary Firebase/analytics/auth dependency or unlicensed commercial package.
+- Source workflow checks the triggering event SHA and repository SHA-256 object format before testing. It runs formatter, analyzer, full Dart unit/widget suite and required Android emulator integration tests under bounded deadlines; it publishes test/golden/integration reports on failure and always cleans up emulator/ADB.
+- Workflow permissions remain least privilege (`contents: read`, with only explicitly justified `actions: read` for artifact lookup). No source-validation workflow_dispatch trigger or write permission is introduced.
+- Debug workflow only starts from terminal successful main Flutter Source Validation; verifies exact Source run/job, exact same-SHA Documentation run/job, branch/event/SHA/tree, unique artifact guard and the linked READY task. Polling is bounded; never use old task or artifact evidence as proof for a new source SHA.
+- Direct GitHub Actions are pinned to full immutable commit SHAs. Retain exact source checkout and no ordinary-push duplicate build. No Release, signing, AAB, Play Store, Firebase deployment, device install or public publication.
+- Documentation Validation remains a separate workflow and continues to run repository tests, inventory/layout checks and Markdown-reference checks. Keep the workflow file itself unchanged unless a test-proven defect requires an exact recovery amendment.
+
+### 10. Visual, functional and security acceptance
+
+**Both Apps:** first-party UI/domain/state is Dart/Flutter; no Jetpack Compose dependency or Kotlin UI/domain/state files remain; no stale README/spec/policy/workflow claims describe the successor as a Kotlin/Compose App; navigation, semantic labels, accessible contrast, touch sizes, font scaling and responsive behavior are covered by tests; animations respect reduced-motion settings; no secret/config is committed.
+
+**JE:** no P1 protocol regression; valid frame parsing remains incremental/bounded; SYNC_READY and ACK ordering remain explicit; ACK completion/cancel/timeout/disconnect tests pass; GATT UUID/service/characteristic/CCCD verification remains; scan/connection handoff and reconnect race tests pass; telemetry is firmware-origin only; Adaptive/voltage/Peltier/Fan gating tests pass; no UI claims official-App trust; overlay is opt-in and never creates a second BLE session; persisted settings and 30-day retention are verified. Any required platform adapter has a typed contract, explicit permission lifecycle, bounded service behavior and tests using fakes.
+
+**FrostLink:** exactly two screens; all simulator transitions remain deterministic and pure; Peltier/Pump/Fan and 10-point quantization invariants pass; lighting local state mirrors into read-only preview; every generated reading is labelled SIM; manifest and dependency audit confirm no hardware/network permissions or integrations; no third screen or unrequested behavior appears.
+
+### 11. Explicit exclusions and immutable history
+
+- Do not modify either legacy repository, their active Flutter code, history, releases, branch, tasks or evidence.
+- Do not change JE official-App identity/authentication, signing identity, Firebase deployment, backend enrollment, firmware protocol, OTA, GATT trust assumptions or security permissions.
+- Do not modify LOGOS firmware/hardware/TFT/touch/power/thermal/hydraulic/condensation/electrical safety evidence or `LOGOS-FW-TFT28-TOUCH-001`.
+- Do not alter FrostLink history import from `WAITING_OWNER_DECISION`; no history import/snapshot/squash/rewrite and no trigger of `.github/workflows/import-legacy-history.yml`.
+- Preserve all completed Debug-001/004 tasks and artifacts as immutable history; preserve tasks 002/003 and other failed workflow attempts as immutable failure evidence. No reopen, retry, duplicate issue or trigger reuse.
+- No production signing, release publication, AAB, store, Play Console, device install, BLE hardware session, firmware, flash, OTA, USB/serial/GPIO, hardware, energized load, physical validation or safety acceptance.
+
+### 12. Stop, recovery and terminal result
+
+- Do not consume this package while either predecessor remains in progress. Never overlap commits to the same repository/path.
+- If package/plugin capability is uncertain, capture package version, license, support status, Android API requirements and a reproducible test before choosing. A missing plugin does not authorize an oversized Kotlin subsystem; prefer the smallest documented Java adapter or report a genuine owner/security/platform blocker.
+- If a requested legacy feature cannot be reproduced without changing security model, backend/identity, hardware protocol, permission posture, production identity or physical-safety assumption, preserve the safe current state and record the exact owner/external decision; do not silently simplify the feature.
+- If a workflow/test fails, inspect exact run/job/step and logs; repair ordinary in-scope defects with a new commit and exact-SHA regression; never call a skipped/cancelled gate a pass. A new task/trigger is used only as expressly authorized in this package and only after the previous task state is terminal.
+- Terminal result is SUCCESS / VERIFIED only when both successor repositories pass all required exact-SHA docs/source, Flutter test/instrumentation, new Debug APK, identity and artifact byte-round-trip gates; all changed blobs/trees and Parent adoption records are read-back verified. Otherwise finish all safe independent work and record PARTIAL / BLOCKED with exact evidence and one actionable resolver.
+- This package does not authorize history cutover, production release or physical acceptance even when both Flutter Debug APK deliveries succeed.
