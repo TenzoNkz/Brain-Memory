@@ -490,6 +490,20 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 | Sequence | After the Agent topology package closes, consume the role-budget package in a fresh Parent Eksekusi chat; after that adoption validates/closes, consume the Flutter package in another genuinely new Parent Eksekusi chat at `PROMPT 1/5`. Re-fetch all five live repository heads/trees/blobs and task state at each package boundary. |
 | Owner-facing result | State explicitly that the plan/scope is ready but execution cannot start yet. No product/source/workflow/task/build/artifact/Firmware/device/physical operation was performed in this readiness check. |
 | Persistence | Append this bounded Parent Diskusi note and its matching status projection only. Preserve the entire Parent Eksekusi active region and historical state byte-for-byte. |
+
+## Parent Diskusi — JE legacy Flutter / Logos Liquid Glass direction refined — PROMPT 5/10 — 2026-12-21
+
+| Field | Current verified value |
+|---|---|
+| Role / counter | Parent Diskusi — fifth owner message in this actual conversation — PROMPT 5/10. Parent Eksekusi remains a separate conversation/counter. |
+| Owner UI direction | JE Cooler X must return to the old JEXFYZ Flutter visual presentation. Logos FrostLink X must use a dark Liquid Glass theme. This is a visual-direction refinement of the already-prepared Flutter package, not a new framework or product-scope change. |
+| JE visual reference | Read-only `TenzoNkz/JEXFYZ-App` main `97d6b58fb9f36aea783f088933c9f5fd2161e463`, complete 369-entry tree. Primary files: legacy dashboard shell/five tabs, design tokens, Home, shared cards/transitions and control tabs. Restore its dashboard/header/status composition, Voltage/Control/Adaptive/LED/Temperature hierarchy, icon/color language, compact typography, spacing/shapes and Default/Light/Dark theme appearance. Rebuild responsively; do not copy legacy fixed-scale/accessibility defects or legacy device/business/security logic. |
+| Logos visual reference | Read-only `TenzoNkz/Logos-S10-App` main `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`, complete 283-entry tree. Retain its graphite/gold/ice palette and existing Control/Lighting grouping, but create genuine dark Liquid Glass in FrostLink: clipped translucent surfaces, backdrop blur, subtle gradients/highlights, hairline borders and controlled depth/shadows. The legacy `GlassPanel` is near-opaque and is not sufficient as the target. |
+| Package update | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001`, `brain/operations/PARENT_EXECUTION_PACKAGE.md` Section 10 amended with exact read-only reference repository SHAs/blob pointers, per-product visual acceptance and golden/widget verification. Package commit `60c7e0b88839bd653f2982fda0a423840c6c052f`; package blob `6f0978d6d190ab0f88a8c7817f524296645d2330`. |
+| Dependency / single-writer gate | `BRAIN-AI-AGENT-PER-REPOSITORY-001` remains the sole Parent executor, `IN_PROGRESS`, at Parent Eksekusi PROMPT 4/10. It must reach terminal COMPLETED and its writer must relinquish the paths before any successor work. Then consume/validate `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001`; only afterwards may a fresh Parent Eksekusi conversation consume the Flutter package at PROMPT 1/5. |
+| Readiness / disposition | NOT READY TO CONSUME. The Flutter work package is fully prepared with the refined design direction but DEC-BRAIN-033 is not yet adopted and no JE/Logos child migration may start before both serial dependencies close. |
+| Execution boundary | Parent Diskusi only inspected the two read-only legacy Flutter source trees and amended the Parent package/checkpoint/status. No Child repository, task slot, issue, workflow, code, build, APK/artifact, Release, Firmware, device or physical operation was changed/performed. |
+| Next | Keep the coordinated Flutter work order queued. Re-fetch all five repository heads, complete trees, relevant blobs and task states at package consumption; continue with one executor only. |
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
