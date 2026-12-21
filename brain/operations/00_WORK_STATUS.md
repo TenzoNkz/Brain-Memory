@@ -757,3 +757,12 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - JEXFYZ current-authority reconciliation used a committed DEC-BRAIN-028 recovery-scope amendment (package §8.1) adding exactly one path, `brain/memory/PROJECT_STATE.md`, before the first JEXFYZ write.
 - Parent heads: `6b0e932` (adoption) then `e388ebbf8114e2c946f1f81b9261023fcf60eec9` (amendment). Child heads: JEXFYZ `40a9fa2a`, JE Cooler X `551131494d97`, Logos S10 `84c1c3f70764`, FrostLink X `5128e8032971`.
 - NOT RUN by this package: App build/APK, Release/signing/AAB, Firmware compile or flash, BLE/device/OTA, hardware or physical operations, task-slot or issue creation, workflow dispatch.
+
+## Parent Diskusi — legacy retirement confirmed; Flutter package READY_FOR_PARENT_EKSEKUSI — PROMPT 2/10 — 2026-12-21
+
+- Owner confirmed `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App` are retired legacy repositories no longer in use, and directed that both successor repositories return to full Flutter with the same appearance.
+- `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` already encodes that objective; no new package or scope amendment was required. Package Section 14 records the owner confirmation, and its status moved from `READY_AFTER_SERIAL_DEPENDENCIES` to `READY_FOR_PARENT_EKSEKUSI` because both Section 3 predecessors are terminal COMPLETED with read-back evidence.
+- Family baselines re-fetched complete (`truncated=false`): Brain-Memory `cad6cbd50e7a9bb221dc9469e88303e168014f6e` / 165; JEXFYZ `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` / 371; JE Cooler X `551131494d97df1b9358506a576c785f599edf9a4068a9ab7c77d50c9e0b638b` / 129; Logos S10 `84c1c3f707645e38d3410547c1602e10cb331159` / 285; FrostLink X `5128e8032971380d27cb9f241665bcb85e8f605c8bf33c33dedaec5737f98b22` / 106.
+- Legacy repositories remain unmodified read-only visual/behavior references; no history import, cutover, squash, rewrite, task reuse or artifact reuse. DEC-BRAIN-033 remains reserved and unadopted. `LOGOS-FW-TFT28-TOUCH-001` stays READY in its own Logos-S10-App Code Full lane; FrostLink history import stays `WAITING_OWNER_DECISION`.
+- Not consumed: no Child file, task slot, workflow dispatch, App build, APK, artifact, Release, Firmware, hardware, device or physical operation was performed.
+- Next: one Parent Eksekusi executor consumes the package after a fresh five-repository preflight, in this Agent conversation's PARENT_EKSEKUSI mode or in a genuinely new Parent Eksekusi ChatGPT conversation at `PROMPT 1/5`.

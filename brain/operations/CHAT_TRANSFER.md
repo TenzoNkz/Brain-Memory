@@ -651,6 +651,22 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 | Boundary | This response only located and explained canonical prompts and existing discussion/package state. No Child files, task slots, issues, workflows, source, builds, artifacts, releases, Firmware, device or physical operations changed. |
 | Next action | Use the repository-specific Agent prompt only for a genuinely created Agent chat. For the already-prepared family Flutter work order, preserve the current Parent Eksekusi package sequence; do not start Flutter before the role-budget package closes. |
 
+## Parent Diskusi Save-State — legacy retirement confirmed; Flutter package dependency gate closed — PROMPT 2/10 — 2026-12-21
+
+| Field | Verified state |
+|---|---|
+| Role / counter | Parent Diskusi — second owner message in this Agent conversation — PROMPT 2/10. Parent Eksekusi and the four repository-scoped Agent counters remain independent. |
+| Owner request | `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App` are retired legacy repositories that are no longer used. The two successor repositories must return to full Flutter with the same appearance because the owner is comfortable with Flutter. |
+| Disposition | The request is exactly the already-prepared `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` objective. No new package, task identity, allowlist or scope amendment was needed; the owner confirmation and its legacy-retirement clarification were appended as package Section 14. |
+| Package status change | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` moved from `READY_AFTER_SERIAL_DEPENDENCIES` to `READY_FOR_PARENT_EKSEKUSI` because both Section 3 predecessors are terminal COMPLETED with read-back evidence. The package remains unconsumed. |
+| Legacy handling | Both legacy repositories stay unmodified, read-only visual/behavior reference only. No wholesale copy, history import/cutover/squash, legacy task reuse or legacy artifact reuse. |
+| Visual contract retained | JE restores the legacy JEXFYZ Flutter presentation across the whole successor UI. FrostLink keeps the legacy LOGOS palette and Control/Lighting grouping plus the genuine dark Liquid Glass material; the near-opaque legacy `GlassPanel` is not the acceptance target. |
+| Fresh task identities (created only at consumption) | JE `JE-COOLER-X-FLUTTER-MIGRATION-001` / `JE-COOLER-X-FLUTTER-DEBUG-001`; FrostLink `LOGOS-FROSTLINK-FLUTTER-MIGRATION-001` / `LOGOS-FROSTLINK-FLUTTER-DEBUG-001`. Never reuse Android/Kotlin tasks, issues, runs or artifacts. |
+| Family baselines at this message | Brain-Memory `cad6cbd50e7a9bb221dc9469e88303e168014f6e` / 165; JEXFYZ `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` / 371; JE Cooler X `551131494d97df1b9358506a576c785f599edf9a4068a9ab7c77d50c9e0b638b` / 129; Logos S10 `84c1c3f707645e38d3410547c1602e10cb331159` / 285; FrostLink X `5128e8032971380d27cb9f241665bcb85e8f605c8bf33c33dedaec5737f98b22` / 106. All five recursive trees returned `truncated=false`. |
+| Unchanged boundaries | DEC-BRAIN-033 remains reserved and unadopted. `LOGOS-FW-TFT28-TOUCH-001` stays READY in its original Logos-S10-App Code Full lane. FrostLink history import stays `WAITING_OWNER_DECISION`. |
+| No-work boundary | This turn wrote only Parent discussion-owned records (package Section 14, this save-state, current status projection and the Agent session state). No Child repository, task slot, workflow, source, dependency, build, APK/artifact, Release, Firmware, device, hardware or physical state changed. |
+| Next action | One Parent Eksekusi executor consumes the now-eligible package after a fresh five-repository preflight. The owner chooses the lane: this Agent conversation in PARENT_EKSEKUSI mode, or a genuinely new Parent Eksekusi ChatGPT conversation at `PROMPT 1/5`. |
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 

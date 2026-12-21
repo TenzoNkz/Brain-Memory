@@ -1712,7 +1712,7 @@ Parent Diskusi performed reads and preparation only. It did not edit any Child r
 
 ## BRAIN-JE-LOGOS-FLUTTER-REVERSION-001 — owner-directed Flutter successor rebuild
 
-**Status:** READY_AFTER_SERIAL_DEPENDENCIES — prepared by Parent Diskusi on 2026-12-21. This is a new family-wide Parent work order. It is not consumed and no product/source/build operation has started.
+**Status:** READY_FOR_PARENT_EKSEKUSI — prepared by Parent Diskusi on 2026-12-21; the Section 3 dependency gate was satisfied on 2026-12-21 when `BRAIN-AI-AGENT-PER-REPOSITORY-001` and `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` both reached terminal COMPLETED with read-back evidence. This is a new family-wide Parent work order. It is not consumed and no product/source/build operation has started.
 
 ### 1. Owner objective and decision to be adopted
 
@@ -2008,3 +2008,13 @@ The owner has authorized a comprehensive improvement pass for both named success
 - During this consolidated preparation, no Child file, task slot, issue, workflow, source code, dependency, lockfile, APK, artifact, Release, Firmware, device, hardware, serial/GPIO or physical work was changed or performed.
 
 - This audit is intentionally non-authoritative once any repository changes: exact SHA/tree and all task evidence MUST be freshly re-fetched at consumption. If any path, active task or security/product invariant materially differs, stop before writing and reconcile only within the package's exact permissions.
+
+### 14. Owner confirmation — legacy retirement and full-Flutter restoration — Parent Diskusi PROMPT 2/10 — 2026-12-21
+
+- Owner message (2026-12-21): `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App` are retired legacy repositories that are no longer used; the two successor repositories must return to a full Flutter implementation with the same appearance, because the owner is comfortable working with Flutter.
+- This confirms the existing package objective and requires no new package, task identity, allowlist or scope change. Sections 1–12 remain the authoritative work order; this section adds only the owner's confirmation and its clarification.
+- Legacy repositories remain unmodified and are read only as visual/behavior reference during Stage A as Section 10 specifies. Nothing is copied wholesale, no history is imported, cut over, squashed or rewritten, and no legacy task, workflow event or artifact is reused.
+- JE Cooler X reproduces the retired legacy JEXFYZ Flutter presentation across the whole successor UI, not only the dashboard tabs. Logos FrostLink X keeps the retired legacy LOGOS palette and its Control/Lighting grouping and applies the genuine dark Liquid Glass material required by Section 10; the historical near-opaque `GlassPanel` is not the acceptance target.
+- Dependency gate: satisfied. `BRAIN-AI-AGENT-PER-REPOSITORY-001` and `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` are terminal COMPLETED with read-back evidence, so the status above is `READY_FOR_PARENT_EKSEKUSI` and the package may be consumed by exactly one Parent Eksekusi executor.
+- Not yet performed: consumption. No Child file, task slot, workflow dispatch, App build, APK, artifact, Release, Firmware, hardware, device or physical operation was performed, and DEC-BRAIN-033 remains reserved and unadopted until consumption.
+- Separate optional owner decision, not authorized here: formally recording the two legacy repositories as retired in `brain/registries/projects/INDEX.md` and `ADOPTION_MATRIX.md`. That is a governance-record change needing its own exact allowlist; this package does not modify either file for retirement.
