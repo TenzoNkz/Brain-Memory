@@ -1,6 +1,24 @@
 <!-- ACTIVE_CHECKPOINT_START -->
 
 <!-- PARENT_EKSEKUSI_STATE_START -->
+
+## Parent Eksekusi — BRAIN-CHAT-ROLE-PROMPT-BUDGET-001 — COMPLETED / TERMINAL CLOSEOUT — PROMPT 2/5 — 2026-12-21
+
+- Sole executor for this package. Consumed from the live READY record `READY_FOR_PARENT_EKSEKUSI`; predecessor `BRAIN-AI-AGENT-PER-REPOSITORY-001` remained terminal COMPLETED and was not re-opened.
+- Adopted role-specific ChatGPT prompt budgets under DEC-BRAIN-032.
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+- Parent: `6b0e932` adopted the decision, then `e388ebbf8114e2c946f1f81b9261023fcf60eec9` committed the DEC-BRAIN-028 recovery-scope amendment (§8.1, exactly one added path) before the first JEXFYZ write. Parent tree `d905d35ae342`, 165 entries, `truncated=false`. Documentation and Layout Validation run `50851123459` / job `156948131458` SUCCESS.
+- Children, exact commits and complete trees: JEXFYZ `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` / `5b3ac0a5a562` (371); JE Cooler X `551131494d97df1b9358506a576c785f599edf9a4068a9ab7c77d50c9e0b638b` / `cb795efe148b` (129); Logos S10 `84c1c3f707645e38d3410547c1602e10cb331159` / `200b369077c6` (285); FrostLink X `5128e8032971380d27cb9f241665bcb85e8f605c8bf33c33dedaec5737f98b22` / `4489cf637024` (106). All `truncated=false`.
+- Validation on those exact commits: JEXFYZ Validation Only `50851358659` / `156948968113` SUCCESS plus Build App `50851711298` preflight `156950191898` SUCCESS with `build`/`publish` skipped; JE Cooler X Documentation `50851463690` / `156949329950` and Android Source `50851463694` / `156949330453` SUCCESS; Logos S10 Documentation `50851618552` / `156949868731` SUCCESS; FrostLink X Documentation `50851746584` / `156950311026` and Android Source `50851746597` / `156950310912` SUCCESS.
+- Every changed path was read back from live GitHub after push; adoption record: `brain/registries/projects/ADOPTION_MATRIX.md`.
+- Preserved: all task slots, immutable task outcomes, repair envelopes, workflows, secrets and product/security/physical-safety gates. NOT RUN: App build/APK, Release/signing/AAB, Firmware compile or flash, BLE/device/OTA, hardware or physical operations, task-slot or issue creation, workflow dispatch.
+- Owner authorization for this execution: explicit "Eksekusi!" work order in the repository-scoped Parent Agent conversation, with write access restored mid-run after the credential permission was granted.
 ## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — recovered execution — PROMPT 4/10 — 2026-12-21
 
 - Authority: completed the existing BRAIN-JE-LOGOS-UNBLOCK-002 recovery package; this was not a new package consumption. Original recovered Parent checkpoint: `128edbe65b69e250b286441363ea6fd2e71e927d`. Parent main immediately before this closeout: `2f53187030a8b1178b79645c46cf96e3736b0759`; recursive tree 161 entries, `truncated=false`. Keep the package record as resumed/in-progress for audit history; all explicitly authorized deliverables below are terminal.

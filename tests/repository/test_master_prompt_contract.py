@@ -291,6 +291,43 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("n/5", operating_model)
         self.assertIn("dec-brain-032", index)
 
+    def test_dec_brain_032_adoption_matrix_records_all_five_repositories(self):
+        matrix = (ROOT / "brain/registries/projects/ADOPTION_MATRIX.md").read_text(encoding="utf-8")
+        section = matrix.split("## DEC-BRAIN-032 role-specific ChatGPT prompt budget", 1)[1]
+
+        for repository in (
+            "TenzoNkz/Brain-Memory",
+            "TenzoNkz/JEXFYZ-App",
+            "TenzoNkz/JE-Cooler-X-NewRepo",
+            "TenzoNkz/Logos-S10-App",
+            "TenzoNkz/Logos-FrostLink-X-NewRepo",
+        ):
+            with self.subTest(repository=repository):
+                self.assertIn(repository, section)
+
+        for sha in (
+            "e388ebbf8114e2c946f1f81b9261023fcf60eec9",
+            "40a9fa2a333da0bea21509ea9eb109fa0d81f0d3",
+            "551131494d97df1b9358506a576c785f599edf9a4068a9ab7c77d50c9e0b638b",
+            "84c1c3f707645e38d3410547c1602e10cb331159",
+            "5128e8032971380d27cb9f241665bcb85e8f605c8bf33c33dedaec5737f98b22",
+        ):
+            with self.subTest(sha=sha[:8]):
+                self.assertIn(sha, section)
+
+        self.assertEqual(5, section.count("truncated=false"))
+        self.assertIn("| `Diskusi!` | 10 |", section)
+        self.assertIn("| `Eksekusi Code Full!` | 5 |", section)
+        self.assertIn("| `Eksekusi Build App!` | 5 |", section)
+        self.assertIn("never reset, truncated or borrowed", matrix)
+        self.assertNotIn("maximum-10 counter", matrix)
+
+    def test_package_8_1_amendment_is_recorded_before_jexfyz_write(self):
+        package = (ROOT / "brain/operations/PARENT_EXECUTION_PACKAGE.md").read_text(encoding="utf-8")
+        self.assertIn("### 8.1 DEC-BRAIN-028 recovery-scope amendment", package)
+        self.assertIn("brain/memory/PROJECT_STATE.md", package)
+        self.assertIn("No wildcard and no further path.", package)
+
 
 if __name__ == "__main__":
     unittest.main()

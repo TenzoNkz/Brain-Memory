@@ -511,4 +511,24 @@ This is the current software-validation and non-publishing Debug delivery record
 
 One independent Agent conversation and monotonic owner-message counter are defined per Git repository. No global family Agent, role-based Agent subchats, cross-repository Child identity or Agent-to-Agent communication is assumed. Each state has `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0` and `ACTIVE_MODE=NONE`. This adoption does not create any Agent chat.
 
-ChatGPT remains unchanged: two Parent chats and three Child chats per registered repository, each with an independent maximum-10 counter and existing role starter. DEC-BRAIN-030's global Agent topology is superseded; its counter semantics, finite platform limits and GitHub cross-surface continuity remain.
+ChatGPT topology remains two Parent chats and three Child chats per registered repository with existing role starters; owner-message budgets are role-specific under DEC-BRAIN-032: `Diskusi!` 10, `Eksekusi Code Full!` 5 and `Eksekusi Build App!` 5, never reset, truncated or borrowed on adoption. DEC-BRAIN-030's global Agent topology is superseded; its counter semantics, finite platform limits and GitHub cross-surface continuity remain.
+
+## DEC-BRAIN-032 role-specific ChatGPT prompt budget — adoption record — 2026-12-21
+
+Package `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001`, sole executor Parent Eksekusi. Budgets are role-specific, not repository-specific: every registered repository applies `Diskusi!` 10 owner messages and `Eksekusi Code Full!` / `Eksekusi Build App!` 5 with 4/5 WARNING and 5/5 LIMIT REACHED. Per-repository Agent counters remain monotonic and uncapped.
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+| Repository | Exact adoption commit | Complete tree | Validation evidence on that commit |
+|---|---|---|---|
+| `TenzoNkz/Brain-Memory` (Parent) | `e388ebbf8114e2c946f1f81b9261023fcf60eec9` | `d905d35ae342`, 165 entries, `truncated=false` | Documentation and Layout Validation run `50851123459` / job `156948131458` SUCCESS |
+| `TenzoNkz/JEXFYZ-App` | `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` | `5b3ac0a5a562`, 371 entries, `truncated=false` | Validation Only run `50851358659` / job `156948968113` SUCCESS; Build App run `50851711298` preflight job `156950191898` SUCCESS with `build`/`publish` skipped (no active task) |
+| `TenzoNkz/JE-Cooler-X-NewRepo` | `551131494d97df1b9358506a576c785f599edf9a4068a9ab7c77d50c9e0b638b` | `cb795efe148b`, 129 entries, `truncated=false` | Documentation Validation run `50851463690` / job `156949329950` SUCCESS; Android Source Validation run `50851463694` / job `156949330453` SUCCESS |
+| `TenzoNkz/Logos-S10-App` | `84c1c3f707645e38d3410547c1602e10cb331159` | `200b369077c6`, 285 entries, `truncated=false` | Documentation Validation run `50851618552` / job `156949868731` SUCCESS |
+| `TenzoNkz/Logos-FrostLink-X-NewRepo` | `5128e8032971380d27cb9f241665bcb85e8f605c8bf33c33dedaec5737f98b22` | `4489cf637024`, 106 entries, `truncated=false` | Documentation Validation run `50851746584` / job `156950311026` SUCCESS; Android Source Validation run `50851746597` / job `156950310912` SUCCESS |
+
+Preserved per repository: task slots, immutable failed/completed tasks, repair envelopes, workflows, secrets and every product, security and physical-safety gate. `NOT RUN` for this package: any App build or APK, Release/signing/AAB, Firmware compile or flash, BLE/device/OTA, hardware and physical operations, and task-slot or issue creation.

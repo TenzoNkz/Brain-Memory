@@ -749,3 +749,11 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Dependency order: Agent-topology package is COMPLETED; BRAIN-CHAT-ROLE-PROMPT-BUDGET-001 is the sole next Parent Eksekusi work order. Flutter can be consumed only after that package closes, by a fresh Parent Eksekusi chat at PROMPT 1/5.
 - Parent baseline at this response: 3cf5a7fb6b05b79cbff1d256a159533527a8d55f, recursive tree 165 entries, truncated=false. No Child implementation/build/task/workflow or external operation was performed.
 
+
+## Parent Eksekusi — BRAIN-CHAT-ROLE-PROMPT-BUDGET-001 — COMPLETED / TERMINAL CLOSEOUT — PROMPT 2/5 — 2026-12-21
+
+- Package consumed from the live READY record and executed end to end. DEC-BRAIN-032 is adopted in Parent plus all four registered Child repositories; adoption record with exact SHAs, trees and validation run/job evidence is in `brain/registries/projects/ADOPTION_MATRIX.md`.
+- Owner-message budgets are now role-specific: `Diskusi!` 10 (1–7 NORMAL, 8 WARNING, 9 TRANSFER REQUIRED, 10 LIMIT REACHED); `Eksekusi Code Full!` and `Eksekusi Build App!` 5 (1–3 NORMAL, 4 WARNING / complete handoff, 5 LIMIT REACHED). Counters are never reset, truncated or borrowed; per-repository Agent counters remain monotonic and uncapped.
+- JEXFYZ current-authority reconciliation used a committed DEC-BRAIN-028 recovery-scope amendment (package §8.1) adding exactly one path, `brain/memory/PROJECT_STATE.md`, before the first JEXFYZ write.
+- Parent heads: `6b0e932` (adoption) then `e388ebbf8114e2c946f1f81b9261023fcf60eec9` (amendment). Child heads: JEXFYZ `40a9fa2a`, JE Cooler X `551131494d97`, Logos S10 `84c1c3f70764`, FrostLink X `5128e8032971`.
+- NOT RUN by this package: App build/APK, Release/signing/AAB, Firmware compile or flash, BLE/device/OTA, hardware or physical operations, task-slot or issue creation, workflow dispatch.
