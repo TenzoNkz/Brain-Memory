@@ -3,39 +3,53 @@
 <!-- PARENT_EKSEKUSI_STATE_START -->
 ## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — recovered execution — PROMPT 3/10 — 2026-12-21
 
-- Authority: resume the existing BRAIN-JE-LOGOS-UNBLOCK-002 Parent package; no new package consumption. Original recovery checkpoint 128edbe65b69e250b286441363ea6fd2e71e927d. Parent main immediately before this recovery checkpoint: 9378bc1b390eed919c4fd6742064348779262379; complete recursive tree 161 entries, truncated=false. Package remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED.
-- Legacy JE TenzoNkz/JEXFYZ-App: main 914188e7ab5cd93dcfca2499659dafb25e7a6a43, tree 369. Validation Only run/job 50679304241 / 156381017053 SUCCESS. Build App NONE; no APK/Release.
-- Legacy LOGOS TenzoNkz/Logos-S10-App: main 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b, tree 283. Docs run/job 48865165112 / 150266361775 SUCCESS. Preserve Firmware task LOGOS-FW-TFT28-TOUCH-001, completed Build App 004 and artifact 15860161922; no legacy writes.
-- FrostLink source proof is terminal SUCCESS on source SHA `ac9c4bfefc3cc6ec15fd5d37bcb864fc2db9ccb043f338588a1e0bbd8f4309e8` / source tree `22765fc55a683aad73b399394e95a66461799a418288006343286fb0f6e9a083`: Android Source Validation run/job `50710279309 / 156479033956`; Documentation Validation `50710279218 / 156479002731`; both SUCCESS. Source steps: lint/JVM/Debug compilation, KVM permission, API36 boot and Compose instrumentation all SUCCESS. Compose artifact ID `17400276296`, size 120961, digest `sha256:1da270434be1ad5e508eaf3efbf815493161188c517efeef34854d7518987f8b`.
-- Frost Build App task was rebound to exact validated SHA/tree and READY, then guarded workflow_run completed SUCCESS: Debug run `50710690920`, job `156480245934`, Source event SHA `ac9c4bfe...`. All 15 steps SUCCESS: event provenance, matching Docs gate, live READY task gate, duplicate guard, exact-source checkout, Debug build, one APK/package ID, upload/download and byte round trip. APK applicationId `com.horizon.logoss10ultra.debug`; APK size `19,980,178` bytes; APK SHA-256 `7c88a035e7e27ad61948d188b1fd5a3c47a97922cff2fb4fd8d7a62f6f0e695d`. Artifact ID `17399608497`; ZIP size `19,420,941` bytes; artifact ZIP digest `sha256:8af5e821667cb63da852c60c1a0ff1fb35bbc7a7e556749c89b4547bd7ea11d6`. Downloaded digest matched, exactly one APK found, `cmp` PASS. Current Frost main `ac9ba2aea11a686c6c297ebb944a74eca5a2429411a576e74d286fd2b0a10733`, 104 entries; its single successor commit after validated source changes only the authorized Child `CHAT_TRANSFER.md` / `00_WORK_STATUS.md` READY metadata, not App source. Child docs validation on checkpoint head run `50710896566` SUCCESS.
-- JE successor current main `7a262cbbd15ab087f4028242d1f54b1a0ec4fcf6df78cf1ec48bd09a3773b101`, complete tree 125 entries. Docs Validation run/job `50710828911 / 156480687040` SUCCESS on exact SHA. Source Validation run/job `50710828904 / 156480686827` IN_PROGRESS on exact SHA: checkout/SHA256/JDK17/SDK API37 extension2/API35 image, wrapper checksum, bounded Gradle plugin preflight, lint/JVM/Debug compilation and ephemeral /dev/kvm access all SUCCESS; bounded API35 AVD creation/boot step currently IN_PROGRESS; Compose/local-storage instrumentation not yet reached. `HomeScreenTest.kt` fix changed unsupported `.onFirst()` to the semantics content description `Battery temperature: Not available`, verified by readback and a regression contract test.
-- JE earlier Source run on ancestor `83c8d279...` (run `50709916631`, job `156477847446`) proved lint, JVM and Debug compile, KVM and API35 boot; AndroidTest compilation failed because `HomeScreenTest.kt` used unsupported `SemanticsNodeInteractionCollection.onFirst()`. This is corrected at `7a262cbb...`; current run must prove the fix. No failed run is counted as success.
+- Authority: completed the existing BRAIN-JE-LOGOS-UNBLOCK-002 recovery package; this was not a new package consumption. Original recovered Parent checkpoint: `128edbe65b69e250b286441363ea6fd2e71e927d`. Parent main immediately before this closeout: `2f53187030a8b1178b79645c46cf96e3736b0759`; recursive tree 161 entries, `truncated=false`. Keep the package record as resumed/in-progress for audit history; all explicitly authorized deliverables below are terminal.
+- Parent recovery conversation counter: PROMPT 3/10. Parent Diskusi checkpoint/counter and history below are retained byte-for-byte.
 
-### DEC-BRAIN-028 RECOVERY-SCOPE AMENDMENT — JE Cooler X Child Build App checkpoint
+### Legacy repositories — preserved without writes
 
-- Repository: `TenzoNkz/JE-Cooler-X-NewRepo` (successor only; never the legacy JE repository).
-- Exact path: `brain/operations/CHAT_TRANSFER.md`.
-- Operation: **ADD** one bounded child Build App active checkpoint file. The Parent package §3 calls this path MODIFY, but live child baseline `ac88cd4378aadc40e540a3e18665aeff02299f037fe62fd6ae1c1d277e4e95a0` (complete 53-entry tree) did not contain it. Current child tree has 125 entries and still lacks this path.
-- Direct failure evidence: Parent load manifest requires the child `brain/operations/CHAT_TRANSFER.md` and `00_WORK_STATUS.md` for per-answer persistence; the existing JE guarded Debug workflow reads `brain/operations/CHAT_TRANSFER.md`, requires its active checkpoint markers and exact task `BUILD_APP_TASK`, and fails closed when that path/task packet is absent. Source and Documentation validation alone do not create a task gate or authorize artifact packaging.
-- Necessity: it is the minimum missing repository-local state file needed to bind the independently authorized non-publishing JE Debug Build App phase to the same exact validated SHA/tree and successful Source/Docs run/job evidence, and to allow the existing workflow to observe READY without manual SHA/run/job inputs.
-- Risk / non-functional impact: a Markdown task/checkpoint record only; no Kotlin/Gradle/App behavior, product feature, UI, protocol, storage, trust/security model, package identity, permission or source artifact changes.
-- Acceptance: add only this exact path; include the `ACTIVE_CHECKPOINT_START` / `ACTIVE_CHECKPOINT_END` markers and the task identifier/field names actually parsed by the live `.github/workflows/android-debug-apk.yml`; record current source SHA/tree and matching terminal SUCCESS Source/Docs run/job only after both validate the same code SHA; retain JE Debug `.debug` identity and one-APK size/SHA/round-trip guards. Run Documentation Validation on the checkpoint commit and allow the existing guarded `workflow_run` to package only the exact event SHA/tree once gates pass.
-- Exclusions: no other new Child paths; no app source, signing, Release/AAB/store, production identity, history import, legacy App/Firmware, device/BLE, OTA, USB/serial/GPIO, hardware/physical/safety operation, secrets or permission changes. If source code advances after the READY binding, task returns to BLOCKED until fresh same-SHA Docs and Source proof is bound.
-- This amendment is committed and read-back verified before the Child ADD. It does not modify any Parent policy/package or broaden any other Child path.
+- JE legacy `TenzoNkz/JEXFYZ-App`: main/source `914188e7ab5cd93dcfca2499659dafb25e7a6a43`, complete tree 369. Validation Only run/job `50679304241 / 156381017053` SUCCESS. Build App NONE; no APK or Release.
+- LOGOS legacy `TenzoNkz/Logos-S10-App`: main/source `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`, complete tree 283. Documentation Validation run/job `48865165112 / 150266361775` SUCCESS. Preserve Firmware task `LOGOS-FW-TFT28-TOUCH-001`, completed Build App 004 and artifact `15860161922`. No legacy repository writes.
 
-- Frost history import remains WAITING_OWNER_DECISION and non-dispatchable. Shared exclusions remain: no history import/snapshot/squash/rewrite, legacy App/Firmware edits, production Release/signing/AAB/store, BLE device, OTA/flash, USB/serial/GPIO, energized load, or physical/electrical-safety validation.
-- Next: finish JE API35 boot and Compose/local-storage instrumentation on `7a262cbb...`; repair only exact failures in the current allowlist. After Source terminal SUCCESS and same-SHA Docs SUCCESS, use the just-committed exact-path amendment to add the JE Child checkpoint, bind exact evidence and let the existing guarded Debug workflow create and verify one non-publishing APK. Preserve separate legacy/no-op tasks. Verify both children and persist Parent closeout.
+### FrostLink native successor — Build App completed
 
+- Repo: `TenzoNkz/Logos-FrostLink-X-NewRepo`. Current child main/metadata HEAD: `57cd8409cd314a0cc1b663d36ddd96097feeaed2588dcf380621123f7accb12f`; complete tree 104 entries, `truncated=false`.
+- Exact validated source SHA/tree: `ac9c4bfefc3cc6ec15fd5d37bcb864fc2db9ccb043f338588a1e0bbd8f4309e8` / `22765fc55a683aad73b399394e95a66461799a418288006343286fb0f6e9a083`.
+- Documentation Validation run/job/result: `50710279218 / 156479002731 / SUCCESS`. Android Source Validation: `50710279309 / 156479033956 / SUCCESS` (lint, JVM tests, Debug compilation, KVM, API 36 boot and Compose instrumentation all passed).
+- Guarded non-publishing Debug Build: run/job/result `50710690920 / 156480245934 / SUCCESS`. Child task `LOGOS-FROSTLINK-ANDROID-DEBUG-001`: `COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED`.
+- Debug APK: artifact ID `17399608497`; `applicationId=com.horizon.logoss10ultra.debug`; 19,980,178 bytes; SHA-256 `7c88a035e7e27ad61948d188b1fd5a3c47a97922cff2fb4fd8d7a62f6f0e695d`.
+- Artifact archive: 19,420,941 bytes; SHA-256 `8af5e821667cb63da852c60c1a0ff1fb35bbc7a7e556749c89b4547bd7ea11d6`. Exactly one APK uploaded and downloaded; size/hash matched and byte-for-byte `cmp` passed. Compose instrumentation report artifact `17400276296`, 120,961 bytes, SHA-256 `1da270434be1ad5e508eaf3efbf815493161188c517efeef34854d7518987f8b`.
+- Child governance/status closeout is on `57cd8409...`; child Documentation Validation run `50711615483` SUCCESS on that current metadata head.
 
-### DEC-BRAIN-028 RECOVERY-SCOPE AMENDMENT — JE Cooler X Child status projection
+### JE Cooler X native successor — Build App completed
 
-- Repository: `TenzoNkz/JE-Cooler-X-NewRepo` (successor only).
-- Exact path: `brain/operations/00_WORK_STATUS.md`.
-- Operation: **ADD** one bounded Child status projection. The Parent package §3 lists this path as MODIFY, but the live Child baseline and current 125-entry tree do not contain it.
-- Direct evidence and necessity: Parent `REPOSITORY_LOAD_MANIFEST.md` requires each active Child Parent package to include both `brain/operations/CHAT_TRANSFER.md` and `brain/operations/00_WORK_STATUS.md` for checkpoint and per-answer persistence. The missing status file prevents the new Child checkpoint from satisfying the canonical handover contract even after the exact task gate path is added.
-- Risk / non-functional impact: Markdown-only status projection; no product source, workflow behavior, app identity or security model changes.
-- Acceptance: create only this exact path with current JE phase, exact source/docs run/job states, current Build App gate status, explicit official-App identity NOT IMPLEMENTED/fail-closed state, and preserve history/safety exclusions. Documentation Validation must pass on the resulting Child commit.
-- Exclusions: no other Child path; no Kotlin/Gradle/App code, signing/Release/AAB/store, history import, legacy repository, Firmware/device/BLE/OTA/hardware/physical safety, credentials or permission changes.<!-- PARENT_EKSEKUSI_STATE_END -->
+- Repo: `TenzoNkz/JE-Cooler-X-NewRepo`. Current child main/metadata HEAD: `cc252b20d5839a81efa36feee8532e98ddbdf29577adf41be36b9fed8e271e64`; complete tree 127 entries, `truncated=false`.
+- Exact validated source SHA/tree: `6564110e6eb80c523015d0e6eeff9123851e158a4ecd0d342b5e29f9c29e74e9` / `b0016db335ac2a9576fb0cac534904dba593a0da8f6c935535cfe43cf5ec23c1`.
+- Documentation Validation run/job/result: `50713100050 / 156487875355 / SUCCESS`. Android Source Validation: `50713099980 / 156487875110 / SUCCESS` (lint, JVM tests, Debug compilation, KVM, API 35 boot and Compose/local-storage instrumentation all passed).
+- Guarded non-publishing Debug Build: run/job/result `50713476208 / 156489080743 / SUCCESS`. Child task `JE-COOLER-X-ANDROID-DEBUG-001`: `COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED`.
+- Debug APK: artifact ID `17401681727`; `applicationId=com.horizontalzzz.jexfyz.debug`; 20,128,548 bytes; SHA-256 `6e1541060ee3d91f68a787660a953a88e9a11aeab8989f88b3a0685404764a2b`.
+- Artifact archive: 19,569,370 bytes; SHA-256 `631a07016a12b125b8f65356e9d38b1ac59b9280bb7c63f11988cda536a2235f`. Exactly one APK uploaded/downloaded; size/hash matched and byte-for-byte `cmp` passed. Child Documentation Validation run `50714253073` SUCCESS on current metadata head.
+
+### DEC-BRAIN-028 recovery-scope amendments — applied
+
+- Parent amendment authorizes ADD of only `TenzoNkz/JE-Cooler-X-NewRepo/brain/operations/CHAT_TRANSFER.md`, because the baseline child tree lacked the checkpoint consumed by its exact-SHA Debug gate.
+- Parent amendment separately authorizes ADD of only `TenzoNkz/JE-Cooler-X-NewRepo/brain/operations/00_WORK_STATUS.md`, because the child load manifest requires that status projection.
+- Both paths were added, populated with exact-SHA task evidence, read back and validated. No further child path was added.
+
+### Decisions and exclusions retained
+
+- FrostLink legacy history import remains `WAITING_OWNER_DECISION`; no history import/snapshot/squash/rewrite or vendored copy was performed.
+- JE official-App identity authorization remains `NOT IMPLEMENTED` and fail-closed. No signed owner grant, backend enrollment or Firmware trust mechanism is claimed.
+- Legacy App/Firmware repositories were not modified. No production Release/signing/AAB/store publication, BLE hardware/device session, OTA/flash, USB/serial/GPIO, energized load, physical operation or safety validation was performed.
+- Both Debug artifacts are non-publishing, `.debug` application identities, validated for one-APK count, byte size, SHA-256 and byte-identical round trip. They are not Release or official identity proof.
+
+### Terminal outcome
+
+- All Parent-authorized implementation, exact-SHA Source/Docs validations, eligible non-publishing Debug builds and artifact acceptance checks across both successors are complete.
+- The only remaining owner decision is legacy FrostLink history import; it remains out of scope and has no effect on the completed Debug deliveries.
+- Persist this checkpoint as the recovered Parent execution closeout; preserve the Parent Diskusi section below unchanged.
+
+<!-- PARENT_EKSEKUSI_STATE_END -->
 
 
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
