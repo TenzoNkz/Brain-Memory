@@ -1,12 +1,15 @@
 ## Parent Diskusi — DEC-BRAIN-030 unified AI Agent / ChatGPT interoperability — PROMPT 6/10 — 2026-12-21
 
-- Added canonical single-chat Agent prompt `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` and independent state/counter file `brain/operations/AI_AGENT_SESSION_STATE.md`. Both content read-backs were exact; Agent state starts NOT STARTED / count 0.
-- DEC-BRAIN-030 adopts one persistent AI Agent chat with virtual Parent Diskusi/Eksekusi and Child Diskusi/Code Full/Build App roles. One monotonic count per Agent chat; each submitted owner message counts once; no fixed 10-message cap. Platform context/usage/tool/permission limits remain.
-- ChatGPT unchanged: two Parent chats and three Child chats per registered JE/LOGOS repo, each actual chat has independent 10-message lifecycle. Agent and ChatGPT counters are separate.
-- The same package/task authority, exact repository/path/operation scopes, Code → Source/Docs Validation → Build App/QC → artifact acceptance, DEC-BRAIN-028 recovery and safety gates apply on both surfaces. Agent role changes do not create extra authority.
-- Adopted DEC-BRAIN-030 in Decision Log, Project Index, Changelog, Master Policy, Operating Model, Chat Rules, AGENTS, Master Prompt Standard, load manifest, ChatGPT starter index, tracked inventory, structural layout requirements and Master Prompt contract tests.
-- Parent Diskusi counter is PROMPT 6/10. Parent Eksekusi state/counter and the active AndroidX/Debug task were not modified by this discussion task. No Child repo or App/Firmware/build/Release/physical operation was executed.
-- Latest full-SHA Parent Documentation/Layout validation remains to be checked on the final governance commit; do not claim validation success until the exact run/job and layout/test/inventory steps are verified.
+- Canonical one-chat Agent prompt: `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` (165 lines, exact read-back) and independent Agent state/counter: `brain/operations/AI_AGENT_SESSION_STATE.md` (NOT STARTED / count 0, exact read-back).
+- DEC-BRAIN-030 defines one persistent Agent chat with internal Parent Diskusi/Eksekusi and Child Diskusi/Code Full/Build App roles. One monotonic counter across roles; every separately submitted owner message counts once; no fixed 10-prompt cap. Platform context, usage, tools, runtime and permissions remain finite.
+- ChatGPT unchanged: Parent two-chat and JE/LOGOS Child three-chat topology, with independent maximum-10 counters per actual conversation. Agent and ChatGPT counts never cross-increment.
+- Same Parent/Child policies, package/task authority, exact repository/path/operation scopes, Code → Source/Docs Validation → Build App/QC → artifact acceptance, DEC-BRAIN-028 recovery and Release/security/Firmware/hardware/physical gates remain binding on both surfaces.
+- DEC-BRAIN-030 is adopted in Decision Log, Project Index, Changelog, Master Policy, Operating Model, Chat Rules, AGENTS, Master Prompt Standard, load manifest, ChatGPT starter index, layout checker, tracked-file inventory and regression tests.
+- Regression note: the first CI attempt caught an accidental truncation in Operating Model. The complete prior 191-line file was restored from its parent commit; the Agent section was reapplied additively. Final Operating Model is 201 lines and preserves the existing DEC-BRAIN-029 section and Master Prompt reference.
+- Final Parent Documentation/Layout Validation: run `50751506125`, job `156609276719`, SUCCESS on exact governance commit `5ab57ed0e9c50fcd60de3786ac4506965e530f83`. All 21 repository tests passed; layout passed 104 tracked paths; inventory passed 104 tracked files. Recursive tree: 163 entries, `truncated=false`.
+- Parent Diskusi PROMPT 6/10. Parent Eksekusi checkpoint/counter remains preserved. No Child repo/source/workflow/task/build/artifact/Release/Firmware/hardware/physical operation was performed in this governance task.
+- AI Agent chat has not been started. `AI_AGENT_SESSION_STATE.md` remains NOT STARTED / count 0; first owner message sent as ordinary chat content counts as Agent prompt 1. Installing the prompt outside the chat as Agent instructions does not count.
+
 ## Parent Diskusi — DEC-BRAIN-029 family-wide Parent team + Debug recovery §13.5 — PROMPT 5/10 — 2026-12-21
 
 - Parent team model: one family-wide work order across every named legacy/successor repository; Parent Diskusi plans/packages, Parent Eksekusi executes the exact named workstreams. JE and Logos remain independent bodies; no repo merge or replacement.
