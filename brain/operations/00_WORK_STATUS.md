@@ -1,3 +1,13 @@
+## Parent Eksekusi — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — owner-approved exact Debug-004 recovery amendment — PROMPT 4/10 — 2026-12-21
+
+- Owner explicitly authorized autonomous completion and the exact bounded recovery allowlists; the existing Parent Eksekusi conversation remains the sole executor.
+- Current complete live trees: Brain-Memory 163; JE legacy 369; JE successor 127; LOGOS legacy 283; Logos FrostLink successor 104. All recursive reads returned truncated=false. Legacy repositories remain read-only.
+- Newly confirmed Documentation Validation regressions: JE run 50749416161 / job 156602668318 and Logos run 50750143206 both failed because the active regression test still expected Debug task 003 to be BLOCKED after that consumed task had become immutable FAILED. Layout, inventory and Markdown-link checks passed.
+- Exact recovery-scope amendment was added to the active Parent Eksekusi checkpoint. JE: surgical Documentation job-ID jq fix, matching regression test, task 004 checkpoint and status. Logos: finite exact-artifact API visibility gate before the existing download action, matching regression test, task 004 checkpoint and status.
+- Task 002/003 failures remain immutable history. No task event is reopened or reused. Existing Parent workstream remains IN_PROGRESS until both task-004 artifacts pass every acceptance gate.
+- Next: prepare task-004 packets and commit the exact four-path recovery independently in JE and Logos. Run same-SHA Documentation and Android Source Validation (including Compose instrumentation), bind READY provenance, then accept one guarded non-publishing Debug artifact per successor.
+
+
 ## Parent Diskusi — repository-scoped AI Agent topology — PROMPT 9/10 — 2026-12-21
 
 - Owner directive: one AI Agent chat per actual GitHub repository, each with its own repo-specific Master Prompt and independent Session State/counter. Each chat handles all applicable modes (planning, execution, Code Full, Build App/QC and local Firmware where applicable) internally; no role-specific Agent subchats and no single global Agent chat.
