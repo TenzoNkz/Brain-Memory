@@ -198,3 +198,14 @@ The same Parent-as-team and Child-local workflow is exposed through two interfac
 
 This is an interface adapter only. Both surfaces use the same repository policies, task slots, family-wide Parent packages, Code → Source Validation → Documentation Validation → Build App/QC → artifact acceptance flow, and Release/security/Firmware/hardware/physical gates. One Agent chat does not mean merged repositories, implicit permissions, concurrent writers or skipped approval. Use GitHub task/checkpoint records as the shared continuity layer. See `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`.
 
+
+ 
+## Repository-scoped AI Agent interface — DEC-BRAIN-031
+
+One independent AI Agent conversation is bound to each actual Git repository. Brain-Memory's Agent is Parent-only with internal Parent Diskusi and Parent Eksekusi modes. Each registered Child repository has its own Agent prompt/state/counter and applicable local modes (Diskusi, Code Full, Build App and local Firmware when relevant). No global family Agent or role-based Agent subchats exist.
+
+The Parent Agent coordinates Child work only through one exact live READY Parent package. It can operate on a Child repository only for exact task, phase, path, operation and gate entries in that package. Child work outside the package remains local to that Child's Agent/ChatGPT lane. Each Child Agent is repository-bound. Preserve local task slots, product identity, local policies, security, Firmware, hardware and physical-safety boundaries.
+
+Each repository's Agent counter is monotonic and has no fixed 10-message cap; all owner messages count once across the repository's internal modes and platform limits remain binding. State starts with CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE. This adoption creates no Agent chat. ChatGPT remains two Parent chats and three Child chats per registered repository, each independently capped at ten owner messages with the existing starters.
+
+The old DEC-BRAIN-030 global single-Agent routing above is superseded only for Agent topology. Its no-fixed-10 counter semantics, finite platform limits and ChatGPT split-chat interoperability remain in force.
