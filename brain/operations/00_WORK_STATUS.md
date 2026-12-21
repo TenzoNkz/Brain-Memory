@@ -787,3 +787,10 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Platform parity restored so nothing from the successor is dropped: connected-device foreground service, read-only user-started `specialUse` overlay, sticky battery broadcast for `PHONE:BT=` telemetry, and a local notification channel that honours the owner's safety/firmware/Bluetooth toggles. All four live in first-party adapters because no maintained Flutter plugin provides them.
 - CI repair followed DEC-BRAIN-028 with three distinct root causes, each fixed on evidence: `yes | sdkmanager --licenses` failing through SIGPIPE under `pipefail`; an unpublished `platforms;android-37` package id; and eight analyzer findings (seven false-positive `prefer_initializing_formals` cases documented in `analysis_options.yaml`, plus one deprecated semantics accessor).
 - Still open: owner confirmation of the Flutter Blue Plus license tier (`License.nonprofit` is declared for a personal non-commercial App); Logos FrostLink X migration not started; no emulator instrumentation, Release, signing, AAB or store publication.
+
+## Parent Eksekusi — JE Stage A2 legacy home restored + release lane prepared — PROMPT 6 — 2026-12-21
+
+- JE Cooler X `main` at `4db423294d2333dba046acd42e51971f7dcff68d5eba72468fe51f1e1b2df054`: `Android Source Validation` SUCCESS and `Non-publishing Debug APK` SUCCESS (run `50871850692`, artifact id `17468264378`, 98,905,185 bytes).
+- Home restored to the predecessor contract rather than approximated: header geometry, seven 45 dp telemetry rows with 42 dp accent tiles, product hero on the flex-14 column, notification strip, flat cards. Asset and glyph fidelity comes from the read-only legacy repository plus `phosphor_icons`.
+- Release lane is prepared and deliberately inert: tag-driven, source-validation gated, fail-closed on four missing signing secrets, identity and signature verified, AAB and split-per-ABI APKs with `SHA256SUMS`, draft GitHub Release only.
+- Open: signing secrets, tag push, draft publication, Play upload, emulator instrumentation, Logos FrostLink X migration. No release was published and no store upload occurred.
