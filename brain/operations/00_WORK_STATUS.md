@@ -7,6 +7,8 @@
 - Exact per-repository ADD/MODIFY allowlists are recorded in the Parent Eksekusi checkpoint. No App/Firmware source, workflows, dependency, task packet, release, hardware, device or physical operations are included.
 - Progress: five repository-specific Agent prompt/state pairs, Parent matrix, DEC-BRAIN-031 decision/policies, four Child governance/checkpoint/status/starter sets and local layout/inventory/regression registrations are committed in five independent Git histories. Next: validate exact final SHAs and Documentation Validation across all five. No App/Firmware/build/release operation is authorized.
 
+- Recovery amendment 1 committed before adjacent test writes: only JE-Cooler-X and FrostLink `tests/repository/test_android_workflows.py` stale Debug-004 status assertions are in scope; Brain-Memory/JEXFYZ/FrostLink fixture fixes remain within original allowlists. Root causes and exact test names are recorded in the active execution checkpoint. No workflow/product/task/build authority added.
+
 ## Parent Diskusi — family audit and active executor reconciliation — PROMPT 1/10 — 2026-12-21
 
 - New Parent Diskusi conversation: PROMPT 1/10. The previous Parent Diskusi PROMPT 9/10 / TRANSFER REQUIRED record remains historical and independent; Parent Eksekusi remains PROMPT 4/10.
