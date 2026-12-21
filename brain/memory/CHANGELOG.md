@@ -1,3 +1,9 @@
+## 2026-12-21 — Family-wide Parent team work order across independent repositories — DEC-BRAIN-029
+
+- Clarified the owner's group-work instruction: one Parent team package covers all actionable authorized work across every linked legacy/successor repository in a named family, without separate Child prompts or per-repo handoffs.
+- Restated the two Parent lanes: Diskusi inventories/plans and prepares one package; Parent Eksekusi coordinates Code Full, validation, Build App/QC and artifact phases for all named repositories in the same work order.
+- Explicitly preserved independent JE/Logos repositories, product identities, histories, local policies, task records, separate commits/validation and Child lanes outside the Parent package.
+- Superseded DEC-BRAIN-022's one-off Parent-Diskusi-as-single-executor exception with the normal Parent-as-team split. No repository merger, automatic synchronization, wildcard writes, Release/signing, security, Firmware, hardware or physical authorization was added.
 ## 2026-12-21 — Autonomous blocked recovery and bounded self-amendment — DEC-BRAIN-028
 
 - Recorded the owner's global directive: routine blocked/failed/skipped/timeout conditions must trigger evidence-led diagnosis and autonomous repair in the active lane, not a return to Diskusi or a request to repeat the prompt.
