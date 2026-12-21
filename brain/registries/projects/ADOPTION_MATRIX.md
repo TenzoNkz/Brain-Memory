@@ -497,3 +497,18 @@ This is the current software-validation and non-publishing Debug delivery record
 - Both successor Code Work Packages and task 004 packets are COMPLETED / DEBUG_APK_ARTIFACT_VERIFIED. The consumed task 002/003 failures and earlier failed task004 attempts remain immutable history; no event was retried or reused.
 - JE official-App identity remains NOT IMPLEMENTED / fail-closed. Legacy JEXFYZ-App and Logos-S10-App remain read-only. Preserve LOGOS legacy Firmware task `LOGOS-FW-TFT28-TOUCH-001`, legacy Build App 004 and artifact `15860161922`. FrostLink history import remains WAITING_OWNER_DECISION and dormant.
 - No production Release/signing/AAB/store/Firebase publication, Firmware compile/flash/OTA, BLE/network/device/hardware, USB/serial/GPIO, energized load or physical/safety operation was run.
+
+ 
+## DEC-BRAIN-031 — repository-scoped AI Agent adoption — 2026-12-21
+
+| Repository | Agent mode | Prompt/state | Initial state | Authority boundary |
+|---|---|---|---|---|
+| Brain-Memory | Parent Diskusi / Parent Eksekusi | `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` | NOT STARTED / 0 | Parent-only; Child work only through one exact live READY Parent package. |
+| JEXFYZ-App | Child local modes including Diskusi, Code Full, Build App and local Firmware as applicable | Local `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` | NOT STARTED / 0 | Legacy JE repository only; preserves existing source, BLE/P1, OTA, signer, Firmware and physical controls. |
+| JE-Cooler-X-NewRepo | Child local modes including Diskusi, Code Full and Build App | Local `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` | NOT STARTED / 0 | JE successor repository only; official-App identity stays NOT IMPLEMENTED/fail-closed. |
+| Logos-S10-App | Child local modes including Diskusi, Code Full, Build App and local Firmware as applicable | Local `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` | NOT STARTED / 0 | Legacy LOGOS only; preserves READY Firmware packet `LOGOS-FW-TFT28-TOUCH-001`, completed Build App evidence and physical safety controls. |
+| Logos-FrostLink-X-NewRepo | Child local modes including Diskusi, Code Full and Build App | Local `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` | NOT STARTED / 0 | FrostLink successor only; offline/local SIM-only simulator, no BLE/network/device/firmware/physical authorization. |
+
+One independent Agent conversation and monotonic owner-message counter are defined per Git repository. No global family Agent, role-based Agent subchats, cross-repository Child identity or Agent-to-Agent communication is assumed. Each state has `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0` and `ACTIVE_MODE=NONE`. This adoption does not create any Agent chat.
+
+ChatGPT remains unchanged: two Parent chats and three Child chats per registered repository, each with an independent maximum-10 counter and existing role starter. DEC-BRAIN-030's global Agent topology is superseded; its counter semantics, finite platform limits and GitHub cross-surface continuity remain.
