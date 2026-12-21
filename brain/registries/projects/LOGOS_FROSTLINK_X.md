@@ -5,8 +5,8 @@
 - Successor product name: Logos FrostLink X.
 - Successor repository: [TenzoNkz/Logos-FrostLink-X-NewRepo](https://github.com/TenzoNkz/Logos-FrostLink-X-NewRepo), branch main.
 - Status: OFFLINE LOCAL SIMULATOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; no production cutover or physical-device acceptance.
-- Legacy source authority: [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App), branch main, current inspected main 0b2d99bbd5e670ea46fa88c7a61afda1452b9f94, 283 recursive entries, truncated=false.
-- Current successor main `57cd8409cd314a0cc1b663d36ddd96097feeaed2588dcf380621123f7accb12f` (104 entries) contains the offline SIM-only Kotlin/Compose successor with terminal verified Debug artifact. Exact source/validation/artifact evidence is recorded in the 2026-12-21 closeout below. History import remains WAITING_OWNER_DECISION; no production cutover or physical-device acceptance is claimed.
+- Legacy source authority: [TenzoNkz/Logos-S10-App](https://github.com/TenzoNkz/Logos-S10-App), branch main, current inspected main `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b`, 283 recursive entries, truncated=false; the live legacy repository and its Firmware/Build App tasks remain untouched.
+- Current successor main `9b9ef9e180337812e037f2e90204a557f4af6f2b4a735628cf4eab1a6df8532c` (104 entries; complete) contains the offline SIM-only Kotlin/Compose successor. The current checkpoint/status alignment passed final Documentation Validation run `50717171795 / 156500877305 / SUCCESS`; exact source/Docs/Debug/artifact evidence is recorded in the 2026-12-21 closeout below. History import remains WAITING_OWNER_DECISION; no production cutover or physical-device acceptance is claimed.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
 
 ## Owner-selected platform
