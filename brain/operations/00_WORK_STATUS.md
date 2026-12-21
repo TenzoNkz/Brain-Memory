@@ -1,13 +1,13 @@
-## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — Chat Stuck recovery handoff — PROMPT 4/10 — 2026-12-21
+## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — recovered execution — PROMPT 1/10 — 2026-12-21
 
-- Owner requested Chat Stuck recovery. Current Parent Eksekusi conversation is handed off at PROMPT 4/10; a genuinely new Parent Eksekusi chat starts at PROMPT 1/10 from the read-back-verified checkpoint. Parent Diskusi remains independently at PROMPT 3/10.
-- Parent main: `d63ad4b4d1828cec522452e664dc8175598118c4`; complete recursive tree 161, `truncated=false`. Package `BRAIN-JE-LOGOS-UNBLOCK-002` remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED. No parallel executor and no replay of consumed evidence.
-- JE legacy main `914188e7ab5cd93dcfca2499659dafb25e7a6a43` (369, complete): Validation Only run/job `50679304241 / 156381017053` SUCCESS; Debug `50679304253` SKIPPED; guarded Build App preflight `50679504078 / 156381619553` SUCCESS, build/publish SKIPPED because Build App slot is NONE. No artifact or Release.
-- LOGOS legacy main `4b53d13cd3fa3bde9e03ba31f4bf9668df95577b` (283, complete): Docs run/job `48865165112 / 150266361775` SUCCESS; inventory no-op. Preserve Firmware task READY and completed Build App 004/artifact `15860161922`.
-- JE successor main `e38681d36ad1a58eb23070d3a5095edbf8151974bf2b63215d8437393cd719b6` (69, complete): initial Compose screens/root/services are committed; Source Validation `50678876736 / 156379680654` FAILURE at checkout due SHA-1 client versus SHA-256 server; Gradle and tests NOT RUN; Debug `50678945755` SKIPPED. Fix three workflow job environments with package-mandated SHA-256 init before checkout; finish Kotlin tests/instrumentation, docs and source traceability; run fresh exact-SHA Docs/Source gates.
-- FrostLink successor main `0d131a80aba49ea9d6e622e422f1e2e4cfba6c7c09e1b35525366488456d8b02` (104, complete): Docs `50641837065 / 156263541423` FAILURE on stale history-import adoption assertion; Source `50641837027 / 156263541304` CANCELLED during emulator startup; instrumentation SKIPPED. Fix already-allowlisted test and bounded emulator setup/diagnostics/cleanup; then fresh same-SHA Docs/Source validation with instrumentation SUCCESS.
-- History import remains WAITING_OWNER_DECISION. Preserve every production Release, signer, Firmware, BLE/device, OTA, hardware and physical-safety exclusion. No successor Debug artifact has been verified.
-- Next executor must rehydrate from the active Parent checkpoint and live package in the canonical Parent Eksekusi starter; continue existing package recovery, do not treat it as a fresh task.
+- Current Parent main before this checkpoint: 128edbe65b69e250b286441363ea6fd2e71e927d; complete tree 161 entries, truncated=false. Package remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED; this is not a new consumption.
+- JE legacy 914188e7ab5cd93dcfca2499659dafb25e7a6a43 / 369 entries: Validation Only 50679304241 / 156381017053 SUCCESS; Build App NONE; no APK/Release.
+- LOGOS legacy 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b / 283 entries: Docs 48865165112 / 150266361775 SUCCESS; preserve Firmware task, Build App 004 and artifact 15860161922.
+- JE successor main b5c58fd486755da38ad4367dc823f0d37f2b66cd98ea5a031fa773635c6d1971 / 125 complete: Docs run 50702874694 SUCCESS on exact SHA; Source run 50702874680 / job 156455594000 IN_PROGRESS during SDK 37.2 setup. Previous AAR metadata failure on SHA 222574b is addressed by compileSdk 37.2; targetSdk 35 and JDK/Gradle pins retained.
+- JE guarded Debug build is blocked by absent child brain/operations/CHAT_TRANSFER.md. Parent package defines it as MODIFY and §12.2 adds no new paths. No creation or bypass.
+- FrostLink main f971fbcecdfb96eaba5291126ac85fb42db5f44fccfefb732c0ee7b494589d1b / 104 complete: Source run 50701823901 / job 156452327607 has lint/JVM/Debug compilation SUCCESS but emulator startup failed and diagnostics are in progress; instrumentation has not run. Docs success 50701223645 is only on ancestor SHA 04444ef4; same-SHA validation remains outstanding.
+- History import WAITING_OWNER_DECISION. No release, signing, publication, device/firmware/OTA/hardware/physical operation. No verified successor APK.
+- Current Parent Eksekusi conversation counter PROMPT 1/10. Parent Diskusi region and counter independently preserved.
 
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
