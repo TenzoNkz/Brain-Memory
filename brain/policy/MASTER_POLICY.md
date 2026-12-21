@@ -353,3 +353,17 @@ A status such as `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout or failed pref
 - **Terminal discipline:** do not end a response while an authorized repair, downstream gate or independent work item remains actionable. Terminal outcomes are SUCCESS / VERIFIED, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY after the recovery loop is exhausted. A blocked terminal must include root cause, exact evidence, attempted remedies, reason no authorized workaround remains, affected acceptance gate and the concrete resolver. No vague `BLOCKED`, generic confusion or unresolved `IN_PROGRESS` closeout.
 
 Canonical step-by-step procedure: [MASTER_PROMPT_STANDARD.md](../operations/MASTER_PROMPT_STANDARD.md), section 6. DEC-BRAIN-028 applies globally to Parent and registered Child execution lanes; stricter local safety controls remain binding.
+
+
+## 15. Dual-interface AI Agent / ChatGPT interoperability — DEC-BRAIN-030
+
+Brain-Memory and the registered JE/LOGOS family support two compatible interaction surfaces without changing the underlying engineering process.
+
+- The AI Agent surface uses one persistent Agent chat for all applicable Parent and Child roles. It internally emulates Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App as virtual roles. It can advance through multiple authorized phases in the same chat; it does not need separate role conversations or duplicate Child owner prompts for exact scope already authorized by the active Parent package.
+- The ChatGPT surface retains its real separate conversations: Parent Diskusi and Parent Eksekusi, plus each Child's Diskusi, Eksekusi Code Full and Eksekusi Build App. Their starters, counters, role boundaries and handoff rules are unchanged.
+- Both surfaces must use the same local/global Master Policies, canonical GitHub task slots, READY packages, exact repository/path/operation scopes, validation/build workflow gates, evidence hierarchy and DEC-BRAIN-028 recovery rules. One chat changes the interface only; it does not grant broader repository access, merge repositories, bypass a local policy, or authorize an unlisted operation.
+- The Agent has one monotonic prompt counter per Agent conversation. Count every separately submitted owner message once, across every virtual role and repository; assistant replies, tools and role switches do not count. The Agent has no fixed 10-prompt cap. Actual platform context, usage, runtime, tools and permissions remain finite. Persist the count and task continuity in `brain/operations/AI_AGENT_SESSION_STATE.md`.
+- ChatGPT retains a maximum of 10 owner messages per actual conversation, with independent counters for each Parent/Child chat. Never transfer the Agent count into ChatGPT or increment the Agent count from ChatGPT activity.
+- Agent ↔ ChatGPT handoffs must carry objective, repository/task IDs, package/status, exact heads/trees/commits, allowlists, validation/build/artifact run/job evidence, consumed triggers/retries, blockers and one next action. Re-fetch live GitHub state at the destination; never restart or replay completed/consumed work.
+
+Canonical prompt: `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`. Canonical Agent counter/state: `brain/operations/AI_AGENT_SESSION_STATE.md`. Regression contract: `tests/repository/test_master_prompt_contract.py` and `scripts/check_repository_layout.py`.
