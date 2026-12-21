@@ -109,3 +109,8 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 - Artifact 17419226715 (`je-cooler-x-debug-63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7`); archive 19,649,968 bytes; SHA-256 `e61edb8f0382b0a6cb36fa87204bcd3624813d550a49c747ec24b641565bc0c2`. Exactly one APK downloaded, size/hash matched and byte-for-byte cmp SUCCESS.
 - Tasks 002/003 remain immutable failures; task 001 remains prior completed artifact history. JE official-App identity remains NOT IMPLEMENTED / fail-closed. Legacy JEXFYZ-App remains read-only. No Release/signing/Firmware/device/physical action.
 
+
+ 
+## DEC-BRAIN-031 — repository-scoped JE Cooler X Agent
+
+JE-Cooler-X-NewRepo has its own independent repository-bound Agent prompt/state/counter. One local Agent chat internally selects Diskusi, Code Full and Build App modes; it does not emulate the legacy JEXFYZ repository or other Child identities and does not create role-based Agent subchats. Local task slots and native Kotlin/Compose source authority remain independent. Official-App identity remains NOT IMPLEMENTED / fail-closed; preserve BLE/P1 trust, security, signing, Release and physical-device gates. Parent execution may write here only under an exact live READY Parent package. ChatGPT's existing three separate Child chats and maximum-10 counters remain unchanged. Initial Agent state is CHAT_CREATED=false / NOT STARTED / 0 / NONE; no Agent chat is created by this adoption.
