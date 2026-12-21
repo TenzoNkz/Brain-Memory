@@ -1,3 +1,13 @@
+## Parent Diskusi — DEC-BRAIN-029 family-wide Parent team + Debug recovery §13.5 — PROMPT 5/10 — 2026-12-21
+
+- Parent team model: one family-wide work order across every named legacy/successor repository; Parent Diskusi plans/packages, Parent Eksekusi executes the exact named workstreams. JE and Logos remain independent bodies; no repo merge or replacement.
+- DEC-BRAIN-029 governance update passed Parent Documentation and Layout Validation run 50722306732 / job 156517137184 SUCCESS. Test layout checker and tracked-file inventory both passed on commit 9358c1a9dc2832a883be978d2dc490414d36468f.
+- AndroidX package BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 remains active in Parent Eksekusi. Section 13.5 recovery amendment is committed/read-back verified at 0a885c9315994e5e63906def4ed29c9da3804604.
+- JE Docs/Source both SUCCESS on 03ab20f1c56f5d9cd6b25f8aa887f9704ec8223d893ead7855e0f894fb2d49b7: Docs 50719439090 / 156508023960; Source 50719439082 / 156508024027. Debug run 50720170947 / 156510324480 FAILED after READY gate repeatedly found status BLOCKED and source/tree + Docs/Source fields PENDING; 30 polls exhausted; no APK/artifact.
+- Logos Docs/Source both SUCCESS on 6c6cd58cb22f71e464838051909a1ab0f2c2ed77fe2ab9467769f8e72a484d68: Docs 50719765394 / 156509065113; Source 50719765414 / 156509065174. Debug run 50720640048 / 156511818953 FAILED for the same READY-gate mismatch; 30 polls exhausted; no APK/artifact.
+- §13.5 preserves Debug 002 as immutable failed preflight, authorizes fresh Debug task 003 for each successor, exact marker/test/checkpoint/status scope, and fresh push → Docs/Source success → exact provenance/READY binding inside polling window → one non-publishing Debug/QC/artifact round trip.
+- Parent Diskusi made no Child repo/source/workflow writes and did not dispatch/build. Parent Eksekusi checkpoint/counter are preserved byte-for-byte. Security/trust/Release/signing/credentials/history import/Firmware/hardware/physical gates unchanged.
+- Next: existing Parent Eksekusi continues section 13 and §13.5. After terminal package closeout, audit all four legacy/successor repos and prepare one family-wide follow-on package.
 ## Parent Diskusi — DEC-BRAIN-029 family-wide Parent team model — PROMPT 5/10 — 2026-12-21
 
 - Owner clarified Brain-Memory Parent as a coordinated group team: one family-wide Parent work order covers all actionable authorized work across every linked legacy/successor repository named by the owner. JE and Logos remain separate independent product/repository bodies; no merger, replacement or cancellation of Child lanes.
