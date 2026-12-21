@@ -173,6 +173,18 @@
 - Logos Documentation Validation run/job 50755937332 / 156623469334 SUCCESS on a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158. Android Source Validation run/job 50755937298 / 156623600711 is IN_PROGRESS; checkout is in progress. Task 004 remains BLOCKED pending terminal source validation.
 - No task-004 READY binding, Debug build, APK or artifact has been claimed. Tasks 002/003 remain immutable failures; completed task-001 artifacts are not reused. Product, trust, legacy-history, Release, Firmware and physical-operation exclusions remain unchanged.
 
+
+
+### Follow-on DEC-BRAIN-028 exact recovery amendment — Logos Debug-004 Documentation job lookup — PROMPT 4/10 — 2026-12-21
+
+- Evidence: Logos guarded Debug run 50756440916 / job 156625094602 failed at Require the matching Documentation Validation run, step 4, exit 141. Log confirms DOC_JOB still used gh api with jq piped through head -n1 under set -euo pipefail, producing SIGPIPE. Source Validation 50755937298 / 156623600711 and Docs Validation 50755937332 / 156623469334 both succeeded on source SHA a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158, but the Debug event is an immutable failure and no task READY/build/artifact phase was reached.
+- Additional exact MODIFY scope in TenzoNkz/Logos-FrostLink-X-NewRepo:
+  1. .github/workflows/android-debug-apk.yml: replace only the Documentation Validation DOC_JOB assignment's head -n1 pipeline with the single jq array-selection expression [.jobs[] | select(.name == "validate" and .conclusion == "success") | .id][0] // empty. Preserve the Source Validation job lookup, artifact readiness gate, ID-based download, event, permissions, action pins, retry limits, build and verification logic.
+  2. tests/repository/test_android_workflows.py: add a regression assertion that the Documentation DOC_JOB line uses the jq array selection and has no head -n1; preserve existing exact-count tests, task-004 readiness tests, offline/SIM/history/instrumentation/artifact contracts.
+- Existing task 004 remains the new successor but must be rebound to fresh exact-SHA Docs/Source success after this source change. The consumed Debug run 50756440916 is not retried/reopened. The metadata READY update will be applied before the fresh guarded Debug event's finite polling window expires.
+- No new paths, task identity, or product behavior are introduced. Existing recovery exclusions remain unchanged; no App source, dependency/toolchain, security, release, history-import, Firmware, device, hardware or physical operation.
+
+
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 

@@ -1,3 +1,10 @@
+## Parent Eksekusi — Logos Debug-004 Documentation provenance recovery — PROMPT 4/10 — 2026-12-21
+
+- Logos Debug-004 event 50756440916 / job 156625094602 terminal FAILED at Documentation job lookup with exit 141. Exact log shows the same pipefail/SIGPIPE issue from DOC_JOB using gh api piped through head -n1. No task READY gate, build, APK or artifact was reached.
+- Same-source Docs 50755937332 / 156623469334 and Android Source 50755937298 / 156623600711 both SUCCESS on source a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158, including Compose instrumentation. The source commit remains valid but a workflow source correction is required before another Debug event.
+- Additional exact Parent recovery amendment authorizes only the Logos DOC_JOB jq lookup correction and matching regression assertion within already-authorized workflow/test paths. Consumed Debug run remains immutable. New source SHA needs fresh Docs and Source validation and task-004 rebind.
+
+
 ## Parent Eksekusi — live task-004 validation progress — PROMPT 4/10 — 2026-12-21
 
 - Parent exact recovery scope is committed and read back. Follow-on JE marker/test amendment is also committed before touching the amended paths.
