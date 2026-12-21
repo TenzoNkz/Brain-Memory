@@ -1693,6 +1693,19 @@ These are preparation/read-back baselines, not substitutes for the mandatory fre
 - Before the first JEXFYZ write, the sole Parent Eksekusi executor MUST re-fetch those live blobs and self-amend this package under DEC-BRAIN-028 with these exact added operations: (1) modify `brain/policy/MASTER_POLICY.md` to mark the former DEC-JE-026 interaction prose as historical/superseded and make only the current DEC-BRAIN-026/027 + DEC-BRAIN-032 role budget authoritative; (2) modify `brain/memory/PROJECT_STATE.md` current owner-interaction/workspace summary to three independent ChatGPT roles and their role-specific budgets. Preserve the actual historical DEC-JE-026 record, all product/security/V2 facts and dated historical handover entries. Add or adjust the in-scope adoption regression as needed. This is a bounded governance reconciliation in the same authorized workstream; it is not an owner blocker and must not be returned to Parent Diskusi for routine approval.
 - Treat `brain/memory/HANDOVER.md` as dated handover history unless live evidence identifies a current active pointer there; do not rewrite old owner history merely to erase the superseded model.
 
+### 8.1 DEC-BRAIN-028 recovery-scope amendment — JEXFYZ current-authority reconciliation — 2026-12-21
+
+- Status: committed and read back by the sole Parent Eksekusi executor before the first JEXFYZ write, as §8 requires.
+- Added operations, exactly two paths in `TenzoNkz/JEXFYZ-App`:
+  1. `brain/policy/MASTER_POLICY.md` — already inside the §4.A allowlist. Mark the former DEC-JE-026 single-conversation interaction prose as historical/superseded and make only the current DEC-BRAIN-026/027 role model plus the DEC-BRAIN-032 budget authoritative.
+  2. `brain/memory/PROJECT_STATE.md` — **newly added by this amendment**. Update the current owner-interaction/workspace summary to three independent ChatGPT roles and their role-specific budgets.
+- Observed evidence: live JEXFYZ `AGENTS.md`, active checkpoint and `brain/operations/CHAT_TRANSFER_PROMPTS.md` already define three separate Child roles, while `brain/policy/MASTER_POLICY.md` and `brain/memory/PROJECT_STATE.md` still declare one owner-facing conversation and one counter.
+- Necessity: both are current-authority summaries. The objective — one consistent role-specific prompt budget — cannot be met while the repository's own active policy and project-state summaries contradict it. Neither path is a product, workflow or task file.
+- Operations: MODIFY current-authority sections only. Preserve the dated historical DEC-JE-026 record, all JE product, security, BLE/P1, OTA, signer and V2 facts, and all dated handover entries.
+- Regression and acceptance: `tests/repository/test_brain_master_prompt_adoption.py` must assert the role matrix; the existing JEXFYZ repository suite and Markdown-link/task-slot checks must stay green on the exact final SHA.
+- Exclusions: no task slot, issue, workflow dispatch, build, APK, artifact, product source, dependency, app identity, signing, Release, Firmware, hardware, device or physical operation. No wildcard and no further path.
+
+
 **No-write boundary of this preparation**
 
 Parent Diskusi performed reads and preparation only. It did not edit any Child repository, change a task slot, create an issue, dispatch a workflow, run an App build, verify a new artifact, modify a release/Firmware/device/hardware state or perform physical operations. All five repository heads/trees and validation IDs above must be freshly re-fetched by Parent Eksekusi at consumption.
