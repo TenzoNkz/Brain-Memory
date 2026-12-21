@@ -71,3 +71,12 @@ For every task, a `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout or failed pre
 No recovery amendment may use wildcards or change the approved objective, material product/data/security choices, permissions/secrets, app identity/signing/Release, Firmware/hardware/physical operations, safety limits or irreversible external effects. Hard retry caps, `retry=NO`, terminal tasks and consumed triggers remain immutable. A genuine external/owner/security/safety dependency is reported directly with proof and one actionable resolver after safe alternatives and independent work are complete.
 
 The response must end in SUCCESS / VERIFIED, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with evidence and resolver. Never leave an actionable in-scope repair unfinished or report a vague BLOCKED status. Parent Diskusi remains planning-only for Child implementation/build work; Parent Eksekusi remains the execution lane for its exact live READY package.
+
+
+## DEC-BRAIN-030 — unified AI Agent interface
+
+The separate-chat topology described above is the **ChatGPT interface** and remains unchanged: two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with its own maximum-10 counter and starter. Do not use a role token to switch an existing ChatGPT conversation in place.
+
+For an AI Agent, use one persistent conversation with the canonical `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md`. It internally emulates Parent Diskusi, Parent Eksekusi, Child Diskusi, Child Code Full and Child Build App as virtual roles, selected from the owner request and live repository/task state. It may transition sequentially between authorized phases without opening another Agent chat or asking for duplicate prompts. It must preserve the same task slots, package allowlists, source/docs validation, Build App/QC, evidence, and security/Release/Firmware/hardware/physical gates. The unified interface is not an additional authorization.
+
+The Agent maintains one monotonically increasing prompt counter across all virtual roles in `brain/operations/AI_AGENT_SESSION_STATE.md`. Every submitted owner message counts once; assistant/tool activity and mode switches do not count. There is no fixed 10-message cap for the Agent. Platform context, usage, tools, runtime and permissions remain finite. Agent counts never change ChatGPT counters, and ChatGPT messages never change the Agent counter. Cross-surface handoffs use canonical GitHub state and preserve task IDs, source SHAs, evidence, consumed triggers and next action.
