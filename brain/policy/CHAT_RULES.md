@@ -1,6 +1,6 @@
 # Parent Chat Rules
 
-Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`. Together they are the two lanes of one Parent-as-team model, not two modes switched inside one chat or one-to-one copies of Child lanes. Each conversation has its own complete starter, independent 1–10 prompt counter, transfer lifecycle and durable interaction state. Every ordinary owner request is automatically compiled into an internal, role-aware Master Prompt under `brain/operations/MASTER_PROMPT_STANDARD.md`; no special prefix is required.
+Brain-Memory has exactly two dedicated, separate conversations: `Diskusi!` and `Eksekusi!`. Together they are the two lanes of one Parent-as-team model, not two modes switched inside one chat or one-to-one copies of Child lanes. Each conversation has its own complete starter, independent role-specific prompt counter under DEC-BRAIN-032 (10 for `Diskusi!`, 5 for `Eksekusi!`), transfer lifecycle and durable interaction state. Every ordinary owner request is automatically compiled into an internal, role-aware Master Prompt under `brain/operations/MASTER_PROMPT_STANDARD.md`; no special prefix is required.
 
 Under DEC-BRAIN-029, a request to take all tasks or clear all blockers across JE, Logos or another named project family means one coordinated Parent work order across every linked legacy/successor repository and every actionable workstream. Do not hand one repo at a time to Child chats or request duplicate owner prompts/approvals for work included in the Parent package. Keep each repository, local team, task history, product identity and safety authority independent; Child lanes continue for work outside the package.
 
@@ -18,7 +18,7 @@ Implements exactly one complete READY Parent package at a time as a coordinated 
 
 - Before every user-facing response, save a concise durable note and verify exact GitHub read-back.
 - Save outcomes, decisions, exact commits/SHAs, task state, evidence, blockers, current counter and next action. Never save private reasoning or verbatim transcripts.
-- Keep Parent Diskusi and Parent Eksekusi counters independent. The starter message in each genuinely new conversation is 1/10. Prompts 8, 9 and 10 trigger WARNING, TRANSFER REQUIRED and LIMIT REACHED.
+- Keep Parent Diskusi and Parent Eksekusi counters independent with their role-specific maxima: `Diskusi!` 10 and `Eksekusi!` 5. The starter message in each genuinely new conversation is 1/10 for Diskusi and 1/5 for Eksekusi. Diskusi triggers WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10; Eksekusi triggers WARNING at 4 and LIMIT REACHED at 5.
 - If a write or read-back fails, state `NOT SAVED`; do not imply continuity.
 
 ## Child repositories — DEC-BRAIN-017
@@ -32,7 +32,7 @@ DEC-BRAIN-019: Parent Diskusi is global Child-Diskusi; Parent Eksekusi is the Pa
 
 ## DEC-BRAIN-021 — Child chat topology and App delivery
 
-Every registered Child keeps exactly three separate conversations: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`. Each has its own 10-prompt counter and transfer lifecycle. Do not add a Release-only chat. A separately authorized Release phase is handled in the same Child Build App conversation without resetting its counter.
+Every registered Child keeps exactly three separate conversations: `Diskusi!`, `Eksekusi Code Full!` and `Eksekusi Build App!`. Each has its own role-specific counter — Diskusi 10, Code Full 5, Build App 5 — and transfer lifecycle. Do not add a Release-only chat. A separately authorized Release phase is handled in the same Child Build App conversation without resetting its counter.
 
 The common delivery order is Diskusi → Code Full → Source Validation → Build App → verified non-publishing APK/artifact → separate owner-authorized Release, when the project has an approved release path. Code Full success never starts Build App; Build App success never starts Release.
 
@@ -79,7 +79,7 @@ DEC-BRAIN-030's former one-family-wide Agent conversation is superseded by DEC-B
 
 The active Agent topology is one independent conversation per Git repository. Brain-Memory's Agent is Parent-only; each Child repository has its own local Agent. Parent coordination is permitted only through one exact live READY Parent package; Child Agents remain confined to their own repositories. No global family Agent, implicit cross-repo permission, inter-Agent messaging or role-based Agent subchats exist.
 
-ChatGPT remains two Parent conversations and three Child conversations per registered repository, each with its own maximum-10 counter and role-matched starter. Do not use a role token to switch an existing ChatGPT conversation in place.
+ChatGPT remains two Parent conversations and three Child conversations per registered repository, each with its own role-specific counter under DEC-BRAIN-032 — `Diskusi!` 10, every execution role 5 — and role-matched starter. Do not use a role token to switch an existing ChatGPT conversation in place.
  
 ## DEC-BRAIN-031 — repository-scoped Agents; ChatGPT topology unchanged
 
@@ -89,4 +89,16 @@ The Parent Agent may act in Child repositories only through one exact live READY
 
 Every repository Agent starts with CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE. The first owner message after actual chat creation is prompt 1. Count each owner message once across internal modes; the counter is monotonic with no fixed 10-message cap, subject to platform limits. Never transfer or merge Agent counters with another repository or ChatGPT.
 
-ChatGPT remains two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with an independent maximum-10 counter and the current role-matched starter. DEC-BRAIN-030's one-family-Agent topology is superseded; its remaining counter and cross-surface continuity rules remain.
+ChatGPT remains two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with an independent role-specific counter under DEC-BRAIN-032 and the current role-matched starter. DEC-BRAIN-030's one-family-Agent topology is superseded; its remaining counter and cross-surface continuity rules remain.
+
+## DEC-BRAIN-032 — role-specific ChatGPT prompt budgets
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child `Diskusi!` (each registered Child) | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent `Eksekusi!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+Counters are independent per conversation and never reset, truncated or borrowed on adoption. An execution conversation verified below 5 keeps that count under the `n/5` denominator; one at or above 5 closes at the next safe response with a complete handoff; an unverified count is labelled UNVERIFIED. The per-repository AI Agent counter stays monotonic and uncapped. Only the ChatGPT prompt budget changes; task authorization, package scope and every product, security, Release, Firmware, hardware and physical-safety gate remain unchanged.

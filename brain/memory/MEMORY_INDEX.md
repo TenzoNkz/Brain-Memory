@@ -53,3 +53,8 @@ This index is navigation only. Each fact has one authoritative home.
 - [DEC-BRAIN-025](../registries/decisions/DECISION_LOG.md) — Kotlin/Compose successor repositories for JE Cooler X and Logos FrostLink X.
 - [DEC-BRAIN-026](../registries/decisions/DECISION_LOG.md) — three-lane product conversations, GitHub-first memory and autonomous bounded recovery.
 - [DEC-BRAIN-027](../registries/decisions/DECISION_LOG.md) — automatically compile every ordinary owner request into a role-aware Master Prompt.
+
+## Role-specific ChatGPT prompt budgets — DEC-BRAIN-032
+
+- [DEC-BRAIN-032](../registries/decisions/DECISION_LOG.md) — every `Diskusi!` chat stays at 10 owner messages; Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 with 4/5 WARNING and 5/5 LIMIT REACHED.
+- Authoritative lifecycle: [master policy](../policy/MASTER_POLICY.md), [operating model](../policy/OPERATING_MODEL.md) and [chat rules](../policy/CHAT_RULES.md). Family adoption record: [adoption matrix](../registries/projects/ADOPTION_MATRIX.md). The per-repository AI Agent counter stays monotonic and uncapped.

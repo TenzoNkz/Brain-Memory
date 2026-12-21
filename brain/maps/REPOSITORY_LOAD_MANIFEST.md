@@ -4,7 +4,7 @@ This file describes the recursive loading scope for Brain-Memory. It is a path m
 
 ## Mandatory load — both Parent conversations
 
-Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `brain/operations/AI_AGENT_SESSION_STATE.md`, `brain/operations/AI_AGENT_REPOSITORY_MATRIX.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md` and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
+Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. Read `AGENTS.md`, this manifest, `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md`, `brain/operations/MASTER_PROMPT_STANDARD.md`, `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `brain/operations/AI_AGENT_SESSION_STATE.md`, `brain/operations/AI_AGENT_REPOSITORY_MATRIX.md`, `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/PARENT_EXECUTION_PACKAGE.md`, `brain/operations/CHAT_TRANSFER_PROMPTS.md`, `brain/memory/MEMORY_INDEX.md`, `brain/registries/projects/INDEX.md`, the DEC-BRAIN-032 role-specific ChatGPT prompt budget and the architecture standard. Recursively load every role-relevant folder and the canonical owner of each affected fact.
 
 ## Parent Diskusi! — dedicated planning conversation
 
@@ -22,7 +22,7 @@ Fetch live `main` and its complete recursive Git tree; reject `truncated=true`. 
 
 ## DEC-BRAIN-031 — repository-scoped AI Agent loading
 
-The Brain-Memory Agent is one Parent-only conversation bound to this repository. Load its `AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` and `AI_AGENT_REPOSITORY_MATRIX.md`. Every registered Child repository owns a separate local Agent conversation and matching prompt/state; no Agent emulates another repository's local identity. Parent coordination across repositories remains limited to one exact live READY Parent package. Agent counters are independent per repository, monotonic and uncapped at 10, with actual platform limits preserved. ChatGPT's split Parent/Child conversations, local starters and independent maximum-10 counters remain unchanged. DEC-BRAIN-030's one-family-Agent topology is superseded; its counter and ChatGPT interoperability rules remain.
+The Brain-Memory Agent is one Parent-only conversation bound to this repository. Load its `AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` and `AI_AGENT_REPOSITORY_MATRIX.md`. Every registered Child repository owns a separate local Agent conversation and matching prompt/state; no Agent emulates another repository's local identity. Parent coordination across repositories remains limited to one exact live READY Parent package. Agent counters are independent per repository, monotonic and uncapped at 10, with actual platform limits preserved. ChatGPT's split Parent/Child conversations and local starters remain unchanged, with the role-specific maxima of DEC-BRAIN-032: `Diskusi!` 10 and every execution role 5. DEC-BRAIN-030's one-family-Agent topology is superseded; its counter and ChatGPT interoperability rules remain.
 
 ## DEC-BRAIN-029 — family-wide Parent work order loading
 
@@ -61,3 +61,7 @@ DEC-BRAIN-023 / BRAIN-JE-LOGOS-CLEAR-001 is historical consumed work and is not 
 ## DEC-BRAIN-026 / DEC-BRAIN-027 load requirements
 
 For substantive tasks in Brain-Memory or the JE Cooler X / JEXFYZ and Logos FrostLink X / LOGOS families, the Master Prompt Standard is mandatory input. Load the live Parent decision log entries DEC-BRAIN-017, DEC-BRAIN-019, DEC-BRAIN-026, DEC-BRAIN-027, DEC-BRAIN-028 and DEC-BRAIN-029, applicable successor/legacy project profile, exact active task packet, and the role-matched starter. Apply the DEC-BRAIN-028 blocked-recovery loop: failures trigger autonomous diagnosis/repair in the active lane, not routine handback to Diskusi; any adjacent repair path requires an exact committed recovery-scope amendment before writing. The standard is an instruction compiler and context map, not authorization to expand paths or switch lanes. Parent remains two coordinated team conversations; the named product families retain three independent Child conversations.
+
+## DEC-BRAIN-032 load requirement
+
+Load DEC-BRAIN-032 with the policy set. ChatGPT owner-message maxima are role-specific: every `Diskusi!` chat — Parent and each registered Child — stays at 10 with the 8/9/10 lifecycle, while Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 with 4/5 WARNING and 5/5 LIMIT REACHED. The per-repository AI Agent counter stays monotonic and uncapped. This load requirement describes the budget only; it does not change folder scope, task authorization or any repository permission.

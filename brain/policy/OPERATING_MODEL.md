@@ -101,13 +101,13 @@ The manifest is a path map, not a permission grant. Load current canonical files
 - Update Parent checkpoint, Child checkpoints/statuses and the adoption matrix after the work is verified.
 - Close only when every package acceptance criterion is met in every named repository. Otherwise record the exact blocker and partial state.
 
-## 7. Ten-prompt maximum per conversation
+## 7. Role-specific prompt maximum per conversation
 
-Each Parent conversation and every Child subchat uses its own local counter with a hard operating maximum of 10 owner/user messages. One separately submitted user message equals one prompt, even when it contains multiple instructions or concerns multiple repositories. Assistant responses and tool calls do not count.
+Each Parent conversation and every Child subchat uses its own local counter with the role-specific operating maximum of DEC-BRAIN-032: 10 owner/user messages for every `Diskusi!` chat and 5 for Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!`. One separately submitted user message equals one prompt, even when it contains multiple instructions or concerns multiple repositories. Assistant responses and tool calls do not count.
 
-A message in Parent Diskusi increments only the Parent Diskusi counter; a message in Parent Eksekusi increments only the Parent Eksekusi counter. Work on JE/LOGOS inside either Parent chat does not increment a Child counter. Each Child's Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations continue counting independently. The first user message pasting each complete starter into its new conversation is 1/10.
+A message in Parent Diskusi increments only the Parent Diskusi counter; a message in Parent Eksekusi increments only the Parent Eksekusi counter. Work on JE/LOGOS inside either Parent chat does not increment a Child counter. Each Child's Diskusi!, Eksekusi Code Full! and Eksekusi Build App! conversations continue counting independently. The first user message pasting each complete starter into its new conversation is 1/10 for `Diskusi!` and 1/5 for every execution role.
 
-Append `PROMPT n/10 — STATUS` at the end of every assistant response. Use NORMAL for 1–7, WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10. Warn at 8; create a complete ready-to-paste Transfer Prompt at 9; at 10, close only the current bounded request, report exact state and hand off. Do not start a new scope at 10. Transfer includes source count and task/evidence state; the new conversation counter starts at 1/10.
+Append `PROMPT n/10 — STATUS` at the end of every `Diskusi!` response and `PROMPT n/5 — STATUS` at the end of every execution response. For `Diskusi!`, use NORMAL for 1–7, WARNING at 8, TRANSFER REQUIRED at 9 and LIMIT REACHED at 10. For an execution role, use NORMAL for 1–3, WARNING with complete handoff preparation at 4 and LIMIT REACHED at 5. Warn at the WARNING threshold; create a complete ready-to-paste Transfer Prompt at TRANSFER REQUIRED; at LIMIT REACHED, close only the current bounded request, report exact state and hand off. Do not start a new scope at the limit. Transfer includes source count and task/evidence state; the new conversation counter starts at 1/10 or 1/5 for its own role.
 
 If a counter cannot be verified, say UNVERIFIED rather than guessing. The limit is an operating convention intended to reduce context growth; it is not enforced by the ChatGPT client and cannot guarantee freedom from lag or force-close.
 
@@ -130,7 +130,7 @@ Parent Diskusi is global Child-Diskusi equivalent with full role-relevant cross-
 
 ## DEC-BRAIN-021 — Unified Child App build and release lifecycle
 
-All registered Child repositories use the same three dedicated conversations—Diskusi!, Eksekusi Code Full!, Eksekusi Build App!—with separate 10-prompt counters. Do not create a Release subchat. Release, when separately authorized, stays in the existing Child Build App conversation and its counter.
+All registered Child repositories use the same three dedicated conversations—Diskusi!, Eksekusi Code Full!, Eksekusi Build App!—with separate role-specific counters: 10 for Diskusi and 5 for each execution role. Do not create a Release subchat. Release, when separately authorized, stays in the existing Child Build App conversation and its counter.
 
 The required sequence is:
 
@@ -195,7 +195,7 @@ DEC-BRAIN-030's one-chat-for-the-whole-family routing is historical and supersed
 
 The current Agent topology is one independent Agent conversation per actual Git repository. Brain-Memory's Agent is Parent-only; each JE/LOGOS repository has its own local Child Agent. The Parent Agent can coordinate Child work only through one exact live READY Parent package. Each Child Agent is confined to its own repository. No global family Agent, cross-repository identity, implicit permission, inter-Agent messaging or role-based Agent subchat exists.
 
-The ChatGPT topology remains unchanged: two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with an independent maximum-10 owner-message lifecycle and existing role-matched starter. Both surfaces use canonical GitHub task slots, task packages, exact repository/path/operation scope, validation gates, evidence and safety boundaries. The Agent interface does not merge repositories or grant authorization.
+The ChatGPT topology remains unchanged: two Parent conversations and three Child conversations per registered JE/LOGOS repository, each with an independent role-specific owner-message lifecycle under DEC-BRAIN-032 and its existing role-matched starter. Both surfaces use canonical GitHub task slots, task packages, exact repository/path/operation scope, validation gates, evidence and safety boundaries. The Agent interface does not merge repositories or grant authorization.
 
 
  
@@ -205,6 +205,18 @@ One independent AI Agent conversation is bound to each actual Git repository. Br
 
 The Parent Agent coordinates Child work only through one exact live READY Parent package. It can operate on a Child repository only for exact task, phase, path, operation and gate entries in that package. Child work outside the package remains local to that Child's Agent/ChatGPT lane. Each Child Agent is repository-bound. Preserve local task slots, product identity, local policies, security, Firmware, hardware and physical-safety boundaries.
 
-Each repository's Agent counter is monotonic and has no fixed 10-message cap; all owner messages count once across the repository's internal modes and platform limits remain binding. State starts with CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE. This adoption creates no Agent chat. ChatGPT remains two Parent chats and three Child chats per registered repository, each independently capped at ten owner messages with the existing starters.
+Each repository's Agent counter is monotonic and has no fixed 10-message cap; all owner messages count once across the repository's internal modes and platform limits remain binding. State starts with CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE. This adoption creates no Agent chat. ChatGPT remains two Parent chats and three Child chats per registered repository, each independently capped by DEC-BRAIN-032 — ten owner messages for `Diskusi!` and five for every execution role — with the existing starters.
 
 The old DEC-BRAIN-030 global single-Agent routing above is superseded only for Agent topology. Its no-fixed-10 counter semantics, finite platform limits and ChatGPT split-chat interoperability remain in force.
+
+## DEC-BRAIN-032 — role-specific ChatGPT prompt budgets
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child `Diskusi!` (each registered Child) | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent `Eksekusi!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+Every counter stays independent per conversation and is never reset, truncated or borrowed on adoption. An execution conversation verified below 5 keeps its count under the `n/5` denominator; one at or above 5 closes at the next safe response with a complete handoff; an unverified count is labelled UNVERIFIED. The per-repository AI Agent counter remains monotonic and uncapped. Task authorization, package scope, repository independence and all product, security, Release, Firmware, hardware and physical-safety gates are unchanged.

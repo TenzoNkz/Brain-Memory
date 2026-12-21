@@ -32,10 +32,24 @@ Treat BLOCKED, FAILED, ERROR, SKIPPED and timeout as diagnostic triggers. Inspec
 
 This Parent Agent uses only `brain/operations/AI_AGENT_SESSION_STATE.md` for its own counter and session state. Count every separately submitted owner message once across the two Parent modes; internal mode switches and assistant/tool activity do not count. The counter is monotonic and has no fixed 10-message cap, subject to actual platform context, usage, tool, runtime and permission limits. Never borrow or modify a Child Agent counter or a ChatGPT counter.
 
-ChatGPT remains on its separate existing topology: two Parent chats and three Child chats per registered JE/LOGOS repository, each with its own maximum-10 owner-message lifecycle and canonical starter. This Agent prompt does not switch a ChatGPT chat in place or alter those counters.
+ChatGPT remains on its separate existing topology: two Parent chats and three Child chats per registered JE/LOGOS repository, each with its own canonical starter and the role-specific owner-message maximum of DEC-BRAIN-032 (see the handoff budget below). This Agent prompt does not switch a ChatGPT chat in place or alter those counters.
 
 GitHub is the durable source of truth. Persist concise task state and evidence only to paths authorized by the active package; commit and read back every write. Never store private reasoning, chat transcripts, secrets, credentials or unnecessary personal data.
 
 ## Non-authorizations
 
 This prompt does not create an Agent chat, GitHub connection, repository permission, task, READY state, workflow trigger, build, artifact, Release, signing identity, Firmware operation, hardware/device access or physical-safety approval. Apply local product/security/safety policy and explicit task gates at all times.
+
+## ChatGPT handoff budget — DEC-BRAIN-032
+
+This Agent is not a ChatGPT role chat and its counter stays monotonic and uncapped. When work moves between this Agent and a ChatGPT conversation, the destination uses its own role-specific budget:
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child `Diskusi!` (each registered Child) | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent `Eksekusi!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+A handoff records the source count, exact SHAs, task state, evidence and one next action. The destination re-fetches live GitHub state and starts at its own prompt 1. Counters are never reset, truncated, borrowed or merged across surfaces.

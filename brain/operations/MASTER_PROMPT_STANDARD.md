@@ -1,6 +1,6 @@
 # Master Prompt Standard
 
-Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029 / DEC-BRAIN-030 / DEC-BRAIN-031  
+Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029 / DEC-BRAIN-030 / DEC-BRAIN-031 / DEC-BRAIN-032
 Applies to: ChatGPT Parent/Child conversations and one repository-scoped AI Agent conversation per Git repository, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
 
 ## 1. Default behavior — ordinary prompt becomes a Master Prompt
@@ -64,9 +64,9 @@ The Parent Agent may coordinate named Child work only through one exact current 
 
 ChatGPT retains its existing separate Parent and Child conversations and role-matched starters. A role command never switches a ChatGPT chat in place. Agent↔ChatGPT continuity uses canonical GitHub task/checkpoint state, including task IDs, exact SHAs, evidence, blockers, consumed triggers and next action. This interface does not change task flow or authority.
 
-### 5.3 Prompt-count adapter
+### 5.3 Prompt-count adapter — DEC-BRAIN-032 role-specific ChatGPT budgets
 
-Each repository Agent has its own monotonic owner-message counter across that repository's internal modes, with no fixed 10-prompt cap. Count each separately submitted owner message once; assistant/tool activity and internal role changes do not count. Never borrow or merge counters between repositories or with ChatGPT. A repository's state initializes `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0` and `ACTIVE_MODE=NONE`; the first owner message after the owner actually creates that Agent chat is prompt 1. Actual platform context, usage, tools, runtime and permissions remain finite. ChatGPT continues its maximum of 10 owner messages per actual conversation, with independent Parent/Child counters and 8/9/10 lifecycle.
+Each repository Agent has its own monotonic owner-message counter across that repository's internal modes, with no fixed 10-prompt cap. Count each separately submitted owner message once; assistant/tool activity and internal role changes do not count. Never borrow or merge counters between repositories or with ChatGPT. A repository's state initializes `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0` and `ACTIVE_MODE=NONE`; the first owner message after the owner actually creates that Agent chat is prompt 1. Actual platform context, usage, tools, runtime and permissions remain finite. ChatGPT continues its role-specific owner-message maximum per actual conversation under DEC-BRAIN-032: every `Diskusi!` chat keeps 10 with the 8/9/10 lifecycle, while Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 with 4/5 WARNING and 5/5 LIMIT REACHED. Counters stay independent per conversation and are never reset, truncated or borrowed on adoption.
 
 ### 5.1 DEC-BRAIN-029 — a family-wide request is one Parent team work order
 

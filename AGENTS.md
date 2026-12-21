@@ -13,7 +13,7 @@ Load the complete recursive Git tree from live `main`; require `truncated=false`
 
 Under DEC-BRAIN-029, an owner request to handle all work in a named project family is one family-wide Parent work order: inventory all linked legacy/successor repositories and active actionable work, prepare one per-repository scope matrix, and execute it through the existing Parent Eksekusi lane. Do not issue a separate Child owner prompt for every repo. This does not merge or replace repositories: preserve each Child's independent history, identity, task state, local controls and three-chat topology; Child work outside the Parent package remains independent.
 
-Each Parent conversation has its own independent 10-message counter. Its starter message is 1/10. The Child repositories retain their separate three-conversation model and may work independently when a Parent package does not name them.
+Each Parent conversation has its own independent counter with a role-specific maximum under DEC-BRAIN-032: `Diskusi!` remains 10 and `Eksekusi!` is 5. The starter message is 1/10 for Diskusi and 1/5 for Eksekusi. The Child repositories retain their separate three-conversation model with the same role split — Diskusi 10, Code Full 5, Build App 5 — and may work independently when a Parent package does not name them.
 
 ## Child role contract
 
@@ -52,3 +52,9 @@ Under DEC-BRAIN-027, every ordinary owner message is normalized into a role-awar
 ## DEC-BRAIN-028 — mandatory autonomous blocked recovery
 
 Treat `BLOCKED`, `FAILED`, `ERROR`, `SKIPPED`, timeout and failed preflight as diagnostic signals, never automatic stop/handback states. The active lane must inspect exact run/job/step evidence, isolate root cause, repair all authorized and independent work, validate on the new exact SHA and continue downstream phases. Do not ask Diskusi to solve routine execution failures. A necessary adjacent repository-local path may be added only through a committed recovery-scope amendment listing exact repository/path/operation and evidence before the write; no wildcard. Product, security, permission, secrets, release, firmware, hardware, physical-safety and irreversible-operation boundaries, hard retry caps and consumed triggers remain binding. A genuine external dependency is a terminal blocker only after safe alternatives and independent work are exhausted, with one concrete resolver. See section 6 of `brain/operations/MASTER_PROMPT_STANDARD.md`.
+
+## DEC-BRAIN-032 — role-specific ChatGPT prompt budgets
+
+ChatGPT owner-message maxima are role-specific. `Diskusi!` lanes — Parent and every registered Child — remain capped at 10 owner messages with the 1–7 NORMAL, 8 WARNING, 9 TRANSFER REQUIRED, 10 LIMIT REACHED lifecycle. Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 owner messages with 1–3 NORMAL, 4 WARNING / complete handoff preparation, 5 LIMIT REACHED and close.
+
+Counters stay independent per conversation and are never reset, truncated or borrowed on adoption. An execution conversation whose verified count is below 5 keeps that count under the `n/5` denominator; one at or above 5 closes at the next safe response with a complete handoff and no new scope; an unverified count is labelled UNVERIFIED. The per-repository AI Agent counter from DEC-BRAIN-031 remains monotonic and uncapped. DEC-BRAIN-032 changes only the ChatGPT prompt budget; task authorization, package scope, repository independence and every product, security, Release, Firmware, hardware and physical-safety gate are unchanged.

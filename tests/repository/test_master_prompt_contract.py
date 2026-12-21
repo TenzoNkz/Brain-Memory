@@ -225,7 +225,7 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("dec-brain-031", operating_model)
         self.assertIn("dec-brain-031", rules)
         self.assertIn("dec-brain-031", agents)
-        self.assertIn("maximum of 10 owner messages per actual conversation", policy)
+        self.assertIn("role-specific owner-message maximum per actual conversation", policy)
         self.assertIn("former family-wide agent topology", policy)
         self.assertIn("one independent ai agent conversation is bound to each actual git repository", operating_model)
         self.assertNotIn("default to one persistent chat for the whole connected brain/je/logos family", operating_model)
@@ -242,6 +242,55 @@ class MasterPromptContractTests(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertIn(path, layout)
                 self.assertIn(path, inventory)
+    def test_dec_brain_032_applies_role_specific_chatgpt_prompt_budgets(self):
+        policy = read_repo_file("brain/policy/MASTER_POLICY.md").casefold()
+        decisions = read_repo_file("brain/registries/decisions/DECISION_LOG.md").casefold()
+        operating_model = read_repo_file("brain/policy/OPERATING_MODEL.md").casefold()
+        rules = read_repo_file("brain/policy/CHAT_RULES.md").casefold()
+        agents = read_repo_file("AGENTS.md").casefold()
+        agent_prompt = read_repo_file("brain/operations/AI_AGENT_MASTER_PROMPT.md").casefold()
+        unified = read_repo_file("brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md").casefold()
+        index = read_repo_file("brain/memory/MEMORY_INDEX.md").casefold()
+
+        for path, text in (
+            ("brain/policy/MASTER_POLICY.md", policy),
+            ("brain/registries/decisions/DECISION_LOG.md", decisions),
+            ("brain/policy/OPERATING_MODEL.md", operating_model),
+            ("brain/policy/CHAT_RULES.md", rules),
+            ("AGENTS.md", agents),
+            ("brain/operations/MASTER_PROMPT_STANDARD.md", self.standard_lower),
+        ):
+            with self.subTest(path=path):
+                self.assertIn("dec-brain-032", text)
+
+        for role_row in (
+            "| parent `diskusi!` | 10 |",
+            "| child `diskusi!` (each registered child) | 10 |",
+            "| parent `eksekusi!` | 5 |",
+            "| child `eksekusi code full!` | 5 |",
+            "| child `eksekusi build app!` | 5 |",
+        ):
+            with self.subTest(role_row=role_row):
+                self.assertIn(role_row, decisions)
+
+        diskusi, eksekusi = parent_starter_sections(self.starters)
+        self.assertIn("counter: 1/10", diskusi.casefold())
+        self.assertIn("prompt n/10", diskusi.casefold())
+        self.assertIn("counter: 1/5", eksekusi.casefold())
+        self.assertIn("4/5 = warning", eksekusi.casefold())
+        self.assertIn("5/5 = limit reached", eksekusi.casefold())
+        self.assertIn("prompt n/5", eksekusi.casefold())
+
+        self.assertIn("no fixed 10-message cap", agent_prompt)
+        self.assertIn("dec-brain-032", agent_prompt)
+        self.assertIn("uncapped", agent_prompt)
+        self.assertIn("dec-brain-032", unified)
+
+        self.assertIn("never reset, truncated or borrowed", agents)
+        self.assertIn("never reset, truncated or borrowed", policy)
+        self.assertIn("n/5", operating_model)
+        self.assertIn("dec-brain-032", index)
+
 
 if __name__ == "__main__":
     unittest.main()

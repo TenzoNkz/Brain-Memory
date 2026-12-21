@@ -1,6 +1,6 @@
 # Unified AI Agent Master Prompt
 
-Status: DEPRECATED / HISTORICAL — superseded for Agent topology by DEC-BRAIN-031.
+Status: DEPRECATED / HISTORICAL — superseded for Agent topology by DEC-BRAIN-031 and for ChatGPT prompt budgets by DEC-BRAIN-032. Its historical universal ChatGPT 10-message maximum and 8/9/10 thresholds are no longer current authority: every `Diskusi!` chat stays at 10, while Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 with 4/5 WARNING and 5/5 LIMIT REACHED.
 
 This former family-wide single-chat Agent prompt is retained only as immutable historical reference. Do not install or use it. Use the repository-specific `AI_AGENT_MASTER_PROMPT.md` and `AI_AGENT_SESSION_STATE.md` in each repository; the Parent Agent repository matrix is `AI_AGENT_REPOSITORY_MATRIX.md`. DEC-BRAIN-030 remains historical for its counter and ChatGPT interoperability clauses; only its one-global-Agent topology is superseded.
 Purpose: one persistent AI Agent chat may perform every applicable Brain-Memory Parent and registered Child role through internal role orchestration. This is an interface adapter; it does not merge repositories, remove role boundaries, replace task slots or change ChatGPT's separate-chat topology.

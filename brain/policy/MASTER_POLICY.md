@@ -248,8 +248,8 @@ This owner decision standardizes the operating lifecycle across every currently 
 ### Child conversation topology and prompt budget
 
 - Every registered Child retains exactly three separate dedicated conversations: `Diskusi!`, `Eksekusi Code Full!`, and `Eksekusi Build App!`. Do not add a fourth Release conversation; a separately authorized Release phase remains in the existing Child Build App conversation.
-- Each of the three Child conversations has its own independent maximum of 10 separately submitted owner/user messages. New conversation starter = 1/10; 8/10 WARNING; 9/10 TRANSFER REQUIRED; 10/10 LIMIT REACHED and handoff. The counter is never shared between Child chats or inferred from repository status.
-- Brain-Memory itself retains its two Parent conversations, Diskusi! and Eksekusi!, each with its own independent 10-prompt budget.
+- Each of the three Child conversations has its own independent owner/user-message counter with the role-specific maximum of DEC-BRAIN-032: `Diskusi!` 10, `Eksekusi Code Full!` 5 and `Eksekusi Build App!` 5. A new Diskusi starter is 1/10 with 8/10 WARNING, 9/10 TRANSFER REQUIRED and 10/10 LIMIT REACHED; a new execution starter is 1/5 with 4/5 WARNING and 5/5 LIMIT REACHED. The counter is never shared between Child chats or inferred from repository status.
+- Brain-Memory itself retains its two Parent conversations with independent counters: `Diskusi!` keeps 10 owner messages and `Eksekusi!` is capped at 5.
 
 ### Canonical App delivery sequence
 
@@ -364,7 +364,7 @@ DEC-BRAIN-030 remains historical for its single family-wide Agent topology. Its 
 - The ChatGPT surface retains its real separate conversations: Parent Diskusi and Parent Eksekusi, plus each Child's Diskusi, Eksekusi Code Full and Eksekusi Build App. Their starters, independent counters, role boundaries and handoff rules remain unchanged.
 - Both surfaces use the same canonical GitHub task slots, READY packages, exact repository/path/operation scopes, validation/build workflow gates, evidence hierarchy and DEC-BRAIN-028 recovery rules. An Agent interface does not grant broader repository access, merge repositories, bypass a local policy, or authorize an unlisted operation.
 - Each repository Agent has one monotonic owner-message counter across that repository's internal modes. Count every separately submitted owner message once; assistant replies, tools and internal mode switches do not count. Each Agent counter has no fixed 10-prompt cap, subject to actual platform context, usage, runtime, tools and permissions. Persist each Agent's state in that repository's own `brain/operations/AI_AGENT_SESSION_STATE.md`.
-- ChatGPT retains a maximum of 10 owner messages per actual conversation, with independent counters for each Parent/Child chat. Never transfer an Agent counter into ChatGPT or increment it from ChatGPT activity.
+- ChatGPT retains a role-specific owner-message maximum per actual conversation under DEC-BRAIN-032 — 10 for every `Diskusi!` chat and 5 for every execution chat — with independent counters for each Parent/Child chat. Never transfer an Agent counter into ChatGPT or increment it from ChatGPT activity.
 - Agent ↔ ChatGPT handoffs carry objective, repository/task IDs, package/status, exact heads/trees/commits, allowlists, validation/build/artifact run/job evidence, consumed triggers/retries, blockers and one next action. Re-fetch live GitHub state at the destination; never restart or replay completed/consumed work.
 
 Canonical Brain-Memory Parent prompt/state/matrix: `brain/operations/AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md` and `AI_AGENT_REPOSITORY_MATRIX.md`. The old `AI_AGENT_UNIFIED_MASTER_PROMPT.md` is deprecated history only. Each Child repository's local prompt and state are canonical for that repository. Regression contract: `tests/repository/test_master_prompt_contract.py` and `scripts/check_repository_layout.py`.
@@ -373,4 +373,26 @@ Canonical Brain-Memory Parent prompt/state/matrix: `brain/operations/AI_AGENT_MA
 
 Brain-Memory has one independent Parent Agent conversation bound only to this repository. It internally uses Parent Diskusi and Parent Eksekusi modes; it does not emulate Child Agent identities or represent a single Agent for the full family. Each of the four registered Child repositories has its own independent local Agent prompt, session state and counter. The Parent Agent coordinates Child work only through one exact live READY Parent package; Child work outside that package remains with the corresponding local Child Agent/ChatGPT lane. Never assume inter-Agent communication or create role-specific Agent chats.
 
-Each repository Agent has its own monotonic owner-message counter with no fixed 10-message cap, subject to actual platform limits. Each session initializes CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE; this decision does not create any Agent chat. Preserve DEC-BRAIN-030's owner-message counting, finite platform limits, cross-surface GitHub continuity and unchanged ChatGPT topology. ChatGPT remains two Parent chats plus three Child chats per registered Child, each with its own independent maximum-10 counter and existing starter.
+Each repository Agent has its own monotonic owner-message counter with no fixed 10-message cap, subject to actual platform limits. Each session initializes CHAT_CREATED=false, SESSION_STATUS=NOT STARTED, PROMPT_COUNTER=0 and ACTIVE_MODE=NONE; this decision does not create any Agent chat. Preserve DEC-BRAIN-030's owner-message counting, finite platform limits, cross-surface GitHub continuity and unchanged ChatGPT topology. ChatGPT remains two Parent chats plus three Child chats per registered Child, each with its own independent role-specific counter under DEC-BRAIN-032 — `Diskusi!` 10, `Eksekusi Code Full!` and `Eksekusi Build App!` 5 — and its existing starter.
+
+## DEC-BRAIN-032 — role-specific ChatGPT prompt budgets — 2026-12-21
+
+ChatGPT owner-message maxima are role-specific. Every `Diskusi!` conversation — Parent and each registered Child — remains capped at 10 owner messages with the 1–7 NORMAL, 8 WARNING, 9 TRANSFER REQUIRED, 10 LIMIT REACHED lifecycle. Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` are capped at 5 owner messages with 1–3 NORMAL, 4 WARNING / complete handoff preparation, 5 LIMIT REACHED and close.
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child `Diskusi!` (each registered Child) | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent `Eksekusi!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+1. Count each separately submitted owner message once in its actual conversation; assistant replies, tool calls and connector activity do not count. Every role keeps its own counter; Parent activity never increments a Child counter and one Child repository never increments another.
+2. A complete starter is prompt 1 in a genuinely new conversation. A handoff records the source count and full task/evidence state; the destination starts at 1 under its own role maximum.
+3. Counters are never reset, truncated or borrowed on adoption. An execution conversation whose verified count is below 5 keeps that count under the `n/5` denominator; one at or above 5 closes at the next safe response with a complete handoff and no new scope. An unverified count is labelled UNVERIFIED and does not assume remaining capacity.
+4. The `Diskusi!` maximum stays 10 for Parent and every Child.
+5. The per-repository AI Agent counter from DEC-BRAIN-031 remains monotonic and has no fixed 10- or 5-message cap; these limits apply only to actual ChatGPT conversations and handoff destinations.
+6. DEC-BRAIN-032 supersedes only DEC-BRAIN-012's universal 10-message maximum and 8/9/10 thresholds for the three execution roles. Its owner-message counting, independent counters, fresh-chat restart and non-platform-enforced safeguard rationale remain.
+7. Task ownership, READY packages, local task slots, repair envelopes, retry caps, workflows, source/docs validation, App build gates, Release/signing, Firmware, hardware, device, physical-safety and repository-independence boundaries are unchanged.
+
+Regression contract: `tests/repository/test_master_prompt_contract.py`.

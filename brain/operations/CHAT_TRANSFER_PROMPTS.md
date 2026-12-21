@@ -1,6 +1,6 @@
 # Parent Transfer Prompts — canonical starter blocks
 
-> **Interface note — DEC-BRAIN-031:** These are the two Parent ChatGPT starters and remain separate, with independent maximum-10 counters. Brain-Memory's separate Parent-only Agent uses [AI_AGENT_MASTER_PROMPT.md](AI_AGENT_MASTER_PROMPT.md), [AI_AGENT_SESSION_STATE.md](AI_AGENT_SESSION_STATE.md) and [AI_AGENT_REPOSITORY_MATRIX.md](AI_AGENT_REPOSITORY_MATRIX.md). Each Child repository has its own local Agent prompt/state; there is no global family Agent or role-based Agent subchat. These ChatGPT starters do not create or switch Agent modes.
+> **Interface note — DEC-BRAIN-031:** These are the two Parent ChatGPT starters and remain separate, with independent role-specific counters under DEC-BRAIN-032: `Diskusi!` 10 and `Eksekusi!` 5. Brain-Memory's separate Parent-only Agent uses [AI_AGENT_MASTER_PROMPT.md](AI_AGENT_MASTER_PROMPT.md), [AI_AGENT_SESSION_STATE.md](AI_AGENT_SESSION_STATE.md) and [AI_AGENT_REPOSITORY_MATRIX.md](AI_AGENT_REPOSITORY_MATRIX.md). Each Child repository has its own local Agent prompt/state; there is no global family Agent or role-based Agent subchat. These ChatGPT starters do not create or switch Agent modes.
 
 ## 1. Parent Diskusi!
 
@@ -47,7 +47,7 @@ Eksekusi!
 
 REPOSITORY: TenzoNkz/Brain-Memory
 BRANCH: main
-COUNTER: 1/10. Apply `brain/policy/MASTER_POLICY.md`.
+COUNTER: 1/5. Apply `brain/policy/MASTER_POLICY.md`.
 
 READ:
 - `AGENTS.md`
@@ -71,9 +71,9 @@ CONTINUE:
 - Preserve repo independence: separate commits, histories, task states, source validation, docs validation and artifact evidence per repository. Parallelize safe independent inspections/checks; serialize writes inside each repo and prevent concurrent Parent/Child writers on the same task. Children remain independent outside the package.
 - Recover from the last read-back-verified checkpoint. Inspect live Issues, Actions runs/jobs and artifact metadata before any external action; do not repeat consumed triggers or retry a blocked/exhausted task.
 - A BLOCKED/FAILED/ERROR/SKIPPED/timeout state is a recovery trigger, not a stop or handback. Inspect exact logs, isolate the root cause, repair every authorized issue, append/commit/read-back an exact recovery-scope amendment before any necessary adjacent-path write, add regression coverage, revalidate the new exact SHA, and continue all dependent/independent phases. Never send routine failures to Diskusi or ask the owner to re-prompt. Preserve hard caps, `retry=NO`, terminal tasks and consumed triggers; genuine external/owner/security/safety blockers are terminal only after safe alternatives are exhausted and must carry one concrete resolver.
-- Keep Parent Eksekusi and Parent Diskusi counters independent. This starter is 1/10 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 8/10 = WARNING, 9/10 = TRANSFER REQUIRED, 10/10 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
+- Keep Parent Eksekusi and Parent Diskusi counters independent. This starter is 1/5 only in a genuinely new conversation; owner messages count, assistant/tool activity does not. 1–3/5 = NORMAL, 4/5 = WARNING with complete handoff preparation, 5/5 = LIMIT REACHED and close the bounded request. Mark a counter UNVERIFIED rather than borrowing another chat's value.
 - Persist every response to the active execution checkpoint region and matching Parent `00_WORK_STATUS.md` only when included in the active package. Commit and read back both. Preserve the bounded Parent Diskusi region and its counter byte-for-byte. Never store private reasoning or verbatim transcripts.
 - Consume exactly the current live READY Parent package identified by status/checkpoint. Historic DEC-BRAIN-023 packages and terminal tasks are not current authority. Do not infer build, release or cross-repository permission from history; follow only the exact current package.
 - Parent Eksekusi may run App builds/QC and verify artifacts when the current live READY Parent package explicitly names the repository, source provenance, workflow/trigger, build operations, artifact gates and repair scope. Preserve distinct Debug, Release, signing, Firmware, hardware and physical-safety gates; no phase is implied and Children remain independent outside the package.
-- End every response with the current `PROMPT n/10 — STATUS` marker.
+- End every response with the current `PROMPT n/5 — STATUS` marker.
 ~~~

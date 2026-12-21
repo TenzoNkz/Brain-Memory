@@ -431,3 +431,36 @@ Applies to Brain-Memory and the currently registered JE X FYZ / JE Cooler X and 
 6. Keep repositories independent: separate histories, identities, local policies, task slots, validation evidence, commits and safety boundaries. Do not assume Agent-to-Agent communication, shared permissions, wildcard access or concurrent writes. Prompts compile ordinary requests through the canonical Master Prompt Standard and do not create authority.
 
 **Canonical implementation:** Brain-Memory `AI_AGENT_MASTER_PROMPT.md`, `AI_AGENT_SESSION_STATE.md`, `AI_AGENT_REPOSITORY_MATRIX.md`, updated Parent policies/load map/ChatGPT starters and regression tests; each Child repository's corresponding local prompt/state and governance/test registration.
+
+## DEC-BRAIN-032 — differentiated ChatGPT prompt limits by role — 2026-12-21
+
+**Status:** OWNER-DIRECTED — the owner requires different ChatGPT owner-message maxima by role: every `Diskusi!` chat stays at 10, while Parent `Eksekusi!`, Child `Eksekusi Code Full!` and Child `Eksekusi Build App!` become 5.
+
+### Decision
+
+| ChatGPT conversation role | Maximum | Lifecycle |
+|---|---:|---|
+| Parent `Diskusi!` | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Child `Diskusi!` (each registered Child) | 10 | 1–7 NORMAL; 8 WARNING; 9 TRANSFER REQUIRED; 10 LIMIT REACHED / close |
+| Parent `Eksekusi!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Code Full!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+| Child `Eksekusi Build App!` | 5 | 1–3 NORMAL; 4 WARNING / complete handoff; 5 LIMIT REACHED / close |
+
+1. Count each separately submitted owner message once in its actual conversation. Assistant replies, tool calls and connector activity do not count. Each role keeps its own counter; Parent activity never increments a Child counter and one Child repository never increments another.
+2. A complete starter message is prompt 1 in a genuinely new conversation. A handoff records the source count and the full task/evidence state; the destination starts at 1 under its own role maximum.
+3. Adoption never resets, truncates or transfers an existing conversation's count. An execution conversation whose verified count is below 5 preserves that count under the new `n/5` denominator. One already at or above 5 closes at the next safe response with a complete handoff and begins no new scope. An unverified count is labelled UNVERIFIED and does not assume remaining capacity.
+4. Every Parent and Child `Diskusi!` maximum remains 10.
+5. The per-repository AI Agent chat introduced by DEC-BRAIN-031 is not a ChatGPT role chat. Its monotonic per-repository counter remains without a fixed 10- or 5-message cap across its internal virtual roles; the differentiated limits apply only to actual ChatGPT conversations and handoff destinations.
+6. Preserve DEC-BRAIN-012's owner-message counting, independent counters, fresh-chat restart and non-platform-enforced safeguard rationale. DEC-BRAIN-032 supersedes only its universal 10-message maximum and 8/9/10 thresholds for the three execution roles.
+7. Task ownership, READY packages, local task slots, repair envelopes, retry caps, workflows, source/docs validation, App build gates, Release/signing, Firmware, hardware, device, physical-safety and repository-independence boundaries are unchanged.
+
+### Canonical implementation
+
+- `brain/policy/MASTER_POLICY.md`, `brain/policy/OPERATING_MODEL.md`, `brain/policy/CHAT_RULES.md` and `AGENTS.md` carry the authoritative role matrix and lifecycle.
+- `brain/operations/MASTER_PROMPT_STANDARD.md` §5.3 and `brain/operations/CHAT_TRANSFER_PROMPTS.md` carry the starter and prompt-count adapter; the Parent `Eksekusi!` starter is now `COUNTER: 1/5`.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` records the ChatGPT handoff budget while keeping the Agent counter uncapped; `brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md` remains deprecated history.
+- `brain/registries/projects/ADOPTION_MATRIX.md` records the five-repository adoption; regression coverage is `tests/repository/test_master_prompt_contract.py`.
+
+### Scope and non-goals
+
+Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor repositories. It changes only the ChatGPT prompt budget and lifecycle. It does not change task authorization, repository topology, task slots, workflows, App source, builds, artifacts, Release/signing, Firmware, hardware or physical operations.
