@@ -267,6 +267,18 @@ Logos-FrostLink-X-NewRepo ADD: brain/operations/AI_AGENT_MASTER_PROMPT.md; brain
 - Serialize writes. Commits may be sequential within each repository, but never combine repositories into one commit. Re-fetch target blobs at the live base before writing; compare the complete changed-path set with that repository's exact allowlist; read back every final blob; require complete recursive tree at exact SHA.
 - Run contract regression tests, layout and inventory checks in each repository. Require Documentation Validation terminal SUCCESS on each exact final repository SHA, including Parent. Do not run APK/Build App, Release, signing, Firmware build/flash/OTA, hardware/device or physical operations for this governance work.
 - No out-of-allowlist path may be added without a new exact pre-write recovery amendment. Do not create Agent chats. Completion remains NOT SUCCESS until all five prompts/states and exact-SHA validations are verified.
+
+
+### Recovery-scope amendment 1 — documentation contract regressions
+
+**Trigger evidence:** final exact-SHA Documentation Validation attempts exposed pre-existing/stale test-contract expectations and new Agent fixture coverage gaps. Parent run 50828465486 / job 156869262018 failed in unit tests; JEXFYZ run 50827213419 / job 156864945229 passed Flutter formatting/analyzer/tests and repository/task-slot checks but its summary correctly surfaced `REPOSITORY_OUTCOME=failure` from one Agent adoption assertion; JE successor run 50827603812 / job 156866214959 passed layout/inventory/Markdown but failed one historical workflow test because the checkpoint shows Debug task 004 COMPLETED rather than BLOCKED; FrostLink run 50828343294 / job 156868802780 failed two temporary-layout fixtures missing the newly required Agent prompt/state paths and the same stale Debug-004 BLOCKED assertion. Logos S10 final docs validation is already SUCCESS.
+
+**Exact additional Child recovery allowlist (test-only):**
+- `TenzoNkz/JE-Cooler-X-NewRepo:tests/repository/test_android_workflows.py` — modify only `test_debug_ready_gate_targets_the_new_dependency_refresh_task` so it asserts the live immutable Debug-004 terminal status `COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED`, not an obsolete BLOCKED string. Do not change workflow/config/task/checkpoint/product files.
+- `TenzoNkz/Logos-FrostLink-X-NewRepo:tests/repository/test_android_workflows.py` — same single assertion correction for the live completed Debug-004 task. Do not change workflow/config/task/checkpoint/product files.
+
+Other exact pre-authorized regression repairs remain inside the original allowlists: Brain-Memory's inventory test compares sorted helper output; Parent Agent contract test requires the explicit Parent-only identity; JEXFYZ Agent prompt/adoption test requires the explicit BLE/P1 protected-contract phrase; FrostLink layout test fixture includes both required repository-local Agent files. No new production, workflow, build, source, task, release, firmware, device or physical permissions are added. Keep all terminal Build App tasks and consumed triggers unchanged.
+
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
