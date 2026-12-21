@@ -40,8 +40,10 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 | [brain/memory/PROJECT_STATE.md](../../brain/memory/PROJECT_STATE.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/memory/README.md](../../brain/memory/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/00_WORK_STATUS.md](../../brain/operations/00_WORK_STATUS.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
-| [brain/operations/AI_AGENT_SESSION_STATE.md](../../brain/operations/AI_AGENT_SESSION_STATE.md) | Durable counter and current virtual-role/task state for the one-chat AI Agent interface; independent from ChatGPT counters. | TRACKED |
-| [brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md](../../brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md) | Canonical single-chat AI Agent prompt for all applicable Parent and Child roles. | TRACKED |
+| [brain/operations/AI_AGENT_SESSION_STATE.md](../../brain/operations/AI_AGENT_SESSION_STATE.md) | Brain-Memory Parent Agent session state and repo-local monotonic counter; independent from Child Agent and ChatGPT counters. | TRACKED |
+| [brain/operations/AI_AGENT_MASTER_PROMPT.md](../../brain/operations/AI_AGENT_MASTER_PROMPT.md) | Canonical Parent-only Agent prompt scoped to Brain-Memory; Child coordination only via exact READY Parent package. | TRACKED |
+| [brain/operations/AI_AGENT_REPOSITORY_MATRIX.md](../../brain/operations/AI_AGENT_REPOSITORY_MATRIX.md) | Registry of five independent repository-scoped Agent prompt/state pairs and authority boundaries. | TRACKED |
+| [brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md](../../brain/operations/AI_AGENT_UNIFIED_MASTER_PROMPT.md) | Deprecated historical DEC-BRAIN-030 global Agent prompt; retained for decision history only. | TRACKED |
 | [brain/operations/CHAT_TRANSFER.md](../../brain/operations/CHAT_TRANSFER.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [brain/operations/MASTER_PROMPT_STANDARD.md](../../brain/operations/MASTER_PROMPT_STANDARD.md) | Canonical standard for compiling ordinary owner requests into role-aware Master Prompts. | TRACKED |
 | [brain/operations/PARENT_EXECUTION_PACKAGE.md](../../brain/operations/PARENT_EXECUTION_PACKAGE.md) | Canonical Parent execution packages, exact path allowlists, acceptance and execution closeouts. | TRACKED |
