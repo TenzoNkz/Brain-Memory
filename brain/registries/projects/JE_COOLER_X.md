@@ -4,14 +4,16 @@
 
 - Successor product name: JE Cooler X.
 - Successor repository: [TenzoNkz/JE-Cooler-X-NewRepo](https://github.com/TenzoNkz/JE-Cooler-X-NewRepo), branch main.
-- Status: NATIVE KOTLIN/COMPOSE SUCCESSOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; production cutover and official-App authorization NOT COMPLETE.
+- Status: FLUTTER SUCCESSOR SOURCE VALIDATED; NON-PUBLISHING DEBUG APK VERIFIED; production cutover and official-App authorization NOT COMPLETE.
 - Legacy source authority: [TenzoNkz/JEXFYZ-App](https://github.com/TenzoNkz/JEXFYZ-App), branch main, current inspected main `97d6b58fb9f36aea783f088933c9f5fd2161e463`, 369 recursive entries, truncated=false; Validation Only run `50717480116 / 156501843737` passed on this exact SHA. The repository remains read-only apart from the package-authorized governance pointer.
 - Current successor main `a7be995daa161ff51b4a0885cc04e1e08bd8866c391533a0fed81484577c869e` (127 recursive entries; complete) contains the native Kotlin/Compose successor. AndroidX refresh is COMPLETED on validated source SHA/tree `63102b3078c582667acb9498912ac7cc69dec23c2d28ec1a644027d909e485d7` / `0884055d2a2e4c4fc80e2c52311cd127734bd5958ddb25eebfe2692b8923e311`; catalog pins are Core KTX 1.20.0, Activity Compose 1.13.1, Lifecycle 2.11.1, Coroutines 1.11.0, with AGP 9.4.1, KGP 2.5.0 and Compose BOM 2026.12.00 unchanged. Docs 50755768443 / 156622889923 SUCCESS; Source 50755768514 / 156622955748 SUCCESS; Debug 50756255947 / 156624480567 SUCCESS. Task JE-COOLER-X-ANDROID-DEBUG-004 is COMPLETED; the 2026-12-21 terminal closeout below records the exact APK and artifact digests. Production cutover and official-App authorization remain NOT COMPLETE.
 - Governing decision: [DEC-BRAIN-025](../decisions/DECISION_LOG.md).
+- Current framework — Flutter, not Kotlin. The owner-directed Flutter reversion (`BRAIN-JE-LOGOS-FLUTTER-REVERSION-001`, reserved decision DEC-BRAIN-033) replaced the Compose successor with a Dart/Flutter App under `app/`; every Kotlin/Compose statement in this profile is historical evidence for tasks 001–004 only.
+- Current Flutter evidence — main `3b28172fed631e5de5466746d0ce9cc3162984ae314ce2827001cc6335adb977`; source stage commit `7926c8c58375db066bb6406a372903a50802c76d95a687977ac71b05079a23f2`, tree `d5b7d631c3e77ffc3dd13efeef96baab40ae2a9f792fde245068c15c18b6c814`; Flutter 3.50.3 / Dart 3.14.3. Flutter Source Validation `50898432832 / 157112376099 / SUCCESS`; guarded Debug `50898937106 / 157114099947 / SUCCESS`; one APK `com.horizontalzzz.jexfyz.debug`, 178,421,947 bytes, SHA-256 `a719e79e03172922b7b710b4dd8d0b0d7b7ac55c0c88de59b63386d82f3a23ac`, artifact `17478674462 / je-cooler-x-debug-apk` (archive 98,931,813 bytes) re-downloaded and re-hashed independently. Code Work Package `JE-COOLER-X-FLUTTER-MIGRATION-001` IN_PROGRESS; Build App task `JE-COOLER-X-FLUTTER-DEBUG-001` COMPLETED — DEBUG_APK_ARTIFACT_VERIFIED.
 
-## Owner-selected platform
+## Platform — superseded selection
 
-Kotlin + Jetpack Compose for the Android application. This project-specific choice does not change Brain's global Flutter default for unrelated projects.
+The earlier owner selection of Kotlin + Jetpack Compose is superseded. The owner directed a full return to Flutter, and the successor App is now Dart/Flutter under `app/` with the same package identity, P1 contract and product behaviour. This project-specific history does not change Brain's global Flutter default for unrelated projects.
 
 The Android Gradle project should live under app/ so the shared repository root contract remains intact. The exact Kotlin, Compose, Android Gradle Plugin, Gradle, JDK, SDK and dependency versions must be researched against current official stable releases and pinned together in a reproducible version catalog/wrapper before implementation. Do not select versions by floating latest ranges.
 
