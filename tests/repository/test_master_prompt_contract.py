@@ -179,6 +179,24 @@ class MasterPromptContractTests(unittest.TestCase):
         self.assertIn("partial / blocked — external dependency", self.standard_lower)
         self.assertIn("one actionable resolver", self.standard_lower)
 
+    def test_dec_brain_029_routes_family_wide_work_as_one_parent_team_package(self):
+        decisions = read_repo_file("brain/registries/decisions/DECISION_LOG.md").casefold()
+        standard = self.standard_lower
+        operating_model = read_repo_file("brain/policy/OPERATING_MODEL.md").casefold()
+        index = read_repo_file("brain/registries/projects/INDEX.md").casefold()
+        for source in (decisions, standard, operating_model, index):
+            with self.subTest(source=source[:24]):
+                self.assertIn("dec-brain-029", source)
+                self.assertIn("family-wide parent team work order", source)
+                self.assertIn("one coordinated ready parent package", source)
+                self.assertIn("children remain independent", source)
+                self.assertIn("does not merge", source)
+        self.assertIn("all linked legacy and successor repositories", standard)
+        self.assertIn("no duplicate child approval", standard)
+        self.assertIn("separate histories", standard)
+        self.assertIn("family-wide", self.diskusi.casefold())
+        self.assertIn("family-wide", self.eksekusi.casefold())
+        self.assertIn("every named repository workstream", self.eksekusi.casefold())
 
 if __name__ == "__main__":
     unittest.main()
