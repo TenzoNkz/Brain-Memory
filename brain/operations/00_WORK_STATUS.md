@@ -1,3 +1,11 @@
+## Parent Eksekusi — Logos task004 DOC_JOB recovery — PROMPT 4/10 — 2026-12-21
+
+- Logos Debug event 50756440916 / job 156625094602 failed at Documentation job ID lookup, exit 141 (pipefail/SIGPIPE from head -n1). It is immutable and not retried; no build or artifact was reached.
+- Docs 50755937332 / 156623469334 and Source 50755937298 / 156623600711 were SUCCESS on source a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158; API36 Compose instrumentation SUCCESS. This provenance is historical for that exact source and cannot validate the new workflow source.
+- Parent-authorized correction remains limited to the DOC_JOB jq lookup + regression assertion in the existing two paths. Task004 is set back to BLOCKED/PENDING for a fresh source SHA, then exact new Docs/Source provenance will be bound before the new guarded event.
+- No Release/Firmware/physical or app-source operation.
+
+
 ## Parent Eksekusi — Logos Debug-004 Documentation provenance recovery — PROMPT 4/10 — 2026-12-21
 
 - Logos Debug-004 event 50756440916 / job 156625094602 terminal FAILED at Documentation job lookup with exit 141. Exact log shows the same pipefail/SIGPIPE issue from DOC_JOB using gh api piped through head -n1. No task READY gate, build, APK or artifact was reached.

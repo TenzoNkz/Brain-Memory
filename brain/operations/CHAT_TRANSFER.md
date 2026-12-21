@@ -185,6 +185,16 @@
 - No new paths, task identity, or product behavior are introduced. Existing recovery exclusions remain unchanged; no App source, dependency/toolchain, security, release, history-import, Firmware, device, hardware or physical operation.
 
 
+
+
+### Logos Debug-004 DOC_JOB failure and fresh-source recovery — PROMPT 4/10 — 2026-12-21
+
+- Logos task004 source SHA a389e16386704271f63fccdbe7debf997a5cb524c1a5387913b7b7ba09600158 had terminal Docs SUCCESS 50755937332 / 156623469334 and Source SUCCESS 50755937298 / 156623600711, including API36 Compose instrumentation SUCCESS (not skipped), but guarded Debug event 50756440916 / job 156625094602 failed at DOC_JOB lookup step 4 with exit 141. Exact log confirms the still-existing gh api piped through head -n1 under pipefail/SIGPIPE. No READY gate, build, APK or artifact step ran.
+- That Debug event is immutable consumed failure and must not be retried/reopened. Preserve prior successful Docs/Source validation as evidence for source a389... only; it cannot validate a subsequent workflow-source change.
+- Parent follow-on exact amendment already authorizes the surgical DOC_JOB jq correction and regression assertion within the exact existing Logos workflow/test paths. The active task004 packet must be returned to BLOCKED/PENDING before the new Code push, with the previous preflight outcome preserved as a historical line. After fresh Docs and Source validation SUCCESS on the new exact source SHA/tree (including Compose instrumentation), bind the exact new run/job pairs and return task004 to READY before its new guarded Debug event reaches the existing finite gate.
+- Keep task004 identity; the next event is triggered by a new source commit and new validation push, not a retry of run 50756440916. No app, product, dependency/toolchain, security, history, Release, Firmware or physical paths are added.
+
+
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
