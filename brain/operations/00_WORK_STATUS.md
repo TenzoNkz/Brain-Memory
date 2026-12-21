@@ -1,11 +1,12 @@
 ## Parent Eksekusi — BRAIN-JE-LOGOS-UNBLOCK-002 — recovered execution — PROMPT 1/10 — 2026-12-21
 
-- Recovered package BRAIN-JE-LOGOS-UNBLOCK-002 remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED. Parent recovery baseline 128edbe65b69e250b286441363ea6fd2e71e927d; current Parent main before this checkpoint 73b0375ce019f421e048565005b17aaa52fc43c3; full tree 161 entries.
-- Legacy JE 914188e7ab5cd93dcfca2499659dafb25e7a6a43 / 369 entries: Validation Only 50679304241 / 156381017053 SUCCESS. Build App NONE.
-- Legacy LOGOS 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b / 283 entries: Docs 48865165112 / 150266361775 SUCCESS. Preserve Firmware task, Build App 004 and artifact 15860161922.
-- JE successor main 8cb28e3e3305763924b6f5f69b453318356e13d629126e2eace99bbc43b920f8 / 128 entries: Docs 50703931665 / 156458944608 SUCCESS exact SHA. Source 50703931684 / 156459044517 IN_PROGRESS during compile platform/API35 package installation. Source code corrects Android battery temperature API; explicit bounded API35 AVD setup added. JE Debug task remains scope-blocked by missing allowlisted brain/operations/CHAT_TRANSFER.md; §12.2 permits no new paths.
-- FrostLink main 39a137ff6c8cfc9554d62257d4ebb03fd60ac346d3db356acc07e4e534fcbb4f / 104 entries. Candidate source SHA cee34e2c8840677a2c0dfae2d2a21ec8009ed32cf8bf986c88c7330388e4ae9c: Docs 50703360788 / 156457137807 SUCCESS; Source 50703360725 / 156457198474 passes lint/JVM/Debug compile; API36 AVD step 9 currently IN_PROGRESS, no Compose result yet. Debug readiness workflow now reads live main checkpoint after each poll.
-- No successor APK verified. Frost history import WAITING_OWNER_DECISION. Shared production/hardware/Firmware/OTA/safety exclusions remain binding. Parent Eksekusi current recovery chat PROMPT 1/10; Parent Diskusi state/history is preserved.
+- Existing recovered package remains READY FOR RESUMPTION / IN_PROGRESS — RECOVERY REQUIRED; not a new consumption. Parent recovery baseline 128edbe65b69e250b286441363ea6fd2e71e927d; Parent main before this checkpoint 6968e751e50fe9a9c780534771dd7f6fca57ea04; complete tree 161 entries.
+- Legacy JE 914188e7ab5cd93dcfca2499659dafb25e7a6a43 / 369: Validation Only 50679304241 / 156381017053 SUCCESS; Build App NONE; no APK/Release.
+- Legacy LOGOS 4b53d13cd3fa3bde9e03ba31f4bf9668df95577b / 283: Docs 48865165112 / 150266361775 SUCCESS; preserve Firmware task, Build App 004 and artifact 15860161922.
+- JE successor main 90c29cbe066729a2f9237377f1f396454a8fd5dc9c084697b978f20a16d4686a / 128: Docs 50704624149 / 156461195453 SUCCESS exact SHA; Source 50704624280 / 156461196006 IN_PROGRESS, through checkout/SHA256/JDK/SDK/wrapper success, Gradle lint/JVM/Debug compilation in progress. KVM permission and -accel on correction is committed but current job has not reached it. Debug gate BLOCKED by missing allowlisted brain/operations/CHAT_TRANSFER.md.
+- FrostLink main c68ab2e9a171c931f0db784052c3ea29e554c387ce6e923a225241a356f44a0b / 104: Docs 50704590211 / 156461088616 SUCCESS exact SHA; Source 50704590199 / 156461193515 IN_PROGRESS through checkout/SHA256/SDK/wrapper success, Gradle lint/JVM/Debug compilation in progress. Previous emulator failure was explicit /dev/kvm permissions; current workflow correction verifies/chowns ephemeral device node and forces hardware acceleration; this remains unproven until run reaches it.
+- Frost history import WAITING_OWNER_DECISION. No successor APK verified. No production Release/signing, publication, legacy/Firmware edit, device/OTA/hardware/physical operation.
+- Parent Eksekusi recovered conversation counter PROMPT 1/10; Parent Diskusi section and history are preserved.
 
 ## Parent Diskusi — DEC-BRAIN-028 autonomous blocked-recovery governance — PROMPT 3/10 — 2026-12-21
 
