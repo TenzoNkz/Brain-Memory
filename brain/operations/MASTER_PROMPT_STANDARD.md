@@ -1,6 +1,6 @@
 # Master Prompt Standard
 
-Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028  
+Status: OWNER-DIRECTED STANDARD — DEC-BRAIN-027 / DEC-BRAIN-028 / DEC-BRAIN-029  
 Applies to: Brain-Memory Parent conversations and all registered Child execution lanes, subject to stricter local safety and authorization controls. Child-specific requirements may add controls but may not weaken this global recovery contract.
 
 ## 1. Default behavior — ordinary prompt becomes a Master Prompt
@@ -56,6 +56,15 @@ The Master Prompt adapts to the current lane but does not change it. Parent `Eks
 
 For work that belongs to a different lane, prepare the role-matched paste-ready handoff and explain the destination. Parent Eksekusi may combine Child Code Full and Child Build App phases only when the current READY Parent package explicitly names both; it must not absorb unrelated Child work.
 
+### 5.1 DEC-BRAIN-029 — a family-wide request is one Parent team work order
+
+When the owner asks Brain/Parent to take over all work, all repositories or all blockers in a named project family, compile that request into one family-wide portfolio sweep. Do not reduce it to the repository mentioned last, create one handoff per Child, or ask the owner to repeat the request in each Child chat.
+
+The sweep must inventory all linked legacy and successor repositories, their live task/checkpoint state, active and blocked work, dependencies, local source authorities, acceptance gates and genuine owner/external/safety decisions. Parent Diskusi prepares one coordinated READY Parent package with a per-repository workstream matrix. Parent Eksekusi consumes that one package and completes every named, authorized Code Full, validation, Build App/QC and artifact phase as one coordinated work order. Exact work named in the Parent package does not require duplicate Child approval, READY slots or owner prompts.
+
+The package keeps each Git repository independent: separate histories, local product identities and policies, exact path/operation allowlists, commits, validations and read-backs. Parallelize safe independent research/checks across repositories; serialize writes within each repository and prevent concurrent Parent/Child writers for the same task. The Parent package does not merge or replace JE, Logos or another Child; Child lanes continue for all tasks outside the named work order.
+
+All means all actionable and authorized items in the named family, not wildcard scope. Preserve terminal/superseded tasks, hard retry caps, consumed triggers and explicit security, owner-choice, Release/signing, Firmware, hardware and physical-safety gates. Apply section 6 / DEC-BRAIN-028 until every recoverable workstream is validated; then report SUCCESS / VERIFIED only if every included gate passes, otherwise a precise external dependency and one resolver after independent work is complete.
 ## 6. Autonomous execution contract
 
 Every execution Master Prompt must be self-contained enough to finish without routine follow-up. Include exact repository and paths, operations, invariants, tests, workflows, artifact expectations, repair envelope and stop conditions. On failure, inspect the actual run/job/step and logs, determine the root cause, apply the smallest permitted fix, add regression coverage as appropriate, rerun validations against the new exact SHA and continue using a fresh task trigger if the workflow consumes one.
