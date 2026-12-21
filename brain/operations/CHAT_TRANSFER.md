@@ -205,22 +205,22 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 
 <!-- PARENT_DISKUSI_STATE_START -->
 
-## Parent Diskusi Save-State — BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 — PROMPT 4/10 — 2026-12-21
+## Parent Diskusi Save-State — DEC-BRAIN-029 family-wide Parent team work order — PROMPT 5/10 — 2026-12-21
 
 | Field | Current verified value |
 |---|---|
-| Role / counter | Parent Diskusi — PROMPT 4/10 — NORMAL. Parent Eksekusi is independent; rehydrate its latest completed final-audit checkpoint before consuming this new package. Do not create a parallel executor. |
-| Parent baseline | `main` `be7e9db0aba8d6ab8be33e76532cad67b043ab66`; 161 recursive entries; `truncated=false`. New package commit: `d788b9fa703833ee168984737b324c3f93ad067f`; package blob `a87936d05f215c84d797c612347760ab50e486a1`. |
-| Owner objective | Confirm both successor Android apps are Kotlin + Jetpack Compose and refresh stale dependencies to the latest stable versions that remain fully compatible with the existing toolchain; validate/build fresh Debug APKs for the upgraded sources. |
-| Current verified disposition | JE and Logos already have native Kotlin/Compose app source and successful previous non-publishing Debug APKs. Those task 001 artifacts remain completed history and must not be reused as evidence for upgraded source. |
-| New package | `BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001` — READY FOR EXECUTION. Exact Child heads/trees and paths are recorded in PARENT_EXECUTION_PACKAGE.md §13. |
-| Version decision | Both: Core KTX 1.20.0, Activity Compose 1.13.1. JE only: Lifecycle 2.11.1 and Coroutines 1.11.0. Keep AGP 9.4.1, Kotlin 2.5.0, Compose BOM 2026.12.00, Gradle 9.8.1, JDK17 and existing SDK levels. Do not bump to AGP9.6/Gradle9.9 because KGP2.5.0 full support tops at AGP9.4.1/Gradle9.8.1. |
-| Exact Child scope | Per successor: MODIFY `gradle/libs.versions.toml`, `tests/repository/test_android_workflows.py`, `docs/validation/APP_VALIDATION_PLAN.md`, active `brain/operations/CHAT_TRANSFER.md` checkpoint only, and `brain/operations/00_WORK_STATUS.md` current projection only. No application source, workflow, wrapper, permission, secret or identity change. |
-| New task IDs | JE Code `JE-COOLER-X-DEPENDENCY-REFRESH-001` / Debug `JE-COOLER-X-ANDROID-DEBUG-002`; Logos Code `LOGOS-FROSTLINK-DEPENDENCY-REFRESH-001` / Debug `LOGOS-FROSTLINK-ANDROID-DEBUG-002`. Existing task 001 IDs remain COMPLETED and immutable. |
-| Acceptance | Same-SHA Documentation + Android Source Validation SUCCESS, including Compose instrumentation SUCCESS (not SKIPPED), then one new guarded non-publishing `.debug` APK each with exact identity/count/size/SHA-256 and byte-identical artifact round trip. No Release. |
-| Child activity | Parent Diskusi performed read-only inspection and prepared the package. No Child write, workflow dispatch, build or artifact operation occurred in this turn. |
-| Exclusions | Legacy repos read-only; JE official-App identity remains fail-closed; Logos remains offline SIM-only; Frost history import WAITING_OWNER_DECISION; no Release/signing/AAB/store/Firmware/device/physical operation. |
-| Next | Existing Parent Eksekusi re-fetches baselines and current task slots, consumes only this new package, implements the exact dependency/test/doc changes, then validates and rebuilds both successors. |
+| Role / counter | Parent Diskusi — PROMPT 5/10 — NORMAL. Parent Eksekusi is a separate, active conversation with its own counter/checkpoint; do not create a parallel executor or change its state here. |
+| Parent baseline | Current Parent main before this state update: b7c9fd36b708b3281d821df476409fa7c196bd5e; full tree 161 entries, truncated=false. |
+| Owner directive | Brain/Parent must work as one group team and take all actionable tasks/blockers across each named project family in one coordinated execution. JE and Logos remain separate product/repository bodies; this is not a merger, replacement or cancellation of local teams. |
+| New decision | DEC-BRAIN-029 makes a family-wide Parent team work order the default for all-tasks/all-repos/clear-all-blockers requests. Parent Diskusi inventories/plans and prepares one per-repo scope matrix + READY package; Parent Eksekusi executes all named phases in one coordinated work order. |
+| Supersession | DEC-BRAIN-029 supersedes only DEC-BRAIN-022's one-off Parent-Diskusi-as-single-executor exception. Its cross-repository takeover intent remains; the standing two-lane Parent-as-team model now controls execution. |
+| Active package | BRAIN-JE-LOGOS-ANDROIDX-REFRESH-001 remains consumed and IN_PROGRESS in Parent Eksekusi. Do not replace, replay or overlap it with another executor. |
+| JE successor gates | Main 03ab20f1c56f5d9cd6b25f8aa887f9704ec8223d893ead7855e0f894fb2d49b7; Docs 50719439090 / 156508023960 / SUCCESS; Android Source 50719439082 / 156508024027 / SUCCESS, including API 35 Compose/local-storage instrumentation. Debug run 50720170947 / job 156510324480 remains IN_PROGRESS, waiting for Build App task 002 READY. |
+| Logos successor gates | Main 6c6cd58cb22f71e464838051909a1ab0f2c2ed77fe2ab9467769f8e72a484d68; Docs 50719765394 / 156509065113 / SUCCESS; Android Source 50719765414 / 156509065174 / SUCCESS, including API 36 Compose instrumentation. Debug run 50720640048 / job 156511818953 remains IN_PROGRESS, waiting for Build App task 002 READY. |
+| Required executor continuation | Parent Eksekusi binds each Debug 002 task to its current source SHA/tree and exact Docs/Source run/job evidence, performs the authorized task-state transition to READY, and lets the existing guarded workflow continue. Do not dispatch a duplicate trigger or reuse task 001 artifacts. |
+| Remaining portfolio audit | After the AndroidX package closes, inventory active slots and blockers in JE legacy JEXFYZ-App, JE successor JE-Cooler-X-NewRepo, LOGOS legacy Logos-S10-App and LOGOS successor Logos-FrostLink-X-NewRepo. Put all actionable authorized work into one family-wide follow-on package; preserve security, history-import, Firmware and physical gates requiring separate owner/evidence. |
+| Safety / authority | Parent Diskusi remains discussion/governance lane for Child implementation/build. No Child source/build/workflow writes from this chat. No app identity/trust bypass, history rewrite/import, Release/signing, secret/permission change, Firmware flash/OTA, device/hardware/electrical/physical action. |
+| Next | Finish and read back this governance clarification. Current Parent Eksekusi continues package section 13; prepare the next portfolio-wide package only after it closes and live repo/task state is re-fetched. |
 
 <!-- PARENT_DISKUSI_STATE_END -->
 
