@@ -355,3 +355,38 @@ A single owner prompt must be carried through all available diagnosis, authorize
 **Scope:** Global Parent Brain policy and all registered Child execution lanes, subject to stricter local safety and authorization controls. This decision does not merge chat roles, bypass the connected account's effective permissions or automatically authorize unrelated product operations.
 
 **Canonical implementation:** `brain/operations/MASTER_PROMPT_STANDARD.md` §6; reflected in Parent policy, operating model, chat rules, entrypoints, load manifest and starters. Regression coverage: `tests/repository/test_master_prompt_contract.py`.
+
+## DEC-BRAIN-029 — Family-wide Parent team work order across independent repositories — 2026-12-21
+
+**Status:** OWNER-DECIDED — Brain-Memory Parent operates as one coordinated team capable of taking all actionable work across every repository in a named project family in one work order. JE and Logos remain independent product/repository bodies; they are not replaced, merged or reduced to a single repository.
+
+### Owner intent and default interpretation
+
+When the owner asks Brain/Parent to take over all tasks, all repositories, fix everything or clear all blockers for a named project family, interpret the request as a family-wide Parent team work order, not as a single-repository task and not as a request to send separate prompts to each Child chat. Inventory the complete named family: Parent records, each legacy product repository, each registered successor repository, every active task slot, current work-in-progress, open software/governance defects, dependencies, and owner/security/safety gates. Include every actionable item in the one coordinated plan; do not inspect only the most recently mentioned repository or next highlighted issue.
+
+### One Parent team, two Parent lanes
+
+- Parent Diskusi remains the planning, research, governance and package-preparation lane. It inventories the whole family, reconciles task ownership and dependencies, and prepares one complete family-wide READY Parent package. It does not silently switch into Child implementation, build or external-effect authority.
+- Parent Eksekusi is the single coordinated execution lane for that package. It performs every explicitly named Code Full, source-validation, documentation-validation, App build/QC, artifact-verification and repository-governance phase across the named repositories in that same work order. Do not require a separate owner prompt, Child chat handoff or duplicate Child READY slot for exact work already authorized by the Parent package.
+- One family-wide package may contain multiple independent workstreams and sequential gates. The package is not split into one package per repository merely because the Git repositories differ. Use the existing Parent execution conversation; do not open a parallel executor.
+
+### Repository independence and execution discipline
+
+- JE and Logos remain independent product bodies. Preserve each repository's own Git history/object format, application and firmware identity, local requirements, source of truth, project profile, task history, policy and safety constraints. The Parent work order does not merge, rename, replace, overwrite or permanently absorb any repository or its local team.
+- A Parent package is the single global authorization only for its exact named repositories, task IDs, phases, paths, operations and gates. Maintain a per-repository workstream matrix with the live main HEAD/tree, local task state, exact allowlist, dependencies, acceptance tests, workflow/trigger provenance, artifact expectations and exclusions.
+- Keep one verified commit/read-back and exact-SHA validation record per repository. Parallelize independent research, read-only inspections and cross-repository CI where safe; serialize writes within each Git repository and prevent Parent/Child executors from writing the same task concurrently.
+- Child Diskusi, Code Full and Build App conversations remain available and independent for every task not named by the active Parent package. They are not retired or superseded by Parent teamwork. A Parent package needs no duplicate Child approval for its explicitly listed work.
+
+### Autonomous completion and genuine blockers
+
+Apply DEC-BRAIN-028 to every failure signal. A BLOCKED, FAILED, ERROR, SKIPPED, timeout or missing READY-state transition starts diagnosis in the active execution lane; it is not a routine handback. Repair every authorized issue, perform exact-SHA revalidation and continue independent/dependent phases. Preserve terminal tasks, hard retry caps, retry=NO, consumed triggers and all local safety gates.
+
+All tasks means all currently actionable, authorized work in the named family, not wildcard write access or permission to bypass a real dependency. Keep material owner decisions, application identity/trust, credentials/secrets, signing/Release/publication, firmware flashing/OTA, hardware/device access, electrical/thermal/hydraulic safeguards and physical acceptance under their existing explicit gates. Complete all other work before reporting a genuine external/owner/security/safety dependency. Terminal outcomes are SUCCESS / VERIFIED for every included acceptance gate, or PARTIAL / BLOCKED — EXTERNAL DEPENDENCY with exact evidence and one actionable resolver; never claim full success while any included gate remains failed, skipped or unverified.
+
+### Supersession and scope
+
+This decision supersedes the single-executor-in-Parent-Diskusi lane exception recorded in DEC-BRAIN-022 for future work. It preserves DEC-BRAIN-022's owner-authorized cross-repository takeover intent, but returns execution to the standing two-lane Parent-as-team contract: Diskusi plans; Eksekusi coordinates and executes. It also clarifies DEC-BRAIN-017 / DEC-BRAIN-019 / DEC-BRAIN-028. No Child repository is merged, replaced or silently made dependent on another.
+
+**Scope:** Brain-Memory and the currently registered JE X FYZ / JE Cooler X and LOGOS S10 / Logos FrostLink X repository families. The same family-wide interpretation applies to another registered family when the owner explicitly names it.
+
+**Canonical implementation:** brain/operations/MASTER_PROMPT_STANDARD.md; Parent MASTER_POLICY.md, OPERATING_MODEL.md, CHAT_RULES.md, AGENTS.md, load manifest and transfer starters; regression test tests/repository/test_master_prompt_contract.py.
