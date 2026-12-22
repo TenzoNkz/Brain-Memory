@@ -2025,7 +2025,7 @@ The owner has authorized a comprehensive improvement pass for both named success
 
 #### 15.1 Owner directive and scope resolution
 
-- The owner directed JE-first completion and asked whether the Agent can now create the signing keystore. Verified answer: a signing identity already exists (`brain/registries/release-keys/je-cooler-x/release-signing.json`, alias `je-cooler-x`, RSA 4096), `release.yml` already materialises it and `app/android/app/build.gradle.kts` already consumes `JE_STORE_FILE`/`JE_STORE_PASSWORD`/`JE_KEY_ALIAS`. No new identity is created; a fresh identity would break upgrade continuity.
+- The owner directed JE-first completion and asked whether the Agent can now create the signing keystore. Answer recorded at the time: an identity already existed (alias `je-cooler-x`, RSA 4096) and `release.yml` materialised it. Superseded at prompt 8 by DEC-BRAIN-034: that identity was exposed in this public repository, was purged from history, and is retired. The replacement lives only in Actions secrets.
 - Owner decisions still open and therefore not taken here: production Release publication, store upload, and any migration of the keystore out of the public record. Section 1 and Section 11 of this package keep production signing, Release, AAB and publication outside this work order.
 - Therefore this continuation completes the App itself plus the non-publishing Debug delivery: source parity with the legacy JE Flutter presentation and behavior, acceptance gates that the previous stage did not satisfy, and a fresh Debug artifact.
 

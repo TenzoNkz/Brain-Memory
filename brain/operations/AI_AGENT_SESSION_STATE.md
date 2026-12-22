@@ -10,11 +10,12 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 7 |
-| ACTIVE_MODE | PARENT_DISKUSI — option D adopted as DEC-BRAIN-034 and package section 15.9; execution not started |
-| Current objective | Execute DEC-BRAIN-034 under package section 15.9: rotate the exposed signing identity to repository secrets only, harden the release build with R8 plus Dart obfuscation, add a universal APK, and cut `v1.1.1` for private sale while the repositories stay public. Awaiting one `Eksekusi!` |
+| PROMPT_COUNTER | 8 |
+| ACTIVE_MODE | PARENT_DISKUSI — history purge and tidy-up complete; ready for the owner's `Eksekusi!` |
+| Current objective | Execute DEC-BRAIN-034 under package section 15.9: rotate the exposed signing identity to repository secrets only, harden the release build with R8 plus Dart obfuscation, add a universal APK, and cut `v1.1.1` for private sale while the repositories stay public. History purge is done; awaiting one `Eksekusi!` |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
+| History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
 
@@ -25,6 +26,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 8 — 2026-12-22 — PARENT_DISKUSI — Owner: `Hapus history git! rapikan semuanya baru kita lanjutkan eksekusi jika kamu sudah siap`.
+  - Purge executed with `git filter-repo --invert-paths` on `brain/registries/release-keys/je-cooler-x/release-signing.json`. Verified afterwards: zero commits match the store password, the key password or the keystore payload; zero trees hold the file; commit count unchanged at 695, so history is rewritten rather than truncated.
+  - Exposure scope measured first: the secrets were introduced by exactly one commit and were present in eighteen trees; the JE repository history contains zero occurrences of any of the three values and no `.jks`, `.keystore` or `key.properties` file, so only Parent needed the purge. Brain-Memory has zero forks, zero watchers and zero stars, so no third-party clone is known to exist.
+  - Tidy-up: `brain/registries/release-keys/README.md` now states the secrets-never-committed rule; `RELEASE_SIGNING_RECORD.md` marks the identity RETIRED and compromised, removes the local-restore instructions that pointed at the removed file, and defers the replacement fingerprint to the first hardened build; `brain/maps/REPOSITORY_UPGRADE_PLAN.md` no longer lists the deleted file as active. Repository layout, inventory and the 25 repository tests pass at 109 tracked files.
+  - Honest limits recorded: a purge cannot un-read a public file. Old commits stay reachable by raw SHA on GitHub until its garbage collection and cached views are cleared, and a bundle of the pre-purge history is kept only at `/tmp/brain-pre-purge.bundle` inside this sandbox for the duration of the session. Rotation remains mandatory, which is already the plan.
+  - Not done in this prompt: no keystore generation, no secret write, no workflow or gradle edit, no version bump, no tag, no build, no publication. Execution starts only on the owner's `Eksekusi!`.
 
 - PROMPT 7 — 2026-12-22 — PARENT_DISKUSI — Owner: `Pilihan D`, repositories stay public on purpose, and the distributed APK must be hard to reverse engineer.
   - Adopted `DEC-BRAIN-034` (private-sale distribution, deliberate public visibility, rotation of the compromised identity, artefact hardening, honest security boundary) and appended package section 15.9 with exact path authority, the secret procedure and the artefact gates.

@@ -11,12 +11,51 @@ here deliberately, with full knowledge of the consequences.
 | App | JE Cooler X |
 | Repository | `TenzoNkz/JE-Cooler-X-NewRepo` |
 | Application id | `com.horizontalzzz.jexfyz` |
-| Key alias | `je-cooler-x` |
+| Key alias | `je-cooler-x` (retired 2026-12-22) |
 | Keystore type | PKCS12 |
 | Key algorithm | RSA 4096, SHA256withRSA |
 | Created | 2026-12-21 |
 | Valid until | 2056-12-13 |
 | SHA-256 fingerprint | `C6:6E:31:A8:0C:30:F5:CE:6E:C1:40:60:9B:F8:7F:C1:A6:63:C0:A7:DF:9A:92:0A:EE:8E:6E:25:25:DE:77:DB` |
+| Status | **RETIRED — treat as compromised** |
+
+## Status: retired, not to be used again
+
+The keystore bytes and both passwords for this identity were committed to this
+public repository. They were purged from the working tree and from every commit
+on 2026-12-22, but a public exposure is not reversible by deletion: the values
+were readable, and git history copies may survive in caches, clones and mirrors.
+
+Consequences, recorded honestly:
+
+- Anyone who read the material can sign a build that Android accepts as an
+  update over an install made with this key.
+- `v1.0.0` and `v1.1.0` were signed with it and are therefore not a trustworthy
+  identity for distribution.
+- No buyer holds an install yet, so rotation costs no upgrade continuity.
+
+Replacement: a new PKCS12 identity, held only in the repository's Actions
+secrets. Its fingerprint is recorded here after the first successful hardened
+build, because a fingerprint is only meaningful once an artefact exists to check
+it against.
+
+## Restoring an identity locally
+
+Never from this repository. Restore from the Actions secret instead:
+
+```sh
+gh secret list --repo TenzoNkz/JE-Cooler-X-NewRepo
+```
+
+and decode the base64 secret into a temporary file inside the build job only.
+
+## Rotation
+
+Generate a replacement, keep the private material in Actions secrets, record
+only the fingerprint here, and note that Android refuses to update an install
+signed by a previous key. Rotation is safe before distribution and otherwise
+requires the store's key-reset process, which this project does not use.
+
 
 The keystore bytes and both passwords live in `release-signing.json` in this
 folder. That file is the single machine-readable source used by the release
