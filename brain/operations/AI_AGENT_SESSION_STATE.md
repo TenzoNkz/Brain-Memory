@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 17 |
+| PROMPT_COUNTER | 18 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | Autonomous improvement loop on JE Cooler X. `9778d0f` delivered legacy parity and `d11e4745` delivered the segmented control, one icon family, section anchors and tab motion. Both verified green. Next candidates, in priority order: switch/rail-lock row craft, MEASURED/LOCK panel layout, then workflow retry hardening against Maven 429 |
+| Current objective | JE Cooler X control surface now matches the V7.3 firmware contract (`b78ec91`, verified green). Next candidates, in priority order: workflow retry hardening against Maven 429 rate limiting, then the remaining legacy visual gaps in the home panel |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `b78ec91` (feature commit) with state record on top |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 18 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Samakan fiturnya dengan fitur lama, seperti volt sebelumnya kenapa sampai 20V padahal max cuma 12V. baca juga firmware.ino sebagai bahan acuan`.
+  - Treated `JEXFYZ-V7.3.ino` as ground truth and compared every control against it. Four real defects, not cosmetic ones: the rail section offered 15 V and 20 V and sent `VOLTAGE_LOCK:<rail>` although the selector has only 5 V, 9 V, 12 V and the lock is a boolean; LED effects were sent as names the firmware rejects; adaptive profiles used invented names and the tab read the LED mode as the selected profile; fan speed allowed 0–100 outside 12 V.
+  - Added `app/lib/domain/p1_contract.dart` as the single firmware-derived contract and drove every control from it. Rails now send `VOLTAGE:5V|9V|12V`, the lock is its own `VOLTAGE_LOCK:ON|OFF` toggle, LED effects send IDs 1, 2, 4, 5, 6, 7, profiles send `HOTSIDE`/`HOTSIDE_BATTERY`, fan speed is 50–100 in 10 % steps and only at 12 V with Adaptive off, and the missing `HOTLIMIT`/`BATT5`/`BATT12` controls were added.
+  - The fake transport now answers a command with the deltas the firmware sends and its sync frame matches the real key set, so widget tests exercise real transitions instead of ACK-only stubs. Two self-inflicted test defects followed and were fixed: `pumpAndSettle` hangs once a live row pulses, and the adaptive test changed a profile while Adaptive was on, which the firmware rejects.
+  - Fixed two display defects found by screenshot review: `JeMetricTile` printed "12V" plus a stray "V" for firmware rail values, and the limit sliders showed `%` instead of `°C`.
+  - Gates on `b78ec91`: `flutter analyze` clean, 107 Flutter tests pass, repository tests OK, Android Source Validation success, Non-publishing Debug APK success. State record `5d2373d` on the JE repo.
+  - No Release, signing, firmware, hardware or publication action was taken.
 
 - PROMPT 17 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Lakukan saja semau mu tanpa stop, jadi tidak perlu meminta izin saya! cukup laporkan saja apa yang kamu rubah`.
   - Standing authority recorded: this owner message authorizes continued autonomous execution inside the already-scoped JE Cooler X UI work, with reporting instead of per-step approval. It does not extend to Release, signing, firmware, hardware, credentials or publication, which keep their own gates.
