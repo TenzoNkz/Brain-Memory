@@ -2142,7 +2142,7 @@ No Play Store, no store metadata, no backend, no licensing server, no anti-debug
 
 ## BRAIN-JE-LEGACY-UI-RESTORE-001 — exact JE X FYZ legacy UI restoration
 
-**Status:** READY_AFTER_PARENT_AGENT_RELEASE — prepared by Parent Diskusi on 2026-12-22. This is a new JE-successor-only UI work order. It is not consumed. ChatGPT Parent Eksekusi is the intended sole executor for both Code Full and Build App phases, but may not consume it until the existing Parent Agent releases its active PARENT_EKSEKUSI lane and the JE paths are relinquished.
+**Status:** SUPERSEDED_BY_OWNER_DECISION on 2026-12-22 — the owner chose Option A (ship the legacy app itself) over the successor-side port this package describes. Do not consume, partially execute or revive this package. Its measured legacy token appendix remains valid research input and lives in the JE repository at `docs/design/LEGACY_RESTORE_PLAN.md`. Superseding work order: `BRAIN-JE-LEGACY-SHIP-002` below.
 
 ### 1. Owner objective and current design decision
 
@@ -2384,3 +2384,93 @@ CI does not prove physical BLE behavior, OEM appearance, official-App trust or h
 
 The intended consumer is one genuinely new ChatGPT **Parent Eksekusi!** conversation at `PROMPT 1/5`; it executes both Parent Code Full and Parent Build App phases. This package is deliberately `READY_AFTER_PARENT_AGENT_RELEASE`, not immediately consumable: the latest read-back of `brain/operations/AI_AGENT_SESSION_STATE.md` (blob `6f2c493ff3e4a206d18eab76082bc1bb6496fa43`) still reports `SESSION_STATUS=ACTIVE`, `ACTIVE_MODE=PARENT_EKSEKUSI`, `PROMPT_COUNTER=31`, and the prior partially-consumed package. Its current-objective row is stale (`v1.2.1`) while its PROMPT 31 history records v1.3.0. Do not start a second executor against JE until the Parent Agent's live session state no longer holds the active PARENT_EKSEKUSI lane and its execution checkpoint explicitly relinquishes these paths. Re-fetch that state at handoff; do not alter or borrow its counter. JE latest Actions audit has no queued/in-progress run; Documentation Validation `51067604019` is terminal SUCCESS on current main `6d471c7e...`, but this does not substitute for Agent-lane release. After release, re-fetch all branches, task slots, full trees and exact blobs; the new ChatGPT Parent Eksekusi conversation starts at `PROMPT 1/5`. No separate Child-local App task/chat is left over. Parent Diskusi remains planning-only and cannot execute this package.
 
+
+## BRAIN-JE-LEGACY-SHIP-002 — ship the legacy JE X FYZ app as the product app
+
+**Status:** PREPARED — awaiting the owner's signing-identity answer at §5 before it becomes READY. Prepared by Parent Diskusi on 2026-12-22 in response to `Saya mau A. kembalikan tampilan App ... persis 100%`. It supersedes `BRAIN-JE-LEGACY-UI-RESTORE-001`. No repository has been written under this package yet.
+
+### 1. Owner objective
+
+The owner wants the JE X FYZ app exactly as it was, and chose Option A: rebuild the legacy application itself rather than reproduce it in the successor. Appearance parity is 100 % **by construction**, because the shipped code is the predecessor's own code. A reproduction can only approach that; this path does not approximate.
+
+### 2. Why this is the only design that reaches 100 %
+
+| Fact | Value |
+| --- | --- |
+| Legacy source | `TenzoNkz/JEXFYZ-App`, `main`, head `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` |
+| Legacy app | Flutter, 31 files, 20,931 lines, `applicationId com.horizontalzzz.jexfyz`, minSdk 24, targetSdk 36 |
+| Last legacy build | `jexfyz-latest`, `JEXFYZ-release.apk`, 56,295,515 B, 2026-10-04T12:29:49Z, versionCode 3 |
+| Legacy signing identity | `DD6CA6BEC4E8F4D594214730426048C06081C2E977DFD8F260606849C2C2E0E0`, pinned in the legacy workflow as `EXPECTED_SIGNING_CERT_SHA256` |
+| Successor signing identity | `30E86519E229D780D535E68DAE83723BD1ACA8D25207F94A9F5D9C289E7F4A0A`, release `v1.3.0`, versionCode 6 |
+| Successor | `TenzoNkz/JE-Cooler-X-NewRepo`, 44 files, 9,730 lines, frozen by this package |
+
+The two applications are signed by different keys, so a device that holds the successor app must uninstall it before the legacy build can be installed, and the reverse is equally true. No version number can avoid that; the package therefore treats uninstall as expected and states it to the owner instead of hiding it.
+
+### 3. What shipping the legacy app brings back
+
+Named explicitly, because the owner is choosing them: `firebase_core`, `firebase_app_check`, the RTDB `firmware_update.json` check, `usage_statistics.dart` (3,683 lines), the English/Indonesia localization set (356 strings), the animated glyph family, the floating monitor, and the legacy 1.0.0 lineage. The successor's offline guarantees, its 129 tests and its release hardening do not carry over. The successor repository and its public `v1.3.0` are not deleted or rewritten; they are frozen as history.
+
+### 4. Verified state of the legacy repository
+
+- `40a9fa2`: `JE X FYZ — Validation Only` SUCCESS, `JE X FYZ Eksekusi Build App` preflight SUCCESS with `build` and `publish` **skipped** because no authorized task marker was present (run `50851711298`). The pipeline is intact and gated; it is not broken.
+- Task slots at that head: `CODE_WORK_PACKAGE = COMPLETED — JE-APP-HOME-STATUS-ICON-SCALE-011`, `BUILD_APP_TASK = NONE`.
+- Version contract: `app/pubspec.yaml` `version: 1.0.0+3` and `app/lib/main.dart:104` `const String appVersion = '1.0.0+3';` must move together; `app_settings.dart` already holds the `appVersion` localization key.
+- Signing material: the workflow reads the keystore only from the `ANDROID_KEYSTORE_BASE64` repository secret. A full mirrored-history scan of `JEXFYZ-App` found **no** keystore, `.jks`, `.p12`, `key.properties` or `release-signing` blob ever committed, so this identity is not leaked in that repository's history.
+- Publishing: the pipeline uploads `JEXFYZ-release.apk` plus `JEXFYZ-corresponding-source.zip` to the `jexfyz-latest` release with `--clobber`, moves the tag to the exact source commit, then re-downloads both assets and verifies the round trip.
+
+### 5. The one open owner decision — signing identity
+
+- **(a) Keep `DD6CA6BEC4E8…E0E0`.** The rebuild keeps the identity every previous JE X FYZ build carried. A phone that still has the old app installed upgrades in place with its data; a phone holding the successor app must uninstall it. Depends on the `ANDROID_KEYSTORE_BASE64` secret still existing in `JEXFYZ-App`; if it is gone, this option becomes a blocker and the owner must supply the `.p12` again.
+- **(b) New identity for the legacy lane.** Generate a fresh PKCS12, store it only as `JEXFYZ-App` secrets, and pin its fingerprint in the legacy workflow, following DEC-BRAIN-034's procedure. Works regardless of the old secret, but every device reinstalls from scratch, including a phone that still holds the old app.
+
+Until the owner answers, no legacy source or workflow path is written.
+
+### 6. Phases and exact paths
+
+**Phase 1 — Code Full, `TenzoNkz/JEXFYZ-App` only**
+
+| Path | Operation |
+| --- | --- |
+| `app/pubspec.yaml` | `version: 1.0.0+3` → `1.4.0+7` |
+| `app/lib/main.dart` | line 104 `appVersion` → `'1.4.0+7'`, keeping the existing synchronisation comment |
+| `brain/operations/00_WORK_STATUS.md` | record this package's task, the version bump evidence and the current public baseline; keep old rows as history |
+| `brain/operations/CHAT_TRANSFER.md` | mirror the same task ID in the active checkpoint slot in the exact form the preflight parser requires |
+| `brain/operations/AI_AGENT_SESSION_STATE.md` | record the legacy repository's own Agent state for this task |
+| `evidence/app/` | append the version and identity record for this build |
+
+Nothing else in the legacy application changes. No widget, colour, layout, string, icon, asset or dependency is touched, which is what makes the appearance 100 % by construction.
+
+**Phase 2 — Build App, `TenzoNkz/JEXFYZ-App` only**
+
+Set exactly one status row in `brain/operations/00_WORK_STATUS.md`:
+
+`| BUILD_APP_TASK | READY_FOR_BUILD_COMMAND — \`JE-LEGACY-SHIP-002\` |`
+
+then push to `main` as the repository owner so the unified validation runs and the guarded build workflow fires on `workflow_run`.
+
+### 7. Gates
+
+| Gate | Requirement |
+| --- | --- |
+| Unified validation | `JE X FYZ — Validation Only` SUCCESS on the exact pushed commit |
+| Preflight | task slot parses, exactly one `BUILD_APP_TASK` row, task ID matches |
+| Build | `JE X FYZ Eksekusi Build App` `build` job SUCCESS with production signing |
+| Signature | V1/V2/V3 enforced in-job; certificate equals the pinned value of the chosen identity in §5 |
+| Identity | `applicationId com.horizontalzzz.jexfyz`, `versionCode 7`, label `JE X FYZ` |
+| Publication | `jexfyz-latest` carries the new APK and source zip, tag target equals the exact source commit |
+| Round trip | pipeline re-download and byte comparison PASS; independent local re-download and `sha256sum` PASS |
+| Owner install | owner installs and confirms the app opens; this is the only accepted proof of on-device behaviour |
+
+`SKIPPED`, `FAILED` or timeout is a recovery trigger under DEC-BRAIN-028, not a handback. A missing signing secret, an absent permission or an owner-only decision is a genuine blocker with one concrete resolver.
+
+### 8. Exclusions
+
+- No change to the successor repository's source, releases or history; `v1.3.0` stays public and frozen. Superseding the successor is a separate owner decision.
+- No Firmware, hardware, OTA, BLE protocol, device-operation or physical-safety work; no claim of device or bench behaviour.
+- No removal of Firebase or usage statistics from the legacy app, and no redesign of any legacy screen.
+- No Play Console upload, no store listing, no buyer distribution, no release-history rewrite, no repository visibility change.
+- No re-signing with the successor identity, and no copying of keystores, secrets or credentials between repositories.
+
+### 9. Final consumer and next action
+
+Parent Eksekusi executes Phase 1 and Phase 2 as one serialized work order in the legacy repository, after the owner answers §5 and after the Parent Agent lane relinquishes `JEXFYZ-App` paths. Re-fetch `main`, the task slots, the workflow blobs and the secret's existence at consumption; never reuse the consumed `JE-APP-HOME-STATUS-ICON-SCALE-011` task ID or the old build trigger.

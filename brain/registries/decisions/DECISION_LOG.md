@@ -509,3 +509,23 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 
 - Parent package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001`, section 15.9, carries the exact path authority, build flags, secret procedure and gates for this decision.
 - JE records: `app/android/app/build.gradle.kts`, `app/android/app/proguard-rules.pro`, `.github/workflows/release.yml`, `app/pubspec.yaml`, `docs/validation/APP_VALIDATION_PLAN.md`.
+
+## DEC-BRAIN-035 — the legacy JE X FYZ app is the product app again — 2026-12-22
+
+**Status:** OWNER-DIRECTED — at Agent prompt 33 the owner chose Option A: "Saya mau A. kembalikan tampilan App ... persis 100%".
+
+### Decision
+
+1. **Shipping target.** The product application is the legacy Flutter JE X FYZ application in `TenzoNkz/JEXFYZ-App`, not a reproduction of it inside the successor. Appearance parity is 100 % by construction because the shipped code is that application's own code.
+2. **Successor.** `TenzoNkz/JE-Cooler-X-NewRepo` and its public `v1.3.0` are frozen as history. They are not deleted, rewritten, force-reverted or unpublished by this decision. Whether the successor is later archived, resumed or decommissioned is a separate owner decision.
+3. **Uninstall is expected.** The two applications carry different signing identities, so a device holding the successor app cannot install the legacy build over it. The owner is told this before the build, not after.
+4. **Preserved consequences.** Firebase application check, the RTDB firmware-update check and `usage_statistics.dart` return with the legacy app. The successor's offline guarantees, its test suite and its release hardening do not carry over. Nothing in the legacy app's UI, assets, strings, icons, dependencies or protocol behaviour is redesigned; only the version identity changes.
+5. **Version identity.** The rebuild moves `app/pubspec.yaml` and `app/lib/main.dart`'s `appVersion` constant from `1.0.0+3` to `1.4.0+7`, so the artefact supersedes the published successor line and can be updated in future.
+6. **Signing identity is an owner decision and is still open.** Either the existing legacy identity `DD6CA6BE…C2E2E0E0` is reused, which keeps upgrade continuity for a device that still holds the legacy app and depends on the `ANDROID_KEYSTORE_BASE64` secret still existing, or a fresh identity is generated for the legacy lane under DEC-BRAIN-034's procedure. No keystore, secret or credential moves between repositories.
+7. **Preserved invariants.** applicationId `com.horizontalzzz.jexfyz`, BLE/GATT/P1 framing and command semantics, telemetry authority, interlocks, firmware and hardware boundaries, the fail-closed official-App identity state, Release publication authority and every owner-operated device boundary remain unchanged. No Firmware, hardware, OTA, USB/serial/GPIO, physical-safety or store-publication authority is created.
+
+### Canonical implementation
+
+- Parent package `BRAIN-JE-LEGACY-SHIP-002`, sections 5 to 8, carries the exact paths, gates, exclusions and the open signing decision.
+- Superseded: `BRAIN-JE-LEGACY-UI-RESTORE-001`. It must not be consumed or revived.
+- Research input that stays valid: `docs/design/LEGACY_RESTORE_PLAN.md` in the JE repository, including the measured legacy geometry, type, motion and localization table.

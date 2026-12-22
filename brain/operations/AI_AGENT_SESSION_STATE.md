@@ -10,7 +10,7 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 32 |
+| PROMPT_COUNTER | 33 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
 | Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 33 — 2026-12-22 — PARENT_DISKUSI — Owner: `Saya mau A. kembalikan tampilan App ... persis 100%`
+  - Owner selected Option A: ship the legacy JE X FYZ app itself. Appearance parity is 100 % by construction because the shipped code is the predecessor's own code.
+  - Recorded as DEC-BRAIN-035 and prepared as package `BRAIN-JE-LEGACY-SHIP-002` in `brain/operations/PARENT_EXECUTION_PACKAGE.md`. `BRAIN-JE-LEGACY-UI-RESTORE-001` marked SUPERSEDED_BY_OWNER_DECISION and must not be consumed.
+  - Verified legacy repository state: head `40a9fa2`, `JE X FYZ — Validation Only` SUCCESS, build run `50851711298` preflight SUCCESS with build/publish skipped for lack of a task marker; slots `CODE_WORK_PACKAGE = COMPLETED — JE-APP-HOME-STATUS-ICON-SCALE-011`, `BUILD_APP_TASK = NONE`; version contract is `app/pubspec.yaml` `1.0.0+3` plus `app/lib/main.dart:104` `appVersion`.
+  - Security check: a full mirrored-history scan of `JEXFYZ-App` found no keystore, `.jks`, `.p12`, `key.properties` or release-signing blob ever committed, so identity `DD6CA6BE…C2E2E0E0` is not leaked in that repository. Signing reads only the `ANDROID_KEYSTORE_BASE64` repository secret.
+  - Hard constraint confirmed and disclosed: legacy identity `DD6CA6BE…` and successor identity `30E86519…` differ, so a device holding the successor app must uninstall before installing the legacy build; no versionCode avoids it.
+  - OPEN OWNER DECISION (single): reuse legacy identity `DD6CA6BE…` (keeps in-place upgrade for a device that still holds the old app; depends on the existing secret) or generate a fresh identity for the legacy lane under DEC-BRAIN-034 (works regardless; every device reinstalls).
+  - No repository was written outside Brain-Memory. The legacy app's UI, assets, strings, icons and dependencies stay untouched; only version identity moves to `1.4.0+7` when Phase 1 executes.
 - PROMPT 32 — 2026-12-22 — PARENT_DISKUSI (owner: `Diskusi!` — restore the old JE X FYZ look or its last build)
   - Owner objective recorded verbatim: make the app exactly like the old JE X FYZ, or the last JE X FYZ App build. Planning only; no implementation performed.
   - Legacy target identified: `TenzoNkz/JEXFYZ-App` head `40a9fa2`, Flutter, 31 flat files, 20,931 lines, last release `jexfyz-latest` (2026-10-04) with `JEXFYZ-release.apk` 56,295,515 B, versionCode 3, cert `DD6CA6BE…C2E2E0E0`, Firebase core/app-check/RTDB, English+Indonesia localization, `usage_statistics.dart` 3,683 lines.
