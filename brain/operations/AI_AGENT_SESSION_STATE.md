@@ -10,7 +10,7 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 29 |
+| PROMPT_COUNTER | 30 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
 | Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
@@ -26,6 +26,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 30 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Lakukan semua!`
+  - Executed the direction-C instrument pass in JE-Cooler-X-NewRepo. `7039166` added `app/lib/design/widgets/je_instruments.dart` (neutral `JeInstrumentFrame`, seven level-aware glyphs, `JeInstrumentRow`, `JeScaleBar`, `JeLimitBar`, `JeArcGauge`, `JeStateLamp`, `JeRailLadder`, `JeTrendCard`), rewired Home to flex 12/11 with shortened labels and magnitude indicators, replaced the three rail switch rows in the Voltage tab with the ladder plus a thermal trend fed by a 60-sample hot-side window in `AppController`, and added `scripts/ui_diff.py` with a committed mock harness at `docs/design/mocks/`.
+  - `72c9181` fixed the one CI lint (`unnecessary_type_check`) that Source Validation caught after the local analyzer had passed; `7ad9e19` recorded the debug artifact evidence.
+  - Gates on final heads: Android Source Validation success (`72c9181`), Documentation Validation success (`7ad9e19`), Flutter suite 129 tests PASS, repository contract tests 61 plus 20 subtests PASS, layout/inventory/link checks PASS.
+  - Artifact proof: non-publishing debug run 51058877712, `app-debug.apk` 179,558,743 bytes, SHA-256 `09fc93d2...f678fa1`, package `com.horizontalzzz.jexfyz.debug`, label `JE X FYZ`, downloaded and hashed locally. Debug only; no tag, signing, release or publication.
+  - Measured deltas: 6.62 % of the 1080x2400 home frame changed against the v1.2.1 golden; 10.55 % remains between the approved mock and the app in the top 1120 px band.
+  - Package decisions recorded rather than installed: `alchemist` duplicates the existing multi-size golden harness, `forui` would replace the token layer via `FTheme`, and `flutter_svg` cannot carry a magnitude in a static path, so the glyphs are `CustomPainter`. Owner was told plainly that this is iteration 2 of N, not a finished design.
 
 - PROMPT 29 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apakah ada tools yang bisa kamu pasang untuk membuat UI app supaya tidak ai slop?`
   - Verified candidates against pub.dev today instead of guessing versions: `forui 0.28.1` (needs Flutter >= 3.50.0, host has 3.50.3, so compatible), `mix 2.5.0` (>= 3.44), `shadcn_ui 0.61.2` (>= 3.47), `alchemist 0.15.0` (>= 3.44), `device_preview 3.0.0`, `rive 0.14.11`, `lottie 3.8.2`, `flutter_svg 2.6.0`, `flex_color_scheme 9.0.0`.
