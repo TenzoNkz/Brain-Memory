@@ -1,3 +1,12 @@
+## Parent Diskusi — skill readability verified, one mirror defect fixed — PROMPT 41 (Agent, no fixed cap) — 2026-12-22
+
+- File level: all 14 installed skills pass format and reference validation (name equals directory, valid description, every backticked reference resolves); the engine cache holds 91 skills with no duplicate frontmatter names.
+- Runtime level: the skill registry is a per-session snapshot. Two separate `invoke_skill` attempts, at PROMPT 39 and PROMPT 41, return "Unknown skill" against the same 79-entry registry, so installed skills cannot be invoked in the session that installed them.
+- Discovery-path evidence: `.agents/skills` is scanned — `repository-hygiene` is registered and exists only there. `public-skills.lock` is zero bytes, so no manifest gates registration.
+- Defect found and fixed during verification: 13 of 14 engine copies and workspace copies were not byte-identical because a `SOURCE.md` wording correction was applied to the engine side only. Re-synced; all 14 mirrors hash MATCH. Reported as a real defect, not smoothed over.
+- Expected behaviour from the next session: all 14 skills load. That stays a prediction until a new session proves it; the check is a single `invoke_skill` call or a look at the injected skill list.
+- Residual risk: the platform may re-sync the engine cache at session start. Mitigation is the workspace mirror plus a known re-install path from the reviewed source repositories.
+
 ## Parent Diskusi — fourteen public skills added to the engine — PROMPT 40 (Agent, no fixed cap) — 2026-12-22
 
 - At the owner's request the public skill ecosystem was surveyed and useful skills were installed autonomously, in two places: `/var/openhands/cache/skills/public-skills/skills` (engine) and `.agents/skills` (workspace, untracked).
