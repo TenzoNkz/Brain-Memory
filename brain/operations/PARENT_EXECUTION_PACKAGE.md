@@ -2084,3 +2084,10 @@ Still open and recorded as NOT RUN, not passed:
 
 - Section 15.4 item 2 — bounded emulator instrumentation (`app/integration_test/` and an emulator step in Source Validation). The gate stays open until an emulator run actually passes.
 - Logos FrostLink X work, deferred at the owner's direction.
+
+Verified delivery evidence for `v1.1.0`:
+
+- Release run `50989826756` — job `release` SUCCESS, all thirteen steps green, including `Validate the tagged source`, `Verify the signing identity`, `Verify release signing, identity and hashes` and `Publish the GitHub Release`.
+- Draft release `v1.1.0` (`draft=true`, unpublished) assets: `je-cooler-x-v1.1.0-arm64-v8a.apk` 22,918,033 B `sha256:f2edb637…63e514`, `je-cooler-x-v1.1.0-armeabi-v7a.apk` 20,472,541 B `sha256:82c87cf9…38afb09`, `je-cooler-x-v1.1.0-x86_64.apk` 24,153,781 B `sha256:2495d844…94f62`, `je-cooler-x-v1.1.0.aab` 55,143,691 B `sha256:d54f6d10…e37f5`, plus `SHA256SUMS`.
+- Independent round trip: the arm64 APK was downloaded through the release asset API, its local SHA-256 matched the published digest byte for byte, and the archive is a genuine Flutter artifact — one `classes.dex`, `lib/arm64-v8a` only (correct split ABI) and eighteen `assets/flutter_assets/` entries.
+- Guarded Non-publishing Debug APK run `50989788691` for the same SHA is SUCCESS.
