@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 19 |
+| PROMPT_COUNTER | 20 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | JE Cooler X control surface matches the V7.3 firmware contract and the sketch now lives in the successor repository as a pinned reference (`93c1ce7`). Ready for another execution round. Next candidates, in priority order: `.agents/`, `evidence/` and `hardware/` structural gaps, workflow retry hardening against Maven 429 rate limiting, then remaining legacy visual gaps in the home panel |
+| Current objective | JE Cooler X is structurally compliant, retry-hardened and rail-colour correct on `bae40f1` with a fully green pipeline. Remaining honest gaps are external or owner-gated: no hardware record exists, skills cite two legacy-only documents, and Release, signing, firmware flash and bench acceptance keep their own gates |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `93c1ce7` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `bae40f1` |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 20 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Perbaiki semuanya sesuai aturan kamu, saya setuju semua`.
+  - Closed the three gaps named at prompt 19 in one work order on the JE repository. Nothing outside them was touched, and no Release, signing, firmware, hardware or publication gate was exercised.
+  - Structure: measured the repository against `REPOSITORY_ARCHITECTURE_STANDARD.md` and found 28 missing directories and 6 missing governance files. Added them, plus the 18-skill set with a byte-identical mirror, plus the legacy design, protocol and safety reference set with a provenance table. The layout checker now enforces 34 canonical directories and 9 canonical files, and a new mirror test fails on any drift.
+  - Two defects were found while doing it and fixed rather than papered over: one inherited skill shipped without YAML frontmatter so loaders could not discover it, and eight `__pycache__` files were tracked in Git. The inventory check now rejects `__pycache__` and `.dart_tool`.
+  - Retry: `d11e4745` failed attempt 1 because Maven Central returned HTTP 429. Added `org.gradle.internal.repository.max.tentatives=6` with a 500 ms initial backoff, and a bounded three-attempt shell retry around `flutter pub get` and `flutter build apk`. Contract tests assert both, and forbid `continue-on-error` and `|| true` on the build step. The retry helper was proved locally: three attempts then exit 3, and success continues.
+  - Visual: the Home voltage accent was hardcoded blue while the approved design contract is 5 V red, 9 V green, 12 V blue. Restored the mapping, applied it to the rail rows, the 5 V lock and the battery limit sliders, and stopped a placeholder value printing a floating unit. Nine goldens were regenerated and inspected; Flutter tests went from 107 to 113.
+  - Gates on `676dcba`: `flutter analyze` clean, 113 Flutter tests pass, 35 repository tests OK, layout/inventory/link checks PASS, Documentation Validation success 51027109266, Android Source Validation success 51027109048, Non-publishing Debug APK success 51027588358 with build, artifact identity/size/hash, upload and round-trip byte comparison all green. State record `bae40f1`.
+  - No Release, signing, firmware compile or flash, hardware or publication action was taken.
 
 - PROMPT 19 — 2026-12-22 — PARENT_DISKUSI (owner-requested planning turn that produced one repository documentation action) — Owner: `Diskusi! Copy firmware 7.3 ke repo baru juga dong, supaya tidak salah arah kerjanya! dan apakah sudah siap Eksekusi lagi?`.
   - Diagnosed the root cause of the earlier drift: the successor repository had no device contract at all, so protocol values were guessed. Copied `JEXFYZ-V7.3.ino` and its README byte-identically from `TenzoNkz/JEXFYZ-App` commit `40a9fa2a` into `firmware/sketches/JEXFYZ-V7.3/`, content SHA-256 `0e32ccf7…d752`, 178698 bytes, and read the same hash back from GitHub.
