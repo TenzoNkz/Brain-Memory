@@ -529,3 +529,21 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 - Parent package `BRAIN-JE-LEGACY-SHIP-002`, sections 5 to 8, carries the exact paths, gates, exclusions and the open signing decision.
 - Superseded: `BRAIN-JE-LEGACY-UI-RESTORE-001`. It must not be consumed or revived.
 - Research input that stays valid: `docs/design/LEGACY_RESTORE_PLAN.md` in the JE repository, including the measured legacy geometry, type, motion and localization table.
+
+## DEC-BRAIN-036 — legacy release identity rotated and the legacy App republished — 2026-12-22
+
+**Status:** EXECUTED — Parent Agent PROMPT 34, under DEC-BRAIN-035 and DEC-BRAIN-024, package `BRAIN-JE-LEGACY-SHIP-002`.
+
+### Decision
+
+1. **Owner answer to DEC-BRAIN-035 §6.** The owner chose Option B: generate a fresh legacy-lane signing identity instead of reusing the retired `DD6CA6BE…C2E0E0` certificate. The new identity is `cd628ff604bb86e228b0b5be67ae8686e3c1109865d60445a50417d59ef24022`, RSA 4096, `SHA256withRSA`, subject unchanged at `CN=JE X FYZ, OU=JE X FYZ, O=JE X FYZ, L=Indonesia, ST=Central Java, C=ID`.
+2. **Storage boundary.** The PKCS12 lives only in the four `TenzoNkz/JEXFYZ-App` Actions secrets. No keystore, password, key or credential is committed, copied between repositories or exported; the retired identity is not reused anywhere.
+3. **Pin discipline.** The guarded workflow, its two contract assertions and `docs/validation/APP_BUILD_NOTES.md` pin the new certificate. The retired fingerprint is documented as retired, not deleted from history. The certificate must keep canonical RDN order (`CN` first when rendered) so the workflow's DN comparison matches `apksigner` output.
+4. **Published result.** Legacy App `1.4.0+7` (versionCode 7, `com.horizontalzzz.jexfyz`, Android versionName literal unchanged) is published on `jexfyz-latest` from source `af19cd6a…`, tree `5699d63f…`; release run `51102473473` finished preflight/build/publish SUCCESS. APK SHA-256 `a48a2631de8089751676e65f6c38a61230be7b338b0f3f058107bb952ed04238`, source ZIP SHA-256 `0a086abfcecb9266ca81fc6c596b36b23bdaa42a5c5304cd93e2ac970d62d6b8`, one signer with the rotated certificate, V1/V2/V3 true.
+5. **Owner-visible consequence.** Any device holding a build signed by the retired identity, or by the successor identity, must uninstall once. Later builds of this App update in place.
+6. **Preserved invariants.** Successor `JE-Cooler-X-NewRepo` `v1.3.0` stays frozen and untouched; no Firmware, hardware, OTA, BLE/P1, Firebase-metadata, store-publication, credential-export or device-operation authority is created. Device installation and visual acceptance remain owner-verified.
+
+### Canonical records
+
+- Parent: `brain/operations/PARENT_EXECUTION_PACKAGE.md` `BRAIN-JE-LEGACY-SHIP-002` §10.
+- Legacy: `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md` and `evidence/app/APP_BUILD_REPORT.md` at `39a646ce…`.

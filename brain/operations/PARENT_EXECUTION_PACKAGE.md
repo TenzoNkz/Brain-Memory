@@ -2387,7 +2387,7 @@ The intended consumer is one genuinely new ChatGPT **Parent Eksekusi!** conversa
 
 ## BRAIN-JE-LEGACY-SHIP-002 — ship the legacy JE X FYZ app as the product app
 
-**Status:** PREPARED — awaiting the owner's signing-identity answer at §5 before it becomes READY. Prepared by Parent Diskusi on 2026-12-22 in response to `Saya mau A. kembalikan tampilan App ... persis 100%`. It supersedes `BRAIN-JE-LEGACY-UI-RESTORE-001`. No repository has been written under this package yet.
+**Status:** COMPLETED — VERIFIED on 2026-12-22 by Parent Eksekusi (Agent, PROMPT 34). Built and published the legacy JE X FYZ application itself, signed by a fresh legacy-lane identity as the owner chose in Option B. Prepared by Parent Diskusi in response to `Saya mau A. kembalikan tampilan App ... persis 100%`; it superseded `BRAIN-JE-LEGACY-UI-RESTORE-001`. Execution evidence is in §10.
 
 ### 1. Owner objective
 
@@ -2474,3 +2474,23 @@ then push to `main` as the repository owner so the unified validation runs and t
 ### 9. Final consumer and next action
 
 Parent Eksekusi executes Phase 1 and Phase 2 as one serialized work order in the legacy repository, after the owner answers §5 and after the Parent Agent lane relinquishes `JEXFYZ-App` paths. Re-fetch `main`, the task slots, the workflow blobs and the secret's existence at consumption; never reuse the consumed `JE-APP-HOME-STATUS-ICON-SCALE-011` task ID or the old build trigger.
+
+### 10. Execution result — verified 2026-12-22
+
+The owner answered §5 with Option B and cross-repository history showed the retired keystore was never committed, so the legacy lane received its own fresh identity. Execution stayed inside `TenzoNkz/JEXFYZ-App`; the successor repository was not touched.
+
+| Item | Verified value |
+|---|---|
+| Validated source baseline | `af19cd6a27e836a061ee6887e2687b0cd5a41d86`, tree `5699d63fcb335f9edbaf936c8416980efb50bfab` |
+| Source and documentation validation | Validation Only run [51101528954](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/51101528954), job `157797673959`, SUCCESS on that exact SHA |
+| Task metadata handoff | `73601baa23e8c6055e3a27c37e120fbe257892cd`, only the two task records; its validation run `51102054323` dispatched the guarded build |
+| Signed build | run [51102473473](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/51102473473) — preflight, build and publish all SUCCESS |
+| Identity | rotated certificate `cd628ff604bb86e228b0b5be67ae8686e3c1109865d60445a50417d59ef24022`, RSA 4096, subject `CN=JE X FYZ, OU=JE X FYZ, O=JE X FYZ, L=Indonesia, ST=Central Java, C=ID`; exactly one signer; V1/V2/V3 true |
+| App identity | `com.horizontalzzz.jexfyz`, versionCode `7`, Flutter package version `1.4.0+7`; Android versionName literal `Telegram @horizontalzzz` left unchanged from the legacy product |
+| Publication | `jexfyz-latest` target `73601baa…`; `JEXFYZ-release.apk` 56,295,515 bytes SHA-256 `a48a2631de8089751676e65f6c38a61230be7b338b0f3f058107bb952ed04238`; `JEXFYZ-corresponding-source.zip` 3,432,911 bytes SHA-256 `0a086abfcecb9266ca81fc6c596b36b23bdaa42a5c5304cd93e2ac970d62d6b8` |
+| Round trip | independent local re-download reproduced both SHA-256 values, one signer with the pinned rotated certificate, and `app/pubspec.yaml` version `1.4.0+7` inside the source ZIP |
+| Closed out | legacy `main` `39a646ce0dd34846b581f2f40450169001b6838c` records the release in the task slots, the checkpoint and `evidence/app/APP_BUILD_REPORT.md`, with `BUILD_APP_TASK = NONE` |
+
+One failure occurred and was repaired inside the authorized envelope: the first signed attempt ([run 51099822132](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/51099822132)) failed only at *Verify APK signature* because the initially generated certificate stored its RDNs in reverse order, so the signer DN rendered as `C=ID … CN=JE X FYZ`. The identity was regenerated in canonical order, the workflow pin and its two contract assertions were updated, the new tree was revalidated, and the second build passed every gate.
+
+Residual owner verification: installing the APK and confirming the app opens and looks as expected. A device still holding a build signed by the retired identity `dd6ca6be…c2e0e0` must uninstall it once. No Firmware, OTA, hardware, store, Firebase-metadata or credential-export work was performed.

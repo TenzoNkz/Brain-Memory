@@ -1,3 +1,12 @@
+## Parent Eksekusi — legacy JE X FYZ App republished at 1.4.0+7 with the rotated identity — PROMPT 34 (Agent, no fixed cap) — 2026-12-22
+
+- Owner `Eksekusi! Pilihan B`: execute the legacy ship order with a fresh legacy-lane identity. Package `BRAIN-JE-LEGACY-SHIP-002` is now COMPLETED — VERIFIED (§10).
+- Legacy `TenzoNkz/JEXFYZ-App`: source baseline `af19cd6a…`/tree `5699d63f…` validated by run `51101528954` job `157797673959`; metadata handoff `73601baa…`; signed release run `51102473473` preflight/build/publish all SUCCESS.
+- Published on `jexfyz-latest` (target `73601baa…`): `JEXFYZ-release.apk` 56,295,515 B SHA-256 `a48a2631…ed04238`; `JEXFYZ-corresponding-source.zip` 3,432,911 B SHA-256 `0a086abf…d62d6b8`. Independent re-download reproduced both digests, one signer `cd628ff6…ef24022`, V1/V2/V3 true, versionCode 7, source ZIP carrying `1.4.0+7`.
+- One repaired failure, distinct root cause: the first signed attempt `51099822132` failed only at *Verify APK signature* because the initially generated certificate stored its RDNs reversed, so the signer DN rendered `C=ID … CN=JE X FYZ`. Regenerated in canonical order, repinned the workflow plus its two contract assertions, revalidated the new tree, then rebuilt successfully.
+- Legacy closeout at `39a646ce…`: slots `CODE_WORK_PACKAGE = COMPLETED — JE-LEGACY-SHIP-002`, `BUILD_APP_TASK = NONE`, release evidence in `evidence/app/APP_BUILD_REPORT.md`.
+- Recorded as DEC-BRAIN-036. Successor `JE-Cooler-X-NewRepo` `v1.3.0` untouched. No Firmware, hardware, OTA, BLE/P1, store, Firebase-metadata or credential-export work. Owner install and visual acceptance remain owner-verified; devices on the retired or successor identity must uninstall once.
+
 ## Parent Diskusi — JE legacy UI restoration package prepared — PROMPT 2/10 — 2026-12-22
 
 - Owner requests exact legacy JE X FYZ Flutter presentation restored across JE Cooler X. Parent package `BRAIN-JE-LEGACY-UI-RESTORE-001` is prepared in `PARENT_EXECUTION_PACKAGE.md` §16 with exact repository/path/operation allowlists, visual references, screenshot/diff acceptance, source/docs gates, Debug-002 and explicit exclusions.

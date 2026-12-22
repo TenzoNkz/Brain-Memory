@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 33 |
+| PROMPT_COUNTER | 34 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | Ship the legacy JE X FYZ app itself as the product app (owner chose Option A at prompt 33: appearance 100 % by construction). Package `BRAIN-JE-LEGACY-SHIP-002` is prepared; the single open decision is the signing identity (reuse `DD6CA6BE…` or generate a fresh legacy-lane identity). Successor `JE-Cooler-X-NewRepo` `v1.3.0` is frozen as history |
-| Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `dc6413d`, public release `v1.2.1` on `0c7efab`, restyle chain `9e6bbc0` → `b1a94d4` → `c17061a` → `a79ca52` → `0c7efab` → `dc6413d` |
+| Current objective | Legacy ship order executed and verified: the legacy JE X FYZ app itself is republished at `1.4.0+7` (versionCode 7) on `jexfyz-latest`, signed by the fresh legacy-lane identity `cd628ff6…ef24022` (DEC-BRAIN-036). `BRAIN-JE-LEGACY-SHIP-002` is COMPLETED — VERIFIED. Successor `JE-Cooler-X-NewRepo` `v1.3.0` stays frozen history |
+| Active Parent package | `BRAIN-JE-LEGACY-SHIP-002` — `COMPLETED — VERIFIED` (§10). `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains partially consumed and untouched by this work order; JE successor paths were not written |
+| Last verified Parent main | this record's own commit, read back after push. Legacy `JEXFYZ-App` main `39a646ce0dd34846b581f2f40450169001b6838c`; release source baseline `af19cd6a…`, handoff `73601baa…`, release run `51102473473` SUCCESS |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 34 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Pilihan B`
+  - Owner answered the open signing decision with Option B: a fresh legacy-lane identity. A mirrored-history scan had already shown the retired keystore was never committed, so rotation cost no lost material.
+  - Built the legacy App itself under `BRAIN-JE-LEGACY-SHIP-002`: version identity `1.4.0+7` in `app/pubspec.yaml` and `app/lib/main.dart`, rotated certificate pin in the guarded workflow plus its two contract assertions, and the rotation recorded in `docs/validation/APP_BUILD_NOTES.md`.
+  - Task-slot protocol followed exactly: source commit `af19cd6a…` (tree `5699d63f…`) validated by run `51101528954` job `157797673959`; metadata-only commit `73601baa…` then dispatched release run `51102473473` with preflight, build and publish SUCCESS.
+  - One distinct repaired failure: run `51099822132` failed only at *Verify APK signature* because the first regenerated certificate stored RDNs reversed, rendering `C=ID … CN=JE X FYZ`; regenerated in canonical order, repinned, revalidated, rebuilt.
+  - Verified release: `jexfyz-latest` target `73601baa…`; APK 56,295,515 B SHA-256 `a48a2631…ed04238`; source ZIP 3,432,911 B SHA-256 `0a086abf…d62d6b8`; one signer `cd628ff6…ef24022`; V1/V2/V3 true; versionCode 7; package `com.horizontalzzz.jexfyz`. Independent download reproduced both digests and the signer.
+  - Legacy closeout `39a646ce…` restores `BUILD_APP_TASK = NONE` and records evidence in `evidence/app/APP_BUILD_REPORT.md`. Recorded as DEC-BRAIN-036.
+  - Residual: owner install and visual acceptance; a device on the retired or successor identity must uninstall once. No Firmware, hardware, OTA, store, Firebase-metadata or credential-export work; successor repository untouched.
 - PROMPT 33 — 2026-12-22 — PARENT_DISKUSI — Owner: `Saya mau A. kembalikan tampilan App ... persis 100%`
   - Owner selected Option A: ship the legacy JE X FYZ app itself. Appearance parity is 100 % by construction because the shipped code is the predecessor's own code.
   - Recorded as DEC-BRAIN-035 and prepared as package `BRAIN-JE-LEGACY-SHIP-002` in `brain/operations/PARENT_EXECUTION_PACKAGE.md`. `BRAIN-JE-LEGACY-UI-RESTORE-001` marked SUPERSEDED_BY_OWNER_DECISION and must not be consumed.
