@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 23 |
+| PROMPT_COUNTER | 24 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | JE Cooler X `v1.2.0` is public from `e88fa8f`, and the dashboard has since been restyled to the predecessor's typography and depth at `9e6bbc0`. Next increment needs its own tag so the public build carries the new UI; Play publication remains owner-side |
+| Current objective | JE Cooler X `v1.2.0` is public from `e88fa8f`; the restyle landed at `9e6bbc0` and the UI tooling decision is recorded at `00e4e97` (only `flutter_animate` adopted, no component framework, fonts bundled not fetched). Next: owner picks the motion work and the release tag that ships the new UI |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `84128b2`, public release `v1.2.0` on `e88fa8f`, UI pass on `9e6bbc0` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `00e4e97`, public release `v1.2.0` on `e88fa8f`, UI pass on `9e6bbc0` |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 24 — 2026-12-22 — PARENT_DISKUSI — Owner: `Diskusi! Saya setuju! apakah ada plugins yang cocok untuk membuat ui?`.
+  - Planning only; no App code or dependency change was made this turn.
+  - Queried the pub.dev API for eighteen UI packages instead of quoting remembered versions: latest version, SDK and Flutter constraints, likes, 30-day downloads and analysis points.
+  - Key finding recorded as evidence: the predecessor dashboard that the owner wants has **no UI plugin at all** — its dependencies are BLE, Firebase, secure storage, path, sqflite, permission_handler and phosphor_icons, and every card, toggle, glow and animated glyph is CustomPainter over shared tokens. Its `pubspec` does not even list an animation package.
+  - Decision: adopt only `flutter_animate 4.5.2` (pure Dart, `>=2.17.0 <4.0.0`, no platform code, no assets, no network). Reject `google_fonts 9.0.0` because it fetches fonts over HTTP at runtime and contradicts the offline product claim — a bundled `.ttf` beside the existing Roboto gives the same result with no dependency. Reject `shadcn_ui` (would replace the predecessor's visual language), `rive` (external authoring tool, heaviest), `flutter_shaders` (effects already achieved with BoxShadow and MaskFilter), `simple_animations` (duplicate role). Defer `flutter_svg`, `lottie` and `skeletonizer` with stated conditions.
+  - Noted the practical gate: any adopted package must be committed together with `app/pubspec.lock` because CI resolves with `--enforce-lockfile`.
+  - Decision recorded in `docs/design/UI_TOOLING.md` and linked from `docs/design/README.md`; markdown links, layout, inventory and 59 repository tests PASS at `00e4e97`.
+  - Awaiting the owner's pick: motion work with `flutter_animate`, the predecessor LED strip preview, a bundled technical font trial, or the release tag that publishes the restyle.
 
 - PROMPT 23 — 2026-12-22 — PARENT_DISKUSI + authorised implementation — Owner: `Diskusi! Tampilan semua ini loh dibikin yang keren seperti Aplikasi Sebelumnya! bukan cuma biasa gini! Tolong bikinkan UI nya! rapikan seperti buatan manusia! Adakah plugins atau tools yang bisa membuat UI`.
   - Diagnosed the complaint against the live legacy Flutter source in `/tmp/jelegacy`, not from memory: the predecessor used uppercase w900 tracked section titles (`letterSpacing .60`), uppercase row titles, accent-tinted active rows and a custom 54x32 toggle. The successor kept the geometry but drifted to sentence-case w800 headings and neutral grey surfaces, which is what read as "biasa".
