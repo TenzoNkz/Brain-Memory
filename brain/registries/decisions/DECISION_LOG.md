@@ -565,3 +565,22 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 
 - New package `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` in `brain/operations/PARENT_EXECUTION_PACKAGE.md` carries the exact move list, reconciliation surface, gates and the two open owner answers.
 - `BRAIN-JE-LEGACY-SHIP-002` becomes COMPLETED for build evidence and SUPERSEDED for its distribution target; it must not be re-run.
+
+## DEC-BRAIN-038 — the ported application is published from the successor repository — 2026-12-22
+
+**Status:** COMPLETED — VERIFIED at Agent PROMPT 36. Executes DEC-BRAIN-037 through package `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` (§9).
+
+### Decision
+
+1. **`TenzoNkz/JE-Cooler-X-NewRepo` now carries and ships the product application.** The Dart, asset and Android sources are the predecessor JE X FYZ application's own, imported from `TenzoNkz/JEXFYZ-App` at `39a646ce0dd34846b581f2f40450169001b6838c`. Appearance parity is by construction, not reproduction.
+2. **The successor repository's own identity, CI and history are preserved.** Its Kotlin-DSL Gradle configuration, environment-only signing, R8 shrinking and tag-driven release lane stay; the port is a new commit series on top of `v1.3.0`.
+3. **Release `v1.4.0` is public from this repository.** Tag on commit `81ccf30029d9baa819db740b2b37131840d6cde9013f04d978d3f9f59c50da33` (tree `8070a8a1…`), release run `51121725378` SUCCESS, published 2026-12-22T17:31:41Z: AAB `b602c6f6…`, universal APK 55,507,058 B `0a09621e…`, arm64-v8a 22,108,241 B `93528e76…`, armeabi-v7a 19,662,745 B `b18bdf5b…`, x86_64 23,475,055 B `94028a81…`, `SHA256SUMS` `298c992c…`. Every APK reports `com.horizontalzzz.jexfyz` and matched the keystore SHA-256 fingerprint.
+4. **The Firebase client configuration is a secret, not source.** `GOOGLE_SERVICES_JSON_BASE64` is materialised by the building workflows; the inventory check rejects a committed copy. Debug builds skip Google Services processing because the `.debug` package has no registered Firebase client, and the app treats Firebase/App Check initialisation as best effort.
+5. **The native official-install gate keeps working.** The release variant embeds the pinned certificate into `BuildConfig.OFFICIAL_SIGNING_CERT_B64` from the CI keystore; `app/lib/app_security.dart` remains fail-closed. Trusted owner enrollment and firmware-side authorization are still not deployed and are not claimed.
+6. **The legacy release is not the product channel.** `jexfyz-latest` on `JEXFYZ-App` retains its verified `1.4.0+7` evidence and is untouched; whether those assets stay, are re-labelled or are removed remains an owner decision.
+7. **Preserved boundaries.** No Firmware, hardware, OTA, BLE/P1, store-publication, credential-export or device-operation authority is created. Google Play upload and device installation remain owner actions.
+
+### Canonical records
+
+- `brain/operations/PARENT_EXECUTION_PACKAGE.md` — `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` §9.
+- Successor `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/PORT_LEGACY_APP_2026-12-22.md`, `docs/records/RELEASE_v1.4.0.md`, `docs/validation/RELEASE_READINESS.md`.

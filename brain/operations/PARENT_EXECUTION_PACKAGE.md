@@ -2499,7 +2499,7 @@ Residual owner verification: installing the APK and confirming the app opens and
 
 ## BRAIN-JE-LEGACY-INTO-SUCCESSOR-003 — move the legacy JE X FYZ App into the successor repository
 
-**Status:** PREPARED — awaiting two owner answers in §8. Prepared by Parent Diskusi on 2026-12-22 at Agent PROMPT 35 after the owner corrected the destination: "Loh harusnya pindah ke repo baru!". It amends DEC-BRAIN-035 item 1 and takes over the distribution target from `BRAIN-JE-LEGACY-SHIP-002`.
+**Status:** EXECUTED — COMPLETED (§9). Prepared by Parent Diskusi on 2026-12-22 at Agent PROMPT 35 after the owner corrected the destination: "Loh harusnya pindah ke repo baru!"; executed by Parent Eksekusi on the same day under the owner's standing `Eksekusi!` order. It amends DEC-BRAIN-035 item 1 and takes over the distribution target from `BRAIN-JE-LEGACY-SHIP-002`.
 
 ### 1. Owner objective
 
@@ -2580,3 +2580,31 @@ Phase 2 — Build App, successor repository: the non-publishing Debug build on t
 
 1. **Port scope.** Wholesale replacement of the successor `app/` with the legacy application (recommended — parity by construction, one reconciliation pass) or a UI-only port into the current successor architecture (smaller copy, but the result is a reproduction and the ported screens keep successor plumbing).
 2. **Disposition of the `jexfyz-latest` `1.4.0+7` assets on `JEXFYZ-App`.** Leave them published as verified history (default), mark that release as legacy/prerelease, or delete the two assets. Nothing is deleted without this answer.
+
+### 9. Execution result — PROMPT 36, 2026-12-22
+
+Scope resolution: the owner's `Eksekusi!` order was executed as a wholesale `app/`
+replacement, because parity by construction was the agreed objective and a UI-only port
+could not preserve Firebase, storage or localization behaviour. The disposition of the
+legacy `jexfyz-latest` assets remains untouched and open; nothing in that release was
+edited, re-labelled or deleted.
+
+| Phase | Result |
+|---|---|
+| Phase 1 Code Full | DONE. Imported 31 Dart sources, 33 Dart tests (the legacy CI-contract test was excluded because it asserts the predecessor's own workflows), assets, pubspec, analysis policy, Kotlin activity/services/utils, manifest, resources and proguard rules. Gradle adapted to the imported app: Google Services plugin, `minSdk 24`, `targetSdk 36`, `buildConfig = true`, release-variant `OFFICIAL_SIGNING_CERT_B64` derived from the CI keystore. |
+| Reconciliation | DONE. `scripts/check_repository_layout.py`, `tests/repository/test_repository_layout.py`, `test_ui_contract.py` (now the dashboard geometry contract), `test_android_workflows.py`, `test_release_contract.py`, `test_brain_master_prompt_adoption.py`, `README.md`, `AGENTS.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/product/APP_SPECIFICATION.md`, `docs/validation/RELEASE_READINESS.md` re-expressed against the ported tree. Added `docs/records/PORT_LEGACY_APP_2026-12-22.md`. |
+| Firebase boundary | `google-services.json` is injected from the new `GOOGLE_SERVICES_JSON_BASE64` secret in the debug, dry-run and release workflows; the inventory check still rejects a committed copy. |
+| Phase 2 source gate | `flutter analyze --no-fatal-infos` (0 errors, 0 warnings, 193 informational), `flutter test` 369 tests, repository 53 tests, layout/inventory/link checks — hosted Android Source Validation SUCCESS on `2d819b32…`, `3ea0459e…`, `433c590f…` and inside the release run for `81ccf300…`. |
+| Phase 3 release | DONE. Tag `v1.4.0` on `81ccf30029d9baa819db740b2b37131840d6cde9013f04d978d3f9f59c50da33`, run `51121725378` SUCCESS, published 2026-12-22T17:31:41Z with AAB, universal APK, three per-ABI APKs and `SHA256SUMS`; all four APKs verified against the keystore fingerprint. |
+
+Repaired failures, each a distinct root cause: `processDebugGoogleServices` (Debug
+package has no registered Firebase client), `Unresolved reference 'BuildConfig'`
+(AGP 9 default), missing `OFFICIAL_SIGNING_CERT_B64` (native gate needs the pinned
+certificate), stale SDK assertions `26/35` in the artifact checks, a Maven Central
+`429` (re-run), and `lintVitalAnalyzeRelease` crashing on JDK 17 (AGP 9 lint needs
+JDK 21, so release and dry-run jobs moved to Temurin 21).
+
+Not claimed: the non-publishing Debug APK gate has not re-run on `81ccf300…` because its
+last change touched only workflow files outside that workflow's `paths`; Google Play
+upload, store listing, official-App identity, trusted enrollment, firmware-side
+authorization, Firmware, hardware and device operations remain out of scope.
