@@ -1,3 +1,10 @@
+## Parent Diskusi — proposed single-batch UI fix and UI-designer skill — PROMPT 38 (Agent, no fixed cap) — 2026-12-22
+
+- Owner asks, in Diskusi mode, whether the remaining UI findings can be fixed in one batch, and whether a public `ui-designer` skill can be installed. Answer: yes on both counts, with one decision still open.
+- Proposed batch, single work order in `TenzoNkz/JE-Cooler-X-NewRepo` (presentation only): thermal-ramp desaturation (35 °C resolves to khaki `#E0D379` for both Battery and Hotside), Speed/Fan/Adaptive/Peltier audit at 30 dp in both themes, Home-row typography and longest-locale overflow at 320 dp, submenu and header touch targets, light-theme tile outline contrast, plus one automated contrast/geometry guard so the class of defect cannot return. One golden regeneration, one validation run, one Debug APK proof, one doc update; the Release bump stays a separate owner decision.
+- Public skill catalog check: no `ui-designer` skill exists in `OpenHands/extensions`. Nearest available are `frontend-design`, `theme-factory`, `show-me`, with `skill-creator`/`add-skill` for authoring or importing. Proposed a project-owned UI-designer skill scoped to this Flutter app.
+- Not executed: no write, build, dispatch, Release, Firmware, hardware or device action. Awaiting the owner's go and the skill placement choice (engine-only versus versioned in Brain-Memory).
+
 ## Parent Eksekusi — Home Voltage indicator legibility correction — PROMPT 37 (Agent, no fixed cap) — 2026-12-22
 
 - Owner order executed: review the App UI, prioritise the Voltage indicator icon, then fix everything. Recorded as DEC-BRAIN-039; presentation-only, in the successor repository `TenzoNkz/JE-Cooler-X-NewRepo`.
