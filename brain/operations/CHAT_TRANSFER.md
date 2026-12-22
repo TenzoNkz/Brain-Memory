@@ -686,6 +686,25 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 | No-work boundary | This turn wrote only Parent discussion-owned records (package Section 14, this save-state, current status projection and the Agent session state). No Child repository, task slot, workflow, source, dependency, build, APK/artifact, Release, Firmware, device, hardware or physical state changed. |
 | Next action | One Parent Eksekusi executor consumes the now-eligible package after a fresh five-repository preflight. The owner chooses the lane: this Agent conversation in PARENT_EKSEKUSI mode, or a genuinely new Parent Eksekusi ChatGPT conversation at `PROMPT 1/5`. |
 
+
+
+## Parent Diskusi Save-State — JE legacy UI restoration package prepared; single-writer gate active — PROMPT 2/10 — 2026-12-22
+
+| Field | Verified state |
+|---|---|
+| Role / counter | Parent Diskusi ChatGPT — second owner message in this actual conversation — PROMPT 2/10. Parent Eksekusi ChatGPT counter remains UNVERIFIED. Parent repository-scoped Agent counter is separate. |
+| Compiled request | Restore the successor's full JE X FYZ legacy Flutter presentation (Direction B) because the current UI is unsatisfactory. This supersedes the previous Direction-C visual target only; it does not authorize a redesign, behavior/security change, Release or physical operation. |
+| Parent intake baseline | Parent main before package preparation: `ff378faa5c0cc84d869eb6544515221c0230e409`, 170 recursive entries, `truncated=false`. Parent package is now at commit `ba11958cfa47f3f61de0b99a4ff99102ef218b1c`; new package blob `9a381f52e1aa261da3540d5bfe63ccce7637a269`. |
+| New Parent package | `BRAIN-JE-LEGACY-UI-RESTORE-001`, Section 16 of `PARENT_EXECUTION_PACKAGE.md`. Status: `READY_AFTER_PARENT_AGENT_RELEASE`, not consumed. It names exact JE successor paths, tests, golden references, documentation, Debug workflow gate and acceptance. |
+| Target / reference | JE successor `TenzoNkz/JE-Cooler-X-NewRepo` `main` `6d471c7e57ee5ed2833f96ff97ba9d085c66bc5fce7315774879bba90f3a8611`, tree 394, complete. Legacy visual authority `TenzoNkz/JEXFYZ-App` `main` `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3`, tree 371, complete and read-only. |
+| Verified visual gap | Current successor Home uses the Direction-C 12:11 instrument/gauge composition. The legacy target is 10:14: seven telemetry/status rows, 45-dp rhythm, 42-dp icon tile, 30-dp glyph, product artwork on the right and a bottom notify strip; legacy cards are flat Roboto surfaces. Five tabs and all supporting surfaces are mapped in package §16. |
+| Fresh task IDs | Reserved, not found consumed at preparation: `JE-COOLER-X-FLUTTER-PARITY-002` and `JE-COOLER-X-FLUTTER-DEBUG-002`. Consumption must re-check exact live task slots first. The package preserves all previous migration/Debug/native tasks as immutable history. |
+| Sole-writer gate | Parent Agent session state blob `6f2c493ff3e4a206d18eab76082bc1bb6496fa43` still says `SESSION_STATUS=ACTIVE`, `ACTIVE_MODE=PARENT_EKSEKUSI`, `PROMPT_COUNTER=31`; its active package row still points to the partially-consumed prior Flutter package and its objective row is stale (`v1.2.1`) while PROMPT 31 history confirms v1.3.0. No explicit release of JE paths is recorded. Therefore the new package is NOT consumable by a second executor yet. Do not borrow its counter or modify its session state from this lane. |
+| Workflow audit | JE latest Actions audit shows no queued/in-progress run. Documentation Validation run `51067604019` is terminal SUCCESS on current main `6d471c7e...`. JE public release remains `v1.3.0`; it must not be changed by this UI-only task. |
+| Intended consumer | After the Parent Agent explicitly relinquishes its PARENT_EKSEKUSI lane and the active checkpoint confirms no writer, a genuinely new ChatGPT Parent Eksekusi conversation at `PROMPT 1/5` consumes §16 as both Parent Code Full and Parent Build App. No separate Child-local App task/chat remains. |
+| Preserved boundaries | Legacy JEXFYZ is read-only. Keep JE P1/BLE/ACK/telemetry, state, storage, permissions, identity, app ID, Debug suffix and 30-day history intact. No production Release/signing/AAB/store upload, device install, real BLE, Firmware/OTA, GPIO, hardware or physical work. DEC-BRAIN-023 / `BRAIN-JE-LOGOS-CLEAR-001` remains historical consumed work. |
+| Diskusi disposition | Parent package prepared and handoff blocked only by the live single-writer release gate. No Child repository, task slot, workflow, app source, build, artifact or Release was changed; only Parent package/checkpoint/status records are in this lane. |
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
