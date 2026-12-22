@@ -1,3 +1,13 @@
+## Parent Eksekusi — Home Voltage indicator legibility correction — PROMPT 37 (Agent, no fixed cap) — 2026-12-22
+
+- Owner order executed: review the App UI, prioritise the Voltage indicator icon, then fix everything. Recorded as DEC-BRAIN-039; presentation-only, in the successor repository `TenzoNkz/JE-Cooler-X-NewRepo`.
+- Review method: the shipped widget was rendered at production geometry (30 dp glyph / 42 dp frame) in both themes at 8x and 14x pixel ratio and compared against the other six Home indicators; the temporary harness was deleted afterwards.
+- Defects fixed: a live 5V rail and an unknown reading were pixel-identical; 5V borrowed the fire/over-temperature red; the three rails differed only by hue and 70–88 % fill alpha; the silhouette was wider than tall (0.76 x 0.74) and read as a paper plane; a white relief speck sat near the notch; the contour pulses painted the outline white; two filament APIs plus a duplicated relief path were computed, tested and never rendered; light-mode submenu rail labels were low-contrast.
+- Corrections: rail ramp `5V #FFB020` / `9V #52E6A2` / `12V #4D8CFF`, neutral `#8A93A5` for no reading, feathered bottom-up fill at 0.25/0.50/1.0, hollow unknown state, bolt 0.46 x 0.86 centred, one clipped and tapered contour pulse, `lightThemeAccentText` on the submenu rail label, dead filament and relief code deleted.
+- Evidence on commit `cac623b7…` (tree `56bb7f38…`): Documentation Validation `51130422116` SUCCESS, Android Source Validation `51130422183` SUCCESS, non-publishing Debug APK `51130998558` SUCCESS with artifact identity/size/hash and byte round-trip verified; `flutter analyze` 0 errors / 0 warnings, `flutter test` 368 tests, repository 53 tests, layout/inventory/Markdown PASS.
+- Preserved: 30 dp glyph / 42 dp frame / 45 dp rows, connected-and-known motion gate, 1000 ms loop, reduced-motion, disconnect reset, cached geometry, all six other indicators, every telemetry semantic. No voltage command, interlock, P1, Firmware, hardware, Release or identity authority touched.
+- Not claimed: owner-device and OEM optical acceptance; no new Release was cut for this change (the published `v1.4.0` remains the current product build).
+
 ## Parent Eksekusi — the legacy App now ships from the successor repository — PROMPT 36 (Agent, no fixed cap) — 2026-12-22
 
 - Owner order executed: `Eksekusi!` on the destination correction from PROMPT 35. Package `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` is COMPLETED — VERIFIED (§9); recorded as DEC-BRAIN-038.

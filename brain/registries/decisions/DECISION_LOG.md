@@ -584,3 +584,27 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 
 - `brain/operations/PARENT_EXECUTION_PACKAGE.md` — `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` §9.
 - Successor `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/PORT_LEGACY_APP_2026-12-22.md`, `docs/records/RELEASE_v1.4.0.md`, `docs/validation/RELEASE_READINESS.md`.
+
+## DEC-BRAIN-039 — the Home Voltage indicator is corrected for legibility — 2026-12-22
+
+**Status:** COMPLETED — VERIFIED at Agent PROMPT 37. Owner work order: review the App UI and improve it, with the Voltage indicator as the priority, then "perbaiki semuanya".
+
+### Decision
+
+1. **A normal rail must never look like an alarm.** `5V` moves off the warning red to amber `#FFB020`; `9V` `#52E6A2` and `12V` `#4D8CFF` stay. The ramp reads warm-to-cold with cooling strength, and red stays reserved for fire and over-temperature warnings in the same Dashboard.
+2. **"No reading" is its own state.** An unavailable or disconnected Voltage uses the neutral `jexVoltageUnknownColor` `#8A93A5` and renders hollow, so it can no longer be mistaken for a live 5V rail — the shipped 1.4.0 build rendered both identically.
+3. **Level is visible without colour.** The accent climbs the bolt with the selected rail through a feathered bottom-up fill at 0.25 / 0.50 / 1.0 of glyph height, mirroring the battery tube and thermometer in the same Home column.
+4. **The silhouette is a bolt, not a paper plane.** Width 0.46, height 0.86, centred in the glyph box, replacing the previous 0.76 x 0.74 proportions.
+5. **One energy system.** The never-rendered internal-filament API, its metric and a duplicated relief path are deleted; the surviving contour pulse is clipped to the bolt and tapered so the spark reads on the inner rim instead of painting the outline white.
+6. **Configuration changes nothing outside presentation.** No voltage command, interlock, P1 frame, Adaptive/Lock semantic, telemetry interpretation, Firmware, hardware or Release authority is created. Light-mode submenu rail labels now pass through `lightThemeAccentText` to meet contrast.
+7. **Preserved contracts.** 30 dp glyph / 42 dp frame / 45 dp rows, connected-and-known motion gate, 1000 ms loop, reduced-motion stop, disconnect reset, cached geometry, and all six other Home indicators.
+
+### Evidence
+
+- Successor `TenzoNkz/JE-Cooler-X-NewRepo` commit `cac623b789a35f589d453696cd429a6b0decad19e9842758646acd6a13a297ef`, tree `56bb7f38d54e8febcff1e17d7cb00415536a2cf9b2bc3b58650c72cf4c925703`.
+- Source Validation run `51130422183` SUCCESS on that SHA; Documentation Validation run `51130422116` SUCCESS; non-publishing Debug APK run `51130998558` SUCCESS with artifact identity, size, hash and byte round-trip verified.
+- `flutter analyze --no-fatal-infos` 0 errors / 0 warnings, `flutter test` 368 tests, repository 53 tests, layout/inventory/Markdown PASS; four goldens regenerated from the real widget.
+
+### Canonical records
+
+- `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/UI_VOLTAGE_INDICATOR_2026-12-22.md`, `docs/design/DESIGN_NOTES.md` (2026-12-22 entry).
