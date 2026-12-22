@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 14 |
-| ACTIVE_MODE | PARENT_DISKUSI — advisory: fluid scaling so the JE design is not locked to a 360 dp canvas |
-| Current objective | Owner wants the legacy appearance preserved while the design stops being pinned to 360 dp. Recommendation given: keep 360 dp as the design reference, derive a clamped fluid scale from the real width, scale containers fully, typography partially, radii in between, cap content width, and add a width and text-scale test matrix. Parity execution from PROMPT 12 remains open with the JE tree clean |
+| PROMPT_COUNTER | 15 |
+| ACTIVE_MODE | PARENT_DISKUSI — advisory: identical appearance across screen widths and densities |
+| Current objective | Owner confirmed the goal: the App must look the same even though phone density and width vary. Clarified that dp already neutralises density, so the real variable is screen width in dp; recommended one uniform scale factor from the 360 dp reference, clamped and centred, with the user's text scale applied on top. Parity execution from PROMPT 12 remains open with the JE tree clean |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 15 — 2026-12-22 — PARENT_DISKUSI — Owner: `Ya maksud saya seperti itu, walaupun DPI hp berubah ubah tampilan App tetap sama`.
+  - Clarified the underlying fact: dp already removes density from the equation, since 45 dp is about 7.1 mm on every device. What actually varies between phones is the screen width in dp (320 to 430), not the density.
+  - Revised the earlier advice in line with the owner's stated priority: for literally identical appearance, one uniform scale factor should drive every token (containers, spacing, radii and typography) instead of a slower type scale. The slower type scale remains available if the owner prefers better large-screen typography over exact identity.
+  - Kept the guard rails: clamp the scale, centre the capped content column, switch layout rather than stretch beyond 600 dp, and apply the user's `textScaler` on top of the uniform scale so accessibility still works.
+  - Proposed verification: structural invariant tests at 320, 360, 412 and 430 dp asserting every dimension equals `base * scale`, plus downscaled golden comparison to prove the proportions match.
+  - Not done in this prompt: no code change, no dependency, no golden regeneration. Advisory and this record only.
 
 - PROMPT 14 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apakah ada saran supaya tampilan tetap sama tetapi DP kita naikkan supaya bukan terpaku 360 dp`.
   - Recommendation given: 360 dp stays the design reference, not a render constraint. Compute `scale = clamp(width / 360, 1.0, 1.16)` and `typeScale = clamp(width / 360, 1.0, 1.08)` from `MediaQuery.sizeOf(context).width`, expose them through one inherited metrics object, scale containers and spacing by `scale`, radii by a weighted factor, and typography by `typeScale`.
