@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 1 |
-| ACTIVE_MODE | PARENT_DISKUSI — intake only; no execution work order received |
-| Current objective | Session 3 intake: load live Brain authority, confirm repository/tool access, report the family portfolio state and await the owner's work order |
+| PROMPT_COUNTER | 2 |
+| ACTIVE_MODE | PARENT_DISKUSI — planning and gap analysis; no implementation, build or dispatch |
+| Current objective | Plan the remaining Flutter work order: JE acceptance gaps, Logos FrostLink X migration, DEC-BRAIN-033 adoption and the two owner decisions. Credential switched to `CLASSIC_TOKEN` at the owner's direction |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | `858856fa48141bb064950ee47ad6b588557f073f` before this record (this record's own commit is read back after push); JE successor main `4a7c71a28d94f0d4eb9777fd08623fedd709af8c7afde26e791b9d00f57da1c3` |
 
@@ -25,6 +25,16 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 2 — 2026-12-22 — PARENT_DISKUSI — Owner issued `Diskusi!` and directed use of `CLASSIC_TOKEN`. Credential adopted; remaining Flutter work planned against live source.
+  - Credential: `CLASSIC_TOKEN` authenticates as `TenzoNkz` with classic scopes including `repo`, `workflow`, `admin:org` and `delete_repo`, and `admin=true`/`push=true` on all five JE/LOGOS repositories plus Brain-Memory. It is now the primary git credential (`~/.git-credentials`, mode 600, `credential.helper=store`) and exported as `GH_TOKEN`; `git push --dry-run origin main` authenticated through it. No token value was printed or committed.
+  - JE successor audited at live head `4a7c71a2` (fresh clone): 31 Dart files under `app/lib`, 6 test files with 52 tests. `SettingsScreen`, `ConnectionScreen`, `UsageScreen` and `FloatingMonitorScreen` already exist, so the earlier "settings/connection/usage not built" note is stale.
+  - Gap 1 — no golden coverage: zero `matchesGoldenFile` usages in `app/test`. Package §10 requires golden/widget coverage for the dashboard shell, all five tabs, Default/Light/Dark, status states and primary controls.
+  - Gap 2 — no emulator instrumentation: there is no `app/integration_test/` directory, `android-validation.yml` runs only `flutter test`, `android-debug-apk.yml` has no emulator step, and `tests/repository/test_android_workflows.py` asserts no instrumentation requirement. Package §8 Stage C and §9 require bounded emulator `flutter test integration_test` and state that skipped instrumentation is not SUCCESS. The recorded JE Source Validation SUCCESS is real for the workflow as written but does not satisfy that package gate.
+  - Logos FrostLink X is untouched: 19 Kotlin files (~769 lines) plus the root Gradle project remain at `5128e803`; legacy LOGOS Flutter reference (`main.dart`, `screens`, `simulator`, `theme`, `widgets`) is available for the design migration.
+  - `DEC-BRAIN-033` still absent from the Parent decision log while JE records cite it.
+  - Owner decisions outstanding: Flutter Blue Plus `^2.3.17` licence tier (`License.nonprofit` declared) and draft-release publication for JE `v1.0.0`.
+  - No Child write, task-slot change, workflow dispatch, build, Release, Firmware, hardware/device or physical operation. Only this Brain-Memory session-state record was written.
 
 - PROMPT 1 — 2026-12-22 — PARENT_DISKUSI — Session 3 intake. The owner submitted the unified identity/operating prompt as the first message of a genuinely new Agent conversation in a new sandbox and issued no implementation work order, so no Child write, task-slot change, workflow dispatch, build, Release, Firmware, hardware/device or physical operation was performed.
   - Access: `GITHUB_TOKEN` authenticates as `TenzoNkz` with `push=true` on all nine owned repositories; `gh` CLI and the REST API both work in this sandbox. No write credential is missing.
