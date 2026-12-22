@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 4 |
-| ACTIVE_MODE | PARENT_EKSEKUSI — JE Cooler X completion execution under package section 15 |
-| Current objective | Finish JE Cooler X as the newest complete app: legacy parity surface, golden and widget coverage, same-SHA Source Validation, then a signed draft Release on the final SHA. FrostLink deferred at the owner's direction |
+| PROMPT_COUNTER | 5 |
+| ACTIVE_MODE | PARENT_DISKUSI — answer the public-Release feasibility question; no publish, no signing change, no workflow change |
+| Current objective | Owner asked whether the Agent can carry JE Cooler X all the way to a public Release and asserted unrestricted access. Answer given in Diskusi: GitHub draft publication is one authorised call away; Google Play publication is not reachable with a GitHub token; a new keystore must not be created. One owner decision is pending |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
 
@@ -25,6 +25,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 5 — 2026-12-22 — PARENT_DISKUSI — Owner: `Kalau kamu lakukan sampai siap Publik Release apa bisa? ... kamu punya full access dengan token saya ... bisa bikin keystore github action sendiri`.
+  - Answer given: yes for a public GitHub Release, because draft `v1.1.0` (id `492355795`) already holds verified signed assets and publishing is a single `PATCH /releases/{id}` with `draft=false`, well inside the token's scope. No for Google Play publication, which needs a Play Console account, a service-account JSON, store listing, privacy-policy URL, data-safety and content-rating declarations; the repository has no fastlane lane and no Play credentials, so no token scope can substitute for those.
+  - Signing answer corrected: a new keystore must NOT be created. The existing PKCS12 identity alias `je-cooler-x`, RSA 4096, fingerprint `C6:6E:31:A8:…:25:25:DE:77:DB` already signs `v1.0.0` and `v1.1.0`; replacing it would break the upgrade path for installed users (signature mismatch forces uninstall and data loss) and invalidate the artefacts already verified in run `50989826756`.
+  - Quality facts recorded before any publication: emulator instrumentation is still NOT RUN; no real-device install has been executed; `targetSdk` 35 and `minSdk` 26 satisfy current Play target requirements; release notes are still the auto-generated changelog link; applicationId `com.horizontalzzz.jexfyz`.
+  - Explicitly not done in this prompt: no publication, no draft edit, no keystore generation, no workflow change, no signing or secret change, no store submission. Only this record was written.
+  - Pending single owner decision: (A) publish now as a pre-release, (B) close the emulator gate first and then publish, or (C) prepare a Play Store lane that needs owner-side Play credentials.
 
 - PROMPT 4 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Selesaikan sampai jadi full app terbaru`. Executed package section 15 cycles 1–3 on the JE successor and opened a signed draft Release on the final SHA.
   - Parity implemented in JE `app/lib` and pinned by tests: `domain/usage_analytics.dart` (windowed buckets, contiguous ON/OFF segments, hot-limit exceedances, session coverage), `design/widgets/je_line_chart.dart`, `je_timeline.dart`, `je_notify_card.dart`, `ui/screens/settings_pages.dart` (hub plus Appearance, Language, Notifications, Bluetooth, Display menu, Floating monitor, Usage history, About), `ui/screens/connection_sheet.dart` (one panel shared by the full screen and the modal sheet), `ui/home/display_menu.dart` (per-row home visibility with the last row protected), and a rewritten `ui/screens/usage_screen.dart`. Settings gained `hiddenHomeRows` and overlay-field selection.
