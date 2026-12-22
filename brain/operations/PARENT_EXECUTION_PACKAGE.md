@@ -1712,7 +1712,7 @@ Parent Diskusi performed reads and preparation only. It did not edit any Child r
 
 ## BRAIN-JE-LOGOS-FLUTTER-REVERSION-001 — owner-directed Flutter successor rebuild
 
-**Status:** READY_FOR_PARENT_EKSEKUSI — prepared by Parent Diskusi on 2026-12-21; the Section 3 dependency gate was satisfied on 2026-12-21 when `BRAIN-AI-AGENT-PER-REPOSITORY-001` and `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` both reached terminal COMPLETED with read-back evidence. This is a new family-wide Parent work order. It is not consumed and no product/source/build operation has started.
+**Status:** PARTIALLY_CONSUMED / HISTORICAL — JE Flutter delivery reached public `v1.3.0` on 2026-12-22; the owner's subsequent exact-legacy-UI request is a separate work order in §16. Logos FrostLink X was deferred and remains unstarted under this package. Do not consume or revive this package.
 
 ### 1. Owner objective and decision to be adopted
 
@@ -2138,3 +2138,249 @@ No Play Store, no store metadata, no backend, no licensing server, no anti-debug
 - Independent verification of the published universal APK: SHA-256 matched `SHA256SUMS`; package `com.horizontalzzz.jexfyz`; versionName `1.1.1`; versionCode `3`; minSdk 26; targetSdk 35; certificate SHA-256 equal to the new identity; three ABIs present; one `classes.dex`; eighteen Flutter asset entries.
 - Obfuscation measured against the previous release on the same ABI: `libapp.so` fell from 5,112,792 B to 4,260,824 B and the Dart names `UsageAnalytics`, `AppController`, `FloatingMonitorScreen`, `SettingsRepository` and `JeLineChart` are present in `v1.1.0` and absent in `v1.1.1`. `classes.dex` grew from 1,184,640 B to 1,701,200 B because the Flutter keep rules prevent shrinking of the embedding; the APK is nevertheless 651,784 B smaller overall.
 - Known residual, recorded rather than hidden: the build log warns that the generated ELF keeps DWARF debug information; obfuscation renames Dart symbols but does not strip that section. Still NOT RUN: install and a BLE session on real hardware.
+
+
+## BRAIN-JE-LEGACY-UI-RESTORE-001 — exact JE X FYZ legacy UI restoration
+
+**Status:** READY_FOR_PARENT_EKSEKUSI — prepared by Parent Diskusi on 2026-12-22. This is a new JE-successor-only UI work order. It is not consumed. Parent Eksekusi ChatGPT is the sole executor and stands in for both Child Code Full and Child Build App for the exact phases below.
+
+### 1. Owner objective and current design decision
+
+Owner request (2026-12-22): restore the JE Cooler X successor's current UI to the appearance of the retired JE X FYZ Flutter application because the current design is visually unsatisfactory. The requested outcome is predecessor-faithful presentation across the whole app, not another redesign, color-token adjustment or a generic gauge/dashboard upgrade.
+
+**Visual direction: legacy-faithful Direction B.** This owner request supersedes Direction C (“predecessor composition plus gauge/chart upgrade”) from Parent Agent PROMPT 28 and the C instrument iteration recorded in `docs/records/UI_PASS_2026-12-22.md`. The C mock and implementation remain immutable historical work/evidence; they are no longer the visual target. Do not continue C or combine its visual language with the predecessor's.
+
+The acceptance reference is the read-only legacy repository `TenzoNkz/JEXFYZ-App`, `main` at `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3`. The target is the successor `TenzoNkz/JE-Cooler-X-NewRepo`, `main`. Restore the recognizable layout, visual hierarchy, typography, icons, controls, cards, spacing, transitions and screen composition from the legacy Flutter app. Preserve successor-only functional improvements and current product/security contracts where they do not conflict with the visual request.
+
+The phrase “persis” means the predecessor's design grammar and composition must be restored and demonstrably compared at identical reference viewport/state/theme. Do not claim literal pixel identity on every handset/renderer. Keep responsive logical-dp scaling and accessibility; never reintroduce fixed-scale text or disable user font scaling to force screenshot similarity.
+
+The owner's mention of a free AI Agent is context, not a new tool/permission/security requirement. Do not rely on the repository-scoped local Agent as this work's executor. This package is intended for a genuinely new ChatGPT Parent Eksekusi conversation at `PROMPT 1/5`; the ChatGPT Parent Eksekusi counter is UNVERIFIED until that actual conversation begins. Parent Agent, JE local Agent and Child ChatGPT counters are separate and must not be borrowed.
+
+### 2. Live baseline at preparation — refresh at consumption
+
+| Repository | `main` SHA | Complete recursive tree | Role |
+|---|---|---|---|
+| `TenzoNkz/Brain-Memory` | `ff378faa5c0cc84d869eb6544515221c0230e409` | 170 entries; `truncated=false` | Parent governance and sole cross-repository authorization |
+| `TenzoNkz/JE-Cooler-X-NewRepo` | `6d471c7e57ee5ed2833f96ff97ba9d085c66bc5fce7315774879bba90f3a8611` | 394 entries; `truncated=false` | Only writable product repository |
+| `TenzoNkz/JEXFYZ-App` | `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` | 371 entries; `truncated=false` | Read-only design/behavior reference |
+
+At consumption, fetch live Parent, successor and legacy `main` heads again; fetch all three full recursive trees and require `truncated=false`. Re-fetch every target blob, app/task slots, latest release/readiness record, validation workflows and active runs. Resolve ordinary documentation drift within this allowlist; stop only for a real owner, scope, security, permission or safety conflict. Do not use these baseline SHAs as a reason to demand owner action.
+
+Pinned legacy visual references (all from legacy main `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3`):
+- `app/lib/dashboard_home_tab.dart` — blob `cf5fd9989644416bcf92a30203b197736f2307dd`.
+- `app/lib/dashboard_shared_components.dart` — blob `b7c8c202b0ced3ab9349545e19943b5d52e9793d`.
+- `app/lib/jex_design_tokens.dart` — blob `dddbea0e7d0e0adee974010a9e092b006cb2382d`.
+- `app/lib/dashboard_temperature_tab.dart` — blob `3795042ec9d09d6ea0839362705634ba10921f17`.
+- `app/lib/dashboard_display_menu.dart` — blob `77516b4fa1f3e9ee6b543779fdde9e786fec9c08`.
+- `app/lib/home_notify.dart` — blob `7eff9884951dc63709a7577828853cfbe4970705`.
+- `app/lib/connection_sheet.dart` — blob `9d79069c38e6e99817f11069cf01ad7970f84217`.
+- `app/lib/settings_pages.dart` — blob `975efa6c947fd370f324c0ea434bef636f7b85fa`.
+- `app/lib/floating_monitor_settings_view.dart` — blob `ce34f6fba733b6774d219cee8e22a4ca8b461319`.
+- `app/lib/app_settings.dart` — blob `7476f941c4d6753860323cec2b378744f7b6deab`.
+- `app/assets/jexfyzcooler.png` — blob `bf065985acceab8639d72c670344b805d9e5ba6f`; `app/assets/jexfyzicon.png` — blob `bad855f23416fd58aff194c30b7f8fd77f260ea8`.
+
+Existing legacy icon-golden references, also read-only:
+- `app/test/goldens/home_status_icons_dark.png` — blob `f87271d31fa57c06c4efaef2ca0646a1b7d6ad7b`.
+- `app/test/goldens/home_status_icons_light.png` — blob `262d7a5f9bf5d003e78a03c63004b7f54fc60084`.
+- `app/test/goldens/jex_signal_icon_atlas_dark.png` — blob `ec29c0ffcf0e9832703b8257cefb46ccdf9e271d`.
+- `app/test/goldens/jex_signal_icon_atlas_light.png` — blob `6699d548c25d6c6e9e5159646be90d4c2f46ba09`.
+
+### 3. Fresh task identities and single-writer rule
+
+| Purpose | Identity | Initial state at consumption |
+|---|---|---|
+| JE exact visual-parity Code Work Package | `JE-COOLER-X-FLUTTER-PARITY-002` | One READY Code phase, owned by this Parent package |
+| JE non-publishing Build App task | `JE-COOLER-X-FLUTTER-DEBUG-002` | BLOCKED until the same final source SHA/tree has terminal successful Flutter Source Validation and Documentation Validation; then READY |
+
+These IDs were reserved in the consumed predecessor package §15.2 and were not found in the live Child checkpoint or Parent Agent session record during this preparation. Re-fetch and verify at consumption; if either ID has been used, do not reuse it—amend this package with a fresh unique task ID before task creation. Never revive JE migration/Debug-001, any native Android task, or consumed failure/task/run/artifact history.
+
+The current local JE checkpoint/status is stale: it projects a pre-release Flutter migration and places the appended Flutter task record outside its single active checkpoint markers; local policy/readme still contain native-stack claims. The executor must reconcile these exact state/governance paths as part of this package, preserving all historical source/run/task/release evidence. Parent authorization is the global authority for the exact package paths; do not demand duplicate Child approval or create additional Child chats. Mirror the two task IDs in the Child active checkpoint so the guarded Debug gate can verify the live packet.
+
+Parent Eksekusi is both the Code Full implementation and Build App/QC executor for this one READY package only. It must use one serialized commit sequence on the JE successor; it must not write the legacy repository or a second Child. No other Parent/Child/Agent writer may edit these same paths while the package is in progress.
+
+### 4. Required predecessor visual contract
+
+Implement this contract from the pinned legacy source; do not infer it from the current C mock.
+
+**Home shell and header**
+- Reproduce the legacy 48-dp header: 48×48 Bluetooth action at left, centered 19-dp bold brand text with the compact “DEVELOPED BY HORIZON” subtitle, 48×48 settings gear at right.
+- Restore the predecessor's Home composition: seven telemetry/status rows on the left at `Expanded(flex: 10)`, product artwork on the right at `Expanded(flex: 14)`, and the notification strip below. Use the already-present `app/assets/jexfyzcooler.png`; do not replace the artwork with a new mock or floating decorative orb.
+- Seven rows, in their original order: Battery Temperature, Hot Side Temperature, Voltage, Adaptive Mode, Peltier, Fan, Fan Speed. Preserve 45-dp row rhythm, 45-dp icon column, 42-dp status tile, 30-dp glyph and compact Roboto label/value hierarchy. Use the legacy state accents and original animated status-glyph semantics. Do not show the current C-only seven-row neutral instrument/gauge/bar/arc/lamp grammar.
+- Keep current firmware-origin truth: no invented readings, no animated count-up/estimated value, no status animation that claims a disconnected or unknown output is active.
+
+**Five dashboard tabs**
+- Restore the legacy tab strip, spacing and selected-state treatment and the established Voltage, Control, Adaptive, LED and Temperature tab hierarchy.
+- Restore predecessor card/section/control-row composition, the custom toggle silhouette and check treatment, single-select rail rows, compact slider panels and choice cards, icon sizing and the original accent usage. The legacy toggle body is 54×32 dp with a minimum 48-dp hit target. Keep every interactive target at least 48 dp.
+- Remove the Direction-C-only Voltage `JeRailLadder` / trend-card visual replacement and instrument vocabulary. Restore the predecessor's vertical 5 V / 9 V / 12 V selector and matching custom selection rows. Do not change its underlying firmware command, lock or Adaptive gates.
+- Preserve the existing LED preview only where it visually represents a predecessor-supported LED effect; do not invent a new effect or state.
+
+**Shared visual system**
+- Use the original Roboto family for all body, metric, label and heading text; remove Chakra Petch display-face usage from the UI. Match legacy font weights, sizes, line heights and tracking instead of substituting a gaming/HUD aesthetic.
+- Keep the predecessor's three appearance presets. Default is the intentional hybrid (dark Home header/canvas with light lower dashboard surface); Light is light; Dark is dark. The legacy theme selection logic remains distinct between Home header and dashboard content.
+- Use the predecessor's flat card surface, 19-dp radius, understated border and restrained shadow (legacy card reference: scheme surface, outline alpha about .78, shadow blur 16 / offset 0,6). No gradient-lit card, accent halo, heavy multi-layer shadow, glass treatment or extra neon accent as a new visual language.
+- Keep the custom Phosphor/glyph language and restrained state animation from the legacy source. Remove the decorative breathing status orb and stagger/tint effects where they replace or materially alter the predecessor's presentation. Keep reduced-motion and semantic-state support.
+
+**Supporting screens and surfaces**
+- Apply the same predecessor design grammar—not a different Material template—to the existing Connection sheet/device selection, Settings hub, Appearance, Language, Notifications, Bluetooth, About, Display menu, Usage/History, Floating Monitor preview/settings, Home notification and permission/error/empty states.
+- Preserve each successor feature that is not a design-direction conflict. Do not remove current functionality, settings, persisted values, notification preferences, passive Auto Connect, opt-in overlay or 30-day local usage history merely to make a screen resemble a screenshot.
+- Do not import old screens' obsolete product capabilities, unrequested firmware/OTA actions, or the old security model. Where the legacy screen displayed information not present in the successor's current state, show the successor's honest unavailable/unknown state rather than fabricate it.
+
+**Responsive fidelity**
+- Preserve the predecessor's proportions and rhythm with the current Flutter `JeMetrics` logical-dp approach. Validate 320, 360, 412 and 430 dp widths and 100%, 130% and 200% text scales; no overflow, clipping, unreachable control or fixed-scale workaround.
+- Preserve 48-dp minimum targets, semantics, useful focus order, text alternatives, non-colour status text, accessible contrast and reduced-motion behavior. Accessibility wins over any legacy fixed-size defect.
+
+### 5. Exact JE successor path and operation allowlist
+
+Repository: `TenzoNkz/JE-Cooler-X-NewRepo`, branch `main`. This list is exhaustive. No wildcard/implicit adjacent path is authorized.
+
+**Repository governance, app description and handoff — MODIFY**
+- `AGENTS.md` — record Flutter/Dart first-party App authority, read-only legacy UI reference, current Parent work order and preserved product boundaries.
+- `README.md` — replace stale Kotlin/Compose description with current Flutter architecture, run/test commands, predecessor visual target and identity/safety boundaries.
+- `brain/policy/MASTER_POLICY.md` — replace stale native-source authority with Flutter/Dart and the exact visual contract; retain P1 trust and release/safety gates.
+- `brain/policy/OPERATING_MODEL.md` — update current task ownership/handoff, keeping Child Diskusi/Code Full/Build App roles unchanged.
+- `brain/operations/AI_AGENT_MASTER_PROMPT.md` — update repository-local Agent source-framework and visual-authority statements; do not create or claim an Agent chat.
+- `brain/operations/CHAT_TRANSFER.md` — reconcile the unique active checkpoint around this current Parent task; move the old appended Flutter task record to preserved history outside the active markers; add the exact new Code/Build packets inside the one active checkpoint. Keep the Android tasks, old Flutter migration/Debug-001 and every consumed outcome immutable history.
+- `brain/operations/00_WORK_STATUS.md` — add the current parity task, current public v1.3.0 baseline and linked gates/artifact evidence; retain old rows as history.
+- `brain/memory/PROJECT_STATE.md` — correct current Flutter/visual baseline and clearly label Direction C and native Android sections as historical.
+- `brain/memory/MEMORY_INDEX.md` — point to the current visual-parity and architecture records.
+- `brain/memory/HANDOVER.md` — replace stale native/old-package next-step instructions with the exact current Parent task and stop rules.
+- `docs/architecture/APP_ARCHITECTURE.md` — describe the current Dart/Flutter presentation, state, BLE/P1 data and platform boundaries; preserve immutable protocol/security facts.
+- `docs/product/APP_SPECIFICATION.md` — describe current Flutter surfaces and the visual parity objective without changing product functionality or identity.
+- `docs/validation/APP_VALIDATION_PLAN.md` — describe current Flutter/golden/visual parity evidence; preserve source/docs exact-SHA validation and evidence limitations.
+- `docs/records/LEGACY_REFERENCE_SET.md` — add the exact visual source path/blob and golden provenance listed in §2; keep the legacy repository read-only.
+- `docs/records/UI_LEGACY_PARITY_2026-12-22.md` — ADD the implementation report, per-screen mapping, screenshot/diff measurements, accessibility regressions and exact validation evidence.
+
+**Current first-party presentation and design — MODIFY**
+- `app/lib/ui/dashboard_shell.dart`
+- `app/lib/ui/home/home_panel.dart`
+- `app/lib/ui/home/display_menu.dart`
+- `app/lib/ui/tabs/dashboard_tabs.dart`
+- `app/lib/ui/screens/connection_sheet.dart`
+- `app/lib/ui/screens/settings_pages.dart`
+- `app/lib/ui/screens/floating_monitor_screen.dart`
+- `app/lib/ui/screens/usage_screen.dart`
+- `app/lib/design/je_tokens.dart`
+- `app/lib/design/je_theme.dart`
+- `app/lib/design/je_metrics.dart`
+- `app/lib/design/je_motion.dart`
+- `app/lib/design/widgets/je_animated_icon.dart`
+- `app/lib/design/widgets/je_controls.dart`
+- `app/lib/design/widgets/je_widgets.dart`
+- `app/lib/design/widgets/je_notify_card.dart`
+- `app/lib/design/widgets/je_led_pattern_swatch.dart`
+- `app/lib/design/widgets/je_led_strip_preview.dart`
+
+**Direction-C-only implementation — DELETE**
+- `app/lib/design/widgets/je_instruments.dart` — only after all call sites are removed and the predecessor's Voltage rows are restored.
+
+**Dependencies/assets — MODIFY / DELETE**
+- `app/pubspec.yaml` and `app/pubspec.lock` — preserve `version: 1.3.0+6`, application package identity, all existing runtime product dependencies and locked reproducibility. Remove `flutter_animate` only if the final code has no remaining reference and use Flutter-native/legacy motion instead. Do not add a component-library/UI dependency.
+- DELETE `app/assets/fonts/chakrapetch-ChakraPetch-Bold.ttf`, `app/assets/fonts/chakrapetch-ChakraPetch-SemiBold.ttf`, `app/assets/fonts/chakrapetch-OFL.txt` only after no UI or declaration references remain. Preserve all four Roboto files, product artwork, icons and all licenses still in use.
+
+**Flutter UI tests/goldens — MODIFY / ADD / DELETE**
+- MODIFY `app/test/support/harness.dart`.
+- MODIFY `app/test/ui/golden/je_golden_test.dart`.
+- MODIFY `app/test/ui/connection_sheet_test.dart`.
+- MODIFY `app/test/ui/dashboard_test.dart`.
+- MODIFY `app/test/ui/display_menu_test.dart`.
+- MODIFY `app/test/ui/settings_pages_test.dart`.
+- MODIFY `app/test/ui/tabs_test.dart`.
+- MODIFY `app/test/ui/usage_screen_test.dart`.
+- MODIFY `app/test/ui/led_strip_preview_test.dart`.
+- MODIFY `app/test/ui/metric_tile_test.dart`.
+- MODIFY `app/test/ui/metrics_test.dart`.
+- ADD `app/test/ui/legacy_visual_parity_test.dart` — assert the predecessor's Home geometry, seven rows, five tabs, card/toggle/theme/type hierarchy, all supported screens, status/unavailable states and responsive/accessibility invariants.
+- DELETE `app/test/ui/home_instruments_test.dart` — its explicit acceptance of Direction C gauges/instrument frames conflicts with the latest owner direction.
+- MODIFY these successor goldens: `app/test/ui/golden/goldens/dashboard_412dp.png`, `dashboard_dark.png`, `dashboard_defaultAppearance.png`, `dashboard_light.png`, `session_ready.png`, `settings_hub.png`, `tab_adaptive.png`, `tab_control.png`, `tab_led.png`, `tab_temp.png`, `tab_voltage.png`.
+
+**Reference captures — ADD under the successor only**
+- `docs/records/ui-legacy-parity/legacy_home_default_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_home_light_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_home_dark_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_tab_voltage_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_tab_control_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_tab_adaptive_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_tab_led_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_tab_temperature_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_connection_sheet_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_settings_hub_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_settings_appearance_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_settings_language_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_settings_notifications_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_settings_bluetooth_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_usage_history_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_floating_monitor_360dp.png`
+- `docs/records/ui-legacy-parity/legacy_display_menu_360dp.png`
+
+The screenshots must be rendered from a clean read-only copy of legacy main using deterministic fake state at 360×800 dp / DPR 3. Temporary test harness files may exist outside the legacy tracked tree only. Never push a commit, edit, run a workflow in, or change a task in `TenzoNkz/JEXFYZ-App`. Reference screenshot bytes stored in the successor are evidence, not a legacy source migration.
+
+**Repository UI contract/tooling — MODIFY**
+- `tests/repository/test_ui_contract.py` — replace C-specific assertions with legacy Direction-B layout/token/screen contracts and responsive accessibility requirements.
+- `tests/repository/test_android_workflows.py` — assert Flutter Source/Docs/Debug exact-SHA/task/artifact gates and their fail-closed invariants.
+- `scripts/check_repository_layout.py` — update only exact layout assertions affected by removal of the instrument file/font or added reference/report paths.
+- `scripts/check_repository_inventory.py` — update the exact deterministic inventory for the enumerated additions/deletions only.
+- `.github/workflows/android-debug-apk.yml` — MODIFY only the Flutter Debug workflow gate so a new build cannot start merely because Source Validation passed: it must verify terminal successful Source Validation and Documentation Validation on the same current `main` SHA/tree, the exact `JE-COOLER-X-FLUTTER-DEBUG-002` packet in READY state, matching source/tree/run/job evidence and a unique task artifact identity before `flutter build apk --debug`. Retain only the existing `workflow_run` trigger; no `workflow_dispatch`, issue trigger, release trigger, widened permissions or action pin changes. Preserve .debug identity, one-APK integrity and artifact-ID/size/hash/byte-for-byte round trip. Any poll must be finite.
+
+No other Child path is authorized. In particular, do not modify `app/lib/domain/**`, BLE/GATT, P1 parser/commands/ACK/reducer, `app/lib/data/**`, storage schema, Android manifest/permissions, `app/android/**`, Source Validation workflow, Documentation Validation workflow, `.github/workflows/release.yml`, signing configuration/secrets, history/archive, Firmware or hardware. If a genuinely necessary adjacent path emerges, apply DEC-BRAIN-028: record the exact failure evidence and commit an exact-path/operation recovery amendment before writing that path.
+
+### 6. Ordered execution phases
+
+**Phase A — fresh audit and reference capture**
+1. Re-fetch all three repositories' live branches/trees; confirm the successor remains Flutter, v1.3.0 remains the latest published release and the old source reference is unchanged.
+2. Confirm task identifiers PARITY-002 / DEBUG-002 have not been consumed and no competing writer/run is active.
+3. Build a per-screen mapping from legacy source to current successor implementation. Capture the 17 deterministic legacy screenshots listed in §5 from a temporary read-only legacy checkout; commit no legacy path.
+4. Audit every successor screen and current state against those captures before changing presentation code.
+
+**Phase B — restore legacy presentation**
+1. Restore Home/header/seven telemetry rows/artwork/notify strip to the exact composition in §4.
+2. Restore all five tabs and shared control/card/icon primitives to predecessor grammar. Remove Direction-C instruments/gauges and the instrument test; preserve all command callbacks, lock/enable rules and state semantics.
+3. Re-style all existing supporting surfaces in §4 using the same tokens, density, card, row, font and icon language.
+4. Remove Chakra Petch/unused UI dependency only after a full caller/reference search. Do not add another UI library or depend on generated/AI mockups.
+5. Keep current product functionality and real firmware telemetry truth; where the legacy UI differs in unavailable data or obsolete behavior, keep the successor's honest text/state using the predecessor's visual treatment.
+
+**Phase C — visual and functional acceptance**
+1. Compare old and new renders at identical 360-dp / DPR-3 state/theme using a pinned deterministic renderer and `scripts/ui_diff.py` / pixelmatch. Use matching seed/data/time, exclude only OS status/navigation chrome and explicitly dynamic text fields, record mask and threshold. Do not alter the tolerance after seeing results.
+2. Target: changed-pixel ratio `≤2.0%` for the Home shell at 360 dp, `≤3.0%` for each five-tab reference and `≤5.0%` for each supporting-screen capture. Every threshold result also requires human visual review; no large structural mismatch may be hidden by the metric. At 412 dp the successor must preserve the same composition proportions.
+3. Run `flutter pub get --enforce-lockfile`, `dart format --output=none --set-exit-if-changed`, `flutter analyze`, complete `flutter test` including the golden suite, repository contract tests, Markdown/link, layout and inventory checks. No test or golden may be weakened or blindly regenerated to mask a regression.
+4. Verify at 320/360/412/430 dp and text scales 1.0/1.3/2.0: no overflow/clipping, minimum 48-dp interactive targets, semantics/focus order, readable contrast, unavailable states, and reduced motion. Preserve all existing protocol/reducer/storage tests unchanged and passing.
+
+**Phase D — exact-SHA Build App**
+1. Require both Flutter Source Validation and Documentation Validation terminal SUCCESS on the same final source SHA and tree.
+2. Update Child `CHAT_TRANSFER.md` task packet with the exact source SHA/tree and Source/Docs run/job provenance; mark DEBUG-002 READY only after all gates pass.
+3. Build exactly one non-publishing APK from that validated SHA. Verify application ID `com.horizontalzzz.jexfyz.debug`, version metadata still `1.3.0+6`, APK count/size/SHA-256 and artifact metadata; download by immutable artifact ID and `cmp` bytes with the original.
+4. Do not create a Release tag or publish any binary.
+
+**Phase E — final closeout**
+1. Re-fetch the final Child `main` and complete tree (`truncated=false`); inspect the whole diff. Changed paths must exactly match §5. Read back each changed/added blob, verify deletions and reference screenshot hashes.
+2. Record all gate/run/job/artifact IDs and image-diff measurements in `docs/records/UI_LEGACY_PARITY_2026-12-22.md`, Child checkpoint/status and Parent project profile/adoption record.
+3. Mark PARITY-002 and DEBUG-002 terminal only from exact evidence; preserve v1.3.0 public release and all earlier tasks/runs/artifacts as immutable history.
+
+### 7. Acceptance, evidence and limitations
+
+SUCCESS requires all of the following:
+- The legacy-faithful Direction-B visual target is visibly restored on Home, all five tabs and all 9 supporting surfaces listed in §5; no Direction-C gauge/instrument/gradient/neon treatment remains in the active UI.
+- Per-screen deterministic screenshot comparisons meet §6C thresholds and all current successor capabilities/security/telemetry semantics remain functional and tested.
+- Analyzer, full Flutter unit/widget/golden suite, repository contracts, layout/inventory/Markdown checks and same-SHA Source/Documentation Validation pass.
+- The fresh Debug-002 task is COMPLETED with exact source/tree, two gate run/job references, Debug workflow run/job, single-APK identity/count/size/SHA and byte-for-byte artifact round trip.
+- Exact changed-path set and all final blob/tree identities are read-back verified.
+
+CI does not prove physical BLE behavior, OEM appearance, official-App trust or hardware safety. No device install, BLE session, production Release, signing change, AAB, Play upload, OTA, Firmware compile/flash, USB/serial/GPIO, energized load or physical validation is part of this package.
+
+### 8. Recovery and stop rules
+
+- Treat every failed test, golden diff, layout/inventory check, workflow job or artifact gate as a diagnostic signal per DEC-BRAIN-028. Inspect exact SHA, run/job/step, logs, failing assertion and artifact state; isolate root cause; repair routine defects inside §5; add regression coverage and validate the new exact SHA. No handback for routine work and no blind retry.
+- A failure in the new Debug workflow task gate may be repaired only inside its exact allowlisted workflow/test/checkpoint paths. Preserve the workflow_run-only trigger and read-only token permissions. Any necessary adjacent file needs a committed DEC-BRAIN-028 exact-path/operation amendment before editing.
+- Never reuse DEBUG-001, Android-002/003/004, any old run, artifact, issue or tag. A new Debug-002 run is created only by the current successful validation path.
+- Stop only for a real external/owner/security/safety boundary, such as a request to change BLE/P1 behavior, official-App identity, permissions, signer/package identity, persistence data/retention, backend, firmware/hardware behavior or production publication. Complete all independent UI/validation work first.
+
+### 9. Explicit exclusions
+
+- No write to `TenzoNkz/JEXFYZ-App` or any other legacy repository; no wholesale code copy, branch change, history import, merge or cutover.
+- No FrostLink X work, Logos S10 legacy Firmware task, JE Firmware/hardware/OTA, device/BLE session, physical operation or safety acceptance.
+- No change to production package ID, Debug suffix, official-App identity state (still NOT IMPLEMENTED/fail-closed), P1/BLE/GATT/ACK protocol, permissions, settings/storage keys, 30-day history retention or telemetry meaning.
+- No dependency addition, runtime network/font fetch, signing-key or secret operation, production Release/tag/publication, AAB, Play Console upload or device installation. Public `v1.3.0` remains unchanged.
+
+### 10. Final consumer and lane routing
+
+One genuinely new ChatGPT **Parent Eksekusi!** conversation at `PROMPT 1/5` consumes this package as Parent Code Full + Parent Build App. Re-fetch the Parent and Child trees/task/checkpoint/workflow state at consumption. The package includes both implementation and Debug/QC phases, so it does not leave a separate child-local App task or require another Child chat. The repository-scoped Parent Agent's separate counter and execution checkpoint must not be borrowed; no concurrent Agent/Child writer is permitted. Parent Diskusi remains planning-only and this package cannot be executed in the current Diskusi lane.
+
