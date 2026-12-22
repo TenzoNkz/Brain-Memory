@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 6 |
-| ACTIVE_MODE | PARENT_DISKUSI — private-distribution recommendation for personal-sale use; blocking security finding raised; no publish, no signing change, no workflow change |
-| Current objective | Owner confirmed the app is for personal sale with no Play Store distribution and asked for the best option. Answer: none of A/B/C — rotate the exposed signing identity first, then ship a universal APK through a private channel as v1.1.1. Blocking finding: the release keystore and both passwords are committed in this public repository. One owner decision is pending |
+| PROMPT_COUNTER | 7 |
+| ACTIVE_MODE | PARENT_DISKUSI — option D adopted as DEC-BRAIN-034 and package section 15.9; execution not started |
+| Current objective | Execute DEC-BRAIN-034 under package section 15.9: rotate the exposed signing identity to repository secrets only, harden the release build with R8 plus Dart obfuscation, add a universal APK, and cut `v1.1.1` for private sale while the repositories stay public. Awaiting one `Eksekusi!` |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
 
@@ -25,6 +25,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 7 — 2026-12-22 — PARENT_DISKUSI — Owner: `Pilihan D`, repositories stay public on purpose, and the distributed APK must be hard to reverse engineer.
+  - Adopted `DEC-BRAIN-034` (private-sale distribution, deliberate public visibility, rotation of the compromised identity, artefact hardening, honest security boundary) and appended package section 15.9 with exact path authority, the secret procedure and the artefact gates.
+  - Hardening gap measured in source before planning the fix: `app/android/app/build.gradle.kts` release build type has no `isMinifyEnabled`, no `isShrinkResources` and no `proguard-rules.pro`; `release.yml` builds with `flutter build appbundle --release` and `flutter build apk --release --split-per-abi` with no `--obfuscate` or `--split-debug-info`; there is no universal APK target. The current artefact therefore carries unobfuscated Dart symbol information and unshrunk Java/Kotlin code.
+  - Stated honestly in the plan: obfuscation raises the cost of reverse engineering but cannot make a delivered APK impossible to decompile or patch. No anti-debug, root detection, tamper check, licensing server or backend is authorized.
+  - Explicitly not done in this prompt: no keystore generation, no secret write, no workflow edit, no gradle edit, no version bump, no tag, no build, no publish, no deletion of the leaked record. Only decision and package records were written.
+  - Next action: on `Eksekusi!`, run section 15.9 — generate the new identity, upload the four repository secrets, harden the gradle and workflow files, add the universal APK, cut `v1.1.1`, then remove the leaked record after the new identity is proven.
 
 - PROMPT 6 — 2026-12-22 — PARENT_DISKUSI — Owner: `Mana opsi terbaik, karena ini hanya untuk penggunaan pribadi tanpa release ke play store! alias hanya app yang dibuild untuk penggunaan penjualan pribadi`.
   - Blocking security finding: `brain/registries/release-keys/je-cooler-x/release-signing.json` in this **public** repository contains `keystoreBase64`, `storePassword` and `keyPassword` in clear text. Brain-Memory is public (`private=false`), so the release signing identity for applicationId `com.horizontalzzz.jexfyz` is world-readable. Anyone can sign an APK that Android accepts as an upgrade over the owner's installed app. Recorded as a real exposure, not a theoretical one. The secret values were not printed again in the response.

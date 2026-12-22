@@ -489,3 +489,23 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 - Parent package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` in `brain/operations/PARENT_EXECUTION_PACKAGE.md` carries the exact per-repository allowlists, stages and acceptance gates.
 - JE successor records: `AGENTS.md`, `brain/policy/MASTER_POLICY.md`, `brain/memory/PROJECT_STATE.md`, `docs/architecture/APP_ARCHITECTURE.md` and `tests/repository/test_flutter_app_contract.py`.
 - FrostLink successor records adopt the same decision when its migration stage runs.
+
+## DEC-BRAIN-034 — JE private-sale distribution with a rotated signing identity — 2026-12-22
+
+**Status:** OWNER-DIRECTED — at prompt 7 the owner selected option D, kept `TenzoNkz/Brain-Memory` and `TenzoNkz/JE-Cooler-X-NewRepo` intentionally public, and required the distributed APK to be hard to reverse engineer.
+
+### Decision
+
+1. **Distribution model.** JE Cooler X is distributed for the owner's own use and for sale to named buyers. No Play Store submission, no store listing, no store account and no store credential is required or authorized. Google Play publication remains out of scope.
+2. **Repository visibility stays public.** The owner deliberately keeps both repositories public. Publication of a GitHub Release is therefore not a private channel, and this decision does not treat it as one. Distribution to buyers happens by sending the artefact file itself.
+3. **Signing identity rotation.** The release signing identity recorded at `brain/registries/release-keys/je-cooler-x/release-signing.json` is treated as **compromised**: the keystore and both passwords were committed in clear text in a public repository. A new PKCS12 identity is generated, stored only in GitHub Actions repository secrets, and never committed. The leaked record is removed from the working tree and the repository stops using any keystore fallback in `release.yml`. Because no buyer holds an installed copy yet, rotation costs no upgrade continuity; this is recorded as the reason rotation must happen before the first sale.
+4. **Artefact hardening.** The release lane must produce a build that is materially harder to reverse engineer than the current one, and must produce a **universal APK** so a buyer needs one file rather than an ABI guess. Concretely: R8 code and resource shrinking with an explicit keep-rule file, Dart AOT obfuscation with split debug info, and no secret, token, key or signing material inside the shipped artefact.
+5. **Honest security boundary.** An APK delivered to a device can always be decompiled and patched by a determined attacker. This decision therefore promises a raised cost, not impossibility. It authorizes no anti-debug, root-detection, tamper-check or licensing scheme that could break a legitimate buyer's device, and it does not authorize a backend.
+6. **Symbol handling.** De-obfuscation symbols are a private debugging aid. They must never be attached to a published release, because they would undo the obfuscation for anyone who downloads them.
+7. **Preserved invariants.** applicationId `com.horizontalzzz.jexfyz`, Debug suffix `.debug`, BLE/GATT/P1 framing and command semantics, telemetry authority, interlocks, persisted settings and the fail-closed official-App identity boundary are unchanged. No Firmware, hardware, device, OTA, USB/serial/GPIO, physical-safety or cutover authority is created.
+8. **Destructive actions reserved to the owner.** Rewriting public Git history, changing repository visibility, deleting a published release and rotating a secret a second time each require a separate explicit owner instruction.
+
+### Canonical implementation
+
+- Parent package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001`, section 15.9, carries the exact path authority, build flags, secret procedure and gates for this decision.
+- JE records: `app/android/app/build.gradle.kts`, `app/android/app/proguard-rules.pro`, `.github/workflows/release.yml`, `app/pubspec.yaml`, `docs/validation/APP_VALIDATION_PLAN.md`.

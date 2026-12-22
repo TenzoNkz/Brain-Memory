@@ -2091,3 +2091,37 @@ Verified delivery evidence for `v1.1.0`:
 - Draft release `v1.1.0` (`draft=true`, unpublished) assets: `je-cooler-x-v1.1.0-arm64-v8a.apk` 22,918,033 B `sha256:f2edb637…63e514`, `je-cooler-x-v1.1.0-armeabi-v7a.apk` 20,472,541 B `sha256:82c87cf9…38afb09`, `je-cooler-x-v1.1.0-x86_64.apk` 24,153,781 B `sha256:2495d844…94f62`, `je-cooler-x-v1.1.0.aab` 55,143,691 B `sha256:d54f6d10…e37f5`, plus `SHA256SUMS`.
 - Independent round trip: the arm64 APK was downloaded through the release asset API, its local SHA-256 matched the published digest byte for byte, and the archive is a genuine Flutter artifact — one `classes.dex`, `lib/arm64-v8a` only (correct split ABI) and eighteen `assets/flutter_assets/` entries.
 - Guarded Non-publishing Debug APK run `50989788691` for the same SHA is SUCCESS.
+
+### 15.9 Owner-selected option D — private-sale hardening and identity rotation (DEC-BRAIN-034)
+
+Owner directive at prompt 7: option D, repositories stay public on purpose, distributed APK must resist reverse engineering. Planning complete; execution awaits one `Eksekusi!`.
+
+#### 15.9.1 Path authority for this continuation
+
+Newly authorized in addition to sections 5, 7 and 15.3:
+
+- JE `app/android/app/build.gradle.kts` — MODIFY: release build type gains R8 minification, resource shrinking and an explicit keep-rule file.
+- JE `app/android/app/proguard-rules.pro` — ADD: keep rules for the Flutter embedding and the plugin surface actually used.
+- JE `.github/workflows/release.yml` — MODIFY: Dart obfuscation with split debug info on both release builds, a universal APK build step, symbol handling, and removal of the public keystore fallback so signing resolves from repository secrets only.
+- JE `app/pubspec.yaml` — MODIFY: version bump to `1.1.1+3` for the hardened build.
+- Parent `brain/registries/release-keys/je-cooler-x/**` — DELETE the leaked record after the new identity is confirmed working; `brain/registries/decisions/DECISION_LOG.md` and this section carry the record instead.
+- JE `docs/validation/APP_VALIDATION_PLAN.md`, `brain/memory/PROJECT_STATE.md` — MODIFY: document the hardened build gate and the new identity fingerprint.
+
+#### 15.9.2 Secret procedure
+
+1. Generate a fresh PKCS12 keystore locally with a distinct alias and a high-entropy password; record only the SHA-256 fingerprint, alias, validity window and applicationId in Parent.
+2. Upload `JE_STORE_BASE64`, `JE_STORE_PASSWORD`, `JE_KEY_ALIAS`, `JE_KEY_PASSWORD` as repository secrets using the GitHub Actions secrets API with sealed-box encryption. No value is printed, logged or committed.
+3. Prove the identity by building `v1.1.1` from the tag; the release job must fail closed if a secret is missing, with no fallback to a committed keystore.
+4. Delete the leaked record from the working tree in the same continuation. History rewrite is not authorized by DEC-BRAIN-034 item 8.
+
+#### 15.9.3 Build and artefact gates
+
+- `flutter build appbundle --release --obfuscate --split-debug-info=<dir>` and `flutter build apk --release --obfuscate --split-debug-info=<dir>`.
+- Universal APK: one `flutter build apk --release` output covering every ABI, published alongside the existing split APKs so a buyer needs a single file.
+- Verify: applicationId unchanged, versionName `1.1.1`, versionCode `3`, signature fingerprint equals the new identity, `apksigner verify` passes, and the obfuscated artefact still installs and runs — the last item is an owner-operated device check and is recorded as NOT RUN until the owner performs it.
+- Symbols are kept out of the published release. They are uploaded as a short-retention workflow artefact, and the record states that artefacts of a public repository are not a private channel.
+- Debug, Release, signing, publication and buyer delivery remain distinct steps; a successful compile alone is not acceptance.
+
+#### 15.9.4 Explicit exclusions
+
+No Play Store, no store metadata, no backend, no licensing server, no anti-debug, root detection or tamper check, no history rewrite, no repository visibility change, no deletion of the existing `v1.0.0` and `v1.1.0` drafts, no Firmware, hardware, device session, OTA, USB/serial/GPIO or physical-safety operation.
