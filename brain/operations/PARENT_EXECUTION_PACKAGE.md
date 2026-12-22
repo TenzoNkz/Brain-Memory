@@ -2493,4 +2493,90 @@ The owner answered §5 with Option B and cross-repository history showed the ret
 
 One failure occurred and was repaired inside the authorized envelope: the first signed attempt ([run 51099822132](https://github.com/TenzoNkz/JEXFYZ-App/actions/runs/51099822132)) failed only at *Verify APK signature* because the initially generated certificate stored its RDNs in reverse order, so the signer DN rendered as `C=ID … CN=JE X FYZ`. The identity was regenerated in canonical order, the workflow pin and its two contract assertions were updated, the new tree was revalidated, and the second build passed every gate.
 
+**Superseded for distribution (DEC-BRAIN-037, PROMPT 35).** The owner corrected the destination repository: the same legacy source must live in and be released from `TenzoNkz/JE-Cooler-X-NewRepo`. This package's build, publication and verification evidence stays valid and immutable as history, but it is not the product channel and must not be re-run. Successor work is authorised by `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` below.
+
 Residual owner verification: installing the APK and confirming the app opens and looks as expected. A device still holding a build signed by the retired identity `dd6ca6be…c2e0e0` must uninstall it once. No Firmware, OTA, hardware, store, Firebase-metadata or credential-export work was performed.
+
+## BRAIN-JE-LEGACY-INTO-SUCCESSOR-003 — move the legacy JE X FYZ App into the successor repository
+
+**Status:** PREPARED — awaiting two owner answers in §8. Prepared by Parent Diskusi on 2026-12-22 at Agent PROMPT 35 after the owner corrected the destination: "Loh harusnya pindah ke repo baru!". It amends DEC-BRAIN-035 item 1 and takes over the distribution target from `BRAIN-JE-LEGACY-SHIP-002`.
+
+### 1. Owner objective
+
+Ship the legacy JE X FYZ application itself — same screens, same behaviour, same Firebase/usage-statistics/localization behaviour — as the application of the active product repository `TenzoNkz/JE-Cooler-X-NewRepo`. The legacy repository goes back to being a read-only reference.
+
+### 2. Live baseline at preparation — refresh at consumption
+
+| Repository | `main` SHA | Role |
+|---|---|---|
+| `TenzoNkz/Brain-Memory` | this record's own commit | Parent governance and the only cross-repository authorisation |
+| `TenzoNkz/JEXFYZ-App` | `39a646ce0dd34846b581f2f40450169001b6838c` | Source of the App to import; read-only from here on |
+| `TenzoNkz/JE-Cooler-X-NewRepo` | `6f17734e21e3de72ccb20ce550d21a4ce1169f1aea1cfb797fd42e69febbc5b8` | Target repository; public tag `v1.3.0` stays frozen as history |
+
+Re-fetch all three heads, complete recursive trees and every target blob at consumption and require `truncated=false`.
+
+### 3. Measured shape of both applications at preparation
+
+| Fact | Legacy `JEXFYZ-App` | Successor `JE-Cooler-X-NewRepo` |
+|---|---|---|
+| Dart sources | 31 files, 20,931 lines | 44 files, 9,730 lines |
+| Dart tests | 34 files, 14,540 lines | 20 files |
+| applicationId | `com.horizontalzzz.jexfyz` | `com.horizontalzzz.jexfyz` (+ `.debug` suffix variant) |
+| minSdk / targetSdk / compileSdk | 24 / 36 / 37 | 26 / 35 / 37 |
+| Android versionName | literal `Telegram @horizontalzzz` | literal `Telegram @horizontalzzz` |
+| Flutter package version | `1.4.0+7` | `1.3.0+6` |
+| Firebase | `firebase_core ^4.15.0`, `firebase_app_check ^0.4.8`, `google-services.json` | none by design |
+| Bluetooth | `flutter_blue_plus ^2.3.12` | `flutter_blue_plus ^2.3.17` |
+| Storage | `sqflite ^2.4.2` | `shared_preferences ^2.5.6` |
+| Signing identity | rotated `cd628ff6…ef24022` (new, legacy lane) | `30E86519…7F4A0A`, secrets already present |
+| Release pipeline | guarded single-APK release on `jexfyz-latest` | tag-driven `v*` release: AAB, universal APK, three per-ABI APKs, `SHA256SUMS`, self-derived fingerprint |
+
+### 4. Exact move list
+
+Copy from legacy `39a646ce…` into the successor repository at the same relative paths:
+
+- `app/lib/**` — all 31 Dart sources, unchanged content.
+- `app/test/**` — all 34 Dart tests, unchanged content.
+- `app/assets/**` — `jexfyzcooler.png`, `jexfyzicon.png` and the launcher assets at their existing paths.
+- `app/pubspec.yaml` — legacy dependency set, with the version line set to `1.4.0+7`.
+- `app/analysis_options.yaml` — legacy linter configuration.
+- `app/android/app/google-services.json` and the legacy Android configuration needed to build it: `app/android/app/build.gradle`, `app/android/build.gradle`, `app/android/settings.gradle`, `app/android/gradle.properties`, the Gradle wrapper, `app/android/app/src/main/AndroidManifest.xml`, `MainActivity.kt`, `res/**` and the proguard rules.
+
+Remove successor app sources that the legacy tree does not contain, so no stale imports or orphan tests remain. Keep successor-owned files: `.github/workflows/**`, `scripts/**`, `docs/**`, `README.md`, repository tests, licence and inventory files.
+
+### 5. Reconciliation surface — this is where the real work is
+
+The successor repository asserts its own shape, so these files must be corrected rather than copied blindly:
+
+- `tests/repository/test_ui_contract.py` (13 app-path assertions), `test_repository_layout.py`, `test_repository_inventory.py`, `test_android_workflows.py`, `scripts/check_repository_layout.py` — re-express them against the ported tree, using the legacy repository's own `tests/repository` and `scripts` as the reference implementation.
+- Successor documentation that states "offline, no Firebase" or describes the retired design language — correct it instead of leaving a false claim: `docs/validation/RELEASE_READINESS.md`, `docs/records/*`, `docs/design/*`, `README.md`.
+- `app/pubspec.lock` is never hand-copied; CI resolves it.
+- Resolve the dependency deltas explicitly and record the choice: `flutter_blue_plus` (`^2.3.12` legacy parity versus `^2.3.17` successor, which carries an unresolved license-tier question), `sqflite` versus `shared_preferences`, `forthcoming` Firebase packages and `google-services.json`, and the extra successor packages (`material_ui`, `flutter_animate`, `flutter_local_notifications`, `cupertino_icons`) that the legacy app does not use.
+- Keep the successor's release hardening: the tag-driven workflow, the self-derived fingerprint check, per-ABI versionCode scheme (`2007` for `1.4.0+7`) and `SHA256SUMS`.
+
+### 6. Phases and gates
+
+Phase 1 — Code Full, successor repository: perform the move, reconcile the assertions and docs, set `1.4.0+7`, and reach a clean `flutter analyze`, the full ported Dart suite, the repository unit tests, task-slot validation and Markdown-link validation on one exact SHA.
+
+Phase 2 — Build App, successor repository: the non-publishing Debug build on that exact SHA, then the owner-authorized `v1.4.0` tag release through the existing tag-driven workflow.
+
+| Gate | Requirement |
+|---|---|
+| Source validation | Successor validation workflow green on the exact source SHA, every job and step |
+| Debug build | Debug APK from the same exact SHA; identity, size and hash recorded |
+| Release | `v1.4.0` tag on the exact validated commit; AAB, universal APK, three per-ABI APKs and `SHA256SUMS` published |
+| Identity | Signer equals the restored successor keystore fingerprint; applicationId `com.horizontalzzz.jexfyz`; versionCode `7` (universal) and `2007` (per-ABI) |
+| Round trip | Independent download reproduces every digest and the signer |
+| Device | Owner installs and confirms the App opens and behaves as the legacy App did |
+
+### 7. Exclusions
+
+- No rewrite of the successor `v1.3.0` tag or `main` history; the port is new commits.
+- No source change to the legacy repository; its `1.4.0+7` release stays as recorded evidence.
+- No Firmware, hardware, OTA, BLE/P1 protocol, store-publication, credential-export or device-operation work. No signing key, password or keystore moves between repositories.
+- No redesign of any legacy screen, string, icon, asset or behaviour.
+
+### 8. Open owner decisions
+
+1. **Port scope.** Wholesale replacement of the successor `app/` with the legacy application (recommended — parity by construction, one reconciliation pass) or a UI-only port into the current successor architecture (smaller copy, but the result is a reproduction and the ported screens keep successor plumbing).
+2. **Disposition of the `jexfyz-latest` `1.4.0+7` assets on `JEXFYZ-App`.** Leave them published as verified history (default), mark that release as legacy/prerelease, or delete the two assets. Nothing is deleted without this answer.

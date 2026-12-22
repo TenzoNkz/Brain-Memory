@@ -547,3 +547,21 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 
 - Parent: `brain/operations/PARENT_EXECUTION_PACKAGE.md` `BRAIN-JE-LEGACY-SHIP-002` §10.
 - Legacy: `brain/operations/00_WORK_STATUS.md`, `brain/operations/CHAT_TRANSFER.md` and `evidence/app/APP_BUILD_REPORT.md` at `39a646ce…`.
+
+## DEC-BRAIN-037 — the legacy App source moves into the successor repository — 2026-12-22
+
+**Status:** OWNER-DIRECTED — at Agent PROMPT 35 the owner corrected the destination: "Loh harusnya pindah ke repo baru!". This amends DEC-BRAIN-035 item 1 and supersedes the delivery target of `BRAIN-JE-LEGACY-SHIP-002`.
+
+### Decision
+
+1. **Product code stays the legacy JE X FYZ application.** The parity requirement of DEC-BRAIN-035 is unchanged: the shipped App is the predecessor's own Flutter source, not a reproduction.
+2. **Delivery repository changes.** That source must live in and be released from `TenzoNkz/JE-Cooler-X-NewRepo`, the active product repository. `TenzoNkz/JEXFYZ-App` returns to its former role as a read-only historical reference and is not the distribution channel.
+3. **Successor history is preserved.** The successor repository keeps its own `main` history, its CI (validation, debug, tag-driven release with AAB, universal and per-ABI APKs plus `SHA256SUMS`) and its public `v1.3.0` tag. The port is a new commit series on top, not a history rewrite.
+4. **Upgrade continuity.** The successor repository's existing signing identity (`30E86519…7F4A0A`, held only in its Actions secrets) keeps devices on `v1.x` upgradable in place. Its release workflow derives the expected fingerprint from the keystore itself, so no certificate literal needs pinning there.
+5. **The already-published legacy artefact is not the product channel.** `jexfyz-latest` on `JEXFYZ-App` carries the verified `1.4.0+7` build from `BRAIN-JE-LEGACY-SHIP-002`; that build and its evidence stay valid and immutable, but distribution moves to the successor repository. Whether those assets are left, re-labelled or removed is an owner decision recorded in the new package.
+6. **Preserved consequences.** Firebase core/App Check, the RTDB firmware-update check, `usage_statistics.dart`, sqflite storage and the English/Indonesian localization return with the legacy source, exactly as DEC-BRAIN-035 item 4 already accepted. No Firmware, hardware, OTA, BLE/P1, store-publication, credential-export or device-operation authority is created.
+
+### Canonical records
+
+- New package `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` in `brain/operations/PARENT_EXECUTION_PACKAGE.md` carries the exact move list, reconciliation surface, gates and the two open owner answers.
+- `BRAIN-JE-LEGACY-SHIP-002` becomes COMPLETED for build evidence and SUPERSEDED for its distribution target; it must not be re-run.

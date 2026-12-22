@@ -10,10 +10,10 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 34 |
+| PROMPT_COUNTER | 35 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | Legacy ship order executed and verified: the legacy JE X FYZ app itself is republished at `1.4.0+7` (versionCode 7) on `jexfyz-latest`, signed by the fresh legacy-lane identity `cd628ff6…ef24022` (DEC-BRAIN-036). `BRAIN-JE-LEGACY-SHIP-002` is COMPLETED — VERIFIED. Successor `JE-Cooler-X-NewRepo` `v1.3.0` stays frozen history |
-| Active Parent package | `BRAIN-JE-LEGACY-SHIP-002` — `COMPLETED — VERIFIED` (§10). `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains partially consumed and untouched by this work order; JE successor paths were not written |
+| Current objective | Move the legacy JE X FYZ App source into `TenzoNkz/JE-Cooler-X-NewRepo` and release it from there (DEC-BRAIN-037, owner correction at prompt 35). `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` is PREPARED and awaits two owner answers: port scope, and the disposition of the legacy `jexfyz-latest` `1.4.0+7` assets |
+| Active Parent package | `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` — `PREPARED` (successor-target move). `BRAIN-JE-LEGACY-SHIP-002` is COMPLETED for evidence, SUPERSEDED for distribution, and must not be re-run. `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains partially consumed and untouched |
 | Last verified Parent main | this record's own commit, read back after push. Legacy `JEXFYZ-App` main `39a646ce0dd34846b581f2f40450169001b6838c`; release source baseline `af19cd6a…`, handoff `73601baa…`, release run `51102473473` SUCCESS |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
@@ -26,6 +26,11 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 35 — 2026-12-22 — PARENT_DISKUSI — Owner: `Loh harusnya pindah ke repo baru!`
+  - The owner corrected the destination: the legacy App must live in and ship from `TenzoNkz/JE-Cooler-X-NewRepo`. Recorded as DEC-BRAIN-037, amending DEC-BRAIN-035 item 1; `BRAIN-JE-LEGACY-SHIP-002` keeps its verified evidence but loses its distribution target.
+  - Re-measured both apps on live heads instead of reusing old notes: legacy 31 Dart files / 20,931 lines, 34 test files, Firebase core + App Check, sqflite, minSdk 24; successor 44 Dart files / 9,730 lines, 20 test files, no Firebase, minSdk 26, existing signing secrets and a tag-driven release lane.
+  - Prepared `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` with the exact move list, the assertion/doc reconciliation surface, the dependency deltas and the two-phase gates. Successor identity is kept so `v1.3.0` devices upgrade in place.
+  - Planning only. No Child write, workflow dispatch, build, Release, Firmware, hardware or device operation. Two owner answers requested: port scope, and what to do with the legacy `jexfyz-latest` assets.
 - PROMPT 34 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Pilihan B`
   - Owner answered the open signing decision with Option B: a fresh legacy-lane identity. A mirrored-history scan had already shown the retired keystore was never committed, so rotation cost no lost material.
   - Built the legacy App itself under `BRAIN-JE-LEGACY-SHIP-002`: version identity `1.4.0+7` in `app/pubspec.yaml` and `app/lib/main.dart`, rotated certificate pin in the guarded workflow plus its two contract assertions, and the rotation recorded in `docs/validation/APP_BUILD_NOTES.md`.

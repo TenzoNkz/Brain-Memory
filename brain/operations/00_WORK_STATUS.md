@@ -1,3 +1,13 @@
+## Parent Diskusi — owner corrects the destination repository — PROMPT 35 (Agent, no fixed cap) — 2026-12-22
+
+- Owner: `Loh harusnya pindah ke repo baru!` The product App must live in `TenzoNkz/JE-Cooler-X-NewRepo`, not in the legacy repository. Recorded as DEC-BRAIN-037, amending DEC-BRAIN-035 item 1.
+- Measured both applications on live heads: legacy `39a646ce…` 31 Dart files / 20,931 lines with 34 test files (Firebase core + App Check, sqflite, minSdk 24, targetSdk 36); successor `6f17734e…` 44 Dart files / 9,730 lines with 20 test files, no Firebase, minSdk 26, targetSdk 35, tag-driven release lane with AAB, universal and per-ABI APKs plus `SHA256SUMS`.
+- Prepared `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003`: exact move list, the reconciliation surface that must change rather than be copied (`test_ui_contract.py`, layout/inventory/workflow tests, layout checker, docs claiming offline/no-Firebase), dependency deltas including `flutter_blue_plus` `^2.3.12` vs `^2.3.17`, and the two-phase gates.
+- Signing plan: keep the successor's existing identity and secrets, so `v1.3.0` devices upgrade in place at versionCode 7; its release workflow derives the fingerprint from the keystore, so no certificate literal is needed there.
+- `BRAIN-JE-LEGACY-SHIP-002` is COMPLETED for build evidence and SUPERSEDED for its distribution target; the published `jexfyz-latest` `1.4.0+7` assets must not be re-run and are not the product channel.
+- Planning only: no Child repository was written, no workflow dispatched, no build, Release, Firmware, hardware or device operation performed.
+- Open owner answers: (1) wholesale `app/` replacement or UI-only port; (2) leave, re-label or delete the legacy `jexfyz-latest` assets.
+
 ## Parent Eksekusi — legacy JE X FYZ App republished at 1.4.0+7 with the rotated identity — PROMPT 34 (Agent, no fixed cap) — 2026-12-22
 
 - Owner `Eksekusi! Pilihan B`: execute the legacy ship order with a fresh legacy-lane identity. Package `BRAIN-JE-LEGACY-SHIP-002` is now COMPLETED — VERIFIED (§10).
