@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 21 |
+| PROMPT_COUNTER | 22 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | JE Cooler X has a verified signed release candidate `v1.2.0` (`e88fa8f`) sitting as a draft with six checked assets. The only remaining step for a public GitHub release is the owner publishing that draft; Play publication additionally needs the owner's console, listing assets and privacy policy URL |
+| Current objective | JE Cooler X `v1.2.0` is publicly released on GitHub from `e88fa8f` with six verified assets and public download proof. Remaining work is owner-side Play publication (console, listing, privacy policy URL) and any next product increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `c68a216`, tag `v1.2.0` on `e88fa8f` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `5555c41`, public release `v1.2.0` on `e88fa8f` |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 22 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi!` (authorising the one pending decision from prompt 21).
+  - Consumed the single owner gate: published draft `v1.2.0` (release id 492620426) on tag `e88fa8f`. It is now `releases/latest` with `draft: false`, `published_at` 2026-12-22T10:25:04Z.
+  - Pre-publication integrity: downloaded all five artifacts from the draft and verified every one against `SHA256SUMS` (`OK` five times). Hashes were computed locally, not read from the log.
+  - Post-publication verification, anonymous with no credentials: `releases/latest` returns `v1.2.0`; release page HTTP 200; `SHA256SUMS` downloaded over the public URL is byte-identical to the pre-publication copy (`cmp` clean); arm64 APK downloaded publicly is 22,641,751 bytes with SHA-256 `8119efa6…f485b`, matching `SHA256SUMS`; manifest identity re-read as `com.horizontalzzz.jexfyz` / `Telegram @horizontalzzz`.
+  - Wrote real public release notes in Indonesian: per-ABI artifact choice, install steps, checksum verification command, and the honest limits (official App identity not deployed, fully offline, App only, bonding is not authorization, feedback via Telegram @horizontalzzz).
+  - Records updated in JE at `5555c41` and here. `v1.0.0`, `v1.1.0`, `v1.1.1` remain unpublished drafts and were not touched.
+  - Not done and not claimed: Google Play upload, store listing, privacy policy URL, data safety and content rating. Those need the owner's Play Console.
 
 - PROMPT 21 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Diskusi! Okey lanjutkan sampai siap Jadi App yang terbit di public release bisa? saya minta tolong nama yang versi tang tampil di setting tetap "Telegram @horizontalzzz"`.
   - Owner identity restored as the shipped version name. Gradle now pins `versionName = "Telegram @horizontalzzz"` instead of inheriting the pubspec version, which is the predecessor contract (`docs/product/APP_NOTES.md`), and the About page shows the same string beside the semantic version. Both sides are pinned by `app/test/ui/settings_pages_test.dart` and `tests/repository/test_release_contract.py`.
