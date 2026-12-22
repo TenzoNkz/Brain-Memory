@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 9 |
-| ACTIVE_MODE | PARENT_EKSEKUSI — section 15.9 executed: identity rotated, build hardened, `v1.1.1` cut and verified |
-| Current objective | Section 15.9 is complete and verified. Next optional work, on owner instruction only: publish or keep the `v1.1.1` draft, close the DWARF-strip residual, or start FrostLink |
+| PROMPT_COUNTER | 10 |
+| ACTIVE_MODE | PARENT_DISKUSI — legacy visual parity analysis for JE home and tabs; no UI edit yet |
+| Current objective | Owner reports the successor UI is generic and demands exact legacy parity from `TenzoNkz/JEXFYZ-App` before any improvement. Diagnosis complete: the successor carries the legacy palette and layout tokens but replaced the bespoke legacy visual components with generic Material widgets. Awaiting `Eksekusi!` to port them in batches, home first |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 10 — 2026-12-22 — PARENT_DISKUSI — Owner: `Tampilan UI masih ai slop! coba cek app release yang lama di JEXFYZ App! samakan persis. kemudian nanti baru di improve! apakah kamu tidak ada plugins atau tools sendiri untuk melihat ui nya?`.
+  - Tool question answered with evidence: the Agent renders Flutter screens to PNG in widget tests and views the images directly. Both the successor goldens and the legacy `home_status_icons_dark.png` were opened and read this session.
+  - Defect found in the Agent's own review harness: `pumpJeApp` defaults to `Size(1080, 2160)` and the goldens pass `devicePixelRatio: 1`, so every golden renders a 1080-dp logical canvas instead of a phone. That makes screenshots look sparse and is part of why visual drift passed review. Fix belongs to the parity work.
+  - Root cause of the reported generic look, measured rather than guessed: the successor kept the legacy palette (`JePalette` hex values match `buildJexTheme`) and the legacy geometry tokens, but replaced the bespoke visual components with generic Material widgets. Line counts: animated icon system 2,593 → 228; home notify 1,249 → 154; usage statistics 3,683 → 381 plus 210 plus 94; control tabs 638 plus 457 → 781.
+  - Legacy visual authority identified in `TenzoNkz/JEXFYZ-App` (public, readable, `truncated=false`, 371 entries): `app/lib/jex_design_tokens.dart`, `app/lib/app_settings.dart` theme builders, `docs/design/PRODUCT_DESIGN_CONSTITUTION.md`, `docs/design/DESIGN_NOTES.md` (569 lines) and the four golden PNGs.
+  - Plan proposed: stage 0 fix the screenshot harness (360x800 dp, DPR 3, real fonts, every screen) and capture legacy reference renders; stage 1 port the legacy components verbatim in batches, home first; stage 2 iterate against reference PNGs until parity; stage 3 improve only after the owner accepts parity.
+  - Not done in this prompt: no UI edit, no token change, no golden regeneration, no commit to the JE repository. Analysis and this record only.
+  - Next action: on `Eksekusi!`, run stage 0 and the home-screen batch, then show reference-versus-successor screenshots for the owner's verdict.
 
 - PROMPT 9 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi!`.
   - Rotated the signing identity: new PKCS12 `je-cooler-x-2026`, RSA 4096, SHA256withRSA, valid 2026-12-22 to 2056-12-14, SHA-256 `30:E8:65:19:…:7F:4A:0A`, generated with `keytool` after installing a headless JDK in the sandbox. Uploaded `ANDROID_KEYSTORE_BASE64`, `ANDROID_STORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD` to `TenzoNkz/JE-Cooler-X-NewRepo` through the Actions secrets API with sealed-box encryption (four `HTTP 201` responses). No secret value was printed, logged or committed, and the local keystore and password file were deleted after the signed build proved the identity.
