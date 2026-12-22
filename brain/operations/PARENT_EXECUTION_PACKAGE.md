@@ -2069,3 +2069,18 @@ Ordinary in-scope defects are repaired autonomously per DEC-BRAIN-028: inspect t
 #### 15.7 Explicit exclusions
 
 No production signing, Release, AAB, store publication, device install, cutover, official-App identity, Firmware, BLE device session, OTA, USB/serial/GPIO, hardware, energized load, physical validation or safety acceptance. No legacy repository change. No FrostLink work in this continuation.
+
+#### 15.8 Execution record — PARENT_EKSEKUSI PROMPT 4 (2026-12-22)
+
+Owner directive for this prompt: `Eksekusi! Selesaikan sampai jadi full app terbaru`. It supersedes the section 15.5 and 15.7 statement that a Release build is not authorized **to the extent of producing a signed draft Release on the final validated SHA**. Publication, store submission, signing-key policy changes and any cutover remain NOT AUTHORIZED and owner-gated. The release workflow itself writes `draft: true`, so the produced release stays unpublished unless the owner later says otherwise.
+
+Delivered:
+
+- Cycles 1–2 (acceptance and parity) are complete for JE. Legacy surfaces with no successor equivalent are now implemented: usage analytics with windowed buckets, contiguous state segments, hot-limit exceedances and session coverage; the settings hub with Appearance, Language, Notifications, Bluetooth, Display menu, Floating monitor, Usage history and About; one connection panel shared by the full screen and the modal sheet; per-row home visibility; overlay field selection. Golden coverage now exists for the dashboard in three appearances, all five tabs, a ready session and the settings hub.
+- Three genuine layout defects were found by the new 320 dp / 200 % text tests and fixed in source: the notify card fixed height, the usage summary stat row, and the connection action row. No test was weakened and no golden was regenerated to hide a regression.
+- Cycle 3 (delivery) is executed on `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` with tag `v1.1.0`. Same-SHA Android Source Validation is SUCCESS (`50989362562`); the guarded Non-publishing Debug APK lane and the signed draft Release lane are dispatched from the same SHA.
+
+Still open and recorded as NOT RUN, not passed:
+
+- Section 15.4 item 2 — bounded emulator instrumentation (`app/integration_test/` and an emulator step in Source Validation). The gate stays open until an emulator run actually passes.
+- Logos FrostLink X work, deferred at the owner's direction.

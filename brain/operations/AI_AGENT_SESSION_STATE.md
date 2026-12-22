@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 3 |
-| ACTIVE_MODE | PARENT_DISKUSI — JE Cooler X completion plan; no implementation, build, dispatch or release |
-| Current objective | Plan the complete JE Cooler X finish: acceptance gaps, legacy functional parity, Flutter release lane with the existing signing identity, Debug re-delivery and closeout. FrostLink deferred at the owner's direction |
+| PROMPT_COUNTER | 4 |
+| ACTIVE_MODE | PARENT_EKSEKUSI — JE Cooler X completion execution under package section 15 |
+| Current objective | Finish JE Cooler X as the newest complete app: legacy parity surface, golden and widget coverage, same-SHA Source Validation, then a signed draft Release on the final SHA. FrostLink deferred at the owner's direction |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
-| Last verified Parent main | `858856fa48141bb064950ee47ad6b588557f073f` before this record (this record's own commit is read back after push); JE successor main `4a7c71a28d94f0d4eb9777fd08623fedd709af8c7afde26e791b9d00f57da1c3` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
 
@@ -25,6 +25,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 4 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Selesaikan sampai jadi full app terbaru`. Executed package section 15 cycles 1–3 on the JE successor and opened a signed draft Release on the final SHA.
+  - Parity implemented in JE `app/lib` and pinned by tests: `domain/usage_analytics.dart` (windowed buckets, contiguous ON/OFF segments, hot-limit exceedances, session coverage), `design/widgets/je_line_chart.dart`, `je_timeline.dart`, `je_notify_card.dart`, `ui/screens/settings_pages.dart` (hub plus Appearance, Language, Notifications, Bluetooth, Display menu, Floating monitor, Usage history, About), `ui/screens/connection_sheet.dart` (one panel shared by the full screen and the modal sheet), `ui/home/display_menu.dart` (per-row home visibility with the last row protected), and a rewritten `ui/screens/usage_screen.dart`. Settings gained `hiddenHomeRows` and overlay-field selection.
+  - Real defects found and fixed, not masked: three RenderFlex overflows at 200 % text on a 320 dp canvas — the notify card fixed height, the four-stat usage summary row, and the scan/disconnect action row (now `OverflowBar`). Two existing dashboard assertions were updated because the presentation changed intentionally; no assertion was weakened.
+  - Evidence: `flutter analyze` clean; `flutter test` 91 tests green locally, including 38 new cases and 10 layout goldens (`test/ui/golden/goldens/`). JE commits `8774296` (parity surface) and `073fcd5` (version 1.1.0+2 plus a pubspec/About drift guard).
+  - Same-SHA Source Validation: run `50988728269` SUCCESS on `8774296`; run `50989362562` SUCCESS on `073fcd5`.
+  - Delivery: annotated tag `v1.1.0` on `073fcd5` pushed; Release run `50989826756` in progress; guarded Non-publishing Debug APK run `50989788691` in progress. Release workflow creates a **draft** release only — publication, store submission and production signing policy are untouched and remain owner-gated.
+  - Deferred: Logos FrostLink X at the owner's direction. Emulator instrumentation (`app/integration_test/`) remains open in section 15.4 item 2 and is recorded as NOT RUN, not passed.
+  - No Firmware, hardware, device, BLE session, OTA, USB/serial/GPIO, physical-safety, store or cutover operation.
 
 - PROMPT 3 — 2026-12-22 — PARENT_DISKUSI — Owner directed: focus JE Cooler X first, finish everything, and asked whether the Agent can now create the keystore itself. Planning only; no write outside this record.
   - Keystore answer verified: a signing identity already exists — PKCS12, alias `je-cooler-x`, RSA 4096, fingerprint `C6:6E:31:A8:0C:30:F5:CE:6E:C1:40:60:9B:F8:7F:C1:A6:63:C0:A7:DF:9A:92:0A:EE:8E:6E:25:25:DE:77:DB`, recorded at `brain/registries/release-keys/je-cooler-x/release-signing.json`. `release.yml` materialises it (repository secrets first, public record fallback) and `app/android/app/build.gradle.kts` already consumes `JE_STORE_FILE`/`JE_STORE_PASSWORD`/`JE_KEY_ALIAS` with a release signingConfig. No new keystore is required; a fresh identity would break upgrade continuity.
