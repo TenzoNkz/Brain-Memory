@@ -10,7 +10,7 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 31 |
+| PROMPT_COUNTER | 32 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
 | Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 32 — 2026-12-22 — PARENT_DISKUSI (owner: `Diskusi!` — restore the old JE X FYZ look or its last build)
+  - Owner objective recorded verbatim: make the app exactly like the old JE X FYZ, or the last JE X FYZ App build. Planning only; no implementation performed.
+  - Legacy target identified: `TenzoNkz/JEXFYZ-App` head `40a9fa2`, Flutter, 31 flat files, 20,931 lines, last release `jexfyz-latest` (2026-10-04) with `JEXFYZ-release.apk` 56,295,515 B, versionCode 3, cert `DD6CA6BE…C2E2E0E0`, Firebase core/app-check/RTDB, English+Indonesia localization, `usage_statistics.dart` 3,683 lines.
+  - Successor: 44 files, 9,730 lines, versionCode 6, cert `30E86519…7F4A0A`, no Firebase, no localization. Different signing keys and a lower legacy versionCode mean the old APK cannot be installed over the current app; a rebuild plus an explicit key choice is unavoidable.
+  - Parity stage located in successor history: `7926c8c`, `8774296`, `9778d0f` (shipped as v1.1.0 `073fcd5`); restyle series `d11e474`, `9e6bbc0`, `b1a94d4`, `0c7efab`, `7039166`. Measured drift with `scripts/ui_diff.py` at 1080x2400: parity frame vs current 9.20 %, v1.2.1 frame vs current 6.62 %.
+  - Options and costs recorded in `docs/design/LEGACY_RESTORE_PLAN.md` (JE repo commit `b41f5ee`, Documentation Validation SUCCESS): A rebuild legacy app (identical, needs uninstall or key change, Firebase returns), B port ~13k lines of legacy UI into successor (true parity, no Firebase, phased), C revert UI to `9778d0f`/v1.1.0 look (small, reversible, reproduction not copy).
+  - Recommendation recorded: C now, B as the real parity programme, A only on explicit acceptance of uninstall plus Firebase. Verification method specified: render legacy frames from its own golden harness and diff with `scripts/ui_diff.py`.
+  - AWAITING OWNER DECISION: A, B or C. No code changed pending that choice.
 - PROMPT 31 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Jadikan app terbaru!`
   - Released JE Cooler X `v1.3.0` publicly. Version bump `1.3.0+6` in `app/pubspec.yaml` and About (`6ef4bec`), then annotated tag `v1.3.0` pushed on that exact commit.
   - Gates: Android Source Validation success (run 51063881899), Documentation Validation success, Release workflow success (run 51064528449), repository contract tests 61 plus 20 subtests PASS, Markdown links PASS on 122 files.
