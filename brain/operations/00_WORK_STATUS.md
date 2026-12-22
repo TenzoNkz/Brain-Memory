@@ -1,3 +1,14 @@
+## JE Cooler X — v1.2.1 published — PARENT_EKSEKUSI — PROMPT 26 (Agent, no fixed cap) — 2026-12-22
+
+- Owner `Eksekusi!` authorised the tag that ships the restyled UI. Released `v1.2.1` on `TenzoNkz/JE-Cooler-X-NewRepo`.
+- Version `1.2.1+5` in `app/pubspec.yaml` and the About constant; readiness identity rows updated. Tag `v1.2.1` on `0c7efab256efd0b8b44b7f20c8b07a828dfefc8897f9398fb1f97b5a11b2060e`.
+- Gates on `0c7efab`: Source Validation success, Documentation Validation success, Debug APK `51048911686` success, Release `51049113160` success.
+- Independent check of the published universal APK: `sha256sum -c SHA256SUMS` matched; package `com.horizontalzzz.jexfyz`, versionCode 5, minSdk 26, targetSdk 35, certificate `30:E8:65:19:…:7F:4A:0A`; `FontManifest.json` lists ChakraPetch and no Rajdhani.
+- Release id `492752900` published 2026-12-22T11:54:03Z, `releases/latest` = `v1.2.1`, six assets (AAB, universal APK, three per-ABI APKs, `SHA256SUMS`).
+- Evidence `docs/records/RELEASE_v1.2.1.md` at JE main `dc6413d`.
+- Not done: no on-device install, no BLE session on hardware, no Play Console upload, no Logos FrostLink X work, earlier drafts stay unpublished.
+- Next action: owner picks the next increment.
+
 ## JE Cooler X UI fidelity pass — PARENT_EKSEKUSI — PROMPT 25 (Agent, no fixed cap) — 2026-12-22
 
 - Scope: `TenzoNkz/JE-Cooler-X-NewRepo` only. No Logos FrostLink X, firmware, hardware, signing, Release or publication work.

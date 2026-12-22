@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 25 |
+| PROMPT_COUNTER | 26 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | JE Cooler X `v1.2.0` is public from `e88fa8f`; the restyle landed at `9e6bbc0` and the UI tooling decision is recorded at `00e4e97` (only `flutter_animate` adopted, no component framework, fonts bundled not fetched). Next: owner picks the motion work and the release tag that ships the new UI |
+| Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `a79ca52`, public release `v1.2.0` on `e88fa8f`, UI pass chain `9e6bbc0` → `b1a94d4` → `c17061a` → `a79ca52` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `dc6413d`, public release `v1.2.1` on `0c7efab`, restyle chain `9e6bbc0` → `b1a94d4` → `c17061a` → `a79ca52` → `0c7efab` → `dc6413d` |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,16 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 26 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi!` (authorising the one pending decision from prompt 25, the release tag for the restyled UI).
+  - Released `v1.2.1` on `TenzoNkz/JE-Cooler-X-NewRepo`: version bumped `1.2.0+4` → `1.2.1+5` in `app/pubspec.yaml` and in the About constant (`lib/ui/screens/settings_pages.dart`), which the version test pins to each other. `docs/validation/RELEASE_READINESS.md` identity and test rows updated to match.
+  - Annotated tag `v1.2.1` created on `0c7efab256efd0b8b44b7f20c8b07a828dfefc8897f9398fb1f97b5a11b2060e` and pushed, which is the repository's own release trigger; the workflow built from that exact commit and asserted tag SHA equals checkout SHA.
+  - Gates on `0c7efab`, all green before publication: Android Source Validation success, Documentation Validation success, Non-publishing Debug APK `51048911686` success, Release workflow `51049113160` success (analyze, tests, signing identity check, AAB, per-ABI APKs, universal APK carrying all three ABIs, `SHA256SUMS`, symbol upload).
+  - Independent verification after the run, not taken from the workflow log: downloaded `je-cooler-x-v1.2.1-universal.apk` from the public release, `sha256sum -c SHA256SUMS` matched (`8fc5e19a…bd46`), and `androguard` read package `com.horizontalzzz.jexfyz`, versionCode `5`, versionName `Telegram @horizontalzzz`, minSdk 26, targetSdk 35, certificate `30e86519e229d780d535e68dae83723bd1aca8d25207f94a9f5d9c289e7f4a0a` — the 2026 identity. `FontManifest.json` inside the APK lists `ChakraPetch` at weights 600 and 700 and carries no Rajdhani asset, so the downloaded binary demonstrably contains the new UI rather than only the new version number.
+  - Published the release (draft → public) with a written body naming the UI changes, the asset set, the identity, and explicitly naming what is not claimed. Release id `492752900`, published 2026-12-22T11:54:03Z, `releases/latest` now `v1.2.1` with six assets; the public download URL serves the file.
+  - Evidence record `docs/records/RELEASE_v1.2.1.md` committed at `dc6413d` together with the readiness row update; link, inventory and 61 repository tests PASS before the push.
+  - Not claimed and not done: no install on a real device, no BLE session on hardware, no Play Console upload, no signing-identity change, no firmware, hardware or firmware-flash claim, no Logos FrostLink X work. Earlier drafts `v1.0.0`, `v1.1.0` and `v1.1.1` remain unpublished by design.
+  - Next action: owner decides the next increment — on-device install and BLE verification, a Play Console upload, or the next UI item.
 
 - PROMPT 25 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Lakukan semuanya supaya maksimal` (full work order after the prompt-24 tooling decision).
   - Implemented the four items left open at prompt 24 on `TenzoNkz/JE-Cooler-X-NewRepo` only: the predecessor LED strip preview, the `flutter_animate` adoption, the bundled technical font, and the golden regeneration those three require.
