@@ -10,7 +10,7 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 27 |
+| PROMPT_COUNTER | 28 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
 | Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
@@ -26,6 +26,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 28 — 2026-12-22 — PARENT_DISKUSI — Owner: `Diskusi! Pilihan C` (predecessor composition plus gauge and chart upgrade).
+  - Read the predecessor composition to be faithful to: `JEXFYZ-App/app/lib/dashboard_home_tab.dart` is a 48 dp header row, then a `Row` with `Expanded(flex:10)` telemetry column of seven `_homeMetric` rows against `Expanded(flex:14)` product artwork right-aligned through `LayoutBuilder` and `Transform.scale(1.08)`, then `_homeNotify()`. The successor already copies that skeleton, so direction C is not a layout rewrite: the gap is rendering quality and data graphics, not geometry.
+  - Rendered a direction-C composition at 360x780 dp (1080x2340 px, x3) as an off-repository HTML mock, using the real Chakra Petch files and the real `jexfyzcooler.png` asset: neutral instrument frames carrying state colour in the data instead of seven tinted boxes, a battery level scale, a hot-side bar with the 45 °C limit tick, a 5/9/12 V rail ladder, fan and fan-speed arcs, shortened labels that stop truncating at 360 dp, an underlined active tab instead of a neon pill, a three-position rail selector with amps instead of three oversized switches, and a 60 s trend card with the limit line and delta.
+  - The mock exposed two real constraints worth keeping: at `flex:10` the label column truncates (`ADAPTIVE MODE`, `HOT SIDE TEMP`), so the split has to move toward 12/11 and labels must shorten; and the current rail rows waste ~90 dp each.
+  - Proposed implementation map: `JeInstrumentGlyph` level-driven painter replacing flat Material glyphs, `JeScaleBar`, `JeArcGauge`, `JeRailLadder`, `JeTrendCard`, and a `JeMetricRow`/`JeMetricTile` `indicator` slot; tests to add are a no-truncation overflow test at 360 dp, a golden per tab at 360 and 412 dp, and an accent-budget contract test.
+  - No App source, token, golden, dependency, version or release change was made in this prompt. The mock lives outside the repository as a proposal pending the owner's verdict.
+  - Awaiting owner verdict on the direction-C composition before implementation starts.
 
 - PROMPT 27 — 2026-12-22 — PARENT_DISKUSI — Owner: `Diskusi! Saya masih tidak suka, masih ai slop banget! apakah kamu kurang bisa membuat ui?`
   - Read the two current goldens directly (`dashboard_dark.png`, `session_ready.png`, both 1080x2400) instead of arguing from intent, and listed the structural tells: seven differently coloured icon tiles stacked down one column; a product render floating in dead space beside a narrow truncated label column; identical card grammar for every element (metric row, banner, tab strip, section card, rail toggle); telemetry rendered as text only (`12V`, `OFF`, `OFF`) although `je_sparkline.dart`, `je_line_chart.dart` and `je_status_orb.dart` already exist; two section headers ("VOLTAGE", "RAIL") with the same 3 dp accent tick; a five-pill segmented tab strip; and rail rows that spend ~90 dp of height on one toggle. Disconnected state is close to an empty shell.
