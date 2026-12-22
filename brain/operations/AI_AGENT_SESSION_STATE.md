@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 5 |
-| ACTIVE_MODE | PARENT_DISKUSI — answer the public-Release feasibility question; no publish, no signing change, no workflow change |
-| Current objective | Owner asked whether the Agent can carry JE Cooler X all the way to a public Release and asserted unrestricted access. Answer given in Diskusi: GitHub draft publication is one authorised call away; Google Play publication is not reachable with a GitHub token; a new keystore must not be created. One owner decision is pending |
+| PROMPT_COUNTER | 6 |
+| ACTIVE_MODE | PARENT_DISKUSI — private-distribution recommendation for personal-sale use; blocking security finding raised; no publish, no signing change, no workflow change |
+| Current objective | Owner confirmed the app is for personal sale with no Play Store distribution and asked for the best option. Answer: none of A/B/C — rotate the exposed signing identity first, then ship a universal APK through a private channel as v1.1.1. Blocking finding: the release keystore and both passwords are committed in this public repository. One owner decision is pending |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
 
@@ -25,6 +25,14 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 6 — 2026-12-22 — PARENT_DISKUSI — Owner: `Mana opsi terbaik, karena ini hanya untuk penggunaan pribadi tanpa release ke play store! alias hanya app yang dibuild untuk penggunaan penjualan pribadi`.
+  - Blocking security finding: `brain/registries/release-keys/je-cooler-x/release-signing.json` in this **public** repository contains `keystoreBase64`, `storePassword` and `keyPassword` in clear text. Brain-Memory is public (`private=false`), so the release signing identity for applicationId `com.horizontalzzz.jexfyz` is world-readable. Anyone can sign an APK that Android accepts as an upgrade over the owner's installed app. Recorded as a real exposure, not a theoretical one. The secret values were not printed again in the response.
+  - Also verified: the JE repository `TenzoNkz/JE-Cooler-X-NewRepo` is public, so a published release would be downloadable by anyone; draft assets stay limited to authenticated write access, which suits private sale.
+  - Consequence for the option choice: Play Store lane (C) is irrelevant; the emulator gate (B) cannot exercise BLE, so it is not the real acceptance gate for this product; public publication (A) conflicts with private sale. Recommended instead: rotate the signing identity while there are no customers, keep the new keystore only in GitHub Actions secrets, add a universal APK for one-file delivery to buyers, and distribute through a draft release or a private repository as `v1.1.1`.
+  - Workflow consequence: `release.yml` currently falls back to the public keystore record, so it must be amended to secrets-only. `release.yml` sits outside the current path authority in section 15.3 and needs a committed amendment before any write.
+  - Explicitly not done in this prompt: no rotation, no secret change, no keystore write, no publish, no workflow edit, no tag. Only this record was written.
+  - Pending single owner decision: rotate now and ship `v1.1.1` privately with a universal APK, or keep the existing identity and only add the universal APK.
 
 - PROMPT 5 — 2026-12-22 — PARENT_DISKUSI — Owner: `Kalau kamu lakukan sampai siap Publik Release apa bisa? ... kamu punya full access dengan token saya ... bisa bikin keystore github action sendiri`.
   - Answer given: yes for a public GitHub Release, because draft `v1.1.0` (id `492355795`) already holds verified signed assets and publishing is a single `PATCH /releases/{id}` with `draft=false`, well inside the token's scope. No for Google Play publication, which needs a Play Console account, a service-account JSON, store listing, privacy-policy URL, data-safety and content-rating declarations; the repository has no fastlane lane and no Play credentials, so no token scope can substitute for those.
