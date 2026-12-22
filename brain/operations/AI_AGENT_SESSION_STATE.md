@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 11 |
-| ACTIVE_MODE | PARENT_DISKUSI — advisory: Flutter tooling and craft guidance for a premium JE UI; no dependency change yet |
-| Current objective | Owner asked which Flutter tools and plugins would make the JE UI feel premium rather than generic. Advisory delivered with current pub.dev versions and a no-go list. Parity port still awaits `Eksekusi!`; dependency adoption needs its own owner decision |
+| PROMPT_COUNTER | 13 |
+| ACTIVE_MODE | PARENT_DISKUSI — explaining dp versus physical pixels for the screenshot harness |
+| Current objective | Owner approved a 1080p screenshot default and asked what the difference between 360 dp and 1080 dp is. Answer given. The parity execution from PROMPT 12 is still open: legacy sources were read and the exact tile, metric row and tab pill geometry were extracted, but no JE file has been edited yet and the JE working tree is clean |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 12 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Lakukan yang terbaik! keluarkan 1000% kemampuan mu dan buktikan bahwa kamu bisa sukses`.
+  - Started the legacy parity port. Read from `TenzoNkz/JEXFYZ-App`: `dashboard_home_tab.dart` (454 lines), `dashboard_shared_components.dart`, `dashboard_control_tabs.dart`, `jex_animated_glyph.dart` (`JexStatusIconTile`), `jex_animated_icon.dart` and `main.dart` (`_tab`).
+  - Exact legacy values extracted: status tile is a top-left gradient over `0xFF161E2A`, radius `size * 0.28`, border `accent @ 0.26 light / 0.34 dark`, shadow `0xFF07111D @ 0.24` with blur `size * 0.13`, glyph 30 dp inside a 42 dp frame in a 45 dp column and 45 dp row; value text 18.5 px w900 height 0.95 letterSpacing -0.15 with a 210 ms `easeInOutCubic` colour tween; label 10.5 px w900 letterSpacing 0.45; tab pill height 38, radius 12, selected solid `0xFF17181C` with white 9 px w900 text and no icon, unselected `0xFF22242A` dark or `0xFFE4E7EC` light with a 1 px `0xFF30323A` or `0xFFD6DAE1` border.
+  - Deviation found in the successor, which explains the generic look: the tile uses a flat `accent @ 0.13` fill with a coloured neon glow, radius 14 instead of `size * 0.28`, glyph at `size * 0.58` instead of 30 dp, and the tile turns grey when inactive instead of keeping its accent. The tab strip uses Material `Icons` with a `primary @ 0.14` tint instead of the solid legacy pill.
+  - Interrupted before any JE edit; the JE working tree stayed clean and no dependency, asset or golden was changed. Font work was exploratory only (`Inter-4.1.zip` fetched to `/tmp`).
+- PROMPT 13 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apa bedanya 360DP dan 1080DP`.
+  - Explained dp versus physical pixels, the `physicalSize / devicePixelRatio` relationship, why a 1080p phone is 360 dp wide, and why the old harness (1080 x 2160 at DPR 1) rendered a 1080 dp canvas that misrepresented the layout.
+  - Confirmed the owner's instruction: a 1080p screenshot default is acceptable, implemented as `physicalSize 1080 x 2400` with `devicePixelRatio 3`, which is a 360 x 800 dp logical canvas and a 1080 px wide PNG.
 
 - PROMPT 11 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apakah kamu ada saran tools atau plugins yang cocok untuk kerja App Flutter ini, supaya Ui premium bukan ai slop banget! yang benar benar terasa premium, smooth, keren`.
   - Advisory given, grounded in the live `app/pubspec.yaml` (Flutter, `material_ui`, `phosphor_icons`, `flutter_blue_plus`, `shared_preferences`, `flutter_local_notifications`, `flutter_secure_storage`, `permission_handler`; no animation, chart, font or shader package yet).
