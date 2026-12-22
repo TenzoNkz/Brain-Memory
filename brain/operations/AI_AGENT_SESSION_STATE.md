@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 2 |
-| ACTIVE_MODE | PARENT_DISKUSI — planning and gap analysis; no implementation, build or dispatch |
-| Current objective | Plan the remaining Flutter work order: JE acceptance gaps, Logos FrostLink X migration, DEC-BRAIN-033 adoption and the two owner decisions. Credential switched to `CLASSIC_TOKEN` at the owner's direction |
+| PROMPT_COUNTER | 3 |
+| ACTIVE_MODE | PARENT_DISKUSI — JE Cooler X completion plan; no implementation, build, dispatch or release |
+| Current objective | Plan the complete JE Cooler X finish: acceptance gaps, legacy functional parity, Flutter release lane with the existing signing identity, Debug re-delivery and closeout. FrostLink deferred at the owner's direction |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | `858856fa48141bb064950ee47ad6b588557f073f` before this record (this record's own commit is read back after push); JE successor main `4a7c71a28d94f0d4eb9777fd08623fedd709af8c7afde26e791b9d00f57da1c3` |
 
@@ -25,6 +25,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 3 — 2026-12-22 — PARENT_DISKUSI — Owner directed: focus JE Cooler X first, finish everything, and asked whether the Agent can now create the keystore itself. Planning only; no write outside this record.
+  - Keystore answer verified: a signing identity already exists — PKCS12, alias `je-cooler-x`, RSA 4096, fingerprint `C6:6E:31:A8:0C:30:F5:CE:6E:C1:40:60:9B:F8:7F:C1:A6:63:C0:A7:DF:9A:92:0A:EE:8E:6E:25:25:DE:77:DB`, recorded at `brain/registries/release-keys/je-cooler-x/release-signing.json`. `release.yml` materialises it (repository secrets first, public record fallback) and `app/android/app/build.gradle.kts` already consumes `JE_STORE_FILE`/`JE_STORE_PASSWORD`/`JE_KEY_ALIAS` with a release signingConfig. No new keystore is required; a fresh identity would break upgrade continuity.
+  - Release lane is Flutter-native and already proven: `release.yml` runs `flutter pub get --enforce-lockfile`, `flutter analyze`, `flutter test`, `flutter build appbundle --release` and `flutter build apk --release --split-per-abi`, then verifies application id, `apksigner` certificate and digests. Run `50893550110` is SUCCESS and built from tag `v1.0.0` → commit `5d11ad2`, which contains `app/lib/main.dart` and no `app/build.gradle.kts`, so the draft assets are a genuine signed Flutter build, not Kotlin.
+  - Correction to the prompt-1 suspicion: the draft `v1.0.0` assets are valid signed Flutter binaries, but they predate the restored legacy UI (`7926c8c`) and current head `4a7c71a`; publishing them would ship the older presentation. A fresh tag such as `v1.0.1` on the final SHA is required.
+  - Quantified parity gap (fresh clones): legacy `JEXFYZ-App` `app/lib` is 31 files / 20,931 lines; successor `app/lib` is 31 files / 5,562 lines plus 854 test lines. Legacy surfaces with no successor equivalent: `usage_statistics.dart` 3,683 lines (analytics, store, write queue, recorder, animated line chart, timeline, temperature summary, HOT/P1 coverage) versus a single sparkline; `home_notify.dart` 1,249 versus `JeNotifyStrip`; `settings_pages.dart` 770 (Settings/About/Language/Appearance/Notifications/Bluetooth) versus one `SettingsScreen`; `connection_sheet.dart` 508 versus a full `ConnectionScreen`; `floating_monitor_settings_view.dart` 347; `dashboard_display_menu.dart` 214.
+  - Deliberately excluded: legacy `app_security.dart` `isOfficialBuild` production-signing gate. Official-App identity stays NOT IMPLEMENTED / fail-closed and is an owner/security decision, not a UI parity item.
+  - Owner decisions requested: full usage-analytics parity versus a compact version; version/tag and whether to publish beyond draft; whether to keep the keystore in the public record or move it to Actions secrets.
+  - No Child write, task-slot change, workflow dispatch, build, Release, Firmware, hardware/device or physical operation. Only this Brain-Memory session-state record was written.
 
 - PROMPT 2 — 2026-12-22 — PARENT_DISKUSI — Owner issued `Diskusi!` and directed use of `CLASSIC_TOKEN`. Credential adopted; remaining Flutter work planned against live source.
   - Credential: `CLASSIC_TOKEN` authenticates as `TenzoNkz` with classic scopes including `repo`, `workflow`, `admin:org` and `delete_repo`, and `admin=true`/`push=true` on all five JE/LOGOS repositories plus Brain-Memory. It is now the primary git credential (`~/.git-credentials`, mode 600, `credential.helper=store`) and exported as `GH_TOKEN`; `git push --dry-run origin main` authenticated through it. No token value was printed or committed.
