@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 10 |
-| ACTIVE_MODE | PARENT_DISKUSI — legacy visual parity analysis for JE home and tabs; no UI edit yet |
-| Current objective | Owner reports the successor UI is generic and demands exact legacy parity from `TenzoNkz/JEXFYZ-App` before any improvement. Diagnosis complete: the successor carries the legacy palette and layout tokens but replaced the bespoke legacy visual components with generic Material widgets. Awaiting `Eksekusi!` to port them in batches, home first |
+| PROMPT_COUNTER | 11 |
+| ACTIVE_MODE | PARENT_DISKUSI — advisory: Flutter tooling and craft guidance for a premium JE UI; no dependency change yet |
+| Current objective | Owner asked which Flutter tools and plugins would make the JE UI feel premium rather than generic. Advisory delivered with current pub.dev versions and a no-go list. Parity port still awaits `Eksekusi!`; dependency adoption needs its own owner decision |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,12 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 11 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apakah kamu ada saran tools atau plugins yang cocok untuk kerja App Flutter ini, supaya Ui premium bukan ai slop banget! yang benar benar terasa premium, smooth, keren`.
+  - Advisory given, grounded in the live `app/pubspec.yaml` (Flutter, `material_ui`, `phosphor_icons`, `flutter_blue_plus`, `shared_preferences`, `flutter_local_notifications`, `flutter_secure_storage`, `permission_handler`; no animation, chart, font or shader package yet).
+  - Versions checked against the pub.dev API this session: `flutter_animate` 4.5.2, `rive` 0.14.11, `fl_chart` 1.3.2, `shimmer` 4.0.0, `google_fonts` 9.0.0, `skeletonizer` 3.0.0, `alchemist` 0.15.0, `device_preview` 3.0.0, `flutter_svg` 2.6.0, `material_symbols_icons` 4.2960.0, `lucide_icons_flutter` 4.0.5, `hugeicons` 4.5.0, `liquid_glass_renderer` 1.0.0-dev.3.
+  - Position stated: tools do not remove generic design; a design contract plus a reference-parity workflow does. The recommendations were ranked by perceived-quality gain for this specific app, with an explicit no-go list (`google_fonts` at runtime because the app is offline, heavy blur on mid-range Android, AI design generators).
+  - Not done in this prompt: no dependency added, no pubspec change, no UI edit, no build. Advisory and this record only.
 
 - PROMPT 10 — 2026-12-22 — PARENT_DISKUSI — Owner: `Tampilan UI masih ai slop! coba cek app release yang lama di JEXFYZ App! samakan persis. kemudian nanti baru di improve! apakah kamu tidak ada plugins atau tools sendiri untuk melihat ui nya?`.
   - Tool question answered with evidence: the Agent renders Flutter screens to PNG in widget tests and views the images directly. Both the successor goldens and the legacy `home_status_icons_dark.png` were opened and read this session.
