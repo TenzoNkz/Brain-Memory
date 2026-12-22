@@ -1,3 +1,11 @@
+## Parent Diskusi — the UI/UX Pro Max skill is installed for engine use — PROMPT 39 (Agent, no fixed cap) — 2026-12-22
+
+- Owner supplied `github.com/nextlevelbuilder/ui-ux-pro-max-skill` and asked whether it can be made a skill. Reviewed, installed, and smoke-tested; the answer is yes.
+- Content: MIT licence, flagship `ui-ux-pro-max` skill with 80 searchable styles, 194 product palettes, 74 font pairings, 141 UX guidelines, 105 icons, 25 chart types and 23 stack datasets that include `flutter.csv` and `jetpack-compose.csv`; 92 files, 4.0 MB, all data local and offline.
+- Safety: no network libraries, no `subprocess`/`exec`/`eval`, no credential or home-directory access; writes are limited to `design-system/<project>/` and temp files under an explicit output directory. No install-style or secret-handling instructions in `SKILL.md` or `references/`.
+- Installed at `/var/openhands/cache/skills/public-skills/skills/ui-ux-pro-max` (engine) and `.agents/skills/ui-ux-pro-max` (workspace, untracked). Verified with `--stack flutter`, `--domain ux` and `--design-system` queries. It loads from the next Agent session, not the current one, because a conversation's skill registry is fixed at start.
+- Use policy: read-only queries only, never `--persist` into a governed repository. Versioning the skill in Brain-Memory remains an open owner decision. No write, build, Release, Firmware, hardware or device action was performed.
+
 ## Parent Diskusi — proposed single-batch UI fix and UI-designer skill — PROMPT 38 (Agent, no fixed cap) — 2026-12-22
 
 - Owner asks, in Diskusi mode, whether the remaining UI findings can be fixed in one batch, and whether a public `ui-designer` skill can be installed. Answer: yes on both counts, with one decision still open.
