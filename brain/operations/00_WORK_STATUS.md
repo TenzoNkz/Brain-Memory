@@ -1,3 +1,13 @@
+## Parent Diskusi — JE legacy UI restoration package prepared — PROMPT 2/10 — 2026-12-22
+
+- Owner requests exact legacy JE X FYZ Flutter presentation restored across JE Cooler X. Parent package `BRAIN-JE-LEGACY-UI-RESTORE-001` is prepared in `PARENT_EXECUTION_PACKAGE.md` §16 with exact repository/path/operation allowlists, visual references, screenshot/diff acceptance, source/docs gates, Debug-002 and explicit exclusions.
+- Visual target is legacy-faithful Direction B, superseding Direction C only. Home reference: seven 45-dp rows, 42-dp icon frames, 10:14 telemetry/artwork composition and notify strip; flat cards and Roboto; all five tabs and nine supporting surfaces are mapped. Preserve successor functionality/accessibility.
+- JE successor baseline `6d471c7e57ee5ed2833f96ff97ba9d085c66bc5fce7315774879bba90f3a8611` / 394 entries; legacy JEXFYZ reference `40a9fa2a333da0bea21509ea9eb109fa0d81f0d3` / 371 entries; both complete (`truncated=false`).
+- Fresh task IDs are `JE-COOLER-X-FLUTTER-PARITY-002` and `JE-COOLER-X-FLUTTER-DEBUG-002`; verify unused at consumption. Public JE v1.3.0 remains current and unchanged.
+- Single-writer dependency: Parent Agent session state remains `SESSION_STATUS=ACTIVE`, `ACTIVE_MODE=PARENT_EKSEKUSI`, PROMPT_COUNTER 31 and has not explicitly relinquished the JE paths. Package state is therefore `READY_AFTER_PARENT_AGENT_RELEASE`; do not start a second executor until live Agent state/checkpoint confirms release.
+- Intended consumer after release: a fresh ChatGPT Parent Eksekusi conversation at `PROMPT 1/5`, executing both Code Full and Build App phases. Parent Eksekusi ChatGPT counter is UNVERIFIED.
+- No Child source/task/workflow/build/artifact/Release/Firmware/hardware/physical operation changed. Parent package, bounded checkpoint and this status projection are the only changes in this lane.
+
 ## Parent Diskusi — live family rehydration and handoff reconciliation — PROMPT 1/10 — 2026-12-22
 
 - Parent `main` at intake: `92b382bb8e122260adbb90950a37d409914d0160`; complete recursive tree: 170 entries, `truncated=false`. Parent Diskusi bounded save-state is recorded in `CHAT_TRANSFER.md`.
