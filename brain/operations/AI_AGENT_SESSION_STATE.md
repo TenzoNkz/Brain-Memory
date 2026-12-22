@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 20 |
+| PROMPT_COUNTER | 21 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | JE Cooler X is structurally compliant, retry-hardened and rail-colour correct on `bae40f1` with a fully green pipeline. Remaining honest gaps are external or owner-gated: no hardware record exists, skills cite two legacy-only documents, and Release, signing, firmware flash and bench acceptance keep their own gates |
+| Current objective | JE Cooler X has a verified signed release candidate `v1.2.0` (`e88fa8f`) sitting as a draft with six checked assets. The only remaining step for a public GitHub release is the owner publishing that draft; Play publication additionally needs the owner's console, listing assets and privacy policy URL |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19) is JE-only and does not extend the package |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `bae40f1` |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `c68a216`, tag `v1.2.0` on `e88fa8f` |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 21 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Diskusi! Okey lanjutkan sampai siap Jadi App yang terbit di public release bisa? saya minta tolong nama yang versi tang tampil di setting tetap "Telegram @horizontalzzz"`.
+  - Owner identity restored as the shipped version name. Gradle now pins `versionName = "Telegram @horizontalzzz"` instead of inheriting the pubspec version, which is the predecessor contract (`docs/product/APP_NOTES.md`), and the About page shows the same string beside the semantic version. Both sides are pinned by `app/test/ui/settings_pages_test.dart` and `tests/repository/test_release_contract.py`.
+  - Version bumped to `1.2.0` / code `4`. Added `tests/repository/test_release_contract.py` covering identity, packaging, signing secrets, pinned actions and draft-only publication, plus `.github/workflows/android-release-dry-run.yml`, a dispatch-only release compile check that asserts the debug certificate and has no upload or publish path.
+  - `docs/validation/RELEASE_READINESS.md` records every gate as PASS, OWNER GATE or NOT DONE, and separates what the repository can prove from what needs the owner's Play Console.
+  - Tag `v1.2.0` on `e88fa8f` produced release run `51031106693`, success at every step. Draft assets: AAB 53,346,949 bytes, arm64-v8a 22,641,751, armeabi-v7a 20,097,955, x86_64 23,943,035, universal 52,992,481, SHA256SUMS 494.
+  - Verified by reading the downloaded artifacts, not the log: universal APK reports `com.horizontalzzz.jexfyz` / `Telegram @horizontalzzz` / code `4` / min 26 / target 35; split APK reports code `2004` from Flutter's ABI multiplier; the AAB passes `jarsigner -verify` with a certificate valid to 2056-12-14. APK signature scheme v2 only, which is correct for `minSdk 26`.
+  - Debug APK on `e88fa8f` also green (51030970065). Records updated at `c68a216`.
+  - Deliberately not done: the draft was not published and nothing was uploaded to Play. Public release is one owner decision; Play needs the console, store assets and a hosted privacy policy URL.
 
 - PROMPT 20 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Perbaiki semuanya sesuai aturan kamu, saya setuju semua`.
   - Closed the three gaps named at prompt 19 in one work order on the JE repository. Nothing outside them was touched, and no Release, signing, firmware, hardware or publication gate was exercised.
