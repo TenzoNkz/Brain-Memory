@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 15 |
-| ACTIVE_MODE | PARENT_DISKUSI — advisory: identical appearance across screen widths and densities |
-| Current objective | Owner confirmed the goal: the App must look the same even though phone density and width vary. Clarified that dp already neutralises density, so the real variable is screen width in dp; recommended one uniform scale factor from the 360 dp reference, clamped and centred, with the user's text scale applied on top. Parity execution from PROMPT 12 remains open with the JE tree clean |
+| PROMPT_COUNTER | 16 |
+| ACTIVE_MODE | PARENT_EKSEKUSI — legacy UI parity, uniform dp scaling and 1080p goldens executed and pushed |
+| Current objective | Parity and scaling work is pushed as `9778d0f` in JE-Cooler-X-NewRepo. Remaining: confirm the two validation workflows on that exact SHA, update the JE project state file, then start the improvement phase (selected-pill contrast, motion, icon set) as its own authorized step |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
 | Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,19 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 16 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi! Lanjutkan yang terbaik`.
+  - Pushed `9778d0f` to `TenzoNkz/JE-Cooler-X-NewRepo` main. Parent head is recorded separately below.
+  - Legacy parity ported with measured values: `JeStatusIconTile` now uses the predecessor's top-left gradient over `0xFF161E2A` (light base `0xFFF3F6FA`), radius `frame * 0.28`, accent border at 0.26 light / 0.34 dark, near-black `0xFF07111D` shadow at 0.055 / 0.24 with blur `frame * 0.13`, and a 30 dp glyph. The tile keeps its accent when a value is unavailable instead of turning grey.
+  - `JeMetricRow` restored to the predecessor's 45 dp rhythm with a 210 ms `easeInOutCubic` accent tween, 10.5 dp w900 label band, 18.5 dp w900 value with tabular figures, and a minimum height instead of a fixed height so 200% text is never clipped.
+  - `_TabStrip` rebuilt to the predecessor's pills: labels only, no Material icons, 38 dp height, radius 12, solid `0xFF17181C` selected, `0xFF22242A` or `0xFFE4E7EC` unselected with a 1 px border.
+  - New `app/lib/design/je_metrics.dart` provides `JeMetrics` and `JeMetricsScope`. One clamped factor `clamp(width / 360, 1.0, 1.16)` drives geometry and type together so proportions stay identical; the shell, home panel and telemetry rows consume it.
+  - Screenshot harness fixed: default surface is now 1080 x 2400 at DPR 3, that is a 360 x 800 dp canvas, so goldens are true 1080p phone renders. Every golden test now uses DPR 3.
+  - Real typography in tests: four static Roboto instances (400/500/700/900) were generated from the upstream variable font with fontTools and bundled under `app/assets/fonts/`, declared in `pubspec.yaml`, and loaded once through `app/test/flutter_test_config.dart` so no suite inherits a stray system-font frame.
+  - Added `app/test/ui/metrics_test.dart`: scale clamping, uniform geometry-versus-type factor, and row/tile dimensions at 320, 360, 412 and 430 dp. Added a 412 dp golden. Full suite: 98 tests pass, `flutter analyze` clean, 29 repository Python tests OK.
+  - Fixed defects found by looking at the renders: seven telemetry rows were clipped by the old 0.48 height fraction (home region is now the 420 dp token capped at 62% of the viewport), the notify message truncated at one line (now two), `ADAPTIVE MODE` was ellipsised (label band restored), and the product render vanished on the dark canvas (faint radial backdrop at 5.5% white, dark theme only).
+  - Workflows on `9778d0f` were started: Android Source Validation and Documentation Validation both in progress at the time of writing. Not yet verified green, and no APK was built in this prompt.
+  - Documentation drift found and recorded in the JE validation plan: `docs/validation/APP_VALIDATION_PLAN.md` still described the Kotlin/Compose predecessor while the repository contains no Kotlin sources. A Flutter UI validation section was added and the stale section flagged for rewrite.
 
 - PROMPT 15 — 2026-12-22 — PARENT_DISKUSI — Owner: `Ya maksud saya seperti itu, walaupun DPI hp berubah ubah tampilan App tetap sama`.
   - Clarified the underlying fact: dp already removes density from the equation, since 45 dp is about 7.1 mm on every device. What actually varies between phones is the screen width in dp (320 to 430), not the density.
