@@ -1,3 +1,12 @@
+## Parent Diskusi — one-shot handover prepared for the next Agent session — PROMPT 43 (Agent, no fixed cap) — 2026-12-22
+
+- The product repository already owns 18 project skills; 15 of them are now mirrored into the user scope so a conversation opened in the Brain-Memory workspace still has them. `code-review` was skipped to avoid shadowing the generic public skill and `repository-hygiene` is Brain-Memory's own.
+- User scope `~/.agents/skills` holds 29 directories: 14 pinned third-party skills plus 15 product mirrors. Project copies still take precedence inside a product workspace, so the product repository remains the source of truth.
+- New `scripts/restore_agent_skills.py` restores the 14 third-party skills from five pinned commits, verbatim with licence and `SOURCE.md`, and runs no upstream installer or hook. Verified into a temporary scope (14/14, bodies identical) and with `--check` against the live scope (0 missing).
+- New `brain/operations/AGENT_SKILL_CATALOG.md` records scopes, precedence, pinned commits, licences, restore procedure, the review standard and the rejected repositories. New `brain/operations/AI_AGENT_NEXT_SESSION_STARTER.md` carries the paste-ready opening message and the state session 4 must inherit.
+- Local gates before push: inventory PASS (112 tracked files), layout PASS, 25 repository unit tests OK, byte hygiene clean on every new file.
+- Nothing was built, released, flashed or installed on a device. The single-batch UI fix remains the next authorized work item.
+
 ## Parent Diskusi — skill readability verified, one mirror defect fixed — PROMPT 41 (Agent, no fixed cap) — 2026-12-22
 
 - File level: all 14 installed skills pass format and reference validation (name equals directory, valid description, every backticked reference resolves); the engine cache holds 91 skills with no duplicate frontmatter names.

@@ -15,6 +15,9 @@ Parent, JE X FYZ and LOGOS S10 follow `docs/architecture/REPOSITORY_ARCHITECTURE
 | [docs/validation/HANDOFF_2026-12-21.md](../../docs/validation/HANDOFF_2026-12-21.md) | JE Cooler X release-lane handoff | active |
 | [.agents/README.md](../../.agents/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [.agents/skills/README.md](../../.agents/skills/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
+| [brain/operations/AGENT_SKILL_CATALOG.md](../operations/AGENT_SKILL_CATALOG.md) | Skill scopes, pinned upstream commits and the restore procedure | active |
+| [brain/operations/AI_AGENT_NEXT_SESSION_STARTER.md](../operations/AI_AGENT_NEXT_SESSION_STARTER.md) | Paste-ready starter and inherited state for the next Agent session | active |
+| [scripts/restore_agent_skills.py](../../scripts/restore_agent_skills.py) | Restores the reviewed third-party skills from pinned commits into the user scope | active |
 | [.agents/skills/repository-hygiene/README.md](../../.agents/skills/repository-hygiene/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [.agents/skills/repository-hygiene/SKILL.md](../../.agents/skills/repository-hygiene/SKILL.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
 | [.github/README.md](../../.github/README.md) | Canonical Parent repository file; authoritative content remains at this path. | TRACKED |
