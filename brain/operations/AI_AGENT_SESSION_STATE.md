@@ -10,7 +10,7 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 28 |
+| PROMPT_COUNTER | 29 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
 | Current objective | JE Cooler X `v1.2.1` is public from `0c7efab` and carries the restyled dashboard (LED strip preview, firmware-synced animation, Chakra Petch display face, motion vocabulary). Remaining work is owner-driven: install and BLE verification on real hardware, optional Play Console upload, or the next UI increment |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started. Session 3 work (prompts 16-19 and 23-25) is JE-only and does not extend the package |
@@ -26,6 +26,13 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 29 — 2026-12-22 — PARENT_DISKUSI — Owner: `Apakah ada tools yang bisa kamu pasang untuk membuat UI app supaya tidak ai slop?`
+  - Verified candidates against pub.dev today instead of guessing versions: `forui 0.28.1` (needs Flutter >= 3.50.0, host has 3.50.3, so compatible), `mix 2.5.0` (>= 3.44), `shadcn_ui 0.61.2` (>= 3.47), `alchemist 0.15.0` (>= 3.44), `device_preview 3.0.0`, `rive 0.14.11`, `lottie 3.8.2`, `flutter_svg 2.6.0`, `flex_color_scheme 9.0.0`.
+  - Proved two tools already work here rather than promising them: headless Chromium rendered the direction-C mock at exact 360x780 dp with the real Chakra Petch files and product asset, and `pixelmatch` computed a quantitative diff between two existing goldens (85.7 % of pixels between `dashboard_dark.png` and `dashboard_light.png`), so a before/after gate is available.
+  - Recommendation given: reference-and-diff loop first (mock harness plus pixel diff plus `alchemist` multi-size goldens), then one component library for controls (`forui`) while data visuals stay custom-painted, `flutter_svg` for vector instrument glyphs, and a contrast script; explicitly advised against stacking three component libraries.
+  - Stated the limit plainly: packages raise the floor but cannot supply hierarchy, taste or a verdict, so the direction-C mock approval is still the gating decision.
+  - No App dependency, source, golden, version or release change was made in this prompt.
 
 - PROMPT 28 — 2026-12-22 — PARENT_DISKUSI — Owner: `Diskusi! Pilihan C` (predecessor composition plus gauge and chart upgrade).
   - Read the predecessor composition to be faithful to: `JEXFYZ-App/app/lib/dashboard_home_tab.dart` is a 48 dp header row, then a `Row` with `Expanded(flex:10)` telemetry column of seven `_homeMetric` rows against `Expanded(flex:14)` product artwork right-aligned through `LayoutBuilder` and `Transform.scale(1.08)`, then `_homeNotify()`. The successor already copies that skeleton, so direction C is not a layout rewrite: the gap is rendering quality and data graphics, not geometry.
