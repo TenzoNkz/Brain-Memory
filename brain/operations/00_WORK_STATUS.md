@@ -1,3 +1,12 @@
+## Parent Diskusi — fourteen public skills added to the engine — PROMPT 40 (Agent, no fixed cap) — 2026-12-22
+
+- At the owner's request the public skill ecosystem was surveyed and useful skills were installed autonomously, in two places: `/var/openhands/cache/skills/public-skills/skills` (engine) and `.agents/skills` (workspace, untracked).
+- Installed, verbatim with `SOURCE.md` attribution and licence files: `ui-ux-pro-max` (MIT), `dart-best-practices`, `dart-test-fundamentals`, `dart-doc-validation` (Apache-2.0, `kevmoo/dash_skills`), `flutter-testing`, `flutter-animations`, `flutter-internationalization`, `flutter-adaptive-ui` (MIT, `MADTeacher/mad-agents-skills`), `flutter-accessibility`, `flutter-build-release`, `flutter-ci-cd` (BSD-3-Clause, `thienqo/flutter-skills`), `systematic-debugging`, `verification-before-completion`, `test-driven-development` (MIT, `obra/superpowers`).
+- Verification per skill: frontmatter `name` + `description` valid, no duplicate names across the 91 skills on disk, executable surface limited to two inspected local-only shell helpers, and no network/`subprocess`/`eval`/credential/install-instruction patterns.
+- Rejected after inspection: `hallmark` and `impeccable` (web-page browser tooling, 8.4 MB combined), `anthropics/skills` (no SPDX licence plus overlap with installed skills).
+- Known gap, stated rather than papered over: golden-test and CustomPainter glyph conventions are not covered by any installed skill, so they stay repository-owned; a project skill is the correct home if the owner wants them reusable.
+- These skills load from the next Agent session because a conversation's skill registry is fixed at start. No Child repository write, build, Release, Firmware, hardware or device action was performed.
+
 ## Parent Diskusi — the UI/UX Pro Max skill is installed for engine use — PROMPT 39 (Agent, no fixed cap) — 2026-12-22
 
 - Owner supplied `github.com/nextlevelbuilder/ui-ux-pro-max-skill` and asked whether it can be made a skill. Reviewed, installed, and smoke-tested; the answer is yes.
