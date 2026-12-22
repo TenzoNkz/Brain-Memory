@@ -2018,3 +2018,54 @@ The owner has authorized a comprehensive improvement pass for both named success
 - Dependency gate: satisfied. `BRAIN-AI-AGENT-PER-REPOSITORY-001` and `BRAIN-CHAT-ROLE-PROMPT-BUDGET-001` are terminal COMPLETED with read-back evidence, so the status above is `READY_FOR_PARENT_EKSEKUSI` and the package may be consumed by exactly one Parent Eksekusi executor.
 - Not yet performed: consumption. No Child file, task slot, workflow dispatch, App build, APK, artifact, Release, Firmware, hardware, device or physical operation was performed, and DEC-BRAIN-033 remains reserved and unadopted until consumption.
 - Separate optional owner decision, not authorized here: formally recording the two legacy repositories as retired in `brain/registries/projects/INDEX.md` and `ADOPTION_MATRIX.md`. That is a governance-record change needing its own exact allowlist; this package does not modify either file for retirement.
+
+### 15. JE Cooler X completion continuation — owner directive 2026-12-22 — PARENT_EKSEKUSI PROMPT 4
+
+**Status:** CONSUMING — continuation of `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` for the JE successor only. The owner issued `Eksekusi!` with the instruction to finish JE Cooler X completely as the newest full app. Logos FrostLink X is deferred by that instruction and remains unconsumed.
+
+#### 15.1 Owner directive and scope resolution
+
+- The owner directed JE-first completion and asked whether the Agent can now create the signing keystore. Verified answer: a signing identity already exists (`brain/registries/release-keys/je-cooler-x/release-signing.json`, alias `je-cooler-x`, RSA 4096), `release.yml` already materialises it and `app/android/app/build.gradle.kts` already consumes `JE_STORE_FILE`/`JE_STORE_PASSWORD`/`JE_KEY_ALIAS`. No new identity is created; a fresh identity would break upgrade continuity.
+- Owner decisions still open and therefore not taken here: production Release publication, store upload, and any migration of the keystore out of the public record. Section 1 and Section 11 of this package keep production signing, Release, AAB and publication outside this work order.
+- Therefore this continuation completes the App itself plus the non-publishing Debug delivery: source parity with the legacy JE Flutter presentation and behavior, acceptance gates that the previous stage did not satisfy, and a fresh Debug artifact.
+
+#### 15.2 Fresh task identities
+
+| Purpose | Identity |
+|---|---|
+| JE continuation Code Work Package | `JE-COOLER-X-FLUTTER-PARITY-002` |
+| JE continuation Build App task | `JE-COOLER-X-FLUTTER-DEBUG-002` |
+
+`JE-COOLER-X-FLUTTER-MIGRATION-001` and `JE-COOLER-X-FLUTTER-DEBUG-001` are consumed history and are not reopened. Tasks 001–004 of the native era remain immutable.
+
+#### 15.3 Exact path authority
+
+Sections 5 and 7 of this package already authorize the paths this continuation needs, so no adjacent-path amendment is required:
+
+- JE `app/lib/**`, `app/test/**`, `app/integration_test/**`, `app/android/**` — ADD/expand within the existing Flutter application prefixes.
+- JE `.github/workflows/android-validation.yml`, `.github/workflows/android-debug-apk.yml`, `tests/repository/test_android_workflows.py`, `tests/repository/test_flutter_app_contract.py` — MODIFY within the existing entries.
+- JE `AGENTS.md`, `README.md`, `brain/policy/MASTER_POLICY.md`, `brain/memory/PROJECT_STATE.md`, `brain/memory/HANDOVER.md`, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/00_WORK_STATUS.md`, `docs/product/APP_SPECIFICATION.md`, `docs/architecture/APP_ARCHITECTURE.md`, `docs/validation/APP_VALIDATION_PLAN.md` — MODIFY within the existing entries.
+- Parent `brain/registries/decisions/DECISION_LOG.md` (DEC-BRAIN-033 appended), `brain/registries/projects/JE_COOLER_X.md`, `brain/registries/projects/ADOPTION_MATRIX.md`, `brain/memory/CHANGELOG.md`, this package section, `brain/operations/CHAT_TRANSFER.md`, `brain/operations/00_WORK_STATUS.md` — MODIFY within Section 7.
+
+Explicitly outside this continuation: `.github/workflows/release.yml`, `.github/workflows/documentation-validation.yml`, signing configuration and secrets, `archive/**`, legacy repositories, Firmware and hardware paths.
+
+#### 15.4 Acceptance gaps this continuation must close
+
+1. **Golden coverage absent.** Zero `matchesGoldenFile` usage in `app/test`, while Section 10 requires golden/widget coverage for the dashboard shell, all five tabs, Default/Light/Dark, status states and primary controls.
+2. **Emulator instrumentation absent.** No `app/integration_test/`, `android-validation.yml` runs only `flutter test`, `android-debug-apk.yml` has no emulator step, and `test_android_workflows.py` asserts no instrumentation requirement. Section 8 Stage C and Section 9 require bounded emulator `flutter test integration_test` and state that skipped instrumentation is not SUCCESS.
+3. **Functional parity gaps** measured against the read-only legacy `JEXFYZ-App` at `40a9fa2a` (31 files / 20,931 lines in `app/lib`) versus the successor at `4a7c71a2` (31 files / 5,562 lines plus 854 test lines): usage analytics (legacy 3,683 lines of analytics, store, write queue, recorder, animated line chart, timeline, temperature summary and HOT/P1 coverage) against a single sparkline; home notification card (1,249); settings sub-pages About/Language/Appearance/Notifications/Bluetooth (770) against one screen; connection sheet (508) against a full screen; floating-monitor settings view (347); dashboard display menu (214).
+4. **Governance drift.** DEC-BRAIN-033 was cited by JE records but absent from this decision log until this continuation appended it.
+
+#### 15.5 Cycles and gates
+
+- **Cycle 1 — acceptance.** Golden suite, `app/integration_test/**`, bounded emulator gate in Source Validation, matching contract assertions, and DEC-BRAIN-033 adoption. Gate: local `flutter analyze` clean and `flutter test` green; same-SHA Flutter Source Validation with instrumentation PASS, not skipped.
+- **Cycle 2 — parity.** Analytics engine and screen, notification card, settings sub-pages, connection sheet, floating-monitor settings, display menu, with unit/widget coverage. Gate: analyze clean, full test suite green, goldens stable, no overflow at 320 dp / 200 % text, 48 dp touch targets, reduced-motion respected.
+- **Cycle 3 — delivery.** Fresh Debug task `JE-COOLER-X-FLUTTER-DEBUG-002` bound to the final source SHA, guarded non-publishing Debug APK, artifact download and byte-for-byte round trip, then records closeout. Production signing, Release, AAB and publication remain NOT AUTHORIZED.
+
+#### 15.6 Recovery envelope
+
+Ordinary in-scope defects are repaired autonomously per DEC-BRAIN-028: inspect the exact run/job/step and log, isolate the root cause, apply the smallest fix inside Sections 5 and 15.3, add regression coverage, and revalidate the new exact SHA. No blind retries, no test weakening, no golden regeneration used to hide a visual regression, and no reuse of a consumed trigger. A necessary adjacent path requires a committed amendment listing that exact path first.
+
+#### 15.7 Explicit exclusions
+
+No production signing, Release, AAB, store publication, device install, cutover, official-App identity, Firmware, BLE device session, OTA, USB/serial/GPIO, hardware, energized load, physical validation or safety acceptance. No legacy repository change. No FrostLink work in this continuation.

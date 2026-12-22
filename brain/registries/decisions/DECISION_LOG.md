@@ -464,3 +464,28 @@ Applies to Brain-Memory and the currently registered JE X FYZ / JE Cooler X and 
 ### Scope and non-goals
 
 Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor repositories. It changes only the ChatGPT prompt budget and lifecycle. It does not change task authorization, repository topology, task slots, workflows, App source, builds, artifacts, Release/signing, Firmware, hardware or physical operations.
+
+## DEC-BRAIN-033 — Flutter is the first-party App framework for both JE/LOGOS successors — 2026-12-22
+
+**Status:** OWNER-DIRECTED — the owner requires both successor Apps to return to Flutter/Dart because the native Kotlin/Jetpack Compose UI is too rigid. Reserved by `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` and appended at package consumption, after DEC-BRAIN-031 and DEC-BRAIN-032 were adopted.
+
+### Decision
+
+1. **Framework.** Flutter/Dart is the required first-party application framework for `TenzoNkz/JE-Cooler-X-NewRepo` and `TenzoNkz/Logos-FrostLink-X-NewRepo`. All first-party screens, navigation, presentation, application state, reducers, business/domain logic, protocol logic, persistence coordination and App-owned tests are Dart/Flutter. No Jetpack Compose screens, Kotlin ViewModels, Kotlin reducers, Kotlin UI state or first-party Kotlin application/domain logic remain.
+2. **Android host boundary.** The Flutter Android embedding and generated Gradle configuration are permitted. The first-party Android entry point stays a minimum Flutter host, preferring a Java `FlutterActivity` bootstrap. Kotlin DSL used only as Gradle build configuration is not Kotlin application UI. Third-party Flutter plugins may contain their own native code. A custom first-party Android adapter is permitted only where a documented Flutter plugin cannot safely satisfy a required platform capability; it stays minimal, isolated behind a typed MethodChannel/EventChannel contract, and carries no product UI or domain decisions.
+3. **Visual intent.** No mechanical language-only port. JE restores the established read-only legacy Flutter visual identity as its primary UI reference and does not invent a new visual language. FrostLink receives a deliberate dark Liquid Glass design system with real backdrop blur, not a conventional solid-card Material theme. Product identities stay separate.
+4. **Legacy separation.** `TenzoNkz/JEXFYZ-App` and `TenzoNkz/Logos-S10-App` are read-only source/design references. No file move, branch change, history rewrite, repository merge or task-state change, and no wholesale copy. Asset provenance and licensing are recorded before any asset is copied.
+5. **JE invariants.** Preserve application ID `com.horizontalzzz.jexfyz` with non-publishing Debug suffix `.debug`; official-App identity remains NOT IMPLEMENTED and fail-closed. Preserve BLE/GATT/P1 framing, synchronization, command/ACK mapping, telemetry semantics, reconnect ordering, voltage/Adaptive/Peltier/Fan interlocks, persisted settings, known-device state, 30-day local usage history, notifications, foreground connected-device work and opt-in floating monitor. Firmware-origin telemetry alone is authoritative; a simulated reading is never presented as device telemetry.
+6. **FrostLink invariants.** Preserve application identity `com.horizon.logoss10ultra` with Debug suffix `.debug`; stay an offline/local-only simulator with exactly Control and Lighting destinations. No Bluetooth/BLE, network, USB, serial, GPIO, sensor, actuator, backend, account, analytics, permission, Firmware or device integration, and every generated value stays visibly labelled `SIM`, `SIM °C` or `SIM W`.
+7. **Embedded boundary.** ESP32-C3 / ESP32-S3 firmware remains a separately governed embedded C/C++ deliverable. This decision authorizes no firmware edit, compile, flash, OTA, device session, electrical/load operation, hardware access, physical test or safety acceptance.
+8. **Delivery boundary.** Each successor receives Flutter Source Validation and Documentation Validation on the same exact source SHA/tree, then a fresh task-gated non-publishing `.debug` APK build with artifact round-trip verification. Production signing, Release, AAB, store publishing, device install and cutover remain separate owner-authorized phases and are not implied by Debug acceptance.
+
+### Supersession and preservation
+
+- Supersedes the Kotlin + Jetpack Compose platform selection of DEC-BRAIN-025 for these two named successor Apps only. Every other provision of DEC-BRAIN-025, and all legacy repository authority, cutover gates, security, Firmware, hardware and physical-safety boundaries, remain in force.
+
+### Canonical implementation
+
+- Parent package `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` in `brain/operations/PARENT_EXECUTION_PACKAGE.md` carries the exact per-repository allowlists, stages and acceptance gates.
+- JE successor records: `AGENTS.md`, `brain/policy/MASTER_POLICY.md`, `brain/memory/PROJECT_STATE.md`, `docs/architecture/APP_ARCHITECTURE.md` and `tests/repository/test_flutter_app_contract.py`.
+- FrostLink successor records adopt the same decision when its migration stage runs.
