@@ -2125,3 +2125,16 @@ Newly authorized in addition to sections 5, 7 and 15.3:
 #### 15.9.4 Explicit exclusions
 
 No Play Store, no store metadata, no backend, no licensing server, no anti-debug, root detection or tamper check, no history rewrite, no repository visibility change, no deletion of the existing `v1.0.0` and `v1.1.0` drafts, no Firmware, hardware, device session, OTA, USB/serial/GPIO or physical-safety operation.
+
+#### 15.9.5 Execution record — 2026-12-22
+
+- Identity rotated. New PKCS12 `je-cooler-x-2026`, RSA 4096, SHA256withRSA, valid 2026-12-22 to 2056-12-14, SHA-256 `30:E8:65:19:…:7F:4A:0A`. Generated in the sandbox with `keytool`, uploaded as four repository secrets through the Actions secrets API with sealed-box encryption, and never written to git, a log or the transcript.
+- `release.yml` now fails closed when a secret is missing and has no keystore fallback; the expected fingerprint is derived from the resolved keystore instead of a committed record; the bundle and both APK builds carry `--obfuscate --split-debug-info`; a universal APK is built and asserted to contain `lib/arm64-v8a`, `lib/armeabi-v7a` and `lib/x86_64`; the symbols are uploaded as a seven-day workflow artefact and kept out of the release.
+- `app/android/app/build.gradle.kts` enables `isMinifyEnabled` and `isShrinkResources` with `app/android/app/proguard-rules.pro`; `scripts/materialize_signing.py` was deleted with the fallback.
+- Version `1.1.1+3`. Source Validation `50994019236` on `29330ec` SUCCESS, Documentation Validation `50994019220` SUCCESS, guarded Non-publishing Debug APK `50994411481` SUCCESS.
+- First release attempt `50994427550` FAILED at the build step: the split APKs were copied from `app/build/...` while the step runs with `working-directory: app`. Fixed in `efb2d2b`; the tag was moved to that commit and re-run.
+- Release run `50997590436` on `efb2d2b` SUCCESS, all fourteen steps green, including secrets-only identity resolution, identity verification, obfuscated build, signing/identity/hash verification, symbol upload and draft publication.
+- Draft `v1.1.1` assets: universal 52,485,911 B `598d11b7…fa219`, arm64 22,266,249 B `2bd38664…de52c`, armeabi-v7a 19,656,917 B `364eff81…7bdd1d`, x86_64 23,501,997 B `e894b067…fe1b69`, AAB 52,853,804 B `43ae1936…ef6bcab`, plus `SHA256SUMS`.
+- Independent verification of the published universal APK: SHA-256 matched `SHA256SUMS`; package `com.horizontalzzz.jexfyz`; versionName `1.1.1`; versionCode `3`; minSdk 26; targetSdk 35; certificate SHA-256 equal to the new identity; three ABIs present; one `classes.dex`; eighteen Flutter asset entries.
+- Obfuscation measured against the previous release on the same ABI: `libapp.so` fell from 5,112,792 B to 4,260,824 B and the Dart names `UsageAnalytics`, `AppController`, `FloatingMonitorScreen`, `SettingsRepository` and `JeLineChart` are present in `v1.1.0` and absent in `v1.1.1`. `classes.dex` grew from 1,184,640 B to 1,701,200 B because the Flutter keep rules prevent shrinking of the embedding; the APK is nevertheless 651,784 B smaller overall.
+- Known residual, recorded rather than hidden: the build log warns that the generated ELF keeps DWARF debug information; obfuscation renames Dart symbols but does not strip that section. Still NOT RUN: install and a BLE session on real hardware.

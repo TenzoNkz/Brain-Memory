@@ -34,10 +34,20 @@ Consequences, recorded honestly:
   identity for distribution.
 - No buyer holds an install yet, so rotation costs no upgrade continuity.
 
-Replacement: a new PKCS12 identity, held only in the repository's Actions
-secrets. Its fingerprint is recorded here after the first successful hardened
-build, because a fingerprint is only meaningful once an artefact exists to check
-it against.
+Replacement: `je-cooler-x-2026`, held only in the repository's Actions secrets.
+
+| Field | Value |
+|---|---|
+| Key alias | `je-cooler-x-2026` |
+| Keystore type | PKCS12, RSA 4096, SHA256withRSA |
+| Subject | `CN=JE Cooler X, OU=Release, O=TenzoNkz, C=ID` |
+| Valid | 2026-12-22 to 2056-12-14 |
+| SHA-256 fingerprint | `30:E8:65:19:E2:29:D7:80:D5:35:E6:8D:AE:83:72:3B:D1:AC:A8:D2:52:07:F9:4A:9F:5D:9C:28:9E:7F:4A:0A` |
+| Secret names | `ANDROID_KEYSTORE_BASE64`, `ANDROID_STORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD` |
+
+Proven on 2026-12-22 by release run `50997590436` on `efb2d2b` and by an
+independent read of the published universal APK, which reports this fingerprint
+and versionName `1.1.1` / versionCode `3`.
 
 ## Restoring an identity locally
 

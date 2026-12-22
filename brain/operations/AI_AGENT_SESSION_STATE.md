@@ -10,11 +10,11 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 8 |
-| ACTIVE_MODE | PARENT_DISKUSI — history purge and tidy-up complete; ready for the owner's `Eksekusi!` |
-| Current objective | Execute DEC-BRAIN-034 under package section 15.9: rotate the exposed signing identity to repository secrets only, harden the release build with R8 plus Dart obfuscation, add a universal APK, and cut `v1.1.1` for private sale while the repositories stay public. History purge is done; awaiting one `Eksekusi!` |
+| PROMPT_COUNTER | 9 |
+| ACTIVE_MODE | PARENT_EKSEKUSI — section 15.9 executed: identity rotated, build hardened, `v1.1.1` cut and verified |
+| Current objective | Section 15.9 is complete and verified. Next optional work, on owner instruction only: publish or keep the `v1.1.1` draft, close the DWARF-strip residual, or start FrostLink |
 | Active Parent package | `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` — `READY_FOR_PARENT_EKSEKUSI`, partially consumed by session 2. JE Flutter Stage A/A2 and the legacy visual restoration stage are terminal with same-SHA Source Validation and a guarded Debug APK; Logos FrostLink X Flutter work has not started |
-| Last verified Parent main | this record's own commit, read back after push; JE successor main `073fcd5bb1ff911bbf1ba428f8fa1dd6248a674dd4b66bfd7a58e9375f7cf478` (tag `v1.1.0`) |
+| Last verified Parent main | this record's own commit, read back after push; JE successor main `efb2d2bbbb76b6c95e13b0907c3051a9019602fb4bfe6f58363ca2b8f6a66cd4` (tag `v1.1.1`) |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
 
 The first separately submitted owner message after the owner actually creates this Parent Agent conversation becomes prompt 1. Initial state before the owner creates this chat: `CHAT_CREATED=false`, `SESSION_STATUS=NOT STARTED`, `PROMPT_COUNTER=0`, `ACTIVE_MODE=NONE`. Count each owner message once across Parent Diskusi and Parent Eksekusi modes. Assistant responses, tools and internal mode switches do not count. The counter is monotonic and has no fixed 10-message cap; real platform context, usage, tool, runtime and permission limits still apply.
@@ -26,6 +26,15 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+
+- PROMPT 9 — 2026-12-22 — PARENT_EKSEKUSI — Owner: `Eksekusi!`.
+  - Rotated the signing identity: new PKCS12 `je-cooler-x-2026`, RSA 4096, SHA256withRSA, valid 2026-12-22 to 2056-12-14, SHA-256 `30:E8:65:19:…:7F:4A:0A`, generated with `keytool` after installing a headless JDK in the sandbox. Uploaded `ANDROID_KEYSTORE_BASE64`, `ANDROID_STORE_PASSWORD`, `ANDROID_KEY_ALIAS` and `ANDROID_KEY_PASSWORD` to `TenzoNkz/JE-Cooler-X-NewRepo` through the Actions secrets API with sealed-box encryption (four `HTTP 201` responses). No secret value was printed, logged or committed, and the local keystore and password file were deleted after the signed build proved the identity.
+  - Hardened the build: `isMinifyEnabled` and `isShrinkResources` with a new `proguard-rules.pro`; `--obfuscate --split-debug-info` on the bundle and both APK builds; a universal APK asserted to carry all three ABIs; symbols uploaded as a seven-day artefact and excluded from the release; signing resolves from secrets only and fails closed; `scripts/materialize_signing.py` deleted with the retired fallback. Version `1.1.1+3`.
+  - First release run `50994427550` FAILED at the build step because the split APKs were copied from `app/build/...` inside a step whose working directory is already `app`. Root cause isolated from the job log, fixed in `efb2d2b`, tag moved, re-run.
+  - Release run `50997590436` on `efb2d2b` SUCCESS with all fourteen steps green. Source Validation `50994019236` and Documentation Validation `50994019220` SUCCESS on `29330ec`; guarded Non-publishing Debug APK `50994411481` SUCCESS.
+  - Independent verification beyond CI: downloaded the published universal APK, matched its SHA-256 against `SHA256SUMS`, and read it with androguard — package `com.horizontalzzz.jexfyz`, versionName `1.1.1`, versionCode `3`, minSdk 26, targetSdk 35, certificate SHA-256 equal to the new identity, three ABIs, one dex, eighteen Flutter assets.
+  - Obfuscation proven by comparison, not by assertion: `libapp.so` fell 5,112,792 B to 4,260,824 B and the Dart names `UsageAnalytics`, `AppController`, `FloatingMonitorScreen`, `SettingsRepository` and `JeLineChart` are present in `v1.1.0` and absent in `v1.1.1`. `classes.dex` grew 1,184,640 B to 1,701,200 B because the Flutter keep rules block embedding shrinking; net APK is 651,784 B smaller.
+  - Residuals recorded: DWARF debug information remains inside the ELF per the build warning; install and a BLE session on real hardware are still NOT RUN; the draft release is unpublished by design.
 
 - PROMPT 8 — 2026-12-22 — PARENT_DISKUSI — Owner: `Hapus history git! rapikan semuanya baru kita lanjutkan eksekusi jika kamu sudah siap`.
   - Purge executed with `git filter-repo --invert-paths` on `brain/registries/release-keys/je-cooler-x/release-signing.json`. Verified afterwards: zero commits match the store password, the key password or the keystore payload; zero trees hold the file; commit count unchanged at 695, so history is rewritten rather than truncated.
