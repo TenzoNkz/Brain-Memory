@@ -2142,7 +2142,7 @@ No Play Store, no store metadata, no backend, no licensing server, no anti-debug
 
 ## BRAIN-JE-LEGACY-UI-RESTORE-001 — exact JE X FYZ legacy UI restoration
 
-**Status:** READY_FOR_PARENT_EKSEKUSI — prepared by Parent Diskusi on 2026-12-22. This is a new JE-successor-only UI work order. It is not consumed. Parent Eksekusi ChatGPT is the sole executor and stands in for both Child Code Full and Child Build App for the exact phases below.
+**Status:** READY_AFTER_PARENT_AGENT_RELEASE — prepared by Parent Diskusi on 2026-12-22. This is a new JE-successor-only UI work order. It is not consumed. ChatGPT Parent Eksekusi is the intended sole executor for both Code Full and Build App phases, but may not consume it until the existing Parent Agent releases its active PARENT_EKSEKUSI lane and the JE paths are relinquished.
 
 ### 1. Owner objective and current design decision
 
@@ -2382,5 +2382,5 @@ CI does not prove physical BLE behavior, OEM appearance, official-App trust or h
 
 ### 10. Final consumer and lane routing
 
-One genuinely new ChatGPT **Parent Eksekusi!** conversation at `PROMPT 1/5` consumes this package as Parent Code Full + Parent Build App. Re-fetch the Parent and Child trees/task/checkpoint/workflow state at consumption. The package includes both implementation and Debug/QC phases, so it does not leave a separate child-local App task or require another Child chat. The repository-scoped Parent Agent's separate counter and execution checkpoint must not be borrowed; no concurrent Agent/Child writer is permitted. Parent Diskusi remains planning-only and this package cannot be executed in the current Diskusi lane.
+The intended consumer is one genuinely new ChatGPT **Parent Eksekusi!** conversation at `PROMPT 1/5`; it executes both Parent Code Full and Parent Build App phases. This package is deliberately `READY_AFTER_PARENT_AGENT_RELEASE`, not immediately consumable: the latest read-back of `brain/operations/AI_AGENT_SESSION_STATE.md` (blob `6f2c493ff3e4a206d18eab76082bc1bb6496fa43`) still reports `SESSION_STATUS=ACTIVE`, `ACTIVE_MODE=PARENT_EKSEKUSI`, `PROMPT_COUNTER=31`, and the prior partially-consumed package. Its current-objective row is stale (`v1.2.1`) while its PROMPT 31 history records v1.3.0. Do not start a second executor against JE until the Parent Agent's live session state no longer holds the active PARENT_EKSEKUSI lane and its execution checkpoint explicitly relinquishes these paths. Re-fetch that state at handoff; do not alter or borrow its counter. JE latest Actions audit has no queued/in-progress run; Documentation Validation `51067604019` is terminal SUCCESS on current main `6d471c7e...`, but this does not substitute for Agent-lane release. After release, re-fetch all branches, task slots, full trees and exact blobs; the new ChatGPT Parent Eksekusi conversation starts at `PROMPT 1/5`. No separate Child-local App task/chat is left over. Parent Diskusi remains planning-only and cannot execute this package.
 
