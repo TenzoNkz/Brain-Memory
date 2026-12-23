@@ -2676,3 +2676,129 @@ Not claimed: the non-publishing Debug APK gate has not re-run on `81ccf300…` b
 last change touched only workflow files outside that workflow's `paths`; Google Play
 upload, store listing, official-App identity, trusted enrollment, firmware-side
 authorization, Firmware, hardware and device operations remain out of scope.
+
+## BRAIN-JE-COOLER-X-INDICATOR-POPUP-001 — premium status-indicator rebuild and Bluetooth popup restoration
+
+**Status:** READY_FOR_PARENT_EKSEKUSI. Prepared in Parent Diskusi on 2026-12-23 (ChatGPT Parent Diskusi PROMPT 3/10). This is a new, unconsumed package; it does not reopen any earlier JE migration, icon, Debug or Release task.
+
+### 1. Owner objective and interpretation
+
+Rework every JE status-indicator icon into a visibly richer, complex, precise, professional and modern animated family; do not settle for simple generic line glyphs, decorative AI-looking gradients, arbitrary glow or repeated ring motifs. Restore a modal Bluetooth popup when the Home Bluetooth icon is tapped.
+
+Interpret the owner's phrase “Pop up ketiga icon Bluetooth di pencet” as “restore the popup when the Bluetooth icon is pressed”. The Home Bluetooth icon must open the Connection modal in both connected and disconnected states; tapping it must no longer disconnect immediately. In connected state, the popup shows the active connection/device and offers an explicit Disconnect action. In disconnected state, preserve the existing permission-aware manual discovery/connection flow. No alternate BLE client or new scan owner is introduced.
+
+“All indicator icons” means all ten JexAnimatedIconKind status glyphs and their shared status-icon presentation, including Home and existing control-row call sites. Static action/navigation icons outside the status-indicator family are not in scope.
+
+### 2. Live source baseline and evidence
+
+| Field | Verified value |
+|---|---|
+| Target | TenzoNkz/JE-Cooler-X-NewRepo / main |
+| Main HEAD and tree | 74ef6e041581591a391ea504473e3c0cdaaf34e81a32382e7acae5ffcc09a0f2 |
+| Recursive tree | 386 entries; truncated=false |
+| Framework | Flutter 3.50.3 / Dart 3.14.3; use existing pinned toolchain and locked dependencies |
+| Last Android Source Validation for current icon code | Commit 83dbd82a8e7a168ad2f983778507a8795f04bf14114b711173ccddabc233c032; run 51283773754; SUCCESS |
+| Documentation Validation on that source commit | Run 51283773830; SUCCESS |
+| Documentation Validation on current docs-only HEAD | Run 51287158602; SUCCESS |
+| Latest published release | v1.4.3; release run 51285490405 SUCCESS, isDraft=false, six assets. Immutable history; do not retag or rewrite. |
+| Legacy source | TenzoNkz/JEXFYZ-App main 39a646ce0dd34846b581f2f40450169001b6838c; 371 entries, complete; read-only. |
+
+The app code at current HEAD is the icon implementation from 83dbd82; 74ef6e0 is a documentation-only follow-up. No Source Validation run exists on 74ef6e0 itself; use exact-SHA validation for every new final source SHA.
+
+Repository state is Flutter, not the historical Kotlin/Compose tree. The Child AGENTS/status/checkpoint contain stale native task summaries (including the old 127-entry baseline) and do not describe current source truth. The current status still carries earlier migration/Debug identifiers; the active checkpoint also retains the consumed historical BRAIN-JE-LOGOS-UNBLOCK-002 package. Preserve those records as history, reconcile only the current task-slot projection under this package, and do not reuse their IDs or evidence.
+
+### 3. CODE_WORK_PACKAGE — JE-COOLER-X-INDICATOR-REWORK-001
+
+**Status:** READY_FOR_PARENT_EKSEKUSI. Parent Eksekusi is the sole writer for the exact paths below. This package replaces no independent Child-local task outside its exact scope.
+
+**Objective:** deliver a complete V2 status-indicator visual and motion system plus the restored Home Bluetooth interaction, preserving all existing product and protocol semantics.
+
+**Exact implementation/test/workflow paths (MODIFY unless NEW is stated):**
+
+- app/lib/jex_icon_geometry.dart
+- app/lib/jex_icon_spec.dart
+- app/lib/jex_animated_icon.dart
+- app/lib/jex_animated_glyph.dart
+- app/lib/dashboard_home_tab.dart
+- app/lib/main.dart
+- app/lib/connection_sheet.dart
+- app/test/jex_icon_choreography_test.dart
+- app/test/jex_icon_state_change_test.dart
+- app/test/jex_animated_icon_test.dart
+- app/test/jex_icon_phase_sheet_test.dart
+- app/test/jex_status_icon_tile_test.dart
+- app/test/widget_test.dart
+- app/test/connection_scan_state_test.dart
+- app/test/connection_sheet_test.dart (NEW)
+- docs/design/ICON_SYSTEM.md
+- docs/design/ICON_MOTION_PREMIUM_SPEC.md
+- docs/design/DESIGN_NOTES.md
+- docs/records/UI_INDICATOR_REWORK_2026-12-23.md (NEW)
+- docs/product/APP_SPECIFICATION.md
+- docs/architecture/APP_ARCHITECTURE.md
+- docs/validation/APP_VALIDATION_PLAN.md
+- .github/workflows/android-debug-apk.yml
+- tests/repository/test_android_workflows.py
+- tests/repository/test_ui_contract.py
+- brain/operations/CHAT_TRANSFER.md
+- brain/operations/00_WORK_STATUS.md
+
+No other path is authorized. If a strictly necessary adjacent path is discovered, use DEC-BRAIN-028: record exact path/operation, root-cause evidence, necessity, risk, regression checks and exclusions in a committed/read-back recovery-scope amendment before writing it. No wildcard additions.
+
+**Design direction:**
+
+- Retain the 30 dp glyph / 42 dp frame geometry unless measured raster evidence proves a bounded optical adjustment necessary; do not change Home row, tab, card or touch-target geometry as an incidental side effect.
+- Build ten genuinely distinct, layered technical glyphs with clear silhouettes, internal construction detail, deliberate negative space and measured optical weight. Complexity must survive at 30 dp; remove any detail that collapses, aliases, merges or harms recognition.
+- Give each glyph its own motion choreography tied to the existing live state/value (for example: charge progression, thermal column/ticks, internal voltage conduction, adaptive directional orbit, radial Peltier phase, phase-continuous fan rotor/coast, true-PWM gauge, confirmed LED light path, Bluetooth link acknowledgement, and neutral fallback). Do not reuse one generic animation for the whole family.
+- Motion must be state-aware and restrained. No fictitious telemetry, no autonomous sensor movement while disconnected/unknown, no output animation before the firmware-confirmed active state, no decorative Fan Speed loop, and no Bluetooth endless loop. State changes may use a readable one-shot transition.
+- Preserve the 5V/9V/12V voltage palette, existing telemetry mapping, all ten enum values and call contracts, warning semantics, reduced-motion preference, animation permission gates, deterministic phase behavior, controller/ticker lifecycle and dispose/reset behavior.
+- Improve the silhouette, depth and precise internal layers, not by adding arbitrary blur/glow, generic rings, sparkle particles, noisy gradients or motion with no semantic source. Keep text labels/state values as the authoritative accessible explanation.
+
+**Bluetooth popup behavior:**
+
+- Home Bluetooth tap always routes to the existing guarded `_showBluetoothMenu` / Connection modal; it never calls `_disconnect` directly.
+- When disconnected, keep the current manual scan/permission/location flow, scanner arbitration, scan generation, cleanup, explicit device selection and existing GATT/P1 lifecycle.
+- When connected, show a connected-state panel with the current device's advertised/platform display name when available, a clear status indicator and one explicit Disconnect action. Do not start a discovery scan merely because the connected popup opened; do not display or persist a remote device identifier.
+- The popup must not open during syncing, a connection handoff or an existing manual sheet. Closing it must preserve the existing scan coordinator cleanup/passive rediscovery rules.
+- Use existing localization keys where possible; do not add dependencies or new Android permissions.
+
+**Required regression and acceptance:**
+
+1. Render all ten kinds in dark and light mode at rest and through eight or more deterministic phases; refresh Home and atlas goldens. Verify the phases are actually distinct and every glyph stays within its frame.
+2. Add geometry/raster guards for keyline bounds, optical centre, stroke/solid coverage, negative-space gaps, pairwise semantic-state distinction and dark/light contrast (minimum 3:1 for non-text glyph boundaries). Include 30 dp and high-DPR checks; do not weaken existing assertions to make a new shape pass.
+3. Prove each motion is tied to the correct authoritative state/value, loop seams are continuous, no autonomous motion occurs in unknown/OFF/disconnected states, reduced motion stops all autonomous animation, and controller disposal/reset leaves no active ticker.
+4. Preserve Battery/Hotside thresholds and authoritative telemetry, Voltage 5V/9V/12V semantics, Adaptive/Peltier confirmation gates, Fan voltage/PWM phase continuity and coast, Speed actual PWM response, LED confirmed state, Bluetooth one-shot state acknowledgement, and generic fallback semantics.
+5. Add popup widget tests for disconnected (existing discovery flow), connected (no scan on open; explicit Disconnect only), icon tap never disconnects directly, modal close cleanup, syncing/handoff guard and accessibility semantics. Verify scan arbitration is not duplicated.
+6. Run `flutter pub get --enforce-lockfile`, formatter, `flutter analyze --no-fatal-infos`, the complete `flutter test --reporter expanded` suite, repository layout/inventory/Markdown checks and all repository contract tests on one exact final SHA.
+7. Run Documentation Validation and Android Source Validation on the same final SHA; every job and step must be terminal SUCCESS. A skipped, cancelled or missing test is not a pass.
+8. The Debug workflow must be guarded so an unrelated Source Validation success cannot build an APK. It may run only for the exact task marker `BUILD_APP_TASK=JE-COOLER-X-INDICATOR-DEBUG-001`, present in the checkpoint on the triggering SHA, and only after both Documentation and Android Source Validation are SUCCESS on that same SHA. Verify the current `main` is still the event SHA before building. Remove the present unconditional workflow_run behavior.
+9. On closeout, read back every changed blob, inspect the full diff against the base SHA, confirm no other paths changed, and persist the final SHA/tree and exact run/job/step evidence.
+
+**Repair envelope:** Code Full may autonomously repair ordinary source, focused-test, documentation, workflow and repository-contract failures only within the exact path list above, without changing the objective. No dependency/lockfile edits, permission/secret/token changes, app identity changes, P1/BLE protocol changes, release/signing workflow changes or product-security changes. Use DEC-BRAIN-028 for any necessary adjacent path before writing.
+
+### 4. BUILD_APP_TASK — JE-COOLER-X-INDICATOR-DEBUG-001
+
+**Status:** READY_AFTER_CODE_FULL_AND_EXACT_SHA_VALIDATION. This is one non-publishing Debug APK only, not a signed Release.
+
+- Linked Code Work Package: JE-COOLER-X-INDICATOR-REWORK-001.
+- Trigger: the guarded Android Source Validation completion for the exact final source SHA, with the matching Documentation Validation run SUCCESS and the exact checkpoint/commit marker described above.
+- Required output: exactly one `app-debug.apk`, application ID `com.horizontalzzz.jexfyz.debug`, current project min/target SDK identity checks, size greater than 1 MB, SHA-256, artifact ID/name, archive size/hash, independent download, exact file count and byte-for-byte comparison.
+- Build workflow repair scope: NONE. `WRITE_SCOPE=NONE`; `MAX_REPAIR_CYCLES=0`. The workflow's existing bounded dependency/build retries may remain; do not edit source in the Build App phase.
+- If the Debug workflow fails, inspect exact run/job/step/logs and record the concrete failure. Do not rerun a consumed trigger unchanged; no scope expansion or Build-phase source repair is authorized.
+- No Release workflow, tag, draft/published GitHub Release, AAB, production APK, Play Store, Firebase production deployment, signing key or secret operation is authorized.
+
+### 5. Preserved product/security/safety invariants
+
+- Preserve `com.horizontalzzz.jexfyz` and Debug suffix `.debug`, current Flutter source authority, pinned toolchain and locked dependencies.
+- Preserve all P1 command strings, ACK ordering, session readiness, BLE/GATT scan arbitration, notification setup, permission posture, reconnection and firmware safety/interlocks. No optimistic command success or fabricated readings.
+- Official-App identity remains NOT IMPLEMENTED / fail-closed. BLE bonding, encryption and SYNC_READY are not official-App authentication.
+- Legacy `TenzoNkz/JEXFYZ-App` remains read-only. No firmware source, firmware compile/flash, OTA, BLE hardware session, USB/serial/GPIO, connected device, energized load, hardware or physical operation.
+- No signing, Release, AAB, store publication, new dependency, token/secret access, data migration, telemetry semantic change or package identity change.
+
+### 6. Completion and handoff
+
+Parent Eksekusi consumes this single package as the Parent-as-team executor, with Code Full and dependent Build App phases explicitly separated. Parent Eksekusi ChatGPT counter is UNVERIFIED in the current record and must not be borrowed from Parent Diskusi or the repository Agent. If an existing Parent Eksekusi conversation cannot recover its own counter, use a genuinely new Parent Eksekusi conversation at PROMPT 1/5 with this complete package handoff.
+
+Terminal success requires all source/docs gates and the one Debug artifact round trip to pass on the exact authorized source SHA. The owner still must review the resulting installed UI/animation on a real device; hosted Flutter goldens and APK integrity do not prove OEM/device visual acceptance or BLE/hardware behavior.
+
+**Diskusi boundary:** no JE Child files, issues, workflows, builds, artifacts, Releases or physical operations were performed while preparing this package. Only Parent Brain discussion-owned package/checkpoint/status/profile records are in scope for this turn.
