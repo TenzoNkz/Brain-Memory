@@ -10,9 +10,9 @@ This record belongs only to the Brain-Memory Parent Agent conversation. It does 
 | SESSION_STATUS | ACTIVE |
 | SESSION_LABEL | BRAIN_MEMORY_PARENT_AGENT |
 | SESSION_SEQUENCE | 3 — genuinely new Agent conversation in a new sandbox; sessions 1 and 2 are closed history and their counters are not inherited |
-| PROMPT_COUNTER | 46 |
+| PROMPT_COUNTER | 47 |
 | ACTIVE_MODE | PARENT_EKSEKUSI — owner granted standing autonomous authority: execute and report, no per-step approval |
-| Current objective | PROMPT 46 built release `v1.4.1`: tag on `38913c52`, release run `51249728283` SUCCESS 15/15, draft release `494028586` with five verified assets, signed with the recorded key `30:E8:65:19:…:4A:0A`. Next action is the owner's decision to publish the draft (or not) and their visual verdict |
+| Current objective | PROMPT 47 (Diskusi) specified a total rework of the ten status glyphs in `docs/design/ICON_SYSTEM.md`, backed by measured evidence in `docs/records/UI_ICON_AUDIT_2026-12-23.md`. Implementation is NOT started and needs the owner's `Eksekusi!` plus answers to the three open choices in section 9 |
 | Active Parent package | `BRAIN-JE-LEGACY-INTO-SUCCESSOR-003` — `COMPLETED — VERIFIED` (§9). `BRAIN-JE-LEGACY-SHIP-002` is COMPLETED for evidence, SUPERSEDED for distribution, and must not be re-run. `BRAIN-JE-LOGOS-FLUTTER-REVERSION-001` remains partially consumed and untouched |
 | Last verified Parent main | this record's own commit. Successor `JE-Cooler-X-NewRepo` main `a28fa66137bff56eb48ac869f86f96351a9cc0e02cbe57982c232735516dfe7f`; release `v1.4.1` tagged on `38913c52` with run `51249728283` SUCCESS and draft release `494028586`. Release tag `v1.4.0` remains on `81ccf30029d9baa819db740b2b37131840d6cde9013f04d978d3f9f59c50da33`. Legacy `JEXFYZ-App` main `39a646ce…` unchanged and read-only |
 | History note | Parent history was rewritten at prompt 8 to purge the exposed keystore. Every Parent SHA quoted before that rewrite is a historical reference only; commit identity above this line is authoritative |
@@ -26,6 +26,11 @@ ChatGPT remains separate: Parent Diskusi and Parent Eksekusi are separate chats;
 After each owner message, persist concise durable state, task IDs, repository heads, changed paths, commits, exact validation evidence, artifact evidence only when authorized, blockers and next action. Never store private reasoning, transcripts, credentials or secrets.
 
 ## Session history
+- PROMPT 47 — 2026-12-23 — PARENT_DISKUSI — Owner: "Tampilan icon animasi belum sempurna! dapatkah kamu membenarkan semuanya? rework total semuanya"
+  - Measured the four committed goldens at 1x with Python and Pillow instead of judging by eye: core ink 8.3-35.4 %, solid stroke 4-8 px, glow inside the glyph box up to 56.9 %, theme drift `battery` 34.2 % dark vs 28.9 % light, mirror IoU .78/.66/.59 for `fan`/`peltier`/`adaptive`, `bluetooth` -1.5 px off centre, `generic` 0.0 % ink.
+  - Identified the weak guard as the reason a 4x ink spread shipped green: it asserted 5 % coverage, 1.5 dp centring, no clipping and contrast only.
+  - Wrote `docs/design/ICON_SYSTEM.md` (grid, stroke, style, ten glyph recipes with ink bands, theme parity, motion vocabulary, gates G1-G9, phases P1-P4, three open owner choices) and `docs/records/UI_ICON_AUDIT_2026-12-23.md` (method, table, defects D1-D9, why the guard missed them).
+  - DEC-BRAIN-040 recorded. No App source, test, golden or workflow touched; no build, no flash, no Release change.
 - PROMPT 46 — 2026-12-23 — PARENT_EKSEKUSI — Owner: `Eksekusi! Jadikan App release dong!`
   - Bumped to `1.4.1+8` in commit `38913c52` (pubspec, `appVersion`, readiness rows); the Android version name stays `Telegram @horizontalzzz` per the pinned release contract.
   - Waited for Android Source Validation `51249103941` SUCCESS on that commit, then pushed annotated tag `v1.4.1`. Release run `51249728283` SUCCESS on all 15 steps; inside it, analyze showed 193 informational lints with no errors or warnings and `flutter test` showed 375 tests passed.

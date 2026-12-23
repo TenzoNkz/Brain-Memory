@@ -608,3 +608,26 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 ### Canonical records
 
 - `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/UI_VOLTAGE_INDICATOR_2026-12-22.md`, `docs/design/DESIGN_NOTES.md` (2026-12-22 entry).
+
+## DEC-BRAIN-040 — one icon system for the JE Cooler X status glyphs — 2026-12-23
+
+**Status:** OWNER-DIRECTED, SPECIFIED, NOT IMPLEMENTED. At Agent PROMPT 47 the owner opened the Parent `Diskusi!` lane with "Tampilan icon animasi belum sempurna! dapatkah kamu membenarkan semuanya? rework total semuanya". A full rework was therefore directed, and the Parent Diskusi lane measured the current glyphs before proposing one.
+
+### Decision
+
+1. **The ten status glyphs become one family under one authority.** `docs/design/ICON_SYSTEM.md` in the successor repository fixes a 24-unit grid inside the 30 dp viewport, a single 2.0-unit round-capped stroke, stroke-only bodies except declared level fills, glow confined to the tile frame, and per-glyph ink bands.
+2. **The audit is evidence, not opinion.** `docs/records/UI_ICON_AUDIT_2026-12-23.md` measured the four committed 1x goldens with Python and Pillow: core ink 8.3 % to 35.4 %, solid stroke 4 px to 8 px, glow inside the glyph box up to 56.9 %, `battery` 34.2 % dark against 28.9 % light, mirror IoU .78 / .66 / .59 on `fan` / `peltier` / `adaptive`, `bluetooth` 1.5 px off centre, and `generic` at 0.0 % because its painter branch is an empty `break`.
+3. **The previous guard was the root cause of the drift.** `app/test/jex_home_glyph_guard_test.dart` asserted only ink above 5 %, centre within 1.5 dp, no clipping and a contrast floor, so every measured defect passed. The replacement asserts per-glyph ink bands, a minimum stroke weight, theme parity within 15 % relative, exact 3/6/4-fold symmetry, and pairwise state distinction across the whole state space, which is what makes "5V renders like not connected" impossible to reintroduce.
+4. **Presentation only.** No BLE command, telemetry meaning, interlock, Adaptive/Lock semantic, Firmware, hardware, store or Release authority is created. The 30 dp glyph, 42 dp frame, 45 dp row, animation gate, 1000 ms loop and reduced-motion stop are preserved.
+5. **Phased delivery.** Four phases in section 8 of the spec, each ending green, ending at most 600 lines of geometry plus painter replacing roughly 1300 lines of per-kind painting.
+6. **Three owner taste choices stay open.** Stroke-only versus two-tone fills, the Adaptive metaphor, and whether `generic` keeps a neutral ring or is removed. The spec's recommended defaults stand until the owner answers.
+
+### Evidence
+
+- Successor `TenzoNkz/JE-Cooler-X-NewRepo` `main` `a28fa66137bff56eb48ac869f86f96351a9cc0e02cbe57982c232735516dfe7f`; measurements taken from `app/test/goldens/jex_signal_icon_atlas_{dark,light}.png` at device pixel ratio 1.
+- No App source, test, golden or workflow file was modified in this lane. Nothing was built, flashed or released.
+
+### Canonical records
+
+- `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/design/ICON_SYSTEM.md`, `docs/records/UI_ICON_AUDIT_2026-12-23.md`, `docs/design/DESIGN_NOTES.md` (2026-12-23 entry).
+

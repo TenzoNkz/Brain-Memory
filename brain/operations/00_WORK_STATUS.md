@@ -1,3 +1,13 @@
+## Parent Diskusi — icon rework specified from measurement — PROMPT 47 (Agent, no fixed cap) — 2026-12-23
+
+- Owner verdict in the `Diskusi!` lane: the animated icons are not finished, rework all of them. Diskusi plans only, so no App source was touched.
+- Measurement first, on the four committed 1x goldens with Python and Pillow: core ink 8.3 % (`led`) to 35.4 % (`fan` light); solid stroke width 4 px to 8 px; soft/glow pixels inside the glyph box up to 56.9 % (`battery` dark) and 23.3 % (`fan` dark); `battery` 34.2 % dark versus 28.9 % light; mirror IoU .78 `fan`, .66 `peltier`, .59 `adaptive`; `bluetooth` centre offset -1.5 px; `generic` 0.0 % ink because `case JexAnimatedIconKind.generic: break;`.
+- Root cause of the drift is the guard, not just the paint: the previous test asserted only ink above 5 %, centre within 1.5 dp, no clipping and a contrast floor, so all of the above passed.
+- New authority `docs/design/ICON_SYSTEM.md`: 24-unit grid in the 30 dp viewport, one 2.0-unit round stroke, stroke-only bodies except declared level fills, glow confined to the tile frame, per-glyph ink bands, theme parity within 15 % relative, exact symmetry, six-effect motion vocabulary, gates G1..G9 and four phases.
+- New evidence record `docs/records/UI_ICON_AUDIT_2026-12-23.md`; `docs/design/DESIGN_NOTES.md` gained the 2026-12-23 entry pointing at both.
+- DEC-BRAIN-040 records the decision as OWNER-DIRECTED, SPECIFIED, NOT IMPLEMENTED. Three taste choices remain open for the owner: stroke-only versus two-tone fills, the Adaptive metaphor, and the fate of `generic`.
+- Nothing built, nothing flashed, no Release change; `v1.4.1` release id `494028586` is still a draft awaiting the owner's publish decision.
+
 ## Parent Eksekusi — release v1.4.1 built and drafted — PROMPT 46 (Agent, no fixed cap) — 2026-12-23
 
 - Owner said `Eksekusi! Jadikan App release dong!` The release path was followed exactly as `docs/validation/RELEASE_CHECKLIST.md` requires: version bump, source gate, annotated tag, owner-triggered release run.
