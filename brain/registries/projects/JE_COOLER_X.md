@@ -116,3 +116,17 @@ Under [DEC-BRAIN-027](../decisions/DECISION_LOG.md), every ordinary owner messag
 ## DEC-BRAIN-031 — repository-scoped JE Cooler X Agent
 
 JE-Cooler-X-NewRepo has its own independent repository-bound Agent prompt/state/counter. One local Agent chat internally selects Diskusi, Code Full and Build App modes; it does not emulate the legacy JEXFYZ repository or other Child identities and does not create role-based Agent subchats. Local task slots and native Kotlin/Compose source authority remain independent. Official-App identity remains NOT IMPLEMENTED / fail-closed; preserve BLE/P1 trust, security, signing, Release and physical-device gates. Parent execution may write here only under an exact live READY Parent package. ChatGPT's existing three separate Child chats and maximum-10 counters remain unchanged. Initial Agent state is CHAT_CREATED=false / NOT STARTED / 0 / NONE; no Agent chat is created by this adoption.
+
+
+## Live successor baseline and pending Parent UI work order — 2026-12-23
+
+The opening identity/migration bullets and older source snapshots above are historical and were not refreshed when the successor moved to Flutter. For current routing, use this live verified baseline:
+
+- Successor `TenzoNkz/JE-Cooler-X-NewRepo` / `main`: HEAD `74ef6e041581591a391ea504473e3c0cdaaf34e81a32382e7acae5ffcc09a0f2`; recursive tree 386 entries, `truncated=false`.
+- Current framework: Flutter 3.50.3 / Dart 3.14.3, under `app/`; Kotlin/Compose references describe completed historical tasks only.
+- Last validated App-source commit: `83dbd82a8e7a168ad2f983778507a8795f04bf14114b711173ccddabc233c032`; Android Source Validation run `51283773754` SUCCESS and Documentation Validation run `51283773830` SUCCESS. Current `74ef6e0` is docs-only; Documentation Validation run `51287158602` SUCCESS.
+- Latest published App release: v1.4.3 from source commit `83dbd82`; Release run `51285490405` SUCCESS, published (`isDraft=false`) with six assets. No new release is authorized by the current UI package.
+- Current Parent work order: `BRAIN-JE-COOLER-X-INDICATOR-POPUP-001`, `READY_FOR_PARENT_EKSEKUSI`, in `brain/operations/PARENT_EXECUTION_PACKAGE.md`. It covers a V2 rework of all ten status glyph kinds and restoration of the Bluetooth modal on Home icon tap, with one dependent non-publishing Debug task. Parent Eksekusi must freshly re-fetch all targets and exact current task/workflow state before the first Child write.
+- The Child status/checkpoint still contain stale task summary material from earlier native/Kotlin phases; do not treat those stale SHAs, paths, task IDs or artifacts as the current Flutter baseline. Preserve immutable history, and reconcile current task projection only within the exact Parent package allowlist.
+- Legacy `TenzoNkz/JEXFYZ-App` remains read-only source/behavior authority. Official-App identity remains NOT IMPLEMENTED / fail-closed; P1/BLE trust, firmware authority and all hardware/physical-safety boundaries remain unchanged.
+- Parent Diskusi preparation did not write the JE successor, alter its task slots, dispatch a workflow, build an APK, create an artifact, or publish/modify a Release.
