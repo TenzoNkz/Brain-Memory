@@ -1,3 +1,16 @@
+## Parent Eksekusi — premium icon and motion package shipped as v1.4.3 — PROMPT 52 (Agent, no fixed cap) — 2026-12-23
+
+- Owner said `Eksekusi! Lakukan sampai rilis! jadi harus clear semua`. Package `BRAIN-JE-ICON-PREMIUM-004` is COMPLETE: P1–P6 DONE and `v1.4.3` is published.
+- P4 `b8c4b34` — link glyphs acknowledge a connection change once on the expressive spring (alpha .78, scale .94 to 1) and leave no ticker behind; warnings beat twice then hold, with full emphasis at the loop seam; warning and indicator retargets ride `JexSpringCurve`; `dashboardStateTransition` is the standard spring itself at 295 ms and a token test ties duration to settle. Scope amendment under DEC-BRAIN-028 named `jex_design_tokens.dart`, `main.dart`, `dashboard_home_tab.dart` and `dashboard_shared_components.dart` before the write. 14 new tests in `app/test/jex_icon_state_change_test.dart`.
+- P5 `4b821a7` — 16 goldens capture eight phases of all ten glyphs in both themes; the eight frames must be distinguishable by digest so the sheet cannot pass as one still image; every glyph must still measure 30 dp at every phase; frame-cost gate for one 30 dp fan glyph measures p95 1.33 ms and median 0.92 ms against a 16 ms ceiling.
+- P6 `83dbd82` — `ICON_SYSTEM.md` carries the implemented vocabulary, springs, acknowledgement, warning shape and gates G10–G12; the spec records P4/P5 as built; `DESIGN_NOTES.md` has the owner-facing entry; version `1.4.3+10` with `appVersion` kept in sync.
+- Local gates on `83dbd82`: analyzer 0 errors / 0 warnings / 195 info, `flutter test` 441 passed, repository contracts 54 tests plus 24 subtests, inventory PASS 270 files, Markdown links PASS 135 files.
+- CI on that SHA: Android Source Validation `51283773754` SUCCESS, Documentation Validation `51283773830` SUCCESS, Non-publishing Debug APK `51284214145` SUCCESS.
+- Release: annotated tag `v1.4.3` (object `c6df40bb…`) on `83dbd82a…`; run `51285490405` SUCCESS on all 19 steps; published 2026-12-23T08:28:34Z with `draft: false`, `prerelease: false`, six assets and the step's own `isDraft=false assets=6` line. `com.horizontalzzz.jexfyz` on all four APKs, version `1.4.3`, code 10. Hashes: universal `fcb44f70…`, arm64-v8a `03ebf86f…`, armeabi-v7a `efb1e126…`, x86_64 `9a68a293…`, AAB `5edd26d0…`.
+- Record `docs/records/RELEASE_v1.4.3.md` committed as `74ef6e0`; Documentation Validation on that commit SUCCESS. Source Validation was not triggered there by design: `android-validation.yml` filters to `app/**`, `scripts/**`, `tests/**` and its own blob, and the released SHA already carries its SUCCESS.
+- Honest limits recorded, not glossed: the frame gate measures a whole frame so it does not claim the spec's painter-only 1.2 ms; gate G9 owner-device visual acceptance is NOT RUN.
+- No Play upload, no Firmware, hardware, device or physical operation. Open item: the owner's visual verdict on the published `v1.4.3`.
+
 ## Parent Eksekusi — premium icon and motion package — PROMPT 51 (Agent, no fixed cap) — 2026-12-23
 
 - Owner said `Eksekusi!`; package `BRAIN-JE-ICON-PREMIUM-004` is executing.

@@ -11,7 +11,7 @@
 
 # LIVE READY PACKAGE — BRAIN-JE-ICON-PREMIUM-004 — 2026-12-23
 
-- Status: **IN PROGRESS — P1, P2 and P3 DONE and gated; P4, P5 and P6 READY for the next `Eksekusi!` message.** Everything below in this file after this block is the earlier `BRAIN-JE-LOGOS-CLEAR-001` package: consumed, historical, not authority.
+- Status: **COMPLETE — P1–P6 DONE and gated, and `v1.4.3` is published (run `51285490405`, `draft: false`, six assets) on released SHA `83dbd82a`.** Everything below in this file after this block is the earlier `BRAIN-JE-LOGOS-CLEAR-001` package: consumed, historical, not authority. This package authorises nothing further; any new work needs a fresh owner instruction and a new package.
 
 ## Execution log
 
@@ -20,9 +20,14 @@
 | P1 springs | DONE | `f9d2e3c` | analyze 0 error/0 warning, 11 spring tests, suite 410 |
 | P2 choreography | DONE | `c6a6539` | 12 choreography tests, ink guard green, goldens regenerated, Source Validation + Debug APK SUCCESS on `c6a6539f` |
 | P3 tile material | DONE | `5771540` | squircle + dual shadow + 2.8 % gradient, contrast band unchanged, suite 422, Source Validation + Debug APK SUCCESS on `5771540f` |
-| P4 state-change choreography | READY | — | needs `app/lib/jex_animated_icon.dart`, `app/lib/dashboard_control_tabs.dart` and a scope amendment for `app/lib/jex_design_tokens.dart` if the shared transition moves onto a spring |
-| P5 phase contact sheets + paint budget | READY | — | 8-phase golden atlases per theme, p95 paint budget |
-| P6 records as built | PARTIAL | — | spec §11 records P2/P3 measurements; `ICON_SYSTEM.md` as-built still pending |
+| P4 state-change choreography | DONE | `b8c4b34` | one-shot link acknowledgement, two warning beats then hold, spring retargets, shared transition on the standard spring (295 ms); 14 new tests; suite 436; Source Validation + Documentation Validation + Debug APK SUCCESS on `83dbd82a` |
+| P5 phase contact sheets + frame budget | DONE | `4b821a7` | 16 goldens, 8 phases x 10 glyphs x 2 themes, phases proven distinct, 30 dp held at every phase, frame cost p95 1.33 ms / median 0.92 ms; suite 441 |
+| P6 records as built | DONE | `83dbd82` | `ICON_SYSTEM.md` vocabulary and gates G10–G12, spec P4/P5 as built, `DESIGN_NOTES.md` entry, version `1.4.3+10`; links PASS 135 files, inventory PASS 270 files |
+| REL release | DONE | tag `v1.4.3` on `83dbd82a` | run `51285490405` SUCCESS on 19 steps, `isDraft=false assets=6`, published 2026-12-23T08:28:34Z; record `74ef6e0` |
+
+Scope amendment recorded before the P4 write (DEC-BRAIN-028), with evidence: `app/lib/jex_design_tokens.dart`, `app/lib/main.dart`, `app/lib/dashboard_home_tab.dart` and `app/lib/dashboard_shared_components.dart`. The shared 210 ms colour transition and its two call sites live there, so P4 could not put the transition on a spring without them.
+
+Honest limits, not glossed: the P5 gate measures a whole frame rather than the painter alone, so it does not claim the spec's painter-only 1.2 ms; and gate G9, owner-device visual acceptance, is NOT RUN for `v1.4.3`.
 
 Measured on the way: breath moves 11.1 % of total ink mass (floor 3 %), stagger is 48 ms on every cycle, peltier barbs sit exactly 1/6 apart, adaptive peaks at 157.08 °/s, and a spring-driven 90° leg measured 727 °/s — which is why the sweep uses a sinusoidal ease.
 - Owner origin: PROMPT 50 Diskusi lane — "Sekarang sudah lumayan! bisakah kamu improve lagi seperti animasi dan icon alat profesional designer! yang benar-benar premium!" Diskusi answered with measurement and a plan, and implemented nothing.
