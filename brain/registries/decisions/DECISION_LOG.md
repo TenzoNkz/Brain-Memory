@@ -611,7 +611,7 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 
 ## DEC-BRAIN-040 — one icon system for the JE Cooler X status glyphs — 2026-12-23
 
-**Status:** OWNER-DIRECTED, SPECIFIED, NOT IMPLEMENTED. At Agent PROMPT 47 the owner opened the Parent `Diskusi!` lane with "Tampilan icon animasi belum sempurna! dapatkah kamu membenarkan semuanya? rework total semuanya". A full rework was therefore directed, and the Parent Diskusi lane measured the current glyphs before proposing one.
+**Status:** OWNER-DIRECTED, **IMPLEMENTED AND GATED** (see "Implementation outcome" below). At Agent PROMPT 47 the owner opened the Parent `Diskusi!` lane with "Tampilan icon animasi belum sempurna! dapatkah kamu membenarkan semuanya? rework total semuanya". A full rework was therefore directed, and the Parent Diskusi lane measured the current glyphs before proposing one.
 
 ### Decision
 
@@ -630,4 +630,26 @@ Applies to Brain-Memory and the four registered JE/LOGOS legacy and successor re
 ### Canonical records
 
 - `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/design/ICON_SYSTEM.md`, `docs/records/UI_ICON_AUDIT_2026-12-23.md`, `docs/design/DESIGN_NOTES.md` (2026-12-23 entry).
+
+### Implementation outcome — Agent PROMPT 48, 2026-12-23
+
+The owner closed the Diskusi lane with `Eksekusi! Lakukan semuanya yang terbaik!`, which both authorized the build and settled the three open taste choices in favour of the spec defaults: stroke-only family, two opposing arcs with a centre knob for Adaptive, keep `generic` with the neutral ring.
+
+Successor `TenzoNkz/JE-Cooler-X-NewRepo` `main` `21136d14d5bb7206861bb0ac0e546b84295ae58b54a7efc6653e3deb9e03d837`, five commits:
+
+| Commit | Content |
+|---|---|
+| `51fa16e` | `app/lib/jex_icon_geometry.dart` (365 lines) plus `app/lib/jex_icon_spec.dart` (140 lines): all ten kinds on the 24-unit grid, 2.0-unit primary stroke, 1.75-unit detail stroke, per-kind motion, symmetry, ink band and optical centre |
+| `6e17bf6` | `_JexIconPainter` draws from the geometry module; every per-kind branch, `MaskFilter` blur, glow helper, gauge tick fan and the empty `generic` branch deleted |
+| `e23a9f6` | New `app/test/jex_glyph_ink_guard_test.dart` (24 tests) plus legacy source-scan expectations moved to the geometry module |
+| `ff31e15` | Four goldens regenerated from the new paint |
+| `21136d1` | `ICON_SYSTEM.md` as-built table, gates and evidence; `DESIGN_NOTES.md` moved from SPECIFIED to IMPLEMENTED |
+
+Measured result, dark / light core ink: battery 29.6/29.4, hotside 23.0/23.0, voltage 20.8/20.7, adaptive 17.5/17.0, peltier 26.3/26.2, fan 31.3/31.5, speed 19.0/19.0, led 16.8/16.7, bluetooth 21.0/20.9, generic 22.1/21.8. Family spread 2.0x against the audited 4.3x, worst theme drift 2.9 % relative, symmetry recall 1.000 for the folded motifs, rendered contrast 5.39..12.28:1 dark and 3.31..4.13:1 light, voltage state ink mass 5V .256 / 9V .266 / 12V .275 / unknown .182, 30 dp against 90 dp keyline delta at most 0.015.
+
+Two spec rules were corrected by measurement rather than silently broken: the detail stroke moved from 1.5 to 1.75 units because 1.5 units rendered 1.87 dp and failed the "nothing below 2 dp" rule, and the ink-box rule became long side 18..22 units with a short side of at least 8 units because a portrait thermometer cannot be 18 units wide without faking width. The planned 20-image 1x/3x golden matrix became an analytic 1x/3x raster test, because the golden matcher captures at pixel ratio 1 regardless of the view and a "3x golden" would have stayed 1x.
+
+Gates on that exact SHA: `flutter analyze --no-fatal-infos` 0 errors / 0 warnings / 192 info; `flutter test` 399 passed; Documentation Validation run `51264695930` SUCCESS; Android Source Validation run `51264695906` SUCCESS; Non-publishing Debug APK run `51265139781` SUCCESS. Artifact read back rather than trusted: `app-debug.apk` 166,789,249 bytes, SHA-256 `eacd70e1d98fd102455a616c02ff3fc2fe3b54405a76a6bb7cfad919806da46c`, package `com.horizontalzzz.jexfyz.debug`, versionName `Telegram @horizontalzzz`, ABIs arm64-v8a / armeabi-v7a / x86_64, served for owner review on the sandbox work host.
+
+Not done: Release `v1.4.1` (not requested; draft `494028586` untouched and unpublished), any Play upload, Firmware, hardware, device or physical-safety work, and the owner's own visual verdict, which stays gate G9.
 
