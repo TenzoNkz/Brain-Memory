@@ -1,3 +1,12 @@
+## Parent Eksekusi — BRAIN-JE-COOLER-X-INDICATOR-POPUP-001 — CHAT STUCK HANDOFF — PROMPT 2/5 — 2026-12-23
+
+- Child: TenzoNkz/JE-Cooler-X-NewRepo. Latest source HEAD at handoff: 8637fcb42f0f30b2a109f092474902b926d8b482d1119855eaca2f6d3ccd4ab9; recursive tree 388, complete.
+- Docs Validation 51371771478 / 158718243733 SUCCESS on that SHA.
+- Android Source Validation 51371771552 / 158718244609 FAILED only at `Dart format verification`; formatter identified three files: app/lib/connection_sheet.dart, app/lib/dashboard_home_tab.dart, app/test/widget_test.dart. SDK/deps passed; analyzer/tests skipped.
+- Debug run 51372143603 SKIPPED; no APK/artifact exists for the new package. No old trigger is to be repeated.
+- Resume by formatting those three files with pinned Flutter 3.50.3/Dart 3.14.3, committing with the exact Build App marker, then running fresh Docs + Source gates on the final SHA before the one guarded Debug operation.
+- Counter: PROMPT 2/5 — NORMAL. Parent Diskusi state not modified.
+
 ## Parent Eksekusi — premium icon and motion package shipped as v1.4.3 — PROMPT 52 (Agent, no fixed cap) — 2026-12-23
 
 - Owner said `Eksekusi! Lakukan sampai rilis! jadi harus clear semua`. Package `BRAIN-JE-ICON-PREMIUM-004` is COMPLETE: P1–P6 DONE and `v1.4.3` is published.

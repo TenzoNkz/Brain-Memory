@@ -338,6 +338,19 @@ Artifact registry shows no APK artifact from these latest automatic Debug events
 - This terminal checkpoint/status commit triggers one final Parent Documentation/Layout run on its resulting exact SHA. Terminal closeout remains conditional on that new run reaching SUCCESS and its tree remaining complete/truncated=false. If it fails, reopen only the exact authorized regression scope and continue; no additional workstream or build permission is implied.
 - No more Child or App work is outstanding in this package. BuildApp automation failures described above were outside scope and occurred before Build/Artifact steps; their triggers are consumed and are not reopened. A future local workflow repair requires its own exact READY task.
 - Current Parent Eksekusi conversation closes this bounded request at PROMPT 1/10. Parent Diskusi's separate checkpoint/counter remains byte-identical and unchanged. No later package has been consumed.
+
+## Parent Eksekusi — BRAIN-JE-COOLER-X-INDICATOR-POPUP-001 — CHAT STUCK HANDOFF — PROMPT 2/5 — NORMAL
+
+- Sole package consumed: BRAIN-JE-COOLER-X-INDICATOR-POPUP-001. Child repository: TenzoNkz/JE-Cooler-X-NewRepo.
+- Latest Child source HEAD before this checkpoint commit: 8637fcb42f0f30b2a109f092474902b926d8b482d1119855eaca2f6d3ccd4ab9; complete recursive tree 388 entries, truncated=false.
+- Current Docs Validation: run 51371771478 / job 158718243733 SUCCESS on 8637fcb4.
+- Current Android Source Validation: run 51371771552 / job 158718244609 FAILED on 8637fcb4 at `Dart format verification`. Output: `Formatted 5 files (3 changed)` — format `app/lib/connection_sheet.dart`, `app/lib/dashboard_home_tab.dart`, and `app/test/widget_test.dart`; main.dart and connection_sheet_test.dart were unchanged by formatter. All upstream SDK/dependency steps SUCCESS; analyzer and Flutter tests were skipped.
+- Current Debug workflow: run 51372143603 SKIPPED after source failure; no APK build, upload, artifact, or round-trip.
+- Recovery-scope amendment RECOVERY-JE-COOLER-X-FORMAT-GATE-001 (DEC-BRAIN-028) was committed in child history before writing the workflow. It adds only a fail-closed Dart format step and its test/docs contract.
+- Previous Debug run 51371222079 failed at preflight because current main differed from event SHA 23f77ad; every build/verify/upload step was skipped. Do not repeat it. Prior source/docs validation on 23f77ad predates the formatter gate and is interim only.
+- Handoff next action: run the pinned Dart formatter on exactly the three named files, commit with the task marker, read back complete tree/blobs, run fresh Docs + Source validation on the exact SHA, then continue the single eligible Debug build only if its exact-SHA guard passes.
+- No APK/artifact has been produced for this new task. The existing v1.4.3 release and historical artifacts are unrelated and immutable. No Release/signing/AAB, publication, dependency/lockfile/security identity/protocol/permission edits, Firebase production, Firmware/OTA/device/hardware/physical operation.
+- Conversation counter: Parent Eksekusi PROMPT 2/5 — NORMAL. Parent Diskusi bounded region and counter are preserved byte-for-byte.
 <!-- PARENT_EKSEKUSI_STATE_END -->
 
 
