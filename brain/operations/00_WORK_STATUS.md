@@ -1,3 +1,14 @@
+## Parent Eksekusi — no drafts; v1.4.2 published — PROMPT 49 (Agent, no fixed cap) — 2026-12-23
+
+- Owner order: "Hapus draft! tidak ada draft!" and "setiap bikin app jadikan app release". DEC-BRAIN-041 records it.
+- The unpublished `v1.4.1` draft (`494028586`) and its tag were deleted. Release list now runs `v1.4.0` then `v1.4.2`; the deleted build was never public.
+- `release.yml` publishes with `draft: false` and adds "Verify the release is published, not a draft", which reads back `gh release view --json isDraft` and requires `false` plus at least six assets. A draft is now a failed run.
+- `tests/repository/test_release_contract.py` fails if any workflow ever declares `draft: true` again or if the verification step disappears.
+- Version identity `1.4.2+9`; released commit `0ae713dc`, docs commit `dd61944`. Android Source Validation `51267397762`, Documentation Validation `51267397712` and Non-publishing Debug APK `51267815309` all SUCCESS on that SHA.
+- Release run `51267833150` SUCCESS on all 16 steps with `isDraft=false assets=6`. `v1.4.2` is published and `Latest` at 2026-12-23T06:45:45Z: AAB 54,893,161 / `8bdc92ae…`, universal 55,392,377 / `70b91650…`, arm64-v8a 22,108,245 / `85193b28…`, armeabi-v7a 19,613,597 / `b889f693…`, x86_64 23,409,522 / `607d90b4…`, SHA256SUMS 494. All verified locally with `sha256sum -c`.
+- Identity read back from the downloaded APKs: `com.horizontalzzz.jexfyz`, version code 9, certificate `30:E8:65:19:…:4A:0A` identical to `v1.4.0`, so it installs as an update.
+- Served for owner review on the work host. No Play upload, no Firmware, hardware, device or physical operation. Open item: the owner's visual verdict on the published build.
+
 ## Parent Eksekusi — icon system implemented, gated and served for review — PROMPT 48 (Agent, no fixed cap) — 2026-12-23
 
 - Owner closed the Diskusi lane with `Eksekusi! Lakukan semuanya yang terbaik!`, which authorized the build and settled the three open taste choices in favour of the spec defaults. DEC-BRAIN-040 moves from SPECIFIED to IMPLEMENTED AND GATED.

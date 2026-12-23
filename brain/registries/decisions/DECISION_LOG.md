@@ -653,3 +653,24 @@ Gates on that exact SHA: `flutter analyze --no-fatal-infos` 0 errors / 0 warning
 
 Not done: Release `v1.4.1` (not requested; draft `494028586` untouched and unpublished), any Play upload, Firmware, hardware, device or physical-safety work, and the owner's own visual verdict, which stays gate G9.
 
+## DEC-BRAIN-041 — every App build publishes a release, never a draft — 2026-12-23
+
+**Status:** OWNER-ORDERED, IMPLEMENTED AND ENFORCED. At Agent PROMPT 49 the owner ordered "Hapus draft! tidak ada draft!" and "setiap bikin app jadikan app release".
+
+### Decision
+
+1. **No draft releases exist.** The unpublished `v1.4.1` draft release (`494028586`) and its tag `v1.4.1` were deleted from `TenzoNkz/JE-Cooler-X-NewRepo`. Nothing from that build was ever public, and its artifact evidence stays in `docs/records/RELEASE_v1.4.1.md` marked DELETED, NEVER SHIPPED.
+2. **An App build ends in a published release.** `release.yml` creates the release with `draft: false` and then runs a step named "Verify the release is published, not a draft" that reads the release back with `gh release view --json isDraft` and fails unless `isDraft` is false and at least six assets are attached. A draft is now a failed release run, not a pending one.
+3. **The rule is enforced, not documented.** `tests/repository/test_release_contract.py` fails if any file under `.github/workflows/` ever declares `draft: true` again, and asserts the publication verification step stays present.
+4. **Unchanged boundaries.** Signing identity, version name `Telegram @horizontalzzz`, version code from the pubspec, tag-driven triggering, the Android source gate before a tag, Play upload and every Firmware, hardware and physical-safety gate stay exactly as they were. Publishing a GitHub release still uploads nothing to Play.
+
+### Evidence
+
+- Successor `main` `0ae713dcaf08799c28cdf48c6f817cbe3ffc8146f5ed3bd38b9bff8ac49c27a4` carries the workflow change and the `1.4.2+9` version identity; Android Source Validation `51267397762` SUCCESS, Documentation Validation `51267397712` SUCCESS, Non-publishing Debug APK `51267815309` SUCCESS.
+- Tag `v1.4.2` on that commit; release run `51267833150` SUCCESS on all 16 steps, including the new publication step printing `isDraft=false assets=6`.
+- Release `v1.4.2` is published and `Latest` at 2026-12-23T06:45:45Z with six assets. Every asset was re-downloaded and verified with `sha256sum -c`. Arm64 APK 22,108,245 bytes, SHA-256 `85193b287111b05ece2ebf7d84ee826af15a51b867c9ab5bd6143b76b3735c90`; universal 55,392,377 / `70b91650…`; AAB 54,893,161 / `8bdc92ae…`; armeabi-v7a 19,613,597 / `b889f693…`; x86_64 23,409,522 / `607d90b4…`.
+- Identity read back from the downloaded files: application id `com.horizontalzzz.jexfyz`, version code 9, and `META-INF/CERT.RSA` hashing to `30:E8:65:19:…:4A:0A`, the same keystore certificate as `v1.4.0`, so this release installs as an update.
+
+### Canonical records
+
+- `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/RELEASE_v1.4.2.md` (new), `docs/records/RELEASE_v1.4.1.md` (deleted status), `docs/validation/RELEASE_READINESS.md`, `docs/validation/RELEASE_CHECKLIST.md`, `brain/memory/CHANGELOG.md`, `brain/memory/PROJECT_STATE.md`.
