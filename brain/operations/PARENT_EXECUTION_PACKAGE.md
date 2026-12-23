@@ -7,6 +7,56 @@
 - Objective: resolve the JE Debug Build workflow's incorrect assumption that generated Gradle wrapper binaries are committed; align it with the repository's established Release workflow bootstrap, validate the exact new source, run a fresh JE Debug task and its complete QC/artifact round trip, then update the existing JE signed Release only after Debug acceptance. Preserve LOGOS as completed with no rebuild. Report all hardware/Firmware/physical boundaries as WAITING_OWNER / BLOCKED.
 - Sole executor and sequence: the existing Parent Eksekusi! conversation, next owner message PROMPT 4/10. Child chats must not concurrently edit or trigger this work. The Child task slots are updated only by Parent Eksekusi as part of this package.
 
+---
+
+# LIVE READY PACKAGE — BRAIN-JE-ICON-PREMIUM-004 — 2026-12-23
+
+- Status: **READY for Parent `Eksekusi!`.** Registering it does not start it. Everything below in this file after this block is the earlier `BRAIN-JE-LOGOS-CLEAR-001` package: consumed, historical, not authority.
+- Owner origin: PROMPT 50 Diskusi lane — "Sekarang sudah lumayan! bisakah kamu improve lagi seperti animasi dan icon alat profesional designer! yang benar-benar premium!" Diskusi answered with measurement and a plan, and implemented nothing.
+- Repository: `TenzoNkz/JE-Cooler-X-NewRepo` only. Authentic base at registration: `main` `a292ec3` (planning docs), released build `0ae713dc` = tag `v1.4.2`.
+- Authority documents, in this order: `docs/records/UI_ICON_PREMIUM_AUDIT_2026-12-23.md` (measured gaps), `docs/design/ICON_MOTION_PREMIUM_SPEC.md` (thresholds and phases), `docs/decisions/DEC-JE-002-PREMIUM_ICON_MOTION.md`, `docs/design/ICON_SYSTEM.md` (current implemented authority, DEC-BRAIN-040).
+
+## Scope matrix
+
+| Phase | Objective | WRITE_SCOPE (exact paths) | Gate on one SHA |
+|---|---|---|---|
+| P1 | Closed-form spring tokens | `app/lib/jex_motion.dart` (new), `app/test/jex_motion_test.dart` (new) | analyze 0 error/0 warning, spring unit tests, all existing tests |
+| P2 | Two-layer choreography for ten glyphs | `app/lib/jex_icon_geometry.dart`, `app/lib/jex_icon_spec.dart`, `app/lib/jex_animated_icon.dart`, `app/test/jex_icon_choreography_test.dart` (new) | choreography tests, ink band per phase, loop closure, four-way voltage distinction |
+| P3 | Tile material and accent crossfade | `app/lib/jex_animated_glyph.dart` | contrast band unchanged, tile goldens reviewed |
+| P4 | State-change choreography | `app/lib/jex_animated_icon.dart`, `app/lib/dashboard_control_tabs.dart` | transition tests, 320 dp layout, 48 dp touch targets |
+| P5 | Phase contact sheets and paint budget | `app/test/**`, `app/test/goldens/**` | 8-phase goldens regenerated and reviewed, p95 paint ≤ 1.2 ms |
+| P6 | Records and docs as-built | `docs/design/ICON_SYSTEM.md`, `docs/design/ICON_MOTION_PREMIUM_SPEC.md`, `docs/design/DESIGN_NOTES.md`, `docs/records/**` | Documentation Validation, markdown links, inventory |
+
+## Operations authorised, in this order, per phase
+
+1. Re-fetch the live `main` head and every path in that phase's WRITE_SCOPE before writing; record base SHA.
+2. Implement only that phase. Serialise commits per repository and preserve history.
+3. `flutter analyze --no-fatal-infos` → 0 errors and 0 warnings; `flutter test` → full suite.
+4. Repository contract tests, inventory, layout and markdown-link checks.
+5. Push, then require Android Source Validation SUCCESS and Non-publishing Debug APK SUCCESS on that exact SHA.
+6. Read every changed path back at the pushed SHA before claiming the phase passed.
+7. Release only when the owner asks, and then it publishes — never a draft (DEC-BRAIN-041).
+
+## Frozen invariants — a phase that trades one away has failed
+
+- Ink band per glyph, rendered contrast ≥ 3:1 both themes, symmetry recall, optical centre.
+- Four-way voltage state distinction; unknown stays hollow.
+- No blur or glow inside a glyph; the frame carries light.
+- Reduce Motion renders the settled frame; one ticker per animating glyph.
+- No BLE/P1, telemetry, RGB protocol, LED gating, thermal or voltage semantics, localization key, 320 dp layout or 48 dp touch-target change.
+- No new package dependency.
+- Firmware, hardware, flashing, energized loads and physical-safety work stay out of scope.
+
+## Stop conditions
+
+- A threshold cannot be met without breaking a frozen invariant → stop and report, do not soften the threshold silently.
+- A golden diff is unexplained → stop that phase; never accept a golden blind.
+- Owner changes a taste default in section 10 of the spec → apply it, record it, continue.
+
+## Defaults if the owner stays silent
+
+Adaptive dwell 420 ms with 90° steps, breath 3 % ink change, tile gradient 3.5 % luminance delta, warning two beats then hold.
+
 ## 1. Live evidence and baselines at Parent Diskusi preparation
 
 | Repository | Live main | Recursive tree | Inventory | Verified disposition |

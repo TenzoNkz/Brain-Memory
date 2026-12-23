@@ -674,3 +674,33 @@ Not done: Release `v1.4.1` (not requested; draft `494028586` untouched and unpub
 ### Canonical records
 
 - `TenzoNkz/JE-Cooler-X-NewRepo`: `docs/records/RELEASE_v1.4.2.md` (new), `docs/records/RELEASE_v1.4.1.md` (deleted status), `docs/validation/RELEASE_READINESS.md`, `docs/validation/RELEASE_CHECKLIST.md`, `brain/memory/CHANGELOG.md`, `brain/memory/PROJECT_STATE.md`.
+
+## DEC-BRAIN-042 — premium icon and motion upgrade planned, not yet built — 2026-12-23
+
+**Status:** OWNER-REQUESTED, PLANNED. READY package `BRAIN-JE-ICON-PREMIUM-004` registered for Parent `Eksekusi!`. Nothing was implemented in the Diskusi lane.
+
+### Owner input
+
+At PROMPT 50 the owner wrote "Sekarang sudah lumayan! bisakah kamu improve lagi seperti animasi dan icon alat profesional designer! yang benar-benar premium!" That is a request for craft, not a defect report, so Diskusi answered with measurement and a plan rather than an immediate edit, which is the Diskusi boundary under DEC-BRAIN-026.
+
+### What Diskusi measured
+
+- The icon module has **zero springs**, one linear loop driver, five cubic tweens and 25 hardcoded durations; the six-effect vocabulary acts on whole glyphs, so layers never stagger.
+- Breath touches filled interiors only, moving alpha `.85 → 1.0`, so the outline the eye reads stays static.
+- The adaptive spin turns once per 3600 ms, which is **16.7 °/s**, below any rate that reads as intent.
+- The tile is a circular-arc rounded rectangle at 28 % radius, with a one-shadow depth and a gradient whose accent alpha is `.018` / `.032`, i.e. a material cue under 1 % luminance.
+- Verification has **four single-frame goldens** and no timing, overshoot, stagger or paint-cost assertions, so motion cannot regress visibly.
+- Twelve gaps recorded with severity in `docs/records/UI_ICON_PREMIUM_AUDIT_2026-12-23.md`.
+
+### What was planned
+
+- `docs/design/ICON_MOTION_PREMIUM_SPEC.md` defines premium as thresholds: spring settle and overshoot bounds, 32–56 ms stagger, breath ≥ 3 % ink change, 120–240 °/s peak for scanning effects, G2 squircle tile, 2.5–4.5 % material gradient, p95 paint ≤ 1.2 ms, and eight-phase contact sheets per theme.
+- Six phases P1–P6 with exact write scope and a full gate per phase: analyze 0 error/0 warning, complete test suite, goldens regenerated and reviewed, contract/inventory/layout/link checks, Android Source Validation and Non-publishing Debug APK on the same SHA.
+- Frozen invariants: ink band, rendered contrast ≥ 3:1, symmetry recall, four-way voltage distinction, no blur inside a glyph, Reduce Motion, 320 dp layout, 48 dp touch targets, no new dependency, no BLE/P1 or telemetry change.
+- Owner taste defaults recorded so execution is not blocked: adaptive dwell 420 ms/90°, breath 3 %, tile gradient 3.5 %, warning two beats then hold.
+
+### Boundaries
+
+- Diskusi wrote documents only: the audit, the spec, `DEC-JE-002` and a `DESIGN_NOTES` pointer. No App source, test or golden was touched, and no workflow was triggered by this planning commit.
+- Execution needs the owner's `Eksekusi!` through the READY package; a registration is not a start.
+- Release stays owner-triggered, and any release publishes rather than drafts (DEC-BRAIN-041).
