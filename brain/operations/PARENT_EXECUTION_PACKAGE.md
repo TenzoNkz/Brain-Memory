@@ -11,7 +11,20 @@
 
 # LIVE READY PACKAGE — BRAIN-JE-ICON-PREMIUM-004 — 2026-12-23
 
-- Status: **READY for Parent `Eksekusi!`.** Registering it does not start it. Everything below in this file after this block is the earlier `BRAIN-JE-LOGOS-CLEAR-001` package: consumed, historical, not authority.
+- Status: **IN PROGRESS — P1, P2 and P3 DONE and gated; P4, P5 and P6 READY for the next `Eksekusi!` message.** Everything below in this file after this block is the earlier `BRAIN-JE-LOGOS-CLEAR-001` package: consumed, historical, not authority.
+
+## Execution log
+
+| Phase | State | Commit | Gate evidence |
+|---|---|---|---|
+| P1 springs | DONE | `f9d2e3c` | analyze 0 error/0 warning, 11 spring tests, suite 410 |
+| P2 choreography | DONE | `c6a6539` | 12 choreography tests, ink guard green, goldens regenerated, Source Validation + Debug APK SUCCESS on `c6a6539f` |
+| P3 tile material | DONE | `5771540` | squircle + dual shadow + 2.8 % gradient, contrast band unchanged, suite 422, Source Validation + Debug APK SUCCESS on `5771540f` |
+| P4 state-change choreography | READY | — | needs `app/lib/jex_animated_icon.dart`, `app/lib/dashboard_control_tabs.dart` and a scope amendment for `app/lib/jex_design_tokens.dart` if the shared transition moves onto a spring |
+| P5 phase contact sheets + paint budget | READY | — | 8-phase golden atlases per theme, p95 paint budget |
+| P6 records as built | PARTIAL | — | spec §11 records P2/P3 measurements; `ICON_SYSTEM.md` as-built still pending |
+
+Measured on the way: breath moves 11.1 % of total ink mass (floor 3 %), stagger is 48 ms on every cycle, peltier barbs sit exactly 1/6 apart, adaptive peaks at 157.08 °/s, and a spring-driven 90° leg measured 727 °/s — which is why the sweep uses a sinusoidal ease.
 - Owner origin: PROMPT 50 Diskusi lane — "Sekarang sudah lumayan! bisakah kamu improve lagi seperti animasi dan icon alat profesional designer! yang benar-benar premium!" Diskusi answered with measurement and a plan, and implemented nothing.
 - Repository: `TenzoNkz/JE-Cooler-X-NewRepo` only. Authentic base at registration: `main` `a292ec3` (planning docs), released build `0ae713dc` = tag `v1.4.2`.
 - Authority documents, in this order: `docs/records/UI_ICON_PREMIUM_AUDIT_2026-12-23.md` (measured gaps), `docs/design/ICON_MOTION_PREMIUM_SPEC.md` (thresholds and phases), `docs/decisions/DEC-JE-002-PREMIUM_ICON_MOTION.md`, `docs/design/ICON_SYSTEM.md` (current implemented authority, DEC-BRAIN-040).
