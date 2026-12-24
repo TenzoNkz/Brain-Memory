@@ -760,6 +760,12 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 
 - Parent Diskusi made no Child writes, issue operations, workflow dispatch, build, artifact, Release or physical operation. Parent Diskusi state and this handoff note are persisted only in Brain-Memory.
 
+**Open owner requirement — icon V2:** the existing popup code commit restored the Bluetooth modal, but left all ten icon geometries, motion choreography and goldens unchanged. This is not the requested total status-icon rework. Keep `JE-COOLER-X-INDICATOR-REWORK-001` IN_PROGRESS until all ten glyphs receive substantive differentiated visual/motion work and their dark/light/phase goldens and raster/state guards are updated. Do not close the package on popup success alone.
+
+
+
+After the icon V2 implementation, format every Dart file changed by the complete task, not only the three files identified by the earlier formatter failure. The existing recovery amendment for `.github/workflows/android-validation.yml` only covered its original five-file formatter list; before expanding that workflow/contract/documentation list to new icon files, Parent Eksekusi must commit/read back a second exact DEC-BRAIN-028 scope amendment. Then commit with the task marker and run fresh Docs + Source Validation on one exact final SHA. The only currently authorized build remains one non-publishing Debug APK; production Release is not included.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
