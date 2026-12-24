@@ -2679,7 +2679,7 @@ authorization, Firmware, hardware and device operations remain out of scope.
 
 ## BRAIN-JE-COOLER-X-INDICATOR-POPUP-001 — premium status-indicator rebuild and Bluetooth popup restoration
 
-**Status:** READY_FOR_PARENT_EKSEKUSI. Prepared in Parent Diskusi on 2026-12-23 (ChatGPT Parent Diskusi PROMPT 3/10). This is a new, unconsumed package; it does not reopen any earlier JE migration, icon, Debug or Release task.
+**Status:** CONSUMED — IN_PROGRESS. The Child active checkpoint records the Parent Eksekusi conversation at PROMPT 2/5 and this exact package/task as consumed. Do not create a parallel executor or re-consume the package. Parent Diskusi records this handoff on 2026-12-24; the execution lane must continue from its latest read-back-verified Child checkpoint.
 
 ### 1. Owner objective and interpretation
 
@@ -2802,3 +2802,24 @@ Parent Eksekusi consumes this single package as the Parent-as-team executor, wit
 Terminal success requires all source/docs gates and the one Debug artifact round trip to pass on the exact authorized source SHA. The owner still must review the resulting installed UI/animation on a real device; hosted Flutter goldens and APK integrity do not prove OEM/device visual acceptance or BLE/hardware behavior.
 
 **Diskusi boundary:** no JE Child files, issues, workflows, builds, artifacts, Releases or physical operations were performed while preparing this package. Only Parent Brain discussion-owned package/checkpoint/status/profile records are in scope for this turn.
+
+### 7. Execution progress — Parent Eksekusi recovery handoff — 2026-12-24
+
+The package has been consumed by the existing Parent Eksekusi conversation. Do not start another execution conversation or create a duplicate Code/Build task.
+
+| Field | Verified state |
+|---|---|
+| Parent execution chat | Existing Parent Eksekusi conversation, `PROMPT 2/5 — NORMAL`, as recorded by the Child's active checkpoint. Its counter is not borrowed from Parent Diskusi. |
+| Child latest main | `0e7c7b5834f8e8be6ee43ad139be642a9334aa2b52fc751f275f4cbd53277fd3`; recursive tree equals HEAD, 388 entries, `truncated=false`. |
+| Code implementation commit | `8637fcb42f0f30b2a109f092474902b926d8b482d1119855eaca2f6d3ccd4ab9`; its successor `0e7c7b5` changes only Child `brain/operations/00_WORK_STATUS.md` and `brain/operations/CHAT_TRANSFER.md`. |
+| Implemented behavior | Home Bluetooth action opens the guarded Connection modal in connected and disconnected states. Connected mode shows device name/status, does not start a scan, and exposes explicit Disconnect. Disconnected mode retains the existing discovery/permission flow. Single scanner/GATT owner is preserved. Ten-kind glyph baseline and its existing geometry/motion/goldens were preserved; no new icon visual redesign is claimed in this increment. |
+| Documentation Validation on code SHA | Run `51371771478`, job `158718243733` — SUCCESS on `8637fcb4`. |
+| Android Source Validation on code SHA | Run `51371771552`, job `158718244609` — FAILED at `Dart format verification`. The pinned Flutter SDK and locked dependencies succeeded; formatter reported 5 inspected files / 3 changed: `app/lib/connection_sheet.dart`, `app/lib/dashboard_home_tab.dart`, `app/test/widget_test.dart`. Static analysis, full Flutter suite and final whitespace/layout steps were SKIPPED. |
+| Documentation Validation on current main | Run `51372520300`, job `158720860714` — SUCCESS on `0e7c7b5`; all steps SUCCESS. |
+| Debug workflow | Run `51372143603`, job `158719647353` — SKIPPED after Source Validation failure. No APK build, artifact, upload or round-trip was produced. |
+
+**Next execution action:** use the repository-pinned Flutter 3.50.3 / Dart 3.14.3 formatter to apply `dart format` only to the three reported files. Read back exact bytes, commit with `BUILD_APP_TASK=JE-COOLER-X-INDICATOR-DEBUG-001` in the commit message, re-fetch full tree and changed blobs, then run fresh Documentation and Android Source Validation on that same final source SHA. Analyzer and full tests must complete; no skipped step qualifies. Only after both exact-SHA validations are SUCCESS and the existing task marker/main-head guard passes may the single Debug task run and artifact verification continue.
+
+Prior workflow events remain immutable: do not retry 51371771552, do not reuse skipped Debug trigger 51372143603, and do not retry the earlier exact-SHA mismatch run 51371222079. If the current execution environment cannot access Dart, use an authorized environment with the exact pinned SDK or a bounded evidence-producing runner path; do not hand routine formatting back to Diskusi or guess formatted bytes.
+
+Current completion state: implementation/popup source is committed, but formatting, final source validation, full-suite evidence and the installable Debug APK are NOT COMPLETE. The authorized deliverable remains exactly one non-publishing installable Debug APK. Production Release/signing/AAB/publication, physical-device/BLE/Firmware/OTA operations remain excluded by this package.
