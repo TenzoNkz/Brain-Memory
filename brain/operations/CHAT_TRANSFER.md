@@ -738,6 +738,28 @@ Parent Eksekusi must preserve the bounded Parent Diskusi save-state and independ
 - No JE Child files, issues, workflows, source, APK, artifacts or Releases were changed by this Parent Diskusi work. No GitHub token file or credential was used.
 - Parent package write commit: `f83c865dd32ec4b9075074552c68f30c12e46093`. This save-state and the status/profile projections below must be paired and read-back verified before handoff.
 
+## Parent Diskusi Save-State — JE package execution handoff — PROMPT 4/10 — 2026-12-24
+
+
+
+- Role/counter: this actual Parent Diskusi ChatGPT conversation is PROMPT 4/10 — NORMAL. Parent Eksekusi ChatGPT is a separate active conversation at PROMPT 2/5 as recorded by the live Child checkpoint; do not merge or borrow counters. Parent Agent remains a separate repository-bound surface (PROMPT 52; no objective executing).
+
+- Owner request: hand `BRAIN-JE-COOLER-X-INDICATOR-POPUP-001` to Parent Eksekusi and continue until an installable new App is ready. Parent Diskusi does not execute Child source/build work; this work order has already been consumed by the existing Parent Eksekusi conversation, so no new executor/task should be created.
+
+- Parent package status is now `CONSUMED — IN_PROGRESS` in `PARENT_EXECUTION_PACKAGE.md`. Code task `JE-COOLER-X-INDICATOR-REWORK-001`; Build task `JE-COOLER-X-INDICATOR-DEBUG-001` remains dependent on fresh same-SHA Docs + Source SUCCESS. Package update commit `1b03dc088a5582a6b5bac24185a00cc8bc98cad1`.
+
+- Fresh live Child state: `TenzoNkz/JE-Cooler-X-NewRepo/main` HEAD `0e7c7b5834f8e8be6ee43ad139be642a9334aa2b52fc751f275f4cbd53277fd3`; recursive tree 388 entries, `truncated=false`. Its latest commit after the source implementation `8637fcb42f0f30b2a109f092474902b926d8b482d1119855eaca2f6d3ccd4ab9` modifies only Child status and transfer records.
+
+- Child checkpoint/status say the implementation already restores Home Bluetooth modal on tap. Connected mode displays device name/status, does not scan, and offers explicit Disconnect; disconnected discovery/permission flow remains with the existing scanner owner. The ten-kind glyph baseline/goldens were preserved, not redesigned in this implementation increment.
+
+- Verified CI: Documentation Validation run `51371771478` / job `158718243733` SUCCESS on source SHA `8637fcb4`; Android Source Validation run `51371771552` / job `158718244609` FAILED on `Dart format verification` (pinned Flutter + locked dependencies succeeded; formatter reports three files needing format: `app/lib/connection_sheet.dart`, `app/lib/dashboard_home_tab.dart`, `app/test/widget_test.dart`; analyzer/test/final checks were skipped). Documentation Validation run `51372520300` / job `158720860714` SUCCESS on latest docs-only HEAD `0e7c7b5`. Debug run `51372143603` / job `158719647353` SKIPPED; no APK/artifact exists.
+
+- Next action for existing Parent Eksekusi PROMPT 2/5: use pinned Flutter 3.50.3 / Dart 3.14.3 to format exactly the three files above; read back and commit with exact task marker `BUILD_APP_TASK=JE-COOLER-X-INDICATOR-DEBUG-001`; then fresh same-final-SHA Documentation and Android Source Validation. Require analyzer and full Flutter tests to complete, no skipped gate. Only then permit the single guarded non-publishing Debug APK and full artifact/round-trip verification. Never retry consumed run/trigger IDs listed in the package.
+
+- Scope remains exactly the current Parent package: one installable non-publishing Debug APK. It does not authorize production Release/signing/AAB/store publication; no Firmware/OTA/BLE device/hardware/physical operation. No APK is ready yet.
+
+- Parent Diskusi made no Child writes, issue operations, workflow dispatch, build, artifact, Release or physical operation. Parent Diskusi state and this handoff note are persisted only in Brain-Memory.
+
 <!-- PARENT_DISKUSI_STATE_END -->
 
 
