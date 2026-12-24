@@ -1059,3 +1059,10 @@ Last updated: 2026-12-11 (Asia/Jakarta)
 - Existing Parent Eksekusi next step: format only `app/lib/connection_sheet.dart`, `app/lib/dashboard_home_tab.dart`, `app/test/widget_test.dart` with pinned Dart; commit with task marker; rerun fresh Docs and Android Source Validation on the same final SHA. Then only if both succeed, continue the one authorized non-publishing Debug APK and exact artifact round-trip. Do not reuse consumed workflow triggers.
 - Current package output is one installable non-publishing Debug APK. Production Release/signing/AAB/publication and all Firmware, OTA, BLE-device, hardware and physical actions remain excluded. The App is not yet ready because the APK has not been produced.
 - Parent package progress update commit: `1b03dc088a5582a6b5bac24185a00cc8bc98cad1`. Detailed bounded checkpoint: `brain/operations/CHAT_TRANSFER.md`.
+
+## Owner-intent completion gate — icon V2 remains outstanding — 2026-12-24
+
+- Popup restoration is implemented in Child source, but the ten status icon geometry/motion/goldens were left unchanged. This does not satisfy the owner's total icon rework request. Keep `JE-COOLER-X-INDICATOR-REWORK-001` IN_PROGRESS.
+- Existing Parent Eksekusi must complete the substantive differentiated V2 design and state-aware animations for all ten glyph kinds, update dark/light/atlas/phase goldens and regression guards, then format every changed Dart file. The prior three-file formatter list is only the failure evidence from the popup increment, not an adequate list if icon source/tests also change.
+- Any expansion of the existing `.github/workflows/android-validation.yml` formatter coverage requires a second committed/read-back exact DEC-BRAIN-028 amendment for the newly named file paths plus matching workflow contract/docs. Then run fresh Docs + Source on the same final SHA before the one authorized non-publishing Debug APK.
+- Parent package addendum is in `PARENT_EXECUTION_PACKAGE.md`. Do not close the task on popup success or formatter success alone.
